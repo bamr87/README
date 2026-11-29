@@ -15,7 +15,7 @@ from .query import (
     ContextMissing, get_apex, get_card, get_facts, get_hot, get_manifest, get_nav,
     get_neighbours, get_note, list_nav, list_projects, search, vault_lint, with_provenance,
 )
-from .registry import RegistryError, load_registry, sync_repos_txt
+from .registry import RegistryError, load_registry, sync_kilocodeignore, sync_repos_txt
 from .survey import (FleetError, load_fleet, summarize, summarize_review, survey,
                      survey_local, survey_workspace)
 
@@ -101,8 +101,10 @@ def _cmd_save(args: argparse.Namespace) -> int:
 
 
 def _cmd_sync(_args: argparse.Namespace) -> int:
-    changed = sync_repos_txt(load_registry())
-    print("repos.txt regenerated" if changed else "repos.txt already up to date")
+    registry = load_registry()
+    for name, changed in (("repos.txt", sync_repos_txt(registry)),
+                          (".kilocodeignore", sync_kilocodeignore(registry))):
+        print(f"{name} regenerated" if changed else f"{name} already up to date")
     return 0
 
 

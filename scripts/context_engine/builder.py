@@ -24,7 +24,7 @@ from .extractor import attach_nav_facts, extract_facts, load_docs_index
 from .hooks import run_hooks
 from .indexer import build_index, write_index
 from .navigator import navigate
-from .registry import Registry, load_registry, sync_repos_txt
+from .registry import Registry, load_registry, sync_kilocodeignore, sync_repos_txt
 from .synthesizer import build_card
 from . import screen
 from .vault import build_graph, scan, write_graph
@@ -52,6 +52,8 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     if sync:
         changed = sync_repos_txt(registry)
         print(f"[sync] repos.txt {'regenerated' if changed else 'up to date'}")
+        changed = sync_kilocodeignore(registry)
+        print(f"[sync] .kilocodeignore {'regenerated' if changed else 'up to date'}")
 
     docs_index = load_docs_index()
     facts_by_name = {
