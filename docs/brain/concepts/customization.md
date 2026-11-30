@@ -45,7 +45,7 @@ title: Customization
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (4 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (3 shared pages)
 - [[brain/concepts/docker|Docker]] (3 shared pages)
-- [[brain/concepts/layouts|Layouts]] (3 shared pages)
 - [[brain/concepts/navigation|Navigation]] (3 shared pages)
 - [[brain/concepts/tutorial|Tutorial]] (3 shared pages)
 - [[brain/concepts/configuration|Configuration]] (2 shared pages)
+- [[brain/concepts/yaml|Yaml]] (2 shared pages)

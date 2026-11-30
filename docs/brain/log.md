@@ -15,6 +15,20 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 
 | Date | Project | Commit | Added | Changed | Removed |
 |---|---|---|---:|---:|---:|
+| 2026-11-27 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `092d9e7191ba` | 4 | 23 | 469 |
+| 2026-11-27 | [[brain/projects/SCHEMA\|SCHEMA Protocol]] | `81b84ce7ce5e` | 0 | 3 | 0 |
+| 2026-11-28 | [[brain/projects/ocrmd\|OCRmd]] | `d865d448d053` | 4 | 11 | 0 |
+| 2026-11-29 | [[brain/projects/lifehacker.dev\|Lifehacker]] | `777512d9bfd7` | 2044 | 12 | 0 |
+| 2026-11-29 | [[brain/projects/godotgo\|GodotGo]] | `d5aabf95e953` | 4 | 9 | 0 |
+| 2026-11-27 | [[brain/projects/gitorio\|Gitorio]] | `f1f79d2a2b9b` | 0 | 1 | 0 |
+| 2026-11-23 | [[brain/projects/githubai\|GitHub AI]] | `fcc689bb1916` | 2 | 9 | 0 |
+| 2026-11-27 | [[brain/projects/djangoerp\|Django ERP]] | `47a4a958b5c0` | 0 | 2 | 0 |
+| 2026-11-28 | [[brain/projects/cv-pro\|CV Pro]] | `dcbcf553e830` | 0 | 8 | 0 |
+| 2026-11-30 | [[brain/projects/bamr87.github.io\|Personal Site]] | `643d20eb0389` | 2 | 3 | 0 |
+| 2026-11-30 | [[brain/projects/bamr87\|Fleet Hub]] | `96a4f19b54a2` | 24 | 58 | 0 |
+| 2026-11-29 | [[brain/projects/it-journey\|IT Journey]] | `0bba1dfff63d` | 3 | 5 | 0 |
+| 2026-11-27 | [[brain/projects/zer0-mistakes\|Zer0 Mistakes]] | `a3658e079bf3` | 0 | 5 | 0 |
+| 2026-11-24 | [[brain/projects/bashcrawl\|Bash Crawl]] | `82e10814145a` | 5 | 8 | 0 |
 | 2026-11-19 | [[brain/projects/zpl-viewer\|ZPL Viewer]] | `c3d4f9229f5f` | 2 | 10 | 0 |
 | 2026-11-18 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `9b68af57dcb4` | 0 | 5 | 0 |
 | 2026-11-22 | [[brain/projects/SCHEMA\|SCHEMA Protocol]] | `7bbf155e8649` | 1 | 6 | 0 |

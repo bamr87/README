@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 37,
-    "fingerprint": "c8cc015455d28b87",
+    "fingerprint": "ce4d6f416dd5124f",
     "path": "docs/SCHEMA",
     "present": true,
-    "total_bytes": 103904
+    "total_bytes": 104309
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -112,7 +112,7 @@
       "repo-structure",
       "lint"
     ],
-    "total_words": 14516
+    "total_words": 14572
   },
   "schema_version": "1.0",
   "signals": {

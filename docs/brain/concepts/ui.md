@@ -49,11 +49,11 @@ title: UI
 
 ## Related concepts
 
-- [[brain/concepts/theme|Theme]] (13 shared pages)
 - [[brain/concepts/navigation|Navigation]] (12 shared pages)
-- [[brain/concepts/accessibility|Accessibility]] (6 shared pages)
+- [[brain/concepts/animation|Animation]] (3 shared pages)
 - [[brain/concepts/configuration|Configuration]] (3 shared pages)
 - [[brain/concepts/dashboard|Dashboard]] (3 shared pages)
 - [[brain/concepts/javascript|Javascript]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
+- [[brain/concepts/mobile|Mobile]] (3 shared pages)
 - [[brain/concepts/performance|Performance]] (3 shared pages)

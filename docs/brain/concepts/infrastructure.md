@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 5
-projects: 3
+pages: 9
+projects: 4
 tags:
 - brain/concept
 title: Infrastructure
@@ -16,9 +16,16 @@ title: Infrastructure
 # Infrastructure
 
 > [!abstract] Summary
-> 5 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 9 pages across 4 projects (Lifehacker, IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (4)
+
+- [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-06-15-cloud-computing-infrastructure-2011|Cloud Computing and Infrastructure in 2011]]
+- [[lifehacker.dev/agencies/year-of-ai/2006/_posts/science-technology/2006-03-14-aws-s3-launch|Amazon Launches S3 (Simple Storage Service), Pioneering Cloud Infrastructure]]
+- [[lifehacker.dev/agencies/year-of-ai/2012/_posts/history-politics/2012-08-12-east-london-regeneration-olympic-legacy|East London Regeneration and the 2012 Olympic Legacy]]
+- [[lifehacker.dev/agencies/year-of-ai/2012/_posts/science-technology/2012-07-31-india-blackout-2012|The 2012 India Blackouts (July 2012)]]
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
@@ -33,3 +40,7 @@ title: Infrastructure
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/world/2026-04-28-urban-resilience-extreme-heat|Urban Resilience: How Cities Prepare for Extreme Heat]]
+
+## Related concepts
+
+- [[brain/concepts/public-health|Public Health]] (3 shared pages)

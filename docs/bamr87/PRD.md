@@ -112,7 +112,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [HUB-054](features/features.yml) | Tag selectors for --target | planned | [`tools/fanout.sh`](tools/fanout.sh) · [`docs/DASH.md`](docs/DASH.md) | FR51 |
 | [HUB-055](features/features.yml) | Copier-style 3-way kit upgrade for hand-edited files | planned | [`tools/fanout.sh`](tools/fanout.sh) · [`docs/STANDARDS.md`](docs/STANDARDS.md) | FR52 |
 | [HUB-056](features/features.yml) | Governance records lint: amendment status, constitution order, doc links | planned | [`tools/governance_lint.py`](tools/governance_lint.py) · [`docs/amendments/README.md`](docs/amendments/README.md) | FR53 |
-| [HUB-057](features/features.yml) | Centrally managed loop kill switches | planned | [`_data/fleet.yml`](_data/fleet.yml) · [`docs/AI-INTEGRATION.md`](docs/AI-INTEGRATION.md) | FR54 |
+| [HUB-057](features/features.yml) | Centrally managed loop kill switches | partial | [`tools/console/switches.py`](tools/console/switches.py) · [`docs/AI-INTEGRATION.md`](docs/AI-INTEGRATION.md) | FR54 |
 | [HUB-058](features/features.yml) | Agentic design patterns map | partial | [`docs/agentic-patterns/patterns.json`](docs/agentic-patterns/patterns.json) · [`docs/agentic-patterns/README.md`](docs/agentic-patterns/README.md) | FR55 |
 | [HUB-059](features/features.yml) | JEV: loop step specs — one spec per agent step, rendered the same in CI and locally | partial | [`tools/jev/steps/README.md`](tools/jev/steps/README.md) · [`docs/JEV.md`](docs/JEV.md) | FR45 |
 | [HUB-060](features/features.yml) | JEV: run a loop's agent step locally (the loop runner) | partial | [`tools/jev/loop.py`](tools/jev/loop.py) · [`docs/JEV.md`](docs/JEV.md) | FR56 |
@@ -185,6 +185,16 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [HUB-128](features/features.yml) | The assistant, observed: its messages, what its sessions did to pages, the pages sharing themselves and its inventory entry, from one document on every surface | shipped | route `/assist` · [`tools/console/README.md`](tools/console/README.md) | FR92, FR139 |
 | [HUB-129](features/features.yml) | Fleet link check: every live link, checked once | shipped | [`tools/link_check.py`](tools/link_check.py) · [`docs/LINK-CHECK.md`](docs/LINK-CHECK.md) | FR142 |
 | [HUB-130](features/features.yml) | Site builds: the console published at another address, with the bashOS desktop as its front door | partial | [`tools/console/build-pages.sh`](tools/console/build-pages.sh) · [`docs/CONSOLE-PAGES.md`](docs/CONSOLE-PAGES.md) | FR58, FR77, FR143 |
+| [HUB-131](features/features.yml) | AI analysis of every failed CI run on a pull request | shipped | [`.github/scripts/dash-gen/pr_ai_analysis.py`](dot-github/scripts/dash-gen/pr_ai_analysis.py) · [`templates/pr-review/README.md`](templates/pr-review/README.md) | FR144 |
+| [HUB-132](features/features.yml) | AI review: a pull request that is marked ready gets a review and who does what next | partial | [`.github/workflows/pr-ai-review.yml`](dot-github/workflows/pr-ai-review.yml) · [`templates/pr-review/README.md`](templates/pr-review/README.md) | FR61, FR137 |
+| [HUB-133](features/features.yml) | Fleet uplift: what one repo improved that the others still lack, captured for the hub and deployed by the loops it already has | shipped | [`tools/uplift.py`](tools/uplift.py) · [`docs/UPLIFT.md`](docs/UPLIFT.md) | FR145 |
+| [HUB-134](features/features.yml) | Structure contract: the hub's own code held to declared layers and limits | shipped | [`tools/architecture.py`](tools/architecture.py) · [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | NFR33 |
+| [HUB-135](features/features.yml) | Focus: the checks a change owes, in one pass | shipped | [`tools/focus.py`](tools/focus.py) · [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | FR146 |
+| [HUB-136](features/features.yml) | The branch model, declared once, and one ruleset per repo that allows only merge commits | shipped | [`tools/branch_policy.py`](tools/branch_policy.py) · [`docs/BRANCHING.md`](docs/BRANCHING.md) | FR147 |
+| [HUB-137](features/features.yml) | Stargazer: the open-source radar (stars, trending, like the fleet) | shipped | [`tools/console/web/src/pages/Stars.tsx`](tools/console/web/src/pages/Stars.tsx) · [`docs/STARGAZER.md`](docs/STARGAZER.md) | FR148, FR149, FR150 |
+| [HUB-138](features/features.yml) | Where every repo deploys, by provider, read from the repos | partial | [`tools/fleetcore/clouds.py`](tools/fleetcore/clouds.py) · [`docs/CLOUDS.md`](docs/CLOUDS.md) | FR151 |
+| [HUB-139](features/features.yml) | Another owner's console: the Harness Console shows the instance FLEET_HOME names | partial | [`tools/fleetcore/instance.py`](tools/fleetcore/instance.py) · `docs/HARNESS-OPS.md#another-owners-console` | FR152 |
+| [HUB-140](features/features.yml) | Fleet instances created from the framework and kept aligned with it | partial | [`tools/instance_kit.py`](tools/instance_kit.py) · [`templates/instance/README.md`](templates/instance/README.md) | FR153 |
 
 **Requirement → feature trace**
 
@@ -261,7 +271,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR58 | HUB-062, HUB-078, HUB-079, HUB-080, HUB-130 |
 | FR59 | HUB-063, HUB-073 |
 | FR60 | HUB-064, HUB-072, HUB-073, HUB-082, HUB-088 |
-| FR61 | HUB-065 |
+| FR61 | HUB-065, HUB-132 |
 | FR62 | HUB-066 |
 | FR63 | HUB-067, HUB-073, HUB-113 |
 | FR64 | HUB-068, HUB-116 |
@@ -357,13 +367,24 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR134 | HUB-117 |
 | FR135 | HUB-117 |
 | FR136 | HUB-118 |
-| FR137 | HUB-121 |
+| FR137 | HUB-121, HUB-132 |
 | FR138 | HUB-122 |
 | FR139 | HUB-125, HUB-128 |
 | FR140 | HUB-126 |
 | FR141 | HUB-127 |
 | FR142 | HUB-129 |
 | FR143 | HUB-130 |
+| FR144 | HUB-131 |
+| FR145 | HUB-133 |
+| NFR33 | HUB-134 |
+| FR146 | HUB-135 |
+| FR147 | HUB-136 |
+| FR148 | HUB-137 |
+| FR149 | HUB-137 |
+| FR150 | HUB-137 |
+| FR151 | HUB-138 |
+| FR152 | HUB-139 |
+| FR153 | HUB-140 |
 
 ## 5. Requirements
 
@@ -500,6 +521,16 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 - FR141: Every repo in the fleet must have a baseline way for an AI agent to work with it, sized to its platform: where a repo draws pages, an agent session the person paired with a page can see that page and act on it only as far as the person allows, under the same rules on every stack; where it does not, the agent works in its checkout on the fleet's agent context.
 - FR142: The hub must check every link the fleet publishes — the owned repos' rendered Markdown and HTML, the profile README's data and every live site — and report each broken one with the file and line or page that publishes it, without filing, pushing or failing a scheduled run by default.
 - FR143: The Harness Console must be buildable as a named site for another address, taking that site's title, mark and front door from the instance's settings and not from code, with the default public build unchanged when no site is named; the first such site is the front door of the bash-365 platform: the bashOS desktop with an icon for every repo and application the registry declares, the BASH Consulting site among them.
+- FR144: Every failed CI run on a pull request must get an AI analysis in the PR's one sticky comment (root cause, whether the PR caused it, the fix), once per failed run attempt, through a capped, tool-less, one-turn fleet harness call behind its own switch; it never fails a check or approves, and a PR from outside the collaborators is analysed once a maintainer labels it (constitution § 19.11).
+- FR145: The hub must notice an improvement one fleet repo made that other repos still lack, from the repos' own history and without a model, say exactly which repos lack it and where the change belongs (the kit that seeded the file, or each repo), and hand it to the existing delivery loops as one reviewed hub issue; it must tell a hub rollout that has not finished apart from a repo's own improvement, and show the rollout's progress.
+- FR146: The product must name, and on request run, exactly the gates and tests a given change owes from one registry of checks, so a missing companion entry is found in one local pass.
+- FR147: The hub must declare the fleet's branch model once (the default branch, the merge method, and the work, session and automation branch prefixes with each automation prefix's owner) and project the default branch's protection from it as one named repository ruleset that allows only the merge commit constitution § 12.2 requires, requires no approval unless a repo asks for one, never requires linear history and names only required checks that have reported on the default branch; the tool must plan before it writes, write only on the maintainer's explicit apply, leave every other ruleset and setting unchanged, and audit a repo's live protection from every source read-only.
+- FR148: The hub must keep a public radar of the account's GitHub stars and of the repositories trending in, or most like, the fleet's projects — categorised, measured by star velocity, matched to each fleet project with the reason, with star-farmed repositories flagged and never recommended — and render it on the console and the published site, read-only on GitHub.
+- FR149: The radar must be enriched by a capped, tool-less AI pass that reviews each repository for the fleet (what it is, adopt, borrow, watch or skip, the project it serves and why) and groups the stars into themes; it runs only on a person's yes, records its cost in the AI ledger, holds the model's answer to a schema and treats repository text as data.
+- FR150: Every local Claude Code session must start with the starred repositories relevant to the project it works in, so a starred repository is considered before an equivalent is built; the brief treats third-party text as data and never names a suspect repository.
+- FR151: The product must show, for every fleet repo, where its deliverable is deployed when it does not run on a fleet node: the provider, the service and its kind, the evidence, and how the deployment signs in, read from the repo's own workflows and infrastructure files and not from a hand-kept field; a provider must be declared once as data, so that adding AWS, Google Cloud, Azure or any other platform needs no code; a repo that was not read must be named and never counted as clean; and no read of a provider's own API may happen while that provider's switch is off.
+- FR152: The control plane's console must be able to serve another owner's fleet instance, named by a setting rather than by a copy of the hub: it must show only that instance's repositories and identity, write to GitHub only for repositories that instance owns, never fill a missing instance file with the hub's own data, and refuse any operation that would act on the hub's fleet instead of the instance shown.
+- FR153: Any owner must be able to get a control plane from the framework without copying it: one command must generate the owner's instance pinned to a framework version, the instance must report on a schedule every way it has drifted from that framework, the framework's own tests must hold a freshly generated instance clean, and moving an instance to a newer framework kit must replace only the files the kit manages and the instance has not edited.
 
 **Non-functional**
 
@@ -535,6 +566,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 - NFR30: The conversation must live on GitHub Discussions in this repository. The hub must not keep a second store of posts, comments or reactions. If Discussions cannot accept the post, publishing must fail closed and must not open an issue instead.
 - NFR31: A post, comment or draft must contain no token, secret, credential or private-repository body. A cost figure that is an estimate must be labelled API-equivalent (estimate). A failed publish must not fail the actor's underlying work.
 - NFR32: A self-hosted GitHub Actions runner on an on-premise node must never run a job from a fork's pull request: only schedule and workflow_dispatch workflows on the default branch target its labels and a drift check fails any workflow reachable from a fork-raisable event that does; the repository requires approval for fork pull-request workflows from all external contributors; the runner is ephemeral, runs as its own unprivileged user in a container or VM with no access to the maintainer's home, keys, Claude credentials or .env, has a kill switch, and stays off until the maintainer registers it (constitution § 30.5).
+- NFR33: The hub's own code must keep to a declared structure contract (import layers, a source-file line limit, no new sys.path changes, a size limit on committed data files) that is checked on every pull request, with existing exceptions recorded in a ledger that can only shrink.
 
 ## 6. Success metrics (proposed — not defined in sources)
 

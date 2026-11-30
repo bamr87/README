@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: fc42394161e226ba
+source_fingerprint: 866e1780437f27a5
 tags:
   - bash
   - education
@@ -24,7 +24,7 @@ tags:
 | Kind | game |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bashcrawl` - 81 docs |
+| Corpus | `docs/bashcrawl` - 86 docs |
 | External | no |
 
 ## Signals
@@ -33,16 +33,16 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~48,917 words across 81 indexed documents
+- ~58,012 words across 86 indexed documents
 - code samples in: bash, plaintext, js, text, json, yaml
 
 ## Navigation
 
-81 published pages in 16 sections (max depth 3) — [browse the full map](../../docs/browse/bashcrawl.md) · [tree as JSON](../nav/bashcrawl.json)
+86 published pages in 16 sections (max depth 3) — [browse the full map](../../docs/browse/bashcrawl.md) · [tree as JSON](../nav/bashcrawl.json)
 
 - **Repository & tooling** (2 pages)
 - **Courses** (31 pages)
-- **Documentation** (36 pages)
+- **Documentation** (41 pages)
 - **🚪 Welcome to the Entrance - Your Terminal Adventure Begins Here** (3 pages)
 
 ## Key documents
@@ -54,7 +54,7 @@ tags:
 - [`SECURITY.md`](../../docs/bashcrawl/SECURITY.md)
 - [`docs/ARCHITECTURE.md`](../../docs/bashcrawl/docs/ARCHITECTURE.md)
 - [`docs/walkthrough.md`](../../docs/bashcrawl/docs/walkthrough.md)
-- [`docs/termforge/architecture.md`](../../docs/bashcrawl/docs/termforge/architecture.md)
+- [`docs/deploy.md`](../../docs/bashcrawl/docs/deploy.md)
 
 ## Query this context
 

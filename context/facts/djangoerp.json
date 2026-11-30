@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 23,
-    "fingerprint": "9eb2b566a0240cd3",
+    "fingerprint": "9ceb8add610a34e3",
     "path": "docs/djangoerp",
     "present": true,
-    "total_bytes": 161921
+    "total_bytes": 162945
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -77,7 +77,7 @@
     ],
     "indexed_documents": 23,
     "top_tags": [],
-    "total_words": 21718
+    "total_words": 21882
   },
   "schema_version": "1.0",
   "signals": {

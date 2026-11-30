@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 40
+pages: 41
 projects: 5
 tags:
 - brain/concept
@@ -16,7 +16,7 @@ title: AI
 # AI
 
 > [!abstract] Summary
-> 40 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, BashOS) cover this subject.
+> 41 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, BashOS) cover this subject.
 
 ## Across the fleet
 
@@ -50,10 +50,11 @@ title: AI
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2025-01-25-ai-tools-productivity|10 AI Tools That Will Transform Your Productivity in 2025]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2026-04-28-building-ai-ready-knowledge-base|Building an AI-Ready Knowledge Base: From Documents to Answers]]
 
-### [[brain/projects/it-journey|IT Journey]] (2)
+### [[brain/projects/it-journey|IT Journey]] (3)
 
 - [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]]
 - [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
+- [[it-journey/pages/_notes/2026-11-21-a-repository-chronicle|Replaying a repository's whole history]]
 
 ### [[brain/projects/bashos|BashOS]] (1)
 

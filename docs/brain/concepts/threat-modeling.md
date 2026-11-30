@@ -42,3 +42,4 @@ title: Threat Modeling
 - [[brain/concepts/security|Security]] (7 shared pages)
 - [[brain/concepts/web|WEB]] (6 shared pages)
 - [[brain/concepts/http|Http]] (3 shared pages)
+- [[brain/concepts/supply-chain|Supply Chain]] (3 shared pages)

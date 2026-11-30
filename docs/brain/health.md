@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**229** unresolved link targets, **2415** orphan pages, **427** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**230** unresolved link targets, **3132** orphan pages, **483** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -82,18 +82,18 @@ title: Vault health
 
 | Project | Orphan pages |
 |---|---:|
-| zer0-CMS | 680 |
+| lifehacker.dev | 1042 |
 | bashos | 632 |
+| zer0-CMS | 384 |
 | zer0-mistakes | 241 |
 | OverTheWire-website | 230 |
 | law-ai | 98 |
 | vs-sonic-pi | 90 |
-| it-journey | 88 |
-| bamr87 | 76 |
+| it-journey | 86 |
+| bamr87 | 79 |
 | bamr87.github.io | 70 |
 | gitorio | 55 |
 | bashcrawl | 40 |
-| lifehacker.dev | 30 |
 | SCHEMA | 22 |
 | githubai | 12 |
 | cv-pro | 10 |
@@ -117,37 +117,43 @@ title: Vault health
 | Neovim | 50 |
 | Omarchy CLI | 50 |
 | TUIs | 50 |
+| CLAUDE.md | 42 |
+| 0001 — Ratify the constitution | 40 |
 | AI | 39 |
 | Dotfiles | 39 |
-| Changelog | 36 |
+| NNNN — Title of the amendment | 39 |
+| Changelog | 38 |
 | Windows VM | 28 |
-| 0001 — Ratify the constitution | 22 |
-| CLAUDE.md | 22 |
+| Architecture Decision Records | 23 |
 | Terminal | 22 |
-| Architecture Decision Records | 21 |
-| NNNN — Title of the amendment | 21 |
-| ADR 0001 — Record architecture decisions | 19 |
-| ADR NNNN — Title in sentence case | 18 |
-| Security Policy | 17 |
+| ADR 0001 — Record architecture decisions | 21 |
+| ADR NNNN — Title in sentence case | 20 |
+| Security Policy | 19 |
+| People | 15 |
 | Prompt | 15 |
 | GUIs | 14 |
+| Arts & Culture | 13 |
 | Branding | 13 |
 | FAQ | 13 |
+| Repository DNA | 13 |
 | 0002 — Missions | 12 |
 | Documentation | 10 |
 | Gaming | 10 |
 | Getting Started | 10 |
+| History & Politics | 10 |
+| Science & Technology | 10 |
+| Society & Economics | 10 |
+| Architecture | 9 |
+| contributing | 9 |
 | 0003 — Missions | 8 |
-| Architecture | 8 |
+| Index | 8 |
 | About | 7 |
 | Navigation | 7 |
 | scripts | 7 |
-| contributing | 6 |
 | Troubleshooting | 6 |
 | AGENTS.md | 5 |
 | bamr87 | 5 |
 | Home | 5 |
-| Index | 5 |
 | Omarchy na... | 5 |
 | SCHEMA — docs | 5 |
 | Tags | 5 |
@@ -157,20 +163,14 @@ title: Vault health
 | Amr Abdel-Motaleb | 4 |
 | Avisos | 4 |
 | Categories | 4 |
+| Contact | 4 |
+| Culture & Society | 4 |
 | Customization | 4 |
+| Design system | 4 |
 | Development | 4 |
+| Economy | 4 |
 | features/ | 4 |
+| Geography | 4 |
+| Government & Politics | 4 |
 | GUI | 4 |
-| IA | 4 |
-| Jekyll | 4 |
-| Law AI | 4 |
-| lifehacker.dev | 4 |
-| Live Coding | 4 |
-| Make Targets | 4 |
-| NEW — Agent merge of mergeable PRs, and a review gate | 4 |
-| Notes | 4 |
-| Omarchy на... | 4 |
-| Roadmap | 4 |
-| SCHEMA — features | 4 |
-| Shell-plugins | 4 |
-| Wargames | 4 |
+| History | 4 |

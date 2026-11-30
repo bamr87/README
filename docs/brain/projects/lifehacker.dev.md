@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 139
+pages: 2183
 repo: bamr87/lifehacker.dev
 tags:
 - brain/project
@@ -16,30 +16,52 @@ title: Lifehacker
 > [!info] site: `bamr87/lifehacker.dev`
 > Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code.
 
-**139** pages collected from commit `f3af95a087b0` (2026-11-18).
+**2183** pages collected from commit `777512d9bfd7` (2026-11-29).
 
 ## Most connected pages
 
-- [[lifehacker.dev/AGENTS|lifehacker.dev]]
-- [[lifehacker.dev/README|lifehacker.dev]]
-- [[lifehacker.dev/pages/_docs/index|Docs]]
-- [[lifehacker.dev/pages/_docs/the-gate-that-only-reads-your-own-diff|The Gate That Only Reads Your Own Diff]]
-- [[lifehacker.dev/pages/_docs/the-rate-limiter-grows-a-bypass-lane|The Rate Limiter Grows a Bypass Lane]]
-- [[lifehacker.dev/pages/_docs/the-build-that-deletes-its-own-plugins|The Build That Deletes Its Own Plugins]]
-- [[lifehacker.dev/pages/_docs/the-fingerprint-that-throws-away-the-line-number|The Fingerprint That Throws Away the Line Number]]
-- [[lifehacker.dev/pages/_docs/the-one-script-that-gets-to-say-the-build-is-broken|The One Script That Gets to Say the Build Is Broken]]
-- [[lifehacker.dev/pages/_docs/the-router-that-can-only-round-up|The Router That Can Only Round Up]]
-- [[lifehacker.dev/docs/README|lifehacker.dev documentation]]
-- [[lifehacker.dev/docs/constitution|lifehacker.dev — Constitution]]
-- [[lifehacker.dev/pages/_docs/the-dashboard-with-a-stale-twin|The Dashboard With a Stale Twin in the Repo]]
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/INDEX|Index]]
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/README|the country south korea]]
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/TIMELINE|Timeline]]
+- [[lifehacker.dev/agencies/ai-world-view/china/INDEX|Master Index]]
+- [[lifehacker.dev/agencies/ai-world-view/china/TIMELINE|Timeline]]
+- [[lifehacker.dev/agencies/ai-world-view/china/README|the country china]]
+- [[lifehacker.dev/agencies/ai-world-view/japan/INDEX|Index]]
+- [[lifehacker.dev/agencies/ai-world-view/japan/README|the country japan]]
+- [[lifehacker.dev/agencies/ai-world-view/japan/TIMELINE|Timeline]]
+- [[lifehacker.dev/agencies/year-of-ai/hub/lineage/seeds/1778|seed.md — Repository DNA for "the year 1778"]]
+- [[lifehacker.dev/agencies/irony-works/vault/Home|Home]]
+- [[lifehacker.dev/agencies/ai-world-view/north-korea/INDEX|Index]]
 
 ## Concepts
 
-- [[brain/concepts/ai|AI]] (1)
+- [[brain/concepts/security|Security]] (221)
+- [[brain/concepts/ctf|CTF]] (220)
+- [[brain/concepts/linux|Linux]] (220)
+- [[brain/concepts/wargames|Wargames]] (220)
+- [[brain/concepts/physics|Physics]] (12)
+- [[brain/concepts/science|Science]] (12)
+- [[brain/concepts/technology|Technology]] (12)
+- [[brain/concepts/finance|Finance]] (7)
+- [[brain/concepts/manufacturing|Manufacturing]] (7)
+- [[brain/concepts/mobile|Mobile]] (7)
+- [[brain/concepts/public-health|Public Health]] (7)
+- [[brain/concepts/web|WEB]] (7)
+- [[brain/concepts/climate|Climate]] (6)
+- [[brain/concepts/research|Research]] (5)
+- [[brain/concepts/infrastructure|Infrastructure]] (4)
+- [[brain/concepts/animation|Animation]] (3)
+- [[brain/concepts/claude|Claude]] (3)
+- [[brain/concepts/governance|Governance]] (3)
+- [[brain/concepts/jekyll|Jekyll]] (3)
+- [[brain/concepts/navigation|Navigation]] (3)
 
 ## Shares concepts with
 
-- [[brain/projects/bashos|BashOS]] (1)
-- [[brain/projects/it-journey|IT Journey]] (1)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (1)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (33)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (32)
+- [[brain/projects/it-journey|IT Journey]] (17)
+- [[brain/projects/bamr87.github.io|Personal Site]] (5)
+- [[brain/projects/bashos|BashOS]] (5)
+- [[brain/projects/bamr87|Fleet Hub]] (4)
+- [[brain/projects/gitorio|Gitorio]] (2)

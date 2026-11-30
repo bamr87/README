@@ -36,7 +36,6 @@ title: Html
 
 ## Related concepts
 
-- [[brain/concepts/accessibility|Accessibility]] (3 shared pages)
 - [[brain/concepts/frontend|Frontend]] (3 shared pages)
 - [[brain/concepts/markdown|Markdown]] (2 shared pages)
 - [[brain/concepts/python|Python]] (2 shared pages)

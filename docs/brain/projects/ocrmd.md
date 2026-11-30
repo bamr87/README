@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 27
+pages: 31
 repo: bamr87/ocrmd
 tags:
 - brain/project
@@ -16,19 +16,19 @@ title: OCRmd
 > [!info] tooling: `bamr87/ocrmd`
 > Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-text search.
 
-**27** pages collected from commit `07b999edb865` (2026-11-19).
+**31** pages collected from commit `d865d448d053` (2026-11-28).
 
 ## Most connected pages
 
 - [[ocrmd/README|ocrmd]]
+- [[ocrmd/AGENTS|ocrmd]]
 - [[ocrmd/docs/README|ocrmd documentation]]
 - [[ocrmd/docs/constitution|ocrmd — Constitution]]
-- [[ocrmd/AGENTS|ocrmd]]
+- [[ocrmd/docs/ARCHITECTURE|ocrmd — Architecture]]
 - [[ocrmd/PRD|PRD — ocrmd]]
 - [[ocrmd/docs/amendments/README|Amendments — ocrmd]]
-- [[ocrmd/docs/ARCHITECTURE|ocrmd — Architecture]]
-- [[ocrmd/docs/scanning|Scanning with a webcam]]
 - [[ocrmd/docs/setup|Setup]]
-- [[ocrmd/CLAUDE|ocrmd]]
+- [[ocrmd/docs/adr/0002-phone-app-as-a-paired-client|ADR 0002 — The phone app is a paired client of the operator's own ocrmd]]
+- [[ocrmd/docs/web-ui|The web UI]]
 - [[ocrmd/docs/adr/README|Architecture Decision Records]]
-- [[ocrmd/docs/amendments/0001-ratify-constitution|0001 — Ratify the constitution]]
+- [[ocrmd/docs/mobile|The phone app]]

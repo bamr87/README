@@ -39,4 +39,3 @@ title: Authoring
 ## Related concepts
 
 - [[brain/concepts/obsidian|Obsidian]] (6 shared pages)
-- [[brain/concepts/workflow|Workflow]] (6 shared pages)

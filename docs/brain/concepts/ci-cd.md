@@ -69,6 +69,6 @@ title: CI CD
 - [[brain/concepts/deployment|Deployment]] (6 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (5 shared pages)
 - [[brain/concepts/docker|Docker]] (4 shared pages)
-- [[brain/concepts/ai-agents|AI Agents]] (3 shared pages)
 - [[brain/concepts/claude-code|Claude Code]] (3 shared pages)
 - [[brain/concepts/contributing|Contributing]] (3 shared pages)
+- [[brain/concepts/development|Development]] (3 shared pages)

@@ -14,9 +14,9 @@ lifehacker.dev's direction is to become the ultimate open home for all things pr
 
 1. **Provide data, tools, resources and transparency for all stakeholders, technology practitioners and the general public.** Readers, writers, operators and anyone trying to survive modern tech are first-class audiences. The aim is a shared, inspectable commons: the same hacks, the same tools, and the same trail from draft to published page for everyone.
 2. **Publish hacks, tools, field notes and wire posts on a steady cadence, with satire in the framing and never in the facts.** The site stays funny without misleading: comedy is welcome in the voice, and accuracy is required in the content, especially on the wire.
-3. **Run as an open, human-gated headless CMS: an autopilot drafts, reviews and ships content, CI enforces quality, and a human remains the only merge gate.** Brand, queues, ledgers and site health live in the repository as data; no change reaches the apex domain lifehacker.dev without a human merge.
+3. **Run as an open headless CMS: an autopilot drafts, reviews and ships content, CI enforces quality, and a human holds the merge gate, delegating it to green checks for the autopilot's own content and data while auto-merge is on.** Brand, queues, ledgers and site health live in the repository as data; nothing else reaches the apex domain lifehacker.dev without a human merge.
 
-These missions set the course; they do not claim the work is finished. They serve the PRD goals: a steady publishing cadence, facts that stay accurate, and quality gates with a human-only merge to main.
+These missions set the course; they do not claim the work is finished. They serve the PRD goals: a steady publishing cadence, facts that stay accurate, and quality gates in front of every merge to main.
 
 _Source: [PRD.md](../PRD.md) §1.1._
 
@@ -99,3 +99,13 @@ This constitution changes only through a numbered record in [docs/amendments/](a
 4. **Supersede** — a later amendment may replace an earlier one; mark the old record `superseded by NNNN`.
 
 Records are append-only history: fix a ratified rule with a new amendment, never by editing an old record. [0001](amendments/0001-ratify-constitution.md) ratifies this document.
+
+## 9. Agencies
+
+_(amendment [0004](amendments/0004-agencies.md))_
+
+1. **lifehacker.dev is the content source; zer0-CMS is the platform.** This repository holds the content of its sub-agencies. zer0-CMS manages, renders and publishes it. Neither keeps a second copy of the other's part.
+2. **An agency is a registered, self-contained tree.** Every agency site lives under `agencies/`, is listed in `_data/agencies.yml` with its source and its custody, and arrives or is refreshed only through `scripts/agencies/import.rb`.
+3. **One write side per site.** A site's custody is `home` (written here and nowhere else) or `mirror` (written at its source and refreshed here), never both.
+4. **Nothing under `agencies/` reaches the apex domain unreviewed.** `agencies` stays in `_config.yml` `exclude:`. Publishing an agency from this repository is its own change, with an ADR, merged by the maintainer.
+5. **The same merge gate, a voice of its own.** § 2 applies to every file under `agencies/`: no push to `main`, no secrets, a human merge. The apex site's brand and front-matter gates apply to `pages/` only; an agency keeps its own voice, and its own guide governs its tree.

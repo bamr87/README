@@ -9,7 +9,7 @@ nav_exclude: true
 
 # GitHub AI - content map
 
-Every published page in [`docs/githubai/`](../githubai/) as it appears in the sidebar: **54 pages** across **10 sections** (max depth 4).
+Every published page in [`docs/githubai/`](../githubai/) as it appears in the sidebar: **56 pages** across **10 sections** (max depth 4).
 
 - [GitHubAI — the Claude Code SDLC framework](../githubai/README.md)
 - [Changelog](../githubai/CHANGELOG.md)
@@ -18,7 +18,7 @@ Every published page in [`docs/githubai/`](../githubai/) as it appears in the si
 - [githubai tools](../githubai/tools/README.md)
 - [Repo-type profiles](../githubai/profiles/README.md)
 - [Security Policy](../githubai/SECURITY.md)
-- **[Documentation](../githubai/docs/README.md)** <small>(22)</small>
+- **[Documentation](../githubai/docs/README.md)** <small>(23)</small>
   - [githubai documentation](../githubai/docs/README.md)
   - [Architecture](../githubai/docs/architecture.md)
   - [Configuration reference](../githubai/docs/configuration.md)
@@ -33,21 +33,23 @@ Every published page in [`docs/githubai/`](../githubai/) as it appears in the si
     - [0001 — Ratify the constitution](../githubai/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Missions](../githubai/docs/amendments/0002-mission-statement.md)
     - [NNNN — Title of the amendment](../githubai/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../githubai/docs/adr/README.md)** <small>(7)</small>
+  - **[Architecture Decision Records](../githubai/docs/adr/README.md)** <small>(8)</small>
     - [Architecture Decision Records](../githubai/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../githubai/docs/adr/0001-record-architecture-decisions.md)
     - [ADR 0002 — Routing parity between Actions mode and app mode](../githubai/docs/adr/0002-relay-routing-parity.md)
     - [ADR 0003 — Org policy is subtractive and keeps the last document that…](../githubai/docs/adr/0003-subtractive-org-policy.md)
     - [ADR 0004 — A zero-dependency relay with its own YAML subset parser](../githubai/docs/adr/0004-zero-dependency-relay.md)
     - [ADR 0005 — Layered config: base, then profile, then repository](../githubai/docs/adr/0005-layered-config-merge.md)
+    - [ADR 0006 — The agent identity App: one GitHub identity the maintainer…](../githubai/docs/adr/0006-agent-identity-app.md)
     - [ADR NNNN — Title in sentence case](../githubai/docs/adr/0000-template.md)
   - **Reference** <small>(2)</small>
     - [Label taxonomy](../githubai/docs/reference/labels.md)
     - [Reusable workflow contract](../githubai/docs/reference/workflows.md)
-- **[GitHubAI as a GitHub App](../githubai/app/README.md)** <small>(4)</small>
+- **[GitHubAI as a GitHub App](../githubai/app/README.md)** <small>(5)</small>
   - [GitHubAI as a GitHub App](../githubai/app/README.md)
   - [Marketplace listing](../githubai/app/MARKETPLACE.md)
   - [Relay operations runbook](../githubai/app/OPERATIONS.md)
+  - [The agent identity App](../githubai/app/identity/README.md)
   - [What the hosted relay stores](../githubai/app/DATA-HANDLING.md)
 - **[Template files installed into consumer repos](../githubai/template/README.md)** <small>(2)</small>
   - [Template files installed into consumer repos](../githubai/template/README.md)

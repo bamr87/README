@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 7
-projects: 2
+pages: 12
+projects: 3
 tags:
 - brain/concept
 title: Climate
@@ -16,9 +16,18 @@ title: Climate
 # Climate
 
 > [!abstract] Summary
-> 7 pages across 2 projects (Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 12 pages across 3 projects (Lifehacker, Zer0 Mistakes, Zer0 CMS) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (6)
+
+- [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-12-31-renewable-energy-expansion-2011|2011 Renewable Energy Expansion — Solar, Wind, and Hydro Growth Amid Nuclear Crisis]]
+- [[lifehacker.dev/agencies/year-of-ai/2011/_posts/society-economics/2011-12-11-cop17-durban-climate-conference|UN Climate Change Conference COP17 – Durban Platform for Enhanced Action]]
+- [[lifehacker.dev/agencies/year-of-ai/2005/_posts/science-technology/2005-02-16-kyoto-protocol-enters-force|Kyoto Protocol Enters Into Force]]
+- [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-07-14-2006-climate-energy-nexus|The 2006 Climate & Energy Nexus]]
+- [[lifehacker.dev/agencies/year-of-ai/2012/_posts/society-economics/2012-05-29-amazon-flood-2012|2012 Amazon Basin Record Flood]]
+- [[lifehacker.dev/agencies/year-of-ai/2012/_posts/society-economics/2012-10-29-hurricane-sandy-2012|Hurricane Sandy — 2012 Atlantic Disaster]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 
@@ -27,9 +36,8 @@ title: Climate
 - [[zer0-mistakes/pages/_posts/science/2026-04-28-climate-data-dashboards|Climate Data Dashboards: Turning Measurements into Decisions]]
 - [[zer0-mistakes/pages/_posts/science/2026-04-28-climate-data-primer|Climate Data Primer: Reading Trends Without Losing the Signal]]
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 
-- [[zer0-CMS/sites/2005/_posts/science-technology/2005-02-16-kyoto-protocol-enters-force|Kyoto Protocol Enters Into Force]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/science/2026-04-28-climate-data-dashboards|Climate Data Dashboards: Turning Measurements into Decisions]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/science/2026-04-28-climate-data-primer|Climate Data Primer: Reading Trends Without Losing the Signal]]
 

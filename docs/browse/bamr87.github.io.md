@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Personal Site - content map
 
-Every published page in [`docs/bamr87.github.io/`](../bamr87.github.io/) as it appears in the sidebar: **96 pages** across **19 sections** (max depth 5).
+Every published page in [`docs/bamr87.github.io/`](../bamr87.github.io/) as it appears in the sidebar: **98 pages** across **21 sections** (max depth 5).
 
 - [Profile & Résumé](../bamr87.github.io/README.md)
 - [bamr87.github.io (AGENTS)](../bamr87.github.io/AGENTS.md)
@@ -126,3 +126,7 @@ Every published page in [`docs/bamr87.github.io/`](../bamr87.github.io/) as it a
       - [AWS Practice Question Set](../bamr87.github.io/pages/_notes/misc/AWS Practice Question Set.md)
       - [AWS Practice Question Set (cloud)](../bamr87.github.io/pages/_notes/misc/cloud.md)
       - [Favicons](../bamr87.github.io/pages/_notes/misc/Favicons.md)
+- **Source** <small>(2)</small>
+  - **[Beit Shawarma website](../bamr87.github.io/src/beit-shawarma/README.md)** <small>(2)</small>
+    - [Beit Shawarma website](../bamr87.github.io/src/beit-shawarma/README.md)
+    - [Owner review before launch](../bamr87.github.io/src/beit-shawarma/OWNER-REVIEW.md)

@@ -42,6 +42,4 @@ title: Shortcuts
 - [[brain/concepts/productivity|Productivity]] (4 shared pages)
 - [[brain/concepts/terminal|Terminal]] (4 shared pages)
 - [[brain/concepts/zsh|ZSH]] (4 shared pages)
-- [[brain/concepts/accessibility|Accessibility]] (3 shared pages)
-- [[brain/concepts/keyboard|Keyboard]] (3 shared pages)
 - [[brain/concepts/navigation|Navigation]] (3 shared pages)

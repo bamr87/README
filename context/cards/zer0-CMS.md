@@ -7,20 +7,20 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 9112ae16746b6da2
+source_fingerprint: 84c0b72913f14466
 tags:
+  - accessibility
   - ai
+  - analytics
+  - automation
+  - bootstrap
   - concept
-  - ctf
-  - cybersecurity
+  - deployment
   - docker
   - documentation
-  - europe
+  - entity
   - github-pages
   - jekyll
-  - linux
-  - navigation
-  - obsidian
 ---
 
 # zer0-CMS
@@ -33,7 +33,7 @@ tags:
 | Kind | app |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/zer0-CMS` - 1207 docs |
+| Corpus | `docs/zer0-CMS` - 742 docs |
 | External | no |
 
 ## Signals
@@ -44,19 +44,19 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~860,816 words across 1207 indexed documents
-- code samples in: bash, yaml, python, plaintext, html, text, javascript, liquid
+- ~616,442 words across 742 indexed documents
+- code samples in: bash, yaml, python, html, plaintext, javascript, text, liquid
 
 ## Navigation
 
-1201 published pages in 181 sections (max depth 6) — [browse the full map](../../docs/browse/zer0-CMS.md) · [tree as JSON](../nav/zer0-CMS.json)
+739 published pages in 133 sections (max depth 6) — [browse the full map](../../docs/browse/zer0-CMS.md) · [tree as JSON](../nav/zer0-CMS.json)
 
 - **Apps** (252 pages)
-- **content/ — the platform** (58 pages)
-- **Documentation** (31 pages)
+- **content/ — the platform** (59 pages)
+- **Documentation** (34 pages)
 - **media/ — the design system** (3 pages)
 - **Packages** (92 pages)
-- **Sites** (726 pages)
+- **Sites** (260 pages)
 - **Source** (24 pages)
 - **Tools** (2 pages)
 - **web/ — the React frontend** (2 pages)

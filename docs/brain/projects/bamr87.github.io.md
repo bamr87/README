@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 96
+pages: 98
 repo: bamr87/bamr87.github.io
 tags:
 - brain/project
@@ -16,12 +16,12 @@ title: Personal Site
 > [!info] site: `bamr87/bamr87.github.io`
 > Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages.
 
-**96** pages collected from commit `be6ee19381d5` (2026-11-23).
+**98** pages collected from commit `643d20eb0389` (2026-11-30).
 
 ## Most connected pages
 
-- [[bamr87.github.io/docs/constitution|bamr87.github.io — Constitution]]
 - [[bamr87.github.io/AGENTS|bamr87.github.io]]
+- [[bamr87.github.io/docs/constitution|bamr87.github.io — Constitution]]
 - [[bamr87.github.io/docs/amendments/README|Amendments — bamr87.github.io]]
 - [[bamr87.github.io/pages/home|Home]]
 - [[bamr87.github.io/PRD|PRD — bamr87.github.io]]
@@ -58,9 +58,10 @@ title: Personal Site
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (20)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (20)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (19)
 - [[brain/projects/it-journey|IT Journey]] (18)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (5)
 - [[brain/projects/bashos|BashOS]] (3)
-- [[brain/projects/bamr87|Fleet Hub]] (1)
+- [[brain/projects/bamr87|Fleet Hub]] (2)
 - [[brain/projects/fredgar-ai|Fredgar AI]] (1)

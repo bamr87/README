@@ -18,7 +18,7 @@ This is the front door to the vault — a living map of everything inside. Start
 
 ## Find Your Way
 
-- [[zer0-CMS/sites/wargames/tags|Tags]] — browse everything by topic.
+- [[zer0-CMS/sites/zer0-pages/pages/tags|Tags]] — browse everything by topic.
 - [[zer0-CMS/sites/zer0-pages/pages/categories|Categories]] — browse by category.
 - [[zer0-CMS/sites/zer0-pages/pages/archives|Archives]] — everything, ordered by date.
 

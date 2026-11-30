@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 139,
-    "fingerprint": "3bd8323e14b2a533",
+    "file_count": 2183,
+    "fingerprint": "15530fe83359b562",
     "path": "docs/lifehacker.dev",
     "present": true,
-    "total_bytes": 1278201
+    "total_bytes": 22233091
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -29,25 +29,32 @@
     "CLAUDE.md",
     "AGENTS.md",
     "CHANGELOG.md",
+    "agencies/1987/seed.md",
+    "agencies/drsai/IMPLEMENTATION_PLAN.md",
     "docs/github-pages-custom-domain.md",
-    "docs/proposals/mcp-integration.md",
-    "docs/PREVIEW-IMAGES.md",
-    "pages/_docs/the-explorer-that-files-one-bug-twelve-times.md"
+    "docs/proposals/mcp-integration.md"
   ],
   "navigation": {
     "browse": "docs/browse/lifehacker.dev.md",
-    "fingerprint": "cfcdf32cb8bf3459",
+    "fingerprint": "c5f1b577d1400b37",
     "index": "lifehacker.dev/index.md",
-    "max_depth": 4,
-    "pages": 138,
+    "max_depth": 6,
+    "pages": 2179,
     "present": true,
-    "sections": 12,
-    "skipped": 1,
+    "sections": 231,
+    "skipped": 4,
     "title": "Lifehacker",
     "top_sections": [
       {
+        "index": "lifehacker.dev/agencies/README.md",
+        "pages": 1812,
+        "path": "agencies",
+        "title": "Agencies",
+        "type": "section"
+      },
+      {
         "index": "lifehacker.dev/docs/README.md",
-        "pages": 27,
+        "pages": 31,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
@@ -61,14 +68,14 @@
       },
       {
         "index": null,
-        "pages": 97,
+        "pages": 321,
         "path": "pages",
         "title": "Pages",
         "type": "section"
       },
       {
         "index": null,
-        "pages": 3,
+        "pages": 4,
         "path": "scripts",
         "title": "Scripts",
         "type": "section"
@@ -89,33 +96,46 @@
   },
   "rollups": {
     "categories": {
-      "lifehacker.dev": 139
+      "lifehacker.dev": 2183
     },
     "code_languages": [
       "console",
       "plaintext",
-      "ruby",
       "bash",
       "yaml",
+      "ruby",
       "text",
       "json",
-      "mermaid"
+      "python"
     ],
-    "indexed_documents": 139,
+    "indexed_documents": 2183,
     "top_tags": [
-      "news",
-      "ai"
+      "cybersecurity",
+      "security",
+      "wargames",
+      "linux",
+      "ctf",
+      "sports",
+      "film",
+      "united states",
+      "music",
+      "elections",
+      "diplomacy",
+      "politics",
+      "space",
+      "europe",
+      "literature"
     ],
-    "total_words": 193851
+    "total_words": 3045558
   },
   "schema_version": "1.0",
   "signals": {
     "has_agents_md": true,
     "has_changelog": true,
     "has_claude_md": true,
-    "has_contributing": false,
+    "has_contributing": true,
     "has_schema_md": false,
-    "has_security_policy": false
+    "has_security_policy": true
   },
   "structure": {
     "root_docs": [
@@ -130,15 +150,19 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 97,
+        "doc_count": 1815,
+        "name": "agencies"
+      },
+      {
+        "doc_count": 321,
         "name": "pages"
       },
       {
-        "doc_count": 27,
+        "doc_count": 31,
         "name": "docs"
       },
       {
-        "doc_count": 3,
+        "doc_count": 4,
         "name": "scripts"
       },
       {

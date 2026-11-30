@@ -45,6 +45,6 @@ title: Collaboration
 
 - [[brain/concepts/git|GIT]] (6 shared pages)
 - [[brain/concepts/version-control|Version Control]] (6 shared pages)
-- [[brain/concepts/workflow|Workflow]] (3 shared pages)
+- [[brain/concepts/code-review|Code Review]] (3 shared pages)
 - [[brain/concepts/github|Github]] (2 shared pages)
 - [[brain/concepts/open-source|Open Source]] (2 shared pages)

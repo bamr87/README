@@ -55,10 +55,10 @@ title: Deployment
 ## Related concepts
 
 - [[brain/concepts/github-pages|Github Pages]] (18 shared pages)
-- [[brain/concepts/remote-theme|Remote Theme]] (9 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (7 shared pages)
 - [[brain/concepts/ci-cd|CI CD]] (6 shared pages)
 - [[brain/concepts/hosting|Hosting]] (6 shared pages)
 - [[brain/concepts/netlify|Netlify]] (6 shared pages)
 - [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/ci|CI]] (3 shared pages)
+- [[brain/concepts/github-actions|Github Actions]] (3 shared pages)

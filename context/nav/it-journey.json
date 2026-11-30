@@ -5,25 +5,25 @@
   "title": "IT Journey",
   "corpus": "docs/it-journey",
   "counts": {
-    "pages": 558,
-    "sections": 54,
+    "pages": 561,
+    "sections": 55,
     "max_depth": 5,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "62bb2efb016198aa",
+  "fingerprint": "c2631f6f650d82db",
   "tree": {
     "type": "section",
     "title": "IT Journey",
     "index": "it-journey/README.md",
-    "pages": 558,
+    "pages": 561,
     "children": [
       {
         "type": "group",
         "title": "Repository & tooling",
         "order": 1.0,
         "index": "it-journey/redirects/README.md",
-        "pages": 54,
+        "pages": 55,
         "children": [
           {
             "type": "section",
@@ -306,7 +306,7 @@
             "title": "Scripts Directory",
             "rel": "scripts",
             "index": "it-journey/scripts/README.md",
-            "pages": 11,
+            "pages": 12,
             "children": [
               {
                 "type": "page",
@@ -321,13 +321,6 @@
                 "path": "it-journey/scripts/core/README.md",
                 "rel": "scripts/core/README.md",
                 "folder": "scripts/core"
-              },
-              {
-                "type": "page",
-                "title": "Dig scripts",
-                "path": "it-journey/scripts/digs/README.md",
-                "rel": "scripts/digs/README.md",
-                "folder": "scripts/digs"
               },
               {
                 "type": "page",
@@ -397,6 +390,29 @@
                     "path": "it-journey/scripts/development/content/README.md",
                     "rel": "scripts/development/content/README.md",
                     "folder": "scripts/development/content"
+                  }
+                ]
+              },
+              {
+                "type": "section",
+                "title": "Dig scripts",
+                "rel": "scripts/digs",
+                "index": "it-journey/scripts/digs/README.md",
+                "pages": 2,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "Dig scripts",
+                    "path": "it-journey/scripts/digs/README.md",
+                    "rel": "scripts/digs/README.md",
+                    "is_index": true
+                  },
+                  {
+                    "type": "page",
+                    "title": "Repository chronicle",
+                    "path": "it-journey/scripts/digs/chronicle/README.md",
+                    "rel": "scripts/digs/chronicle/README.md",
+                    "folder": "scripts/digs/chronicle"
                   }
                 ]
               }
@@ -563,7 +579,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "it-journey/docs/README.md",
-        "pages": 43,
+        "pages": 44,
         "children": [
           {
             "type": "page",
@@ -791,7 +807,7 @@
             "title": "Git archaeology",
             "rel": "docs/git-archaeology",
             "index": "it-journey/docs/git-archaeology/README.md",
-            "pages": 2,
+            "pages": 3,
             "children": [
               {
                 "type": "page",
@@ -799,6 +815,13 @@
                 "path": "it-journey/docs/git-archaeology/README.md",
                 "rel": "docs/git-archaeology/README.md",
                 "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Chronicle ledgers",
+                "path": "it-journey/docs/git-archaeology/chronicle/README.md",
+                "rel": "docs/git-archaeology/chronicle/README.md",
+                "folder": "docs/git-archaeology/chronicle"
               },
               {
                 "type": "page",
@@ -940,7 +963,7 @@
         "title": "IT-Journey \u2014 Home",
         "rel": "pages",
         "index": "it-journey/pages/home.md",
-        "pages": 441,
+        "pages": 442,
         "children": [
           {
             "type": "page",
@@ -1130,7 +1153,7 @@
             "title": "Notes Workbench \u2014 Clip, Pin, and Write",
             "rel": "pages/_notes",
             "index": "it-journey/pages/_notes/index.md",
-            "pages": 29,
+            "pages": 30,
             "children": [
               {
                 "type": "page",
@@ -1150,6 +1173,12 @@
                 "title": "iTerm Tips and Tricks",
                 "path": "it-journey/pages/_notes/2025-01-16-iterm-tips-and-tricks.md",
                 "rel": "pages/_notes/2025-01-16-iterm-tips-and-tricks.md"
+              },
+              {
+                "type": "page",
+                "title": "Replaying a repository's whole history",
+                "path": "it-journey/pages/_notes/2026-11-21-a-repository-chronicle.md",
+                "rel": "pages/_notes/2026-11-21-a-repository-chronicle.md"
               },
               {
                 "type": "page",

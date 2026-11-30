@@ -5,7 +5,7 @@ category: brain
 generated: true
 kind: concept
 pages: 14
-projects: 5
+projects: 6
 tags:
 - brain/concept
 title: Open Source
@@ -16,7 +16,7 @@ title: Open Source
 # Open Source
 
 > [!abstract] Summary
-> 14 pages across 5 projects (IT Journey, Zer0 CMS, Zer0 Mistakes, Personal Site) cover this subject.
+> 14 pages across 6 projects (IT Journey, Zer0 Mistakes, Personal Site, BashOS) cover this subject.
 
 ## Across the fleet
 
@@ -31,11 +31,6 @@ title: Open Source
 - [[it-journey/pages/_about/purpose|Purpose — Free, Open IT Education for Everyone]]
 - [[it-journey/pages/_about/about|About IT-Journey — From zer0 to her0]]
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
-
-- [[zer0-CMS/sites/zer0-pages/pages/_posts/2024-06-17-wizard-topples-capitalist-dominance-ingeniously|Wizard Topples Capitalist Dominance Ingeniously]]
-- [[zer0-CMS/sites/2005/_posts/science-technology/2005-03-18-wikipedia-500000-articles|English Wikipedia passes half a million articles]]
-
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 
 - [[zer0-mistakes/fr/posts/2024-06-17-wizard-topples-capitalist-dominance-ingeniously|Un magicien renverse ingénieusement la domination capitaliste]]
@@ -49,8 +44,19 @@ title: Open Source
 
 - [[bashos/docs/ARCHITECTURE|bashOS: a reference architecture for the agent appliance]]
 
+### [[brain/projects/lifehacker.dev|Lifehacker]] (1)
+
+- [[lifehacker.dev/agencies/year-of-ai/2005/_posts/science-technology/2005-03-18-wikipedia-500000-articles|English Wikipedia passes half a million articles]]
+
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
+
+- [[zer0-CMS/sites/zer0-pages/pages/_posts/2024-06-17-wizard-topples-capitalist-dominance-ingeniously|Wizard Topples Capitalist Dominance Ingeniously]]
+
 ## Related concepts
 
 - [[brain/concepts/about|About]] (3 shared pages)
+- [[brain/concepts/ethics|Ethics]] (3 shared pages)
+- [[brain/concepts/fintech|Fintech]] (3 shared pages)
+- [[brain/concepts/satire|Satire]] (3 shared pages)
 - [[brain/concepts/architecture|Architecture]] (2 shared pages)
 - [[brain/concepts/collaboration|Collaboration]] (2 shared pages)

@@ -40,5 +40,4 @@ title: Planning
 
 ## Related concepts
 
-- [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/strategy|Strategy]] (3 shared pages)

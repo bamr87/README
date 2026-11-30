@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: e9afdb68704bb488
+source_fingerprint: 827cff70f1d1c3b7
 tags:
   - agentic-ai
   - automation
@@ -33,7 +33,7 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/it-journey` - 558 docs |
+| Corpus | `docs/it-journey` - 561 docs |
 | External | no |
 
 ## Signals
@@ -43,17 +43,17 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~1,036,874 words across 558 indexed documents
+- ~1,041,169 words across 561 indexed documents
 - code samples in: bash, plaintext, yaml, text, markdown, mermaid, powershell, python
 
 ## Navigation
 
-558 published pages in 54 sections (max depth 5) — [browse the full map](../../docs/browse/it-journey.md) · [tree as JSON](../nav/it-journey.json)
+561 published pages in 55 sections (max depth 5) — [browse the full map](../../docs/browse/it-journey.md) · [tree as JSON](../nav/it-journey.json)
 
-- **Repository & tooling** (54 pages)
+- **Repository & tooling** (55 pages)
 - **Data** (9 pages)
-- **Documentation** (43 pages)
-- **IT-Journey — Home** (441 pages)
+- **Documentation** (44 pages)
+- **IT-Journey — Home** (442 pages)
 
 ## Key documents
 

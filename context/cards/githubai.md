@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: e3032097ea5f420d
+source_fingerprint: e399e2360c3f7e06
 tags:
 ---
 
@@ -21,7 +21,7 @@ tags:
 | Kind | tooling |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/githubai` - 54 docs |
+| Corpus | `docs/githubai` - 56 docs |
 | External | no |
 
 ## Signals
@@ -31,15 +31,15 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~44,433 words across 54 indexed documents
+- ~47,682 words across 56 indexed documents
 - code samples in: bash, json, yaml, plaintext, text, javascript, mermaid, python
 
 ## Navigation
 
-54 published pages in 10 sections (max depth 4) — [browse the full map](../../docs/browse/githubai.md) · [tree as JSON](../nav/githubai.json)
+56 published pages in 10 sections (max depth 4) — [browse the full map](../../docs/browse/githubai.md) · [tree as JSON](../nav/githubai.json)
 
-- **Documentation** (22 pages)
-- **GitHubAI as a GitHub App** (4 pages)
+- **Documentation** (23 pages)
+- **GitHubAI as a GitHub App** (5 pages)
 - **Template files installed into consumer repos** (2 pages)
 - **🌱 AI-Seed — the autonomous AI orchestration framework** (19 pages)
 

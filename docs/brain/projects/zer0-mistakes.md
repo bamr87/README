@@ -16,7 +16,7 @@ title: Zer0 Mistakes
 > [!info] theme: `bamr87/zer0-mistakes`
 > Jekyll theme and software architecture patterns for GitHub Pages.
 
-**561** pages collected from commit `c3c52a7c9a59` (2026-11-19).
+**561** pages collected from commit `a3658e079bf3` (2026-11-27).
 
 ## Most connected pages
 
@@ -47,22 +47,22 @@ title: Zer0 Mistakes
 - [[brain/concepts/bootstrap|Bootstrap]] (22)
 - [[brain/concepts/seo|SEO]] (22)
 - [[brain/concepts/deployment|Deployment]] (18)
-- [[brain/concepts/accessibility|Accessibility]] (17)
-- [[brain/concepts/theme|Theme]] (17)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (16)
-- [[brain/concepts/installation|Installation]] (15)
 - [[brain/concepts/obsidian|Obsidian]] (14)
 - [[brain/concepts/analytics|Analytics]] (13)
 - [[brain/concepts/ci-cd|CI CD]] (12)
 - [[brain/concepts/configuration|Configuration]] (12)
+- [[brain/concepts/architecture|Architecture]] (10)
+- [[brain/concepts/css|CSS]] (10)
+- [[brain/concepts/devops|Devops]] (10)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (111)
-- [[brain/projects/it-journey|IT Journey]] (88)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (112)
+- [[brain/projects/it-journey|IT Journey]] (90)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (33)
 - [[brain/projects/bamr87.github.io|Personal Site]] (20)
+- [[brain/projects/bamr87|Fleet Hub]] (6)
 - [[brain/projects/law-ai|Law AI]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)
 - [[brain/projects/bashos|BashOS]] (4)
-- [[brain/projects/bamr87|Fleet Hub]] (3)
-- [[brain/projects/SCHEMA|SCHEMA Protocol]] (1)

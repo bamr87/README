@@ -7,10 +7,20 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 3bd8323e14b2a533
+source_fingerprint: 15530fe83359b562
 tags:
-  - ai
-  - news
+  - ctf
+  - cybersecurity
+  - diplomacy
+  - elections
+  - europe
+  - film
+  - linux
+  - literature
+  - music
+  - politics
+  - security
+  - space
 ---
 
 # lifehacker.dev
@@ -23,25 +33,28 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/lifehacker.dev` - 139 docs |
+| Corpus | `docs/lifehacker.dev` - 2183 docs |
 | External | no |
 
 ## Signals
 
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
+- has a contribution guide
 - keeps a changelog
-- ~193,851 words across 139 indexed documents
-- code samples in: console, plaintext, ruby, bash, yaml, text, json, mermaid
+- has a security policy
+- ~3,045,558 words across 2183 indexed documents
+- code samples in: console, plaintext, bash, yaml, ruby, text, json, python
 
 ## Navigation
 
-138 published pages in 12 sections (max depth 4) — [browse the full map](../../docs/browse/lifehacker.dev.md) · [tree as JSON](../nav/lifehacker.dev.json)
+2179 published pages in 231 sections (max depth 6) — [browse the full map](../../docs/browse/lifehacker.dev.md) · [tree as JSON](../nav/lifehacker.dev.json)
 
-- **Documentation** (27 pages)
+- **Agencies** (1812 pages)
+- **Documentation** (31 pages)
 - **MCP** (2 pages)
-- **Pages** (97 pages)
-- **Scripts** (3 pages)
+- **Pages** (321 pages)
+- **Scripts** (4 pages)
 
 ## Key documents
 
@@ -49,10 +62,10 @@ tags:
 - [`CLAUDE.md`](../../docs/lifehacker.dev/CLAUDE.md)
 - [`AGENTS.md`](../../docs/lifehacker.dev/AGENTS.md)
 - [`CHANGELOG.md`](../../docs/lifehacker.dev/CHANGELOG.md)
+- [`agencies/1987/seed.md`](../../docs/lifehacker.dev/agencies/1987/seed.md)
+- [`agencies/drsai/IMPLEMENTATION_PLAN.md`](../../docs/lifehacker.dev/agencies/drsai/IMPLEMENTATION_PLAN.md)
 - [`docs/github-pages-custom-domain.md`](../../docs/lifehacker.dev/docs/github-pages-custom-domain.md)
 - [`docs/proposals/mcp-integration.md`](../../docs/lifehacker.dev/docs/proposals/mcp-integration.md)
-- [`docs/PREVIEW-IMAGES.md`](../../docs/lifehacker.dev/docs/PREVIEW-IMAGES.md)
-- [`pages/_docs/the-explorer-that-files-one-bug-twelve-times.md`](../../docs/lifehacker.dev/pages/_docs/the-explorer-that-files-one-bug-twelve-times.md)
 
 ## Query this context
 

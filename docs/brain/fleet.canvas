@@ -2,6 +2,11 @@
  "edges": [
   {
    "fromNode": "c-security",
+   "id": "e-security-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-security",
    "id": "e-security-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
   },
@@ -14,6 +19,11 @@
    "fromNode": "c-security",
    "id": "e-security-it-journey",
    "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-security",
+   "id": "e-security-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
   },
   {
    "fromNode": "c-security",
@@ -42,12 +52,107 @@
   },
   {
    "fromNode": "c-jekyll",
+   "id": "e-jekyll-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-jekyll",
    "id": "e-jekyll-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
    "fromNode": "c-jekyll",
    "id": "e-jekyll-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-gitorio",
+   "toNode": "p-gitorio"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-gitorio",
+   "toNode": "p-gitorio"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-open-source",
+   "id": "e-open-source-bamr87-github-io",
+   "toNode": "p-bamr87-github-io"
+  },
+  {
+   "fromNode": "c-open-source",
+   "id": "e-open-source-bashos",
+   "toNode": "p-bashos"
+  },
+  {
+   "fromNode": "c-open-source",
+   "id": "e-open-source-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-open-source",
+   "id": "e-open-source-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-open-source",
+   "id": "e-open-source-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-open-source",
+   "id": "e-open-source-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -101,53 +206,53 @@
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-open-source",
-   "id": "e-open-source-bamr87-github-io",
+   "fromNode": "c-search",
+   "id": "e-search-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
   },
   {
-   "fromNode": "c-open-source",
-   "id": "e-open-source-bashos",
-   "toNode": "p-bashos"
-  },
-  {
-   "fromNode": "c-open-source",
-   "id": "e-open-source-it-journey",
+   "fromNode": "c-search",
+   "id": "e-search-it-journey",
    "toNode": "p-it-journey"
   },
   {
-   "fromNode": "c-open-source",
-   "id": "e-open-source-zer0-cms",
+   "fromNode": "c-search",
+   "id": "e-search-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-search",
+   "id": "e-search-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
-   "fromNode": "c-open-source",
-   "id": "e-open-source-zer0-mistakes",
+   "fromNode": "c-search",
+   "id": "e-search-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-governance",
-   "id": "e-governance-bamr87",
-   "toNode": "p-bamr87"
+   "fromNode": "c-architecture",
+   "id": "e-architecture-bashos",
+   "toNode": "p-bashos"
   },
   {
-   "fromNode": "c-governance",
-   "id": "e-governance-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-governance",
-   "id": "e-governance-it-journey",
+   "fromNode": "c-architecture",
+   "id": "e-architecture-it-journey",
    "toNode": "p-it-journey"
   },
   {
-   "fromNode": "c-governance",
-   "id": "e-governance-zer0-cms",
+   "fromNode": "c-architecture",
+   "id": "e-architecture-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
-   "fromNode": "c-governance",
-   "id": "e-governance-zer0-mistakes",
+   "fromNode": "c-architecture",
+   "id": "e-architecture-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -167,8 +272,8 @@
   },
   {
    "fromNode": "c-linux",
-   "id": "e-linux-zer0-cms",
-   "toNode": "p-zer0-cms"
+   "id": "e-linux-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
   },
   {
    "fromNode": "c-automation",
@@ -188,6 +293,26 @@
   {
    "fromNode": "c-automation",
    "id": "e-automation-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-navigation",
+   "id": "e-navigation-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-navigation",
+   "id": "e-navigation-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-navigation",
+   "id": "e-navigation-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-navigation",
+   "id": "e-navigation-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -271,6 +396,26 @@
    "toNode": "p-zer0-mistakes"
   },
   {
+   "fromNode": "c-obsidian",
+   "id": "e-obsidian-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-obsidian",
+   "id": "e-obsidian-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-obsidian",
+   "id": "e-obsidian-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-obsidian",
+   "id": "e-obsidian-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
    "fromNode": "c-git",
    "id": "e-git-gitorio",
    "toNode": "p-gitorio"
@@ -288,66 +433,6 @@
   {
    "fromNode": "c-git",
    "id": "e-git-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-bashos",
-   "toNode": "p-bashos"
-  },
-  {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-search",
-   "id": "e-search-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
-  },
-  {
-   "fromNode": "c-search",
-   "id": "e-search-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-search",
-   "id": "e-search-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-search",
-   "id": "e-search-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -391,6 +476,66 @@
    "toNode": "p-zer0-mistakes"
   },
   {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-web",
+   "id": "e-web-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-web",
+   "id": "e-web-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-web",
+   "id": "e-web-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-web",
+   "id": "e-web-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-yaml",
+   "id": "e-yaml-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-yaml",
+   "id": "e-yaml-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-yaml",
+   "id": "e-yaml-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-yaml",
+   "id": "e-yaml-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
    "fromNode": "c-contributing",
    "id": "e-contributing-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
@@ -408,106 +553,6 @@
   {
    "fromNode": "c-contributing",
    "id": "e-contributing-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-tutorial",
-   "id": "e-tutorial-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
-  },
-  {
-   "fromNode": "c-tutorial",
-   "id": "e-tutorial-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-tutorial",
-   "id": "e-tutorial-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-tutorial",
-   "id": "e-tutorial-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-observability",
-   "id": "e-observability-bamr87",
-   "toNode": "p-bamr87"
-  },
-  {
-   "fromNode": "c-observability",
-   "id": "e-observability-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-observability",
-   "id": "e-observability-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-observability",
-   "id": "e-observability-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-performance",
-   "id": "e-performance-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
-  },
-  {
-   "fromNode": "c-performance",
-   "id": "e-performance-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-performance",
-   "id": "e-performance-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-performance",
-   "id": "e-performance-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-statistics",
-   "id": "e-statistics-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-statistics",
-   "id": "e-statistics-law-ai",
-   "toNode": "p-law-ai"
-  },
-  {
-   "fromNode": "c-statistics",
-   "id": "e-statistics-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-statistics",
-   "id": "e-statistics-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-tracking",
-   "id": "e-tracking-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-tracking",
-   "id": "e-tracking-law-ai",
-   "toNode": "p-law-ai"
-  },
-  {
-   "fromNode": "c-tracking",
-   "id": "e-tracking-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-tracking",
-   "id": "e-tracking-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   }
  ],
@@ -764,9 +809,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/ai.md",
+   "file": "brain/concepts/github-actions.md",
    "height": 60,
-   "id": "c-ai",
+   "id": "c-github-actions",
    "type": "file",
    "width": 220,
    "x": 548,
@@ -774,9 +819,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/python.md",
+   "file": "brain/concepts/governance.md",
    "height": 60,
-   "id": "c-python",
+   "id": "c-governance",
    "type": "file",
    "width": 220,
    "x": 187,
@@ -794,13 +839,43 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/governance.md",
+   "file": "brain/concepts/ai.md",
    "height": 60,
-   "id": "c-governance",
+   "id": "c-ai",
    "type": "file",
    "width": 220,
    "x": -1,
    "y": 274
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/python.md",
+   "height": 60,
+   "id": "c-python",
+   "type": "file",
+   "width": 220,
+   "x": -110,
+   "y": 540
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/search.md",
+   "height": 60,
+   "id": "c-search",
+   "type": "file",
+   "width": 220,
+   "x": -219,
+   "y": 274
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/architecture.md",
+   "height": 60,
+   "id": "c-architecture",
+   "type": "file",
+   "width": 220,
+   "x": -490,
+   "y": 464
   },
   {
    "color": "4",
@@ -809,8 +884,8 @@
    "id": "c-linux",
    "type": "file",
    "width": 220,
-   "x": -110,
-   "y": 540
+   "x": -407,
+   "y": 193
   },
   {
    "color": "4",
@@ -819,8 +894,18 @@
    "id": "c-automation",
    "type": "file",
    "width": 220,
-   "x": -219,
-   "y": 274
+   "x": -768,
+   "y": 255
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/navigation.md",
+   "height": 60,
+   "id": "c-navigation",
+   "type": "file",
+   "width": 220,
+   "x": -516,
+   "y": 52
   },
   {
    "color": "4",
@@ -829,8 +914,8 @@
    "id": "c-github-pages",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": 464
+   "x": -870,
+   "y": -30
   },
   {
    "color": "4",
@@ -839,8 +924,8 @@
    "id": "c-bootstrap",
    "type": "file",
    "width": 220,
-   "x": -407,
-   "y": 193
+   "x": -516,
+   "y": -112
   },
   {
    "color": "4",
@@ -850,7 +935,7 @@
    "type": "file",
    "width": 220,
    "x": -768,
-   "y": 255
+   "y": -315
   },
   {
    "color": "4",
@@ -859,8 +944,18 @@
    "id": "c-bash",
    "type": "file",
    "width": 220,
-   "x": -516,
-   "y": 52
+   "x": -407,
+   "y": -253
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/obsidian.md",
+   "height": 60,
+   "id": "c-obsidian",
+   "type": "file",
+   "width": 220,
+   "x": -490,
+   "y": -524
   },
   {
    "color": "4",
@@ -869,38 +964,8 @@
    "id": "c-git",
    "type": "file",
    "width": 220,
-   "x": -870,
-   "y": -30
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/github-actions.md",
-   "height": 60,
-   "id": "c-github-actions",
-   "type": "file",
-   "width": 220,
-   "x": -516,
-   "y": -112
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/architecture.md",
-   "height": 60,
-   "id": "c-architecture",
-   "type": "file",
-   "width": 220,
-   "x": -768,
-   "y": -315
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/search.md",
-   "height": 60,
-   "id": "c-search",
-   "type": "file",
-   "width": 220,
-   "x": -407,
-   "y": -253
+   "x": -219,
+   "y": -334
   },
   {
    "color": "4",
@@ -909,8 +974,8 @@
    "id": "c-github",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": -524
+   "x": -110,
+   "y": -600
   },
   {
    "color": "4",
@@ -919,34 +984,14 @@
    "id": "c-markdown",
    "type": "file",
    "width": 220,
-   "x": -219,
-   "y": -334
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/contributing.md",
-   "height": 60,
-   "id": "c-contributing",
-   "type": "file",
-   "width": 220,
-   "x": -110,
-   "y": -600
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/tutorial.md",
-   "height": 60,
-   "id": "c-tutorial",
-   "type": "file",
-   "width": 220,
    "x": -1,
    "y": -334
   },
   {
    "color": "4",
-   "file": "brain/concepts/observability.md",
+   "file": "brain/concepts/privacy.md",
    "height": 60,
-   "id": "c-observability",
+   "id": "c-privacy",
    "type": "file",
    "width": 220,
    "x": 270,
@@ -954,9 +999,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/performance.md",
+   "file": "brain/concepts/web.md",
    "height": 60,
-   "id": "c-performance",
+   "id": "c-web",
    "type": "file",
    "width": 220,
    "x": 187,
@@ -964,9 +1009,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/statistics.md",
+   "file": "brain/concepts/yaml.md",
    "height": 60,
-   "id": "c-statistics",
+   "id": "c-yaml",
    "type": "file",
    "width": 220,
    "x": 548,
@@ -974,9 +1019,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/tracking.md",
+   "file": "brain/concepts/contributing.md",
    "height": 60,
-   "id": "c-tracking",
+   "id": "c-contributing",
    "type": "file",
    "width": 220,
    "x": 296,

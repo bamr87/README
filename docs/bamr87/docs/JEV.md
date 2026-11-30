@@ -51,7 +51,10 @@ python3 -m tools.jev number next     # what the next free id is in each series
 python3 -m tools.jev number plan     # what the pending fragments would be assigned
 python3 -m tools.jev number apply    # assign, compile, consume (what CI runs on main)
 python3 -m tools.jev number lint --base origin/main
+python3 -m tools.jev number verify   # compile the pending fragments in a scratch copy and check them as main will
 ```
+
+**A fragment is checked before it merges.** `number verify` runs what `jev-number.yml`'s "Verify the result before publishing it" step runs on `main` (the feature index), against a scratch copy, so the checkout is untouched. It is drift check (t) on every pull request. On 2026-11-29 a feature fragment with `surface: console`, a value the index refuses, passed its pull request, and then blocked the numbering of every merge after it until a fix landed.
 
 **Generated files are not merged, they are regenerated.** [`.gitattributes`](../dot-gitattributes) marks each one `merge=jev-regen`; the driver ([`tools/jev/merge-regen.sh`](../tools/jev/merge-regen.sh)) keeps *ours* and records the path in `.git/jev-regen-pending`. Git cannot install a merge driver from `.gitattributes`, so each clone opts in once:
 
@@ -187,7 +190,7 @@ The maintainer's standing direction is that every fleet loop can run locally wit
 
 | | |
 | --- | --- |
-| **Engine** | [`tools/jev/loop.py`](../tools/jev/loop.py) — no loop-specific code; all policy comes from the spec, its `local:` block, `_data/fleet.yml` and the adapter |
+| **Engine** | [`tools/jev/loop.py`](../tools/jev/loop.py) and its `loop_*.py` sibling modules (shared ground, the ceiling, the run directory, the gates and host checks, the context pack's engine side, publishing, the canary; `loop.py` re-exports every name) — no loop-specific code; all policy comes from the spec, its `local:` block, `_data/fleet.yml` and the adapter |
 | **Workspaces** | [`tools/jev/workspace.py`](../tools/jev/workspace.py) — a hardened clone per item under `~/.cache/jev/work/<run_id>/<item dir>/` (0700, `JEV_WORK_ROOT`), outside the hub tree, beside an engine-held copy of its fresh `.git` |
 | **Adapters** | [`tools/jev/adapters/`](../tools/jev/adapters/README.md) — one per loop, named by the spec's `local.adapter` through a vetted `REGISTRY`; `repo_scout` (P1), `fleet_pulse_doctor` and `repo_evolution_evolve` (P3) |
 | **Spec key** | `local:` — `adapter`, `switch {config, variable, default}`, `planner {argv, flags}`, `publish {argv, apply_flag, risk}`, `on_budget_hit`, `harvest` (`outputs` or `patch`), `context {mode, file, providers, max_chars, deadline_s, days}` ([steps/README.md](../tools/jev/steps/README.md)) |

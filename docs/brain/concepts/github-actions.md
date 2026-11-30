@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 26
-projects: 4
+pages: 27
+projects: 6
 tags:
 - brain/concept
 title: Github Actions
@@ -17,7 +17,7 @@ title: Github Actions
 # Github Actions
 
 > [!abstract] Summary
-> 26 pages across 4 projects (IT Journey, Zer0 CMS, Zer0 Mistakes, Gitorio) cover this subject.
+> 27 pages across 6 projects (IT Journey, Zer0 Mistakes, Lifehacker, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -37,19 +37,26 @@ title: Github Actions
 - [[it-journey/pages/_quests/1110/404-hunting|404 Hunting: Binary Wards for Unbreakable Links]]
 - and 5 more
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (4)
-
-- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/ci-cd|CI/CD Pipeline]]
-- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/version-bump|Version Bump Workflow]]
-- [[zer0-CMS/sites/irony-works/2026-08-06-planting-irony-works-making-irony-machine-checkable|Planting Irony Works: Making Irony Machine-Checkable]]
-- [[zer0-CMS/sites/irony-works/2026-09-09-the-second-genus-teaching-a-vault-to-file-paradoxes|The Second Genus: Teaching a Vault to File Paradoxes]]
-
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 
 - [[zer0-mistakes/fr/docs/development/ci-cd|Pipeline CI/CD]]
 - [[zer0-mistakes/pages/_docs/development/ci-cd|CI/CD Pipeline]]
 - [[zer0-mistakes/fr/docs/development/version-bump|Workflow d'incrémentation de version]]
 - [[zer0-mistakes/pages/_docs/development/version-bump|Version Bump Workflow]]
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (2)
+
+- [[lifehacker.dev/agencies/irony-works/2026-08-06-planting-irony-works-making-irony-machine-checkable|Planting Irony Works: Making Irony Machine-Checkable]]
+- [[lifehacker.dev/agencies/irony-works/2026-09-09-the-second-genus-teaching-a-vault-to-file-paradoxes|The Second Genus: Teaching a Vault to File Paradoxes]]
+
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
+
+- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/ci-cd|CI/CD Pipeline]]
+- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/version-bump|Version Bump Workflow]]
+
+### [[brain/projects/bamr87|Fleet Hub]] (1)
+
+- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
 
 ### [[brain/projects/gitorio|Gitorio]] (1)
 
@@ -59,9 +66,9 @@ title: Github Actions
 
 - [[brain/concepts/automation|Automation]] (15 shared pages)
 - [[brain/concepts/ci-cd|CI CD]] (12 shared pages)
-- [[brain/concepts/ai-agents|AI Agents]] (5 shared pages)
 - [[brain/concepts/deployment|Deployment]] (3 shared pages)
 - [[brain/concepts/devops|Devops]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
+- [[brain/concepts/security|Security]] (3 shared pages)
 - [[brain/concepts/claude|Claude]] (2 shared pages)
 - [[brain/concepts/level-0101-ci-cd-devops|Level 0101 - CI/CD & DevOps]] (2 shared pages)

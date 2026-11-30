@@ -67,10 +67,10 @@ title: Github Pages
 ## Related concepts
 
 - [[brain/concepts/deployment|Deployment]] (18 shared pages)
-- [[brain/concepts/remote-theme|Remote Theme]] (16 shared pages)
-- [[brain/concepts/quickstart|Quickstart]] (9 shared pages)
 - [[brain/concepts/hosting|Hosting]] (7 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (7 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (6 shared pages)
 - [[brain/concepts/github|Github]] (5 shared pages)
 - [[brain/concepts/ai|AI]] (4 shared pages)
+- [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (4 shared pages)
+- [[brain/concepts/ci|CI]] (3 shared pages)

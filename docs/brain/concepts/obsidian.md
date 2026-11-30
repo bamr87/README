@@ -6,7 +6,7 @@ category: brain
 generated: true
 kind: concept
 pages: 29
-projects: 3
+projects: 4
 tags:
 - brain/concept
 title: Obsidian
@@ -17,7 +17,7 @@ title: Obsidian
 # Obsidian
 
 > [!abstract] Summary
-> 29 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 29 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, Lifehacker, IT Journey) cover this subject.
 
 ## Across the fleet
 
@@ -37,7 +37,7 @@ title: Obsidian
 - [[zer0-mistakes/pages/_docs/obsidian/performance|Obsidian Resolver — Performance & Caching]]
 - and 2 more
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (13)
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (10)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_notes/claude-obsidian-cheatsheet|claude-obsidian Cheatsheet]]
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/concepts/jekyll-obsidian-dual-rendering|Jekyll/Obsidian Dual-Rendering Architecture]]
@@ -49,9 +49,12 @@ title: Obsidian
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/obsidian/troubleshooting|Obsidian Integration Troubleshooting]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/obsidian/performance|Obsidian Resolver — Performance & Caching]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/obsidian/graph|Graph View]]
-- [[zer0-CMS/sites/irony-works/2026-08-06-planting-irony-works-making-irony-machine-checkable|Planting Irony Works: Making Irony Machine-Checkable]]
-- [[zer0-CMS/sites/irony-works/2026-09-09-the-second-genus-teaching-a-vault-to-file-paradoxes|The Second Genus: Teaching a Vault to File Paradoxes]]
-- and 1 more
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
+
+- [[lifehacker.dev/agencies/irony-works/2026-08-06-planting-irony-works-making-irony-machine-checkable|Planting Irony Works: Making Irony Machine-Checkable]]
+- [[lifehacker.dev/agencies/irony-works/2026-09-09-the-second-genus-teaching-a-vault-to-file-paradoxes|The Second Genus: Teaching a Vault to File Paradoxes]]
+- [[lifehacker.dev/agencies/irony-works/2026-09-14-the-parody-that-came-true-period-satire-with-an-anachronism-audit|The Parody That Came True: Period Satire With an Anachronism Audit]]
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
@@ -62,9 +65,9 @@ title: Obsidian
 
 - [[brain/concepts/jekyll|Jekyll]] (9 shared pages)
 - [[brain/concepts/authoring|Authoring]] (6 shared pages)
-- [[brain/concepts/workflow|Workflow]] (6 shared pages)
 - [[brain/concepts/navigation|Navigation]] (4 shared pages)
 - [[brain/concepts/reference|Reference]] (4 shared pages)
 - [[brain/concepts/claude|Claude]] (3 shared pages)
 - [[brain/concepts/performance|Performance]] (3 shared pages)
 - [[brain/concepts/setup|Setup]] (3 shared pages)
+- [[brain/concepts/syntax|Syntax]] (3 shared pages)

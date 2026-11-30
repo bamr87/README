@@ -54,6 +54,6 @@ title: Development
 - [[brain/concepts/jekyll|Jekyll]] (7 shared pages)
 - [[brain/concepts/copilot|Copilot]] (5 shared pages)
 - [[brain/concepts/setup|Setup]] (4 shared pages)
-- [[brain/concepts/theme|Theme]] (4 shared pages)
 - [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/ci-cd|CI CD]] (3 shared pages)
+- [[brain/concepts/github|Github]] (3 shared pages)

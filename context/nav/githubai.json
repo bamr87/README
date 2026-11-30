@@ -5,18 +5,18 @@
   "title": "GitHub AI",
   "corpus": "docs/githubai",
   "counts": {
-    "pages": 54,
+    "pages": 56,
     "sections": 10,
     "max_depth": 4,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "3199ee0d55b1adce",
+  "fingerprint": "40ba03861e1a1265",
   "tree": {
     "type": "section",
     "title": "GitHub AI",
     "index": "githubai/README.md",
-    "pages": 54,
+    "pages": 56,
     "children": [
       {
         "type": "page",
@@ -68,7 +68,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "githubai/docs/README.md",
-        "pages": 22,
+        "pages": 23,
         "children": [
           {
             "type": "page",
@@ -164,7 +164,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "githubai/docs/adr/README.md",
-            "pages": 7,
+            "pages": 8,
             "children": [
               {
                 "type": "page",
@@ -205,6 +205,12 @@
               },
               {
                 "type": "page",
+                "title": "ADR 0006 \u2014 The agent identity App: one GitHub identity the maintainer\u2026",
+                "path": "githubai/docs/adr/0006-agent-identity-app.md",
+                "rel": "docs/adr/0006-agent-identity-app.md"
+              },
+              {
+                "type": "page",
                 "title": "ADR NNNN \u2014 Title in sentence case",
                 "path": "githubai/docs/adr/0000-template.md",
                 "rel": "docs/adr/0000-template.md"
@@ -238,7 +244,7 @@
         "title": "GitHubAI as a GitHub App",
         "rel": "app",
         "index": "githubai/app/README.md",
-        "pages": 4,
+        "pages": 5,
         "children": [
           {
             "type": "page",
@@ -258,6 +264,13 @@
             "title": "Relay operations runbook",
             "path": "githubai/app/OPERATIONS.md",
             "rel": "app/OPERATIONS.md"
+          },
+          {
+            "type": "page",
+            "title": "The agent identity App",
+            "path": "githubai/app/identity/README.md",
+            "rel": "app/identity/README.md",
+            "folder": "app/identity"
           },
           {
             "type": "page",

@@ -46,8 +46,9 @@ title: BashOS
 ## Shares concepts with
 
 - [[brain/projects/it-journey|IT Journey]] (7)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (5)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (5)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (4)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 - [[brain/projects/bamr87.github.io|Personal Site]] (3)
+- [[brain/projects/bamr87|Fleet Hub]] (1)
 - [[brain/projects/fredgar-ai|Fredgar AI]] (1)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (1)

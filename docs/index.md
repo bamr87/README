@@ -17,7 +17,7 @@ To see how it all connects, open the [Second Brain](brain/index.md): the [graph]
 
 ### [README - it-journey](it-journey/README.md)
 
-Educational IT platform with quests, blog posts, and technical documentation. *(558 documents, 54 sections)*
+Educational IT platform with quests, blog posts, and technical documentation. *(561 documents, 55 sections)*
 
 [Content map](browse/it-journey.md)
 
@@ -29,7 +29,7 @@ Jekyll theme and software architecture patterns for GitHub Pages. *(561 document
 
 ### [Bashcrawl](bashcrawl/README.md)
 
-Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. *(81 documents, 16 sections)*
+Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. *(86 documents, 16 sections)*
 
 [Content map](browse/bashcrawl.md)
 
@@ -47,13 +47,13 @@ OverTheWire wargame guides and security-challenge documentation (external refere
 
 ### [👋 Hi, I'm Amr Abdel-Motaleb](bamr87/README.md)
 
-Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(273 documents, 40 sections)*
+Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(297 documents, 43 sections)*
 
 [Content map](browse/bamr87.md)
 
 ### [Profile & Résumé](bamr87.github.io/README.md)
 
-Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. *(96 documents, 19 sections)*
+Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. *(98 documents, 21 sections)*
 
 [Content map](browse/bamr87.github.io.md)
 
@@ -83,7 +83,7 @@ Django + React app for exploring SEC EDGAR company data and FRED macro series, w
 
 ### [GitHubAI — the Claude Code SDLC framework](githubai/README.md)
 
-Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases. *(54 documents, 10 sections)*
+Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases. *(56 documents, 10 sections)*
 
 [Content map](browse/githubai.md)
 
@@ -95,7 +95,7 @@ Factorio-style factory builder for GitHub automation: blueprints compile to Acti
 
 ### [GodotGo](godotgo/README.md)
 
-Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. *(31 documents, 6 sections)*
+Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. *(35 documents, 7 sections)*
 
 [Content map](browse/godotgo.md)
 
@@ -107,13 +107,13 @@ Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j kn
 
 ### [lifehacker.dev](lifehacker.dev/index.md)
 
-Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(139 documents, 12 sections)*
+Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2183 documents, 231 sections)*
 
 [Content map](browse/lifehacker.dev.md)
 
 ### [ocrmd](ocrmd/README.md)
 
-Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-text search. *(27 documents, 4 sections)*
+Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-text search. *(31 documents, 4 sections)*
 
 [Content map](browse/ocrmd.md)
 
@@ -143,7 +143,7 @@ VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover 
 
 ### [zer0-CMS](zer0-CMS/README.md)
 
-Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. *(1207 documents, 181 sections)*
+Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. *(742 documents, 133 sections)*
 
 [Content map](browse/zer0-CMS.md)
 

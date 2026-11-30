@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 10
-projects: 5
+pages: 14
+projects: 6
 tags:
 - brain/concept
 title: Governance
@@ -16,7 +16,7 @@ title: Governance
 # Governance
 
 > [!abstract] Summary
-> 10 pages across 5 projects (Zer0 Mistakes, IT Journey, Fleet Hub, Gitorio) cover this subject.
+> 14 pages across 6 projects (Zer0 Mistakes, Lifehacker, Fleet Hub, IT Journey) cover this subject.
 
 ## Across the fleet
 
@@ -28,14 +28,21 @@ title: Governance
 - [[zer0-mistakes/docs/amendments/0000-template|Amendment Record Template]]
 - [[zer0-mistakes/docs/amendments/proposed/agent-merge-review-gate|Proposed: Agent merge of mergeable PRs, and a review gate]]
 
+### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
+
+- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/politics/1776-09-17-albany-plan-legacy-1776|The Albany Plan of Union and Its 1776 Constitutional Legacy]]
+- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/politics/1778-01-01-women-agency-1778|Women's Agency and Influence in 1778 — Across Revolution and Court]]
+- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-11-01-thailand-military-coup|Thailand's Political Crisis and 2014 Military Coup]]
+
+### [[brain/projects/bamr87|Fleet Hub]] (2)
+
+- [[bamr87/pages/posts/2026-11-04-triaging-a-fleet-backlog-through-a-governed-write-path|Triaging a fleet backlog through a governed write path]]
+- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
+
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
 - [[it-journey/pages/_quests/1111/building-technical-communities|Building Technical Communities: Govern and Include]]
 - [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]]
-
-### [[brain/projects/bamr87|Fleet Hub]] (1)
-
-- [[bamr87/pages/posts/2026-11-04-triaging-a-fleet-backlog-through-a-governed-write-path|Triaging a fleet backlog through a governed write path]]
 
 ### [[brain/projects/gitorio|Gitorio]] (1)
 
@@ -44,3 +51,7 @@ title: Governance
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/concepts/stakeholder-capitalism|Stakeholder Capitalism]]
+
+## Related concepts
+
+- [[brain/concepts/claude-code|Claude Code]] (2 shared pages)

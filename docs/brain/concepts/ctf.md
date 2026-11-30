@@ -16,24 +16,24 @@ title: CTF
 # CTF
 
 > [!abstract] Summary
-> 221 pages across 2 projects (Zer0 CMS, wargames) cover this subject.
+> 221 pages across 2 projects (Lifehacker, wargames) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (220)
+### [[brain/projects/lifehacker.dev|Lifehacker]] (220)
 
-- [[zer0-CMS/sites/wargames/overthewire/index|Wargames]]
-- [[zer0-CMS/sites/wargames/overthewire/bandit/bandit34|Bandit Level 34]]
-- [[zer0-CMS/sites/wargames/overthewire/bandit/index|Bandit]]
-- [[zer0-CMS/sites/wargames/overthewire/behemoth/behemoth8|Behemoth Level 8]]
-- [[zer0-CMS/sites/wargames/overthewire/blacksun/index|Blacksun]]
-- [[zer0-CMS/sites/wargames/overthewire/formulaone/formulaone6|FormulaOne Level 6]]
-- [[zer0-CMS/sites/wargames/overthewire/leviathan/leviathan7|Leviathan Level 7]]
-- [[zer0-CMS/sites/wargames/overthewire/manpage/manpage7|Manpage Level 7]]
-- [[zer0-CMS/sites/wargames/overthewire/maze/maze9|Maze Level 9]]
-- [[zer0-CMS/sites/wargames/overthewire/narnia/narnia9|Narnia Level 9]]
-- [[zer0-CMS/sites/wargames/overthewire/natas/natas34|Natas Level 34]]
-- [[zer0-CMS/sites/wargames/overthewire/utumno/utumno8|Utumno Level 8]]
+- [[lifehacker.dev/pages/_wargames/index|Wargames]]
+- [[lifehacker.dev/pages/_wargames/bandit/index|Bandit]]
+- [[lifehacker.dev/pages/_wargames/blacksun/index|Blacksun]]
+- [[lifehacker.dev/agencies/wargames/index|Wargames — Security Challenges]]
+- [[lifehacker.dev/pages/_wargames/abraxas/index|Abraxas (HES 2011)]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit0|Bandit Level 0]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit1|Bandit Level 1]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit10|Bandit Level 10]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit11|Bandit Level 11]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit12|Bandit Level 12]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit13|Bandit Level 13]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit14|Bandit Level 14]]
 - and 208 more
 
 ### [[brain/projects/wargames|wargames]] (1)

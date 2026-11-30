@@ -28,7 +28,7 @@
   ],
   "counts": {
     "projects": 23,
-    "pages": 6988
+    "pages": 8611
   },
   "projects": {
     "it-journey": {
@@ -37,11 +37,11 @@
       "tree": "context/nav/it-journey.json",
       "browse": "docs/browse/it-journey.md",
       "registered": true,
-      "pages": 558,
-      "sections": 54,
+      "pages": 561,
+      "sections": 55,
       "max_depth": 5,
       "skipped": 0,
-      "fingerprint": "62bb2efb016198aa"
+      "fingerprint": "c2631f6f650d82db"
     },
     "zer0-mistakes": {
       "title": "Zer0 Mistakes",
@@ -61,11 +61,11 @@
       "tree": "context/nav/bashcrawl.json",
       "browse": "docs/browse/bashcrawl.md",
       "registered": true,
-      "pages": 81,
+      "pages": 86,
       "sections": 16,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "f7855b3e6cfd8fd2"
+      "fingerprint": "e04d26c0a552784f"
     },
     "scripts": {
       "title": "Scripts",
@@ -97,11 +97,11 @@
       "tree": "context/nav/bamr87.json",
       "browse": "docs/browse/bamr87.md",
       "registered": true,
-      "pages": 273,
-      "sections": 40,
+      "pages": 297,
+      "sections": 43,
       "max_depth": 4,
       "skipped": 0,
-      "fingerprint": "7be943e2332d8043"
+      "fingerprint": "ef4306a6d1581b14"
     },
     "bamr87.github.io": {
       "title": "Personal Site",
@@ -109,11 +109,11 @@
       "tree": "context/nav/bamr87.github.io.json",
       "browse": "docs/browse/bamr87.github.io.md",
       "registered": true,
-      "pages": 96,
-      "sections": 19,
+      "pages": 98,
+      "sections": 21,
       "max_depth": 5,
       "skipped": 0,
-      "fingerprint": "3cff8641271e7da5"
+      "fingerprint": "382d9591c1fd03b1"
     },
     "bashos": {
       "title": "BashOS",
@@ -169,11 +169,11 @@
       "tree": "context/nav/githubai.json",
       "browse": "docs/browse/githubai.md",
       "registered": true,
-      "pages": 54,
+      "pages": 56,
       "sections": 10,
       "max_depth": 4,
       "skipped": 0,
-      "fingerprint": "3199ee0d55b1adce"
+      "fingerprint": "40ba03861e1a1265"
     },
     "gitorio": {
       "title": "Gitorio",
@@ -193,11 +193,11 @@
       "tree": "context/nav/godotgo.json",
       "browse": "docs/browse/godotgo.md",
       "registered": true,
-      "pages": 31,
-      "sections": 6,
+      "pages": 35,
+      "sections": 7,
       "max_depth": 4,
       "skipped": 0,
-      "fingerprint": "1e16c4ff34423103"
+      "fingerprint": "3a629d1a218f61ce"
     },
     "law-ai": {
       "title": "Law AI",
@@ -217,11 +217,11 @@
       "tree": "context/nav/lifehacker.dev.json",
       "browse": "docs/browse/lifehacker.dev.md",
       "registered": true,
-      "pages": 138,
-      "sections": 12,
-      "max_depth": 4,
-      "skipped": 1,
-      "fingerprint": "cfcdf32cb8bf3459"
+      "pages": 2179,
+      "sections": 231,
+      "max_depth": 6,
+      "skipped": 4,
+      "fingerprint": "c5f1b577d1400b37"
     },
     "ocrmd": {
       "title": "OCRmd",
@@ -229,11 +229,11 @@
       "tree": "context/nav/ocrmd.json",
       "browse": "docs/browse/ocrmd.md",
       "registered": true,
-      "pages": 27,
+      "pages": 31,
       "sections": 4,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "de693062f24ce8d0"
+      "fingerprint": "4cc9056a5cb9fb7a"
     },
     "outbox": {
       "title": "Outbox",
@@ -289,11 +289,11 @@
       "tree": "context/nav/zer0-CMS.json",
       "browse": "docs/browse/zer0-CMS.md",
       "registered": true,
-      "pages": 1201,
-      "sections": 181,
+      "pages": 739,
+      "sections": 133,
       "max_depth": 6,
-      "skipped": 6,
-      "fingerprint": "59103111812aba85"
+      "skipped": 3,
+      "fingerprint": "65524dc14c142c6e"
     },
     "zpl-viewer": {
       "title": "ZPL Viewer",
@@ -341,7 +341,7 @@
       "sections": 2,
       "max_depth": 2,
       "skipped": 0,
-      "fingerprint": "4636ea11ee0e6373"
+      "fingerprint": "c144f732c4ce6f4d"
     },
     "results": {
       "title": "Results",

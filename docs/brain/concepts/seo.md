@@ -57,6 +57,6 @@ title: SEO
 - [[brain/concepts/sitemap|Sitemap]] (6 shared pages)
 - [[brain/concepts/ai|AI]] (5 shared pages)
 - [[brain/concepts/configuration|Configuration]] (4 shared pages)
-- [[brain/concepts/accessibility|Accessibility]] (3 shared pages)
 - [[brain/concepts/collections|Collections]] (3 shared pages)
-- [[brain/concepts/components|Components]] (3 shared pages)
+- [[brain/concepts/glossary|Glossary]] (3 shared pages)
+- [[brain/concepts/navigation|Navigation]] (3 shared pages)

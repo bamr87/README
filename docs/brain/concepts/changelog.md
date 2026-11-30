@@ -36,7 +36,3 @@ title: Changelog
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/release-management|Release Management]]
-
-## Related concepts
-
-- [[brain/concepts/release|Release]] (3 shared pages)

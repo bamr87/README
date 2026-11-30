@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 6a1b5e181b742e1d
+source_fingerprint: 5702586ec542a484
 tags:
   - about
   - bash
@@ -33,7 +33,7 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bamr87.github.io` - 96 docs |
+| Corpus | `docs/bamr87.github.io` - 98 docs |
 | External | no |
 
 ## Signals
@@ -41,15 +41,16 @@ tags:
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
 - keeps a changelog
-- ~146,051 words across 96 indexed documents
-- code samples in: plaintext, powershell, html, python, raw, bash, shell, yaml
+- ~148,926 words across 98 indexed documents
+- code samples in: plaintext, powershell, html, python, bash, raw, shell, yaml
 
 ## Navigation
 
-96 published pages in 19 sections (max depth 5) — [browse the full map](../../docs/browse/bamr87.github.io.md) · [tree as JSON](../nav/bamr87.github.io.json)
+98 published pages in 21 sections (max depth 5) — [browse the full map](../../docs/browse/bamr87.github.io.md) · [tree as JSON](../nav/bamr87.github.io.json)
 
 - **Documentation** (10 pages)
 - **Home** (79 pages)
+- **Source** (2 pages)
 
 ## Key documents
 

@@ -16,7 +16,7 @@ title: Gitorio
 > [!info] app: `bamr87/gitorio`
 > Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude Code.
 
-**145** pages collected from commit `1679e35e0fa2` (2026-11-19).
+**145** pages collected from commit `f1f79d2a2b9b` (2026-11-27).
 
 ## Most connected pages
 
@@ -35,7 +35,6 @@ title: Gitorio
 
 ## Concepts
 
-- [[brain/concepts/ai-agents|AI Agents]] (2)
 - [[brain/concepts/automation|Automation]] (1)
 - [[brain/concepts/git|GIT]] (1)
 - [[brain/concepts/github|Github]] (1)
@@ -44,7 +43,8 @@ title: Gitorio
 
 ## Shares concepts with
 
-- [[brain/projects/it-journey|IT Journey]] (6)
+- [[brain/projects/it-journey|IT Journey]] (5)
 - [[brain/projects/zer0-CMS|Zer0 CMS]] (5)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (5)
-- [[brain/projects/bamr87|Fleet Hub]] (1)
+- [[brain/projects/bamr87|Fleet Hub]] (2)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (2)

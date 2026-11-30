@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Bash Crawl - content map
 
-Every published page in [`docs/bashcrawl/`](../bashcrawl/) as it appears in the sidebar: **81 pages** across **16 sections** (max depth 3).
+Every published page in [`docs/bashcrawl/`](../bashcrawl/) as it appears in the sidebar: **86 pages** across **16 sections** (max depth 3).
 
 - **Repository & tooling** <small>(2)</small>
   - **[Bashcrawl Help System](../bashcrawl/src/help/README.md)** <small>(2)</small>
@@ -61,14 +61,17 @@ Every published page in [`docs/bashcrawl/`](../bashcrawl/) as it appears in the 
     - [Making things](../bashcrawl/courses/workshop/01-make.md)
     - [Removing things](../bashcrawl/courses/workshop/03-remove.md)
     - [Writing files from the shell](../bashcrawl/courses/workshop/05-write.md)
-- **[Documentation](../bashcrawl/docs/README.md)** <small>(36)</small>
+- **[Documentation](../bashcrawl/docs/README.md)** <small>(41)</small>
   - [Bashcrawl documentation](../bashcrawl/docs/README.md)
   - [Advanced Topics](../bashcrawl/docs/advanced.md)
+  - [Analytics and privacy](../bashcrawl/docs/analytics.md)
   - [Authoring Courses](../bashcrawl/docs/authoring-courses.md)
   - [Bashcrawl architecture](../bashcrawl/docs/ARCHITECTURE.md)
   - [bashcrawl — Constitution](../bashcrawl/docs/constitution.md)
   - [Bashcrawl: Complete Walkthrough](../bashcrawl/docs/walkthrough.md)
   - [Contributing](../bashcrawl/docs/contributing.md)
+  - [Deploying the web trainer](../bashcrawl/docs/deploy.md)
+  - [Design system](../bashcrawl/docs/design-system.md)
   - [Gameplay Guide](../bashcrawl/docs/gameplay.md)
   - [Getting Started](../bashcrawl/docs/getting-started.md)
   - [The Bashcrawl Platform](../bashcrawl/docs/PLATFORM.md)
@@ -78,9 +81,11 @@ Every published page in [`docs/bashcrawl/`](../bashcrawl/) as it appears in the 
     - [0003 — Missions](../bashcrawl/docs/amendments/0003-mission-statement.md)
     - [NEW — Agent merge of mergeable PRs, and a review gate](../bashcrawl/docs/amendments/proposed/agent-merge-review-gate.md)
     - [NNNN — Title of the amendment](../bashcrawl/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../bashcrawl/docs/adr/README.md)** <small>(3)</small>
+  - **[Architecture Decision Records](../bashcrawl/docs/adr/README.md)** <small>(5)</small>
     - [Architecture Decision Records](../bashcrawl/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../bashcrawl/docs/adr/0001-record-architecture-decisions.md)
+    - [ADR 0002 — Host production on Azure Static Web Apps](../bashcrawl/docs/adr/0002-host-production-on-azure-static-web-apps.md)
+    - [ADR 0003 — Measure usage with PostHog, behind explicit consent](../bashcrawl/docs/adr/0003-measure-usage-with-posthog-behind-consent.md)
     - [ADR NNNN — Title in sentence case](../bashcrawl/docs/adr/0000-template.md)
   - **[Generated reference](../bashcrawl/docs/generated/README.md)** <small>(8)</small>
     - [Generated reference](../bashcrawl/docs/generated/README.md)

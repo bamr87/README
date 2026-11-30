@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 17
-projects: 4
+pages: 19
+projects: 5
 tags:
 - brain/concept
 title: Search
@@ -17,7 +17,7 @@ title: Search
 # Search
 
 > [!abstract] Summary
-> 17 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> 19 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Lifehacker) cover this subject.
 
 ## Across the fleet
 
@@ -46,6 +46,11 @@ title: Search
 - [[it-journey/pages/search|Search]]
 - [[it-journey/pages/sitemap|Sitemap]]
 
+### [[brain/projects/lifehacker.dev|Lifehacker]] (2)
+
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-05-18-wolfram-alpha-launch-2009|Wolfram Alpha Launch]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-06-03-microsoft-bing-launch-2009|Microsoft Bing Launch]]
+
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 
 - [[bamr87.github.io/pages/_docs/jekyll/jekyll-search-function-for-static-website|Jekyll - Search Function for Static Website - draft]]
@@ -56,5 +61,5 @@ title: Search
 - [[brain/concepts/navigation|Navigation]] (7 shared pages)
 - [[brain/concepts/seo|SEO]] (6 shared pages)
 - [[brain/concepts/ai|AI]] (3 shared pages)
-- [[brain/concepts/keyboard|Keyboard]] (3 shared pages)
 - [[brain/concepts/meta|Meta]] (3 shared pages)
+- [[brain/concepts/web|WEB]] (2 shared pages)

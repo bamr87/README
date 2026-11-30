@@ -6,7 +6,7 @@ title: 0025 — Expedite sprints run by agentic loops
 ---
 # 0025 — Expedite sprints run by agentic loops
 
-- **Status:** ratified (ratification pending — Amr ratifies by merging this PR)
+- **Status:** ratified
 - **Number:** 0025
 - **Date:** 2026-11-05
 - **Proposed by:** Grok Bot (agent), on Amr's instruction as owner

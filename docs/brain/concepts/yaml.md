@@ -6,7 +6,7 @@ category: brain
 generated: true
 kind: concept
 pages: 13
-projects: 3
+projects: 4
 tags:
 - brain/concept
 title: Yaml
@@ -17,7 +17,7 @@ title: Yaml
 # Yaml
 
 > [!abstract] Summary
-> 13 pages across 3 projects (Zer0 Mistakes, IT Journey, Zer0 CMS) cover this subject.
+> 13 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, Lifehacker) cover this subject.
 
 ## Across the fleet
 
@@ -37,11 +37,14 @@ title: Yaml
 - [[it-journey/pages/_quests/0001/side-quest-badge-collector|Badge Collector: Showcasing Your Achievements]]
 - [[it-journey/pages/_quests/tools/action-triggers|Understanding Action Triggers in Depth]]
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/front-matter|Front Matter]]
 - [[zer0-CMS/sites/zer0-pages/pages/_notes/jekyll-front-matter|Jekyll Front Matter Reference]]
-- [[zer0-CMS/sites/irony-works/2026-09-14-the-parody-that-came-true-period-satire-with-an-anachronism-audit|The Parody That Came True: Period Satire With an Anachronism Audit]]
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (1)
+
+- [[lifehacker.dev/agencies/irony-works/2026-09-14-the-parody-that-came-true-period-satire-with-an-anachronism-audit|The Parody That Came True: Period Satire With an Anachronism Audit]]
 
 ## Related concepts
 

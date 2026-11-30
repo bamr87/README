@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 558
+pages: 561
 repo: bamr87/it-journey
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: IT Journey
 > [!info] site: `bamr87/it-journey`
 > Educational IT platform with quests, blog posts, and technical documentation.
 
-**558** pages collected from commit `cd7e07203ac9` (2026-11-22).
+**561** pages collected from commit `0bba1dfff63d` (2026-11-29).
 
 ## Most connected pages
 
@@ -42,9 +42,9 @@ title: IT Journey
 - [[brain/concepts/ci-cd|CI CD]] (23)
 - [[brain/concepts/bash|Bash]] (21)
 - [[brain/concepts/jekyll|Jekyll]] (21)
+- [[brain/concepts/git|GIT]] (17)
 - [[brain/concepts/github-actions|Github Actions]] (17)
 - [[brain/concepts/terminal|Terminal]] (17)
-- [[brain/concepts/git|GIT]] (16)
 - [[brain/concepts/beginner|Beginner]] (15)
 - [[brain/concepts/python|Python]] (15)
 - [[brain/concepts/frontend|Frontend]] (14)
@@ -58,11 +58,11 @@ title: IT Journey
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (88)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (87)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (90)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (88)
 - [[brain/projects/bamr87.github.io|Personal Site]] (18)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (17)
+- [[brain/projects/bamr87|Fleet Hub]] (7)
 - [[brain/projects/bashos|BashOS]] (7)
-- [[brain/projects/gitorio|Gitorio]] (6)
-- [[brain/projects/bamr87|Fleet Hub]] (4)
+- [[brain/projects/gitorio|Gitorio]] (5)
 - [[brain/projects/law-ai|Law AI]] (3)
-- [[brain/projects/SCHEMA|SCHEMA Protocol]] (2)

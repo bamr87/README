@@ -43,6 +43,4 @@ title: Collections
 ## Related concepts
 
 - [[brain/concepts/jekyll|Jekyll]] (4 shared pages)
-- [[brain/concepts/layouts|Layouts]] (4 shared pages)
-- [[brain/concepts/components|Components]] (3 shared pages)
 - [[brain/concepts/seo|SEO]] (3 shared pages)

@@ -6,7 +6,7 @@ category: brain
 generated: true
 kind: concept
 pages: 126
-projects: 5
+projects: 6
 tags:
 - brain/concept
 title: Jekyll
@@ -17,7 +17,7 @@ title: Jekyll
 # Jekyll
 
 > [!abstract] Summary
-> 126 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> 126 pages across 6 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
 
 ## Across the fleet
 
@@ -37,7 +37,7 @@ title: Jekyll
 - [[zer0-mistakes/fr/docs/ruby-101|Ruby 101]]
 - and 55 more
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (30)
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (27)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/index|Documentation]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/jekyll/index|Jekyll]]
@@ -51,7 +51,7 @@ title: Jekyll
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/obsidian/performance|Obsidian Resolver — Performance & Caching]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/customization/includes|Include Components]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/customization/layouts|Layouts]]
-- and 18 more
+- and 15 more
 
 ### [[brain/projects/it-journey|IT Journey]] (21)
 
@@ -78,6 +78,12 @@ title: Jekyll
 - [[bamr87.github.io/pages/_docs/jekyll/jekyll-liquid|Jekyll - Liquid]]
 - [[bamr87.github.io/pages/_docs/jekyll/jekyll-usage-and-customization|Jekyll - Usage and Customization]]
 - [[bamr87.github.io/pages/_notebooks/jupyter-to-markdown|Jupyter Notebook to Markdown Converter]]
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
+
+- [[lifehacker.dev/agencies/irony-works/2026-08-06-planting-irony-works-making-irony-machine-checkable|Planting Irony Works: Making Irony Machine-Checkable]]
+- [[lifehacker.dev/agencies/irony-works/2026-09-09-the-second-genus-teaching-a-vault-to-file-paradoxes|The Second Genus: Teaching a Vault to File Paradoxes]]
+- [[lifehacker.dev/agencies/irony-works/2026-09-14-the-parody-that-came-true-period-satire-with-an-anachronism-audit|The Parody That Came True: Period Satire With an Anachronism Audit]]
 
 ### [[brain/projects/bamr87|Fleet Hub]] (1)
 

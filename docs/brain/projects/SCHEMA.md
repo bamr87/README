@@ -16,7 +16,7 @@ title: SCHEMA Protocol
 > [!info] tooling: `bamr87/SCHEMA`
 > Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up repo structure instead of guessing it.
 
-**37** pages collected from commit `7bbf155e8649` (2026-11-22).
+**37** pages collected from commit `81b84ce7ce5e` (2026-11-27).
 
 ## Most connected pages
 

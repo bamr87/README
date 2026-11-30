@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 54
+pages: 56
 repo: bamr87/githubai
 tags:
 - brain/project
@@ -16,19 +16,19 @@ title: GitHub AI
 > [!info] tooling: `bamr87/githubai`
 > Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases.
 
-**54** pages collected from commit `ca9b60aac510` (2026-11-18).
+**56** pages collected from commit `fcc689bb1916` (2026-11-23).
 
 ## Most connected pages
 
 - [[githubai/README|GitHubAI — the Claude Code SDLC framework]]
 - [[githubai/AGENTS|githubai]]
-- [[githubai/docs/README|githubai documentation]]
 - [[githubai/docs/adr/README|Architecture Decision Records]]
+- [[githubai/docs/README|githubai documentation]]
 - [[githubai/docs/architecture|Architecture]]
 - [[githubai/docs/constitution|githubai — Constitution]]
 - [[githubai/ai-seed/README|🌱 AI-Seed — the autonomous AI orchestration framework]]
 - [[githubai/docs/amendments/README|Amendments — githubai]]
+- [[githubai/docs/security|Security model]]
 - [[githubai/ai-seed/CLAUDE|CLAUDE.md]]
 - [[githubai/docs/adr/0005-layered-config-merge|ADR 0005 — Layered config: base, then profile, then repository]]
 - [[githubai/docs/migration-v0|Migrating from GitHubAI v0.x]]
-- [[githubai/docs/security|Security model]]

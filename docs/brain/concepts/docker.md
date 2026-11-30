@@ -69,6 +69,6 @@ title: Docker
 - [[brain/concepts/devops|Devops]] (10 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (9 shared pages)
 - [[brain/concepts/setup|Setup]] (8 shared pages)
-- [[brain/concepts/installation|Installation]] (6 shared pages)
 - [[brain/concepts/tutorial|Tutorial]] (6 shared pages)
 - [[brain/concepts/containers|Containers]] (5 shared pages)
+- [[brain/concepts/getting-started|Getting Started]] (5 shared pages)

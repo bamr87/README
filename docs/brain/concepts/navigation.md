@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 54
-projects: 3
+pages: 57
+projects: 4
 tags:
 - brain/concept
 title: Navigation
@@ -16,7 +16,7 @@ title: Navigation
 # Navigation
 
 > [!abstract] Summary
-> 54 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 57 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Lifehacker) cover this subject.
 
 ## Across the fleet
 
@@ -65,13 +65,19 @@ title: Navigation
 - [[it-journey/pages/sitemap|Sitemap]]
 - [[it-journey/pages/tags|Tags]]
 
+### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
+
+- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-03-24-john-harrison-marine-chronometer|John Harrison and the Marine Chronometer]]
+- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-07-12-astronomy-navigation-1776|Astronomy and Navigation in 1776: The Science of Finding Your Way at Sea]]
+- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-07-12-captain-cook-third-voyage|Captain Cook's Third Voyage]]
+
 ## Related concepts
 
-- [[brain/concepts/accessibility|Accessibility]] (13 shared pages)
 - [[brain/concepts/ui|UI]] (12 shared pages)
-- [[brain/concepts/sidebar|Sidebar]] (8 shared pages)
 - [[brain/concepts/search|Search]] (7 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (6 shared pages)
-- [[brain/concepts/keyboard|Keyboard]] (6 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (4 shared pages)
 - [[brain/concepts/sitemap|Sitemap]] (4 shared pages)
+- [[brain/concepts/customization|Customization]] (3 shared pages)
+- [[brain/concepts/javascript|Javascript]] (3 shared pages)
+- [[brain/concepts/mobile|Mobile]] (3 shared pages)

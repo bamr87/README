@@ -6,7 +6,7 @@ title: 0022 — Visual evidence is required for tutorials, guides and setup docs
 ---
 # 0022 — Visual evidence is required for tutorials, guides and setup docs
 
-- **Status:** ratified (ratification pending — Amr ratifies by merging this PR)
+- **Status:** ratified
 - **Number:** 0022
 - **Date:** 2026-11-05
 - **Proposed by:** Grok Bot (agent), on Amr's instruction as owner

@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 273,
-    "fingerprint": "88115ff82e9fe123",
+    "file_count": 297,
+    "fingerprint": "c7a353202ab93600",
     "path": "docs/bamr87",
     "present": true,
-    "total_bytes": 3203551
+    "total_bytes": 3579626
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -30,17 +30,17 @@
     "AGENTS.md",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
-    "docs/adr/0002-agent-step-specs-and-local-runner.md",
-    "CATALOG.md"
+    "CATALOG.md",
+    "docs/adr/0002-agent-step-specs-and-local-runner.md"
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.md",
-    "fingerprint": "7be943e2332d8043",
+    "fingerprint": "ef4306a6d1581b14",
     "index": "bamr87/README.md",
     "max_depth": 4,
-    "pages": 273,
+    "pages": 297,
     "present": true,
-    "sections": 40,
+    "sections": 43,
     "skipped": 0,
     "title": "Fleet Hub",
     "top_sections": [
@@ -74,14 +74,14 @@
       },
       {
         "index": "bamr87/docs/README.md",
-        "pages": 171,
+        "pages": 189,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
       },
       {
         "index": "bamr87/evals/README.md",
-        "pages": 5,
+        "pages": 6,
         "path": "evals",
         "title": "evals",
         "type": "section"
@@ -95,14 +95,14 @@
       },
       {
         "index": "bamr87/infra/README.md",
-        "pages": 3,
+        "pages": 7,
         "path": "infra",
         "title": "Infrastructure",
         "type": "section"
       },
       {
         "index": null,
-        "pages": 8,
+        "pages": 9,
         "path": "pages",
         "title": "Pages",
         "type": "section"
@@ -144,7 +144,7 @@
   },
   "rollups": {
     "categories": {
-      "bamr87": 273
+      "bamr87": 297
     },
     "code_languages": [
       "bash",
@@ -156,9 +156,10 @@
       "console",
       "python"
     ],
-    "indexed_documents": 273,
+    "indexed_documents": 297,
     "top_tags": [
       "claude-code",
+      "governance",
       "jekyll",
       "zer0-mistakes",
       "portfolio",
@@ -169,10 +170,11 @@
       "observability",
       "github-projects",
       "issue-triage",
-      "governance",
-      "monorepo"
+      "monorepo",
+      "github-actions",
+      "code-review"
     ],
-    "total_words": 490068
+    "total_words": 549553
   },
   "schema_version": "1.0",
   "signals": {
@@ -196,7 +198,7 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 171,
+        "doc_count": 189,
         "name": "docs"
       },
       {
@@ -208,15 +210,19 @@
         "name": "specs"
       },
       {
+        "doc_count": 9,
+        "name": "pages"
+      },
+      {
         "doc_count": 8,
         "name": "_data"
       },
       {
-        "doc_count": 8,
-        "name": "pages"
+        "doc_count": 7,
+        "name": "infra"
       },
       {
-        "doc_count": 5,
+        "doc_count": 6,
         "name": "evals"
       },
       {
@@ -230,10 +236,6 @@
       {
         "doc_count": 3,
         "name": "compose"
-      },
-      {
-        "doc_count": 3,
-        "name": "infra"
       }
     ]
   }

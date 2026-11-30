@@ -5,18 +5,18 @@
   "title": "Personal Site",
   "corpus": "docs/bamr87.github.io",
   "counts": {
-    "pages": 96,
-    "sections": 19,
+    "pages": 98,
+    "sections": 21,
     "max_depth": 5,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "3cff8641271e7da5",
+  "fingerprint": "382d9591c1fd03b1",
   "tree": {
     "type": "section",
     "title": "Personal Site",
     "index": "bamr87.github.io/README.md",
-    "pages": 96,
+    "pages": 98,
     "children": [
       {
         "type": "page",
@@ -773,6 +773,36 @@
                     "rel": "pages/_notes/misc/Favicons.md"
                   }
                 ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Source",
+        "rel": "src",
+        "pages": 2,
+        "children": [
+          {
+            "type": "section",
+            "title": "Beit Shawarma website",
+            "rel": "src/beit-shawarma",
+            "index": "bamr87.github.io/src/beit-shawarma/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "Beit Shawarma website",
+                "path": "bamr87.github.io/src/beit-shawarma/README.md",
+                "rel": "src/beit-shawarma/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Owner review before launch",
+                "path": "bamr87.github.io/src/beit-shawarma/OWNER-REVIEW.md",
+                "rel": "src/beit-shawarma/OWNER-REVIEW.md"
               }
             ]
           }

@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 17
-projects: 4
+pages: 18
+projects: 5
 tags:
 - brain/concept
 title: Architecture
@@ -16,7 +16,7 @@ title: Architecture
 # Architecture
 
 > [!abstract] Summary
-> 17 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BashOS) cover this subject.
+> 18 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BashOS) cover this subject.
 
 ## Across the fleet
 
@@ -49,9 +49,12 @@ title: Architecture
 
 - [[bashos/docs/ARCHITECTURE|bashOS: a reference architecture for the agent appliance]]
 
+### [[brain/projects/lifehacker.dev|Lifehacker]] (1)
+
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-01-04-burj-khalifa-opening-2009|Burj Khalifa Tops Out (2009)]]
+
 ## Related concepts
 
 - [[brain/concepts/markdown|Markdown]] (3 shared pages)
 - [[brain/concepts/open-source|Open Source]] (2 shared pages)
 - [[brain/concepts/prd|PRD]] (2 shared pages)
-- [[brain/concepts/product|Product]] (2 shared pages)

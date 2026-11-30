@@ -39,4 +39,3 @@ title: CI
 
 - [[brain/concepts/deployment|Deployment]] (3 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (3 shared pages)
-- [[brain/concepts/remote-theme|Remote Theme]] (3 shared pages)

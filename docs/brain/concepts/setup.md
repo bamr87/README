@@ -53,11 +53,11 @@ title: Setup
 
 ## Related concepts
 
-- [[brain/concepts/installation|Installation]] (12 shared pages)
 - [[brain/concepts/docker|Docker]] (8 shared pages)
-- [[brain/concepts/quickstart|Quickstart]] (6 shared pages)
 - [[brain/concepts/claude|Claude]] (4 shared pages)
 - [[brain/concepts/development|Development]] (4 shared pages)
 - [[brain/concepts/configuration|Configuration]] (3 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (3 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (3 shared pages)
+- [[brain/concepts/onboarding|Onboarding]] (3 shared pages)
+- [[brain/concepts/ai|AI]] (2 shared pages)

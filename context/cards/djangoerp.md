@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 9eb2b566a0240cd3
+source_fingerprint: 9ceb8add610a34e3
 tags:
 ---
 
@@ -29,7 +29,7 @@ tags:
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
 - keeps a changelog
-- ~21,718 words across 23 indexed documents
+- ~21,882 words across 23 indexed documents
 - code samples in: bash, mermaid, plaintext
 
 ## Navigation

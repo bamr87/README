@@ -16,7 +16,7 @@ title: Django ERP
 > [!info] app: `bamr87/djangoerp`
 > Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning.
 
-**23** pages collected from commit `5bd920929197` (2026-11-21).
+**23** pages collected from commit `47a4a958b5c0` (2026-11-27).
 
 ## Most connected pages
 

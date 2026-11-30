@@ -65,6 +65,6 @@ title: Bootstrap
 - [[brain/concepts/docker|Docker]] (9 shared pages)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (8 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (6 shared pages)
-- [[brain/concepts/responsive|Responsive]] (6 shared pages)
 - [[brain/concepts/tutorial|Tutorial]] (6 shared pages)
 - [[brain/concepts/responsive-design|Responsive Design]] (4 shared pages)
+- [[brain/concepts/customization|Customization]] (3 shared pages)

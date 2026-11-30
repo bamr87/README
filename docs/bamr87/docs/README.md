@@ -29,7 +29,10 @@ The root [`README.md`](../README.md) is a GitHub profile. To work in the repo st
 | [`docs/AGENT-EFFICACY.md`](AGENT-EFFICACY.md) | Every AI agent the fleet runs, in one generated inventory (`_data/agents.yml`), held to the agentic efficacy contract (constitution § 29): what each agent must declare, how drift check (p) keeps the inventory complete, and how the… |
 | [`docs/AI-INTEGRATION.md`](AI-INTEGRATION.md) | The AI layer — every surface where Claude runs, the Claude auth order and secrets matrix, the loops, and how all of it propagates to the fleet. |
 | [`docs/ARCH-RESEARCH-HARNESS.md`](ARCH-RESEARCH-HARNESS.md) | A research-and-development harness that studies the high-level architecture and the deeper structural challenges of every codebase in the bamr87 fleet, grounds each judgement in current software-architecture literature, and turns the… |
+| [`docs/ARCHITECTURE.md`](ARCHITECTURE.md) | How the hub's own code is laid out, the four structural rules it is held to, and the one command that names the checks a change owes. The rules are a contract in `_data/architecture.yml`, checked on every pull request. Decision… |
 | [`docs/BACKLOG-FANOUT.md`](BACKLOG-FANOUT.md) | Turns the hub's pending backlog into tracking PRs in each fleet repo an item applies to — dry run by default, PR-only and additive. |
+| [`docs/BRANCHING.md`](BRANCHING.md) | The fleet's branch model in one place: `main` is the only long-lived branch, every other branch is short-lived and named for what made it, every change lands by pull request with a merge commit, and the default branch carries one ruleset… |
+| [`docs/CLOUDS.md`](CLOUDS.md) | Which fleet repo deploys to which platform, how it signs in there, and whether its resources are declared as code: read from the repos' own files, for any provider, with one command. |
 | [`docs/COCKPIT.md`](COCKPIT.md) | Decision record (2026-09-18): GitFactory (gitorio) as the one front door for designing, running and refining harnesses, with this hub as its runtime. |
 | [`docs/CONSOLE-PAGES.md`](CONSOLE-PAGES.md) | The public site is the Harness Console built static: the API snapshot it reads, connecting GitHub or a running console from the page, and what is never published. |
 | [`docs/CONSOLIDATION.md`](CONSOLIDATION.md) | The 2026-10-19 repository consolidation: which repositories merged into which, the zer0-CMS recipe, the hub's add and retire steps, and the decisions still open. |
@@ -80,9 +83,11 @@ The root [`README.md`](../README.md) is a GitHub profile. To work in the repo st
 | [`docs/SMOKE.md`](SMOKE.md) | The live smoke test: record every running container's probes, then re-run them and fail on any regression. |
 | [`docs/SPEC-DRIVEN.md`](SPEC-DRIVEN.md) | How a fleet repo turns a backlog item into a merged change with a machine-checked spec record, using machinery the hub owns. |
 | [`docs/STANDARDS.md`](STANDARDS.md) | The tiered standardization baseline — which files each kind of repository must have — and the way to the Universal Project Standard in `specs/`. |
+| [`docs/STARGAZER.md`](STARGAZER.md) | Every repository the account has starred on GitHub, sorted, categorised and measured; the repositories rising this week, this month and in the topics the fleet's projects carry; the repositories most like each fleet project, with a short… |
 | [`docs/SUBMODULES.md`](SUBMODULES.md) | The submodule workflow, documented once: where the project list lives, how a change moves (commit in the submodule first, then record its pointer here), and what the automation does in each direction. |
 | [`docs/TERMINAL-FRAMEWORK.md`](TERMINAL-FRAMEWORK.md) | The plan to consolidate the fleet's CLIs and TUIs onto bashOS: the inventory, `keys v1`, the per-repo plan and the phases. |
 | [`docs/TOKEN-ROTATION.md`](TOKEN-ROTATION.md) | The weekly credential loop: what rotating a browser-minted token can mean, the propagate / audit / re-mint split, and the values-free ledger. |
+| [`docs/UPLIFT.md`](UPLIFT.md) | The hub's inbound arc: what one fleet repo improved that the others still lack, found by comparing file contents across the local checkouts, captured as a hub issue, and deployed by the loops the hub already has. No GitHub read, no model… |
 | [`docs/UX-HARNESS.md`](UX-HARNESS.md) | Continuous UI/UX audit for the fleet: the `ux-audit` kit's computational gate and the hub's critique loop. |
 | [`docs/VERIFICATION.md`](VERIFICATION.md) | The agent verification standard — feature index, user scenarios, evidence bundles, the `fleet-verify.yml` gate and the fleet coverage index. |
 | [`docs/visual-evidence-backlog.md`](visual-evidence-backlog.md) | First coverage set for epic [#678](https://github.com/bamr87/bamr87/issues/678) / backlog [#679](https://github.com/bamr87/bamr87/issues/679). Audit date: **2026-11-05** (America/Denver). Scope: `bamr87/bamr87` hub only — docs, `pages/`… |
@@ -96,6 +101,7 @@ The root [`README.md`](../README.md) is a GitHub profile. To work in the repo st
 | [`docs/adr/`](adr/README.md) | Decisions for bamr87 that are hard to reverse — the stack, data model, security model, public interfaces, and any relaxation of a gate — one file each. |
 | [`docs/agentic-patterns/`](agentic-patterns/README.md) | How each pattern in Antonio Gulli's *Agentic Design Patterns* shows up in the bamr87 fleet: one page per chapter, each rated proven, partial or gap against pinned, reproducible evidence. |
 | [`docs/amendments/`](amendments/README.md) | The append-only log of numbered changes to the constitution, ratified only when the maintainer merges the PR. |
+| [`docs/research/`](research/README.md) | Dated research filed by Researcher (Amr's research bot): reviews, source packs, briefs and deep dives, kept as filed. |
 
 ### `docs/assets/`
 

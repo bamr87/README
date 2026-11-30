@@ -15,46 +15,43 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
-- 2026-11-19 [[brain/projects/zpl-viewer|ZPL Viewer]]: +2 ~10 -0
-    - [[zpl-viewer/SECURITY|Security Policy]]
-    - [[zpl-viewer/docs/amendments/0002-mission-statement|0002 — Missions]]
-    - [[zpl-viewer/AGENTS|zpl-viewer]]
-- 2026-11-18 [[brain/projects/zer0-CMS|Zer0 CMS]]: +0 ~5 -0
-    - [[zer0-CMS/CHANGELOG|Changelog]]
-    - [[zer0-CMS/docs/CICD|SDLC / CI]]
-    - [[zer0-CMS/docs/plan/PLAN|PLAN: zer0-CMS → one Python platform with a React frontend (ADR 0006)]]
-- 2026-11-22 [[brain/projects/SCHEMA|SCHEMA Protocol]]: +1 ~6 -0
-    - [[SCHEMA/docs/amendments/0002-agents-md-precedence|0002 — AGENTS.md is the how-to-work document, and the quality gates are the CI gate]]
+- 2026-11-27 [[brain/projects/zer0-CMS|Zer0 CMS]]: +4 ~23 -469
+    - [[zer0-CMS/content/switches/README|`switches/` — the content outlets' switches]]
+    - [[zer0-CMS/docs/adr/0012-content-lives-in-lifehacker|ADR 0012 — Content lives in lifehacker.dev: five content sites leave this repository for its agencies, and zer0-CMS is the platform that manages them]]
+    - [[zer0-CMS/docs/adr/0013-content-switches|ADR 0013 — Content switches: the platform holds a credential that writes the outlets' Actions variables, and records every flip as an event]]
+- 2026-11-27 [[brain/projects/SCHEMA|SCHEMA Protocol]]: +0 ~3 -0
+    - [[SCHEMA/AGENTS|SCHEMA]]
     - [[SCHEMA/CHANGELOG|Changelog]]
-    - [[SCHEMA/PRD|PRD — Pyramid Schema (SCHEMA)]]
-- 2026-11-18 [[brain/projects/rewind-arcade|Rewind Arcade]]: +5 ~20 -0
-    - [[rewind-arcade/docs/amendments/0002-mission-statement|0002 — Missions]]
-    - [[rewind-arcade/docs/library|The game library]]
-    - [[rewind-arcade/emulate/docs/development|Development harness]]
-- 2026-11-18 [[brain/projects/outbox|Outbox]]: +1 ~7 -0
-    - [[outbox/docs/amendments/0002-mission-statement|0002 — Missions]]
-    - [[outbox/AGENTS|outbox]]
-    - [[outbox/CHANGELOG|Changelog]]
-- 2026-11-19 [[brain/projects/ocrmd|OCRmd]]: +1 ~8 -0
-    - [[ocrmd/docs/amendments/0002-mission-statement|0002 — Missions]]
-    - [[ocrmd/AGENTS|ocrmd]]
-    - [[ocrmd/CHANGELOG|Changelog]]
-- 2026-11-18 [[brain/projects/lifehacker.dev|Lifehacker]]: +1 ~10 -0
-    - [[lifehacker.dev/docs/amendments/0003-mission-statement|0003 — Missions]]
-    - [[lifehacker.dev/AGENTS|lifehacker.dev]]
-    - [[lifehacker.dev/CHANGELOG|Changelog]]
-- 2026-11-19 [[brain/projects/law-ai|Law AI]]: +8 ~10 -0
-    - [[law-ai/backend/law_ai/agents_runtime/prompts/lawmode/accessibility.v1|lawmode accessibility — WCAG in user-interface code]]
-    - [[law-ai/backend/law_ai/agents_runtime/prompts/lawmode/copyright.v1|lawmode copyright — copying, attribution and trademarks]]
-    - [[law-ai/backend/law_ai/agents_runtime/prompts/lawmode/domain.v1|lawmode domain — the industry the code serves]]
-- 2026-11-18 [[brain/projects/godotgo|GodotGo]]: +0 ~5 -0
-    - [[godotgo/AGENTS|godotgo]]
-    - [[godotgo/CHANGELOG|Changelog]]
-    - [[godotgo/README|GodotGo]]
-- 2026-11-19 [[brain/projects/gitorio|Gitorio]]: +0 ~4 -0
-    - [[gitorio/BACKLOG|GitFactory — Backlog]]
-    - [[gitorio/CHANGELOG|Changelog]]
-    - [[gitorio/docs/README|gitorio documentation]]
+    - [[SCHEMA/README|Pyramid Schema (SCHEMA.md)]]
+- 2026-11-28 [[brain/projects/ocrmd|OCRmd]]: +4 ~11 -0
+    - [[ocrmd/docs/adr/0002-phone-app-as-a-paired-client|ADR 0002 — The phone app is a paired client of the operator's own ocrmd]]
+    - [[ocrmd/docs/mobile|The phone app]]
+    - [[ocrmd/docs/reference/api|`/api/v1` reference]]
+- 2026-11-29 [[brain/projects/lifehacker.dev|Lifehacker]]: +2044 ~12 -0
+    - [[lifehacker.dev/agencies/1987/CHANGELOG|Changelog]]
+    - [[lifehacker.dev/agencies/1987/CLAUDE|CLAUDE.md]]
+    - [[lifehacker.dev/agencies/1987/README|1987]]
+- 2026-11-29 [[brain/projects/godotgo|GodotGo]]: +4 ~9 -0
+    - [[godotgo/docs/adr/0002-shellkeep-original-content|0002 Shellkeep Original Content]]
+    - [[godotgo/games/shellkeep/CONTRIBUTING|Contributing]]
+    - [[godotgo/games/shellkeep/PORTING|Porting]]
+- 2026-11-27 [[brain/projects/gitorio|Gitorio]]: +0 ~1 -0
+    - [[gitorio/README|⚙ GitFactory]]
+- 2026-11-23 [[brain/projects/githubai|GitHub AI]]: +2 ~9 -0
+    - [[githubai/app/identity/README|The agent identity App]]
+    - [[githubai/docs/adr/0006-agent-identity-app|ADR 0006 — The agent identity App: one GitHub identity the maintainer owns, for everything the agents write]]
+    - [[githubai/AGENTS|githubai]]
+- 2026-11-27 [[brain/projects/djangoerp|Django ERP]]: +0 ~2 -0
+    - [[djangoerp/AGENTS|djangoerp]]
+    - [[djangoerp/README|DjangoERP]]
+- 2026-11-28 [[brain/projects/cv-pro|CV Pro]]: +0 ~8 -0
+    - [[cv-pro/CHANGELOG|Changelog]]
+    - [[cv-pro/app/CV_BUILDER_FEATURES|CV Builder - Features & Functions Documentation]]
+    - [[cv-pro/app/PRD|CV Builder - Product Requirements Document]]
+- 2026-11-30 [[brain/projects/bamr87.github.io|Personal Site]]: +2 ~3 -0
+    - [[bamr87.github.io/src/beit-shawarma/OWNER-REVIEW|Owner review before launch]]
+    - [[bamr87.github.io/src/beit-shawarma/README|Beit Shawarma website]]
+    - [[bamr87.github.io/AGENTS|bamr87.github.io]]
 
 ## Most linked pages
 
@@ -66,28 +63,28 @@ Read this first. It holds what moved lately and what everything else connects th
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/sources/_index|Sources]] (85 links in)
 - [[law-ai/BACKLOG|Law AI — Backlog]] (74 links in)
 - [[zer0-mistakes/features/README|Features Directory]] (60 links in)
-- [[zer0-mistakes/docs/ui/customization|Customization]] (37 links in)
-- [[zer0-CMS/sites/1987/TIMELINE|Timeline of 1987]] (32 links in)
-- [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] (31 links in)
-- [[zer0-CMS/sites/1987/index|Index — 1987]] (31 links in)
-- [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] (30 links in)
-- [[bamr87/docs/JEV|JEV — the agent logic engine]] (28 links in)
-- [[law-ai/AGENTS|Law AI — Agent Coding Instructions]] (28 links in)
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/economy/chaebol|Chaebol (Korean Conglomerates)]] (52 links in)
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/people/park-chung-hee|Park Chung-hee]] (49 links in)
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/culture-society/hallyu|Hallyu (Korean Wave)]] (45 links in)
+- [[lifehacker.dev/agencies/ai-world-view/china/culture-society/confucianism|Confucianism]] (40 links in)
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/geography/seoul|Seoul]] (39 links in)
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/government-politics/government-structure|Government Structure of South Korea]] (39 links in)
+- [[lifehacker.dev/agencies/ai-world-view/south-korea/history/democratization|Democratization of South Korea (1987–1993)]] (39 links in)
 
 ## Cross-repository concepts
 
-- [[brain/concepts/security|Security]] (6 projects)
-- [[brain/concepts/jekyll|Jekyll]] (5 projects)
+- [[brain/concepts/security|Security]] (8 projects)
+- [[brain/concepts/jekyll|Jekyll]] (6 projects)
+- [[brain/concepts/github-actions|Github Actions]] (6 projects)
+- [[brain/concepts/governance|Governance]] (6 projects)
+- [[brain/concepts/open-source|Open Source]] (6 projects)
 - [[brain/concepts/ai|AI]] (5 projects)
 - [[brain/concepts/python|Python]] (5 projects)
-- [[brain/concepts/open-source|Open Source]] (5 projects)
-- [[brain/concepts/governance|Governance]] (5 projects)
+- [[brain/concepts/search|Search]] (5 projects)
+- [[brain/concepts/architecture|Architecture]] (5 projects)
 - [[brain/concepts/linux|Linux]] (4 projects)
 - [[brain/concepts/automation|Automation]] (4 projects)
+- [[brain/concepts/navigation|Navigation]] (4 projects)
 - [[brain/concepts/github-pages|Github Pages]] (4 projects)
 - [[brain/concepts/bootstrap|Bootstrap]] (4 projects)
 - [[brain/concepts/setup|Setup]] (4 projects)
-- [[brain/concepts/bash|Bash]] (4 projects)
-- [[brain/concepts/git|GIT]] (4 projects)
-- [[brain/concepts/github-actions|Github Actions]] (4 projects)
-- [[brain/concepts/architecture|Architecture]] (4 projects)

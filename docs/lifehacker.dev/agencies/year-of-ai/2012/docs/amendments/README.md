@@ -1,0 +1,17 @@
+---
+source_file: agencies/year-of-ai/2012/docs/amendments/README.md
+source_repo: bamr87/lifehacker.dev
+source_url: https://github.com/bamr87/lifehacker.dev/blob/main/agencies/year-of-ai/2012/docs/amendments/README.md
+title: Amendments — 2012
+---
+# Amendments — 2012
+
+The append-only log of changes to [the constitution](../constitution.md). Process: constitution § 8.
+
+- File name: `NNNN-kebab-slug.md`, next free number, never reused. Copy [0000-template.md](0000-template.md).
+- Status: `proposed` → `ratified` (PR merged) | `rejected` | `withdrawn` | `superseded`.
+- Validate: `python3 <bamr87/bamr87>/tools/governance_lint.py check .`
+
+| # | Title | Status | Affects |
+| --- | --- | --- | --- |
+| [0001](0001-ratify-constitution.md) | Ratify the constitution | ratified on merge | whole constitution |

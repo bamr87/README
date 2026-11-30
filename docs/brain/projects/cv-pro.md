@@ -16,7 +16,7 @@ title: CV Pro
 > [!info] app: `bamr87/cv-pro`
 > CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the React builder).
 
-**33** pages collected from commit `a60d087b7088` (2026-11-18).
+**33** pages collected from commit `dcbcf553e830` (2026-11-28).
 
 ## Most connected pages
 
@@ -25,9 +25,9 @@ title: CV Pro
 - [[cv-pro/app/README|CV Builder Pro]]
 - [[cv-pro/docs/amendments/README|Amendments — cv-pro]]
 - [[cv-pro/cv/README|cv — the CV build, maintain & publish machine]]
+- [[cv-pro/docs/README|cv-pro documentation]]
 - [[cv-pro/app/AGENTS|CV Builder Pro (app/)]]
 - [[cv-pro/cv/AGENTS|cv]]
-- [[cv-pro/docs/README|cv-pro documentation]]
 - [[cv-pro/AGENTS|cv-pro]]
 - [[cv-pro/CLAUDE|cv-pro]]
 - [[cv-pro/app/CLAUDE|CV Builder Pro (app/)]]

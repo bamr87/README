@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 1207
+pages: 742
 repo: bamr87/zer0-CMS
 tags:
 - brain/project
@@ -16,37 +16,32 @@ title: Zer0 CMS
 > [!info] app: `bamr87/zer0-CMS`
 > Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites.
 
-**1207** pages collected from commit `9b68af57dcb4` (2026-11-18).
+**742** pages collected from commit `092d9e7191ba` (2026-11-27).
 
 ## Most connected pages
 
-- [[zer0-CMS/sites/irony-works/vault/Home|Home]]
-- [[zer0-CMS/sites/1987/index|Index — 1987]]
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/index|Wiki Index]]
-- [[zer0-CMS/sites/1987/README|1987]]
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/log|Log]]
-- [[zer0-CMS/sites/1987/TIMELINE|Timeline of 1987]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/index|Features]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/index|Documentation]]
-- [[zer0-CMS/sites/wargames/overthewire/index|Wargames]]
 - [[zer0-CMS/apps/aieo/README|AIEO — AI Engine Optimization]]
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/sources/wizard-topples-capitalist-dominance|Wizard Topples Capitalist Dominance Ingeniously]]
 - [[zer0-CMS/apps/parodynews/docs/README|Documentation]]
+- [[zer0-CMS/docs/adr/README|Architecture decision records]]
+- [[zer0-CMS/sites/zer0-pages/pages/_docs/jekyll/index|Jekyll]]
+- [[zer0-CMS/apps/parodynews/README|Parody News]]
+- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/index|Development]]
+- [[zer0-CMS/sites/zer0-pages/pages/_notes/claude-obsidian-cheatsheet|claude-obsidian Cheatsheet]]
 
 ## Concepts
 
-- [[brain/concepts/security|Security]] (224)
-- [[brain/concepts/ctf|CTF]] (220)
-- [[brain/concepts/linux|Linux]] (220)
-- [[brain/concepts/wargames|Wargames]] (220)
-- [[brain/concepts/jekyll|Jekyll]] (30)
+- [[brain/concepts/jekyll|Jekyll]] (27)
 - [[brain/concepts/navigation|Navigation]] (13)
-- [[brain/concepts/obsidian|Obsidian]] (13)
 - [[brain/concepts/github-pages|Github Pages]] (12)
 - [[brain/concepts/ai|AI]] (11)
 - [[brain/concepts/docker|Docker]] (11)
+- [[brain/concepts/obsidian|Obsidian]] (10)
 - [[brain/concepts/deployment|Deployment]] (9)
-- [[brain/concepts/accessibility|Accessibility]] (8)
 - [[brain/concepts/automation|Automation]] (8)
 - [[brain/concepts/bootstrap|Bootstrap]] (8)
 - [[brain/concepts/ui|UI]] (8)
@@ -54,15 +49,20 @@ title: Zer0 CMS
 - [[brain/concepts/ci-cd|CI CD]] (6)
 - [[brain/concepts/seo|SEO]] (6)
 - [[brain/concepts/css|CSS]] (5)
-- [[brain/concepts/quickstart|Quickstart]] (5)
+- [[brain/concepts/development|Development]] (4)
+- [[brain/concepts/fintech|Fintech]] (4)
+- [[brain/concepts/privacy|Privacy]] (4)
+- [[brain/concepts/reference|Reference]] (4)
+- [[brain/concepts/search|Search]] (4)
+- [[brain/concepts/security|Security]] (4)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (111)
-- [[brain/projects/it-journey|IT Journey]] (87)
-- [[brain/projects/bamr87.github.io|Personal Site]] (20)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (112)
+- [[brain/projects/it-journey|IT Journey]] (88)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (32)
+- [[brain/projects/bamr87.github.io|Personal Site]] (19)
+- [[brain/projects/bamr87|Fleet Hub]] (6)
 - [[brain/projects/law-ai|Law AI]] (6)
-- [[brain/projects/bashos|BashOS]] (5)
 - [[brain/projects/gitorio|Gitorio]] (5)
-- [[brain/projects/bamr87|Fleet Hub]] (3)
-- [[brain/projects/SCHEMA|SCHEMA Protocol]] (1)
+- [[brain/projects/bashos|BashOS]] (4)

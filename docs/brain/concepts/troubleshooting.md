@@ -46,4 +46,3 @@ title: Troubleshooting
 - [[brain/concepts/github-pages|Github Pages]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (3 shared pages)
-- [[brain/concepts/remote-theme|Remote Theme]] (3 shared pages)

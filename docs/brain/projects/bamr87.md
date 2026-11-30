@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 273
+pages: 297
 repo: bamr87/bamr87
 tags:
 - brain/project
@@ -16,35 +16,40 @@ title: Fleet Hub
 > [!info] hub: `bamr87/bamr87`
 > Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards.
 
-**273** pages collected from commit `fc6908eec92c` (2026-11-23).
+**297** pages collected from commit `96a4f19b54a2` (2026-11-30).
 
 ## Most connected pages
 
-- [[bamr87/AGENTS|bamr87]]
 - [[bamr87/docs/amendments/README|Amendments — bamr87]]
-- [[bamr87/docs/agentic-patterns/README|Agentic design patterns in the fleet]]
+- [[bamr87/AGENTS|bamr87]]
 - [[bamr87/tools/README|tools/]]
 - [[bamr87/tools/console/README|Harness Console]]
+- [[bamr87/docs/agentic-patterns/README|Agentic design patterns in the fleet]]
+- [[bamr87/docs/adr/README|Architecture Decision Records]]
 - [[bamr87/PRD|PRD — bamr87 (dash)]]
 - [[bamr87/docs/constitution|bamr87 — Constitution]]
 - [[bamr87/README|👋 Hi, I'm Amr Abdel-Motaleb]]
 - [[bamr87/docs/JEV|JEV — the agent logic engine]]
-- [[bamr87/docs/adr/README|Architecture Decision Records]]
+- [[bamr87/docs/AI-INTEGRATION|AI Integration — surfaces, auth, and the loops]]
 - [[bamr87/specs/README|Universal Project Standard (UPS)]]
-- [[bamr87/tools/console/docs/mcp-layer|Harness Console MCP layer]]
 
 ## Concepts
 
-- [[brain/concepts/claude-code|Claude Code]] (2)
-- [[brain/concepts/governance|Governance]] (1)
+- [[brain/concepts/claude-code|Claude Code]] (3)
+- [[brain/concepts/governance|Governance]] (2)
+- [[brain/concepts/code-review|Code Review]] (1)
+- [[brain/concepts/github-actions|Github Actions]] (1)
 - [[brain/concepts/jekyll|Jekyll]] (1)
 - [[brain/concepts/observability|Observability]] (1)
+- [[brain/concepts/security|Security]] (1)
 
 ## Shares concepts with
 
-- [[brain/projects/it-journey|IT Journey]] (4)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (3)
+- [[brain/projects/it-journey|IT Journey]] (7)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (6)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (6)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (4)
+- [[brain/projects/bamr87.github.io|Personal Site]] (2)
+- [[brain/projects/gitorio|Gitorio]] (2)
 - [[brain/projects/SCHEMA|SCHEMA Protocol]] (1)
-- [[brain/projects/bamr87.github.io|Personal Site]] (1)
-- [[brain/projects/gitorio|Gitorio]] (1)
+- [[brain/projects/bashos|BashOS]] (1)

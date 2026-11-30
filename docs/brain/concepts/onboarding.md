@@ -37,7 +37,6 @@ title: Onboarding
 
 ## Related concepts
 
-- [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/setup|Setup]] (3 shared pages)
 - [[brain/concepts/ai|AI]] (2 shared pages)
 - [[brain/concepts/claude|Claude]] (2 shared pages)

@@ -9,7 +9,7 @@ nav_exclude: true
 
 # GodotGo - content map
 
-Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the sidebar: **31 pages** across **6 sections** (max depth 4).
+Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the sidebar: **35 pages** across **7 sections** (max depth 4).
 
 - [GodotGo (README)](../godotgo/README.md)
 - [Changelog](../godotgo/CHANGELOG.md)
@@ -20,7 +20,7 @@ Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the side
 - [PRD — GodotGo](../godotgo/PRD.md)
 - [Security Policy](../godotgo/SECURITY.md)
 - [Templates](../godotgo/templates/blank/README.md)
-- **[Documentation](../godotgo/docs/README.md)** <small>(15)</small>
+- **[Documentation](../godotgo/docs/README.md)** <small>(16)</small>
   - [godotgo documentation](../godotgo/docs/README.md)
   - [AI-assisted development](../godotgo/docs/ai-development.md)
   - [Authoring a game](../godotgo/docs/authoring-games.md)
@@ -34,11 +34,12 @@ Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the side
     - [0001 — Ratify the constitution](../godotgo/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Missions](../godotgo/docs/amendments/0002-mission-statement.md)
     - [NNNN — Title of the amendment](../godotgo/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../godotgo/docs/adr/README.md)** <small>(3)</small>
+  - **[Architecture Decision Records](../godotgo/docs/adr/README.md)** <small>(4)</small>
     - [Architecture Decision Records](../godotgo/docs/adr/README.md)
+    - [0002 Shellkeep Original Content](../godotgo/docs/adr/0002-shellkeep-original-content.md)
     - [ADR 0001 — Record architecture decisions](../godotgo/docs/adr/0001-record-architecture-decisions.md)
     - [ADR NNNN — Title in sentence case](../godotgo/docs/adr/0000-template.md)
-- **Games** <small>(7)</small>
+- **Games** <small>(10)</small>
   - [Cascade](../godotgo/games/cascade/README.md)
   - [Leap](../godotgo/games/leap/README.md)
   - [Shift](../godotgo/games/shift/README.md)
@@ -48,3 +49,7 @@ Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the side
     - **Materials** <small>(2)</small>
       - [Metal](../godotgo/games/orb-run/materials/metal/README.md)
       - [Starter PBR](../godotgo/games/orb-run/materials/starter/README.md)
+  - **[Readme](../godotgo/games/shellkeep/README.md)** <small>(3)</small>
+    - [Readme](../godotgo/games/shellkeep/README.md)
+    - [Contributing](../godotgo/games/shellkeep/CONTRIBUTING.md)
+    - [Porting](../godotgo/games/shellkeep/PORTING.md)

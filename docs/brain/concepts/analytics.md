@@ -56,6 +56,7 @@ title: Analytics
 - [[brain/concepts/privacy|Privacy]] (8 shared pages)
 - [[brain/concepts/data-science|Data Science]] (6 shared pages)
 - [[brain/concepts/statistics|Statistics]] (4 shared pages)
+- [[brain/concepts/google|Google]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
 - [[brain/concepts/machine-learning|Machine Learning]] (3 shared pages)
-- [[brain/concepts/seo|SEO]] (2 shared pages)
+- [[brain/concepts/visualization|Visualization]] (3 shared pages)

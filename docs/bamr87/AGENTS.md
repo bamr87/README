@@ -12,11 +12,11 @@ title: bamr87
 
 A monorepo of Git submodules under `projects/` that doubles as a self-managing **dash** and a GitHub profile README. Each submodule is a separate repository with its own stack, branch and release cycle; there is no shared build. The root (`tools/`, `.github/`, `_data/`, `specs/`, `templates/`, `docs/`, `pages/`) is the machinery that manages, monitors, documents and standardizes them, and the published site at bamr87.github.io/bamr87 is the Harness Console built static.
 
-A change is done when `tools/check-drift.sh` is green, the focused tests for what you touched pass (table below), the nearest `README.md` and `SCHEMA.md` say what changed, and any generated projection you affected has been regenerated.
+A change is done when `tools/check-drift.sh` is green, the focused tests for what you touched pass (`tools/focus.py`, table below), the nearest `README.md` and `SCHEMA.md` say what changed, and any generated projection you affected has been regenerated.
 
 ## Stack & commands
 
-Python 3.12 (stdlib + PyYAML, PyGithub), Bash, a FastAPI + React console, GitHub Actions. Toolchain versions live in `_data/fleet.yml` `toolchain:`. Prefer the `devenv` container (`/workspace`); copy `.env.example` to `.env` before the first start.
+Python 3.12 (stdlib + PyYAML, PyGithub), Bash, a FastAPI + Django + React console, GitHub Actions. Toolchain versions live in `_data/fleet.yml` `toolchain:`. Prefer the `devenv` container (`/workspace`); copy `.env.example` to `.env` before the first start.
 
 ```bash
 tools/dash up                                                  # shared core: devenv, console, one Postgres, one Redis
@@ -62,7 +62,7 @@ See [`SCHEMA.md`](SCHEMA.md) and the chain of `SCHEMA.md` files down to where yo
 ## Conventions
 
 - **Backlog of record:** GitHub Issues with the fleet labels; cross-repo initiatives in `_data/roadmap.yml`. **Definition of Done:** `.github/pull_request_template.md`. **Decisions:** `docs/adr/`.
-- **Commits:** Conventional Commits (`feat fix docs style refactor test chore perf ci`). **Branches:** `feature/`, `fix/`, `docs/`, `refactor/`, `test/`.
+- **Commits:** Conventional Commits (`feat fix docs style refactor test chore perf ci`). **Branches:** `<type>/…` ([BRANCHING.md](docs/BRANCHING.md)).
 - **README-First, README-Last:** read the nearest `README.md` before changing a directory and update it after.
 - **SCHEMA protocol:** place files per the nearest `SCHEMA.md` `## Placement`; a new directory is created with its `SCHEMA.md` (from `templates/schema/SCHEMA.template.md`) and a row in its parent; any add, remove or rename updates the local `SCHEMA.md` in the same commit. `python3 tools/schema_lint.py check . --fix` fixes mechanical drift. The kit is vendored from bamr87/SCHEMA: improvements go upstream first, then re-vendor ([docs/SCHEMA-FRAMEWORK.md](docs/SCHEMA-FRAMEWORK.md)).
 - **Dependencies are always latest:** no exact pins, no ceilings, no committed lockfiles. Actions ride major tags; pre-commit `rev:` pins and `toolchain:` versions are the exceptions ([docs/DEPENDENCIES.md](docs/DEPENDENCIES.md)).
@@ -88,7 +88,7 @@ Each of these came from an incident; the linked doc tells it.
 - **Never end a workflow in a bare `git push` to a protected branch** — publish through `.github/actions/utilities/publish-data`, which falls back to a PR ([docs/DAILY-ANALYSIS.md](docs/DAILY-ANALYSIS.md)).
 - **Prefer `needs:` over `workflow_run`** — a skipped upstream silently skips the follower.
 - **A PR or push check never reads the whole fleet** — every run in a repo shares one `GITHUB_TOKEN` quota, so a fleet-wide scan on each PR spent it and failed unrelated workflows; fleet reads run on a schedule ([docs/WORKFLOW-OPTIMIZATION.md](docs/WORKFLOW-OPTIMIZATION.md#2026-11-05--a-status-you-can-trust)).
-- **Every CI failure is explained on its PR** — `pr-review.yml` keeps one sticky comment per PR saying why each check failed and whether the PR caused it, and deletes it when nothing is failing (constitution § 19, [templates/pr-review/](templates/pr-review/README.md)).
+- **Every CI failure is explained on its PR** — `pr-review.yml` keeps one sticky comment per PR saying why each check failed and whether the PR caused it, adds an AI analysis of each failed run (root cause, cause, fix: one tool-less, one-turn, capped Claude call per failed run attempt, `vars.PR_AI_ANALYSIS_ENABLED`), and deletes it when nothing is failing (constitution § 19.10–19.11, [templates/pr-review/](templates/pr-review/README.md)).
 - **A PR that must run CI is opened with `FLEET_TOKEN`, never `GITHUB_TOKEN`** (GitHub fires no workflow events for refs it pushes), and the token is probed with `gh api user`, not presence-checked ([docs/ISSUE-PIPELINE.md](docs/ISSUE-PIPELINE.md)).
 - **A fleet-wide secret is written hub-first**, and the fan-out aborts if the hub refuses. Every fleet-scoped secret is named in `token-rotation.yml`'s `env:` (a workflow cannot enumerate `secrets.*`; drift check (l) gates the list) ([docs/TOKEN-ROTATION.md](docs/TOKEN-ROTATION.md)).
 - **No hub cron fires on the hour** (`:07` housekeeping, `:37` the daily agent chain, fleet AI crons at 11:00 UTC or later); every hub `schedule:` is declared in `_data/fleet.yml` `schedule:` (`test_schedule.py`).
@@ -111,6 +111,7 @@ Each of these came from an incident; the linked doc tells it.
 | --- | --- | --- |
 | `fleet-pulse.yml` | Daily: gather every fleet signal in one commit, rank failing + expensive workflows, the Opus `doctor` opens fix PRs | [DAILY-ANALYSIS.md](docs/DAILY-ANALYSIS.md) |
 | `issue-pipeline.yml` | Label-driven three-tier loop: intake with an evidence bundle → implement → complete; never merges; `agent:hold` / `human-review` brake it | [ISSUE-PIPELINE.md](docs/ISSUE-PIPELINE.md) |
+| `pr-ai-review.yml`, `tools/dash prs review` | When a pull request is opened ready, marked ready or given the `review` label, never on a push: one capped session with read-only tools and no GitHub credential reviews the diff, and `pr-review.yml` posts its findings inline and one comment-only review per head commit that says who does what next (an agent, the author, the maintainer); the pull request is never checked out; it never approves or merges; a dispatch is a dry run; new loop, so off unless `vars.PR_AI_REVIEW_ENABLED` is `true` | [templates/pr-review/](templates/pr-review/README.md#ai-review) |
 | `token-rotation.yml`, `api-keys.yml` | Weekly credential propagate / audit / re-mint; Anthropic Console key expiry | [TOKEN-ROTATION.md](docs/TOKEN-ROTATION.md) |
 | `repo-evolution.yml` | Weekly draft improvement PRs in each `auto_evolve` submodule's own repo | [EVOLUTION.md](docs/EVOLUTION.md) |
 | `repo-scout.yml` | Daily: a rotating sample of owned repos, a Sonnet agent with no GitHub credential proposes, the `file` job opens labelled issues for the issue pipeline; new loop, so off unless `vars.REPO_SCOUT_ENABLED` is `true` | [SCOUT.md](docs/SCOUT.md) |

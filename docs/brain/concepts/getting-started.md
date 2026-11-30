@@ -48,7 +48,5 @@ title: Getting Started
 - [[brain/concepts/docker|Docker]] (5 shared pages)
 - [[brain/concepts/beginner|Beginner]] (4 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (3 shared pages)
-- [[brain/concepts/quickstart|Quickstart]] (3 shared pages)
-- [[brain/concepts/remote-theme|Remote Theme]] (3 shared pages)
 - [[brain/concepts/about|About]] (2 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (2 shared pages)

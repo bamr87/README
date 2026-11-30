@@ -11,7 +11,7 @@
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "4636ea11ee0e6373",
+  "fingerprint": "c144f732c4ce6f4d",
   "tree": {
     "type": "section",
     "title": "Brain",
@@ -100,12 +100,6 @@
           },
           {
             "type": "page",
-            "title": "Accessibility",
-            "path": "brain/concepts/accessibility.md",
-            "rel": "concepts/accessibility.md"
-          },
-          {
-            "type": "page",
             "title": "Agentic AI",
             "path": "brain/concepts/agentic-ai.md",
             "rel": "concepts/agentic-ai.md"
@@ -124,18 +118,6 @@
           },
           {
             "type": "page",
-            "title": "AI Agents",
-            "path": "brain/concepts/ai-agents.md",
-            "rel": "concepts/ai-agents.md"
-          },
-          {
-            "type": "page",
-            "title": "AI Assisted Development",
-            "path": "brain/concepts/ai-assisted-development.md",
-            "rel": "concepts/ai-assisted-development.md"
-          },
-          {
-            "type": "page",
             "title": "AI Ethics and Responsible AI: Bias Detection, Fairness & Governance",
             "path": "brain/concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance.md",
             "rel": "concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance.md"
@@ -151,6 +133,12 @@
             "title": "Analytics",
             "path": "brain/concepts/analytics.md",
             "rel": "concepts/analytics.md"
+          },
+          {
+            "type": "page",
+            "title": "Animation",
+            "path": "brain/concepts/animation.md",
+            "rel": "concepts/animation.md"
           },
           {
             "type": "page",
@@ -232,6 +220,12 @@
           },
           {
             "type": "page",
+            "title": "Business",
+            "path": "brain/concepts/business.md",
+            "rel": "concepts/business.md"
+          },
+          {
+            "type": "page",
             "title": "Changelog",
             "path": "brain/concepts/changelog.md",
             "rel": "concepts/changelog.md"
@@ -280,6 +274,12 @@
           },
           {
             "type": "page",
+            "title": "Code Review",
+            "path": "brain/concepts/code-review.md",
+            "rel": "concepts/code-review.md"
+          },
+          {
+            "type": "page",
             "title": "Collaboration",
             "path": "brain/concepts/collaboration.md",
             "rel": "concepts/collaboration.md"
@@ -289,12 +289,6 @@
             "title": "Collections",
             "path": "brain/concepts/collections.md",
             "rel": "concepts/collections.md"
-          },
-          {
-            "type": "page",
-            "title": "Components",
-            "path": "brain/concepts/components.md",
-            "rel": "concepts/components.md"
           },
           {
             "type": "page",
@@ -388,6 +382,12 @@
           },
           {
             "type": "page",
+            "title": "Ethics",
+            "path": "brain/concepts/ethics.md",
+            "rel": "concepts/ethics.md"
+          },
+          {
+            "type": "page",
             "title": "ETL Pipeline Design: Build Scalable Data Pipelines with Python",
             "path": "brain/concepts/etl-pipeline-design-build-scalable-data-pipelines-with-python.md",
             "rel": "concepts/etl-pipeline-design-build-scalable-data-pipelines-with-python.md"
@@ -397,6 +397,18 @@
             "title": "Features",
             "path": "brain/concepts/features.md",
             "rel": "concepts/features.md"
+          },
+          {
+            "type": "page",
+            "title": "Finance",
+            "path": "brain/concepts/finance.md",
+            "rel": "concepts/finance.md"
+          },
+          {
+            "type": "page",
+            "title": "Fintech",
+            "path": "brain/concepts/fintech.md",
+            "rel": "concepts/fintech.md"
           },
           {
             "type": "page",
@@ -448,9 +460,21 @@
           },
           {
             "type": "page",
+            "title": "Google",
+            "path": "brain/concepts/google.md",
+            "rel": "concepts/google.md"
+          },
+          {
+            "type": "page",
             "title": "Governance",
             "path": "brain/concepts/governance.md",
             "rel": "concepts/governance.md"
+          },
+          {
+            "type": "page",
+            "title": "History",
+            "path": "brain/concepts/history.md",
+            "rel": "concepts/history.md"
           },
           {
             "type": "page",
@@ -478,12 +502,6 @@
           },
           {
             "type": "page",
-            "title": "Installation",
-            "path": "brain/concepts/installation.md",
-            "rel": "concepts/installation.md"
-          },
-          {
-            "type": "page",
             "title": "IT Fundamentals",
             "path": "brain/concepts/it-fundamentals.md",
             "rel": "concepts/it-fundamentals.md"
@@ -508,21 +526,9 @@
           },
           {
             "type": "page",
-            "title": "Keyboard",
-            "path": "brain/concepts/keyboard.md",
-            "rel": "concepts/keyboard.md"
-          },
-          {
-            "type": "page",
             "title": "Latex",
             "path": "brain/concepts/latex.md",
             "rel": "concepts/latex.md"
-          },
-          {
-            "type": "page",
-            "title": "Layouts",
-            "path": "brain/concepts/layouts.md",
-            "rel": "concepts/layouts.md"
           },
           {
             "type": "page",
@@ -664,6 +670,12 @@
           },
           {
             "type": "page",
+            "title": "Mobile",
+            "path": "brain/concepts/mobile.md",
+            "rel": "concepts/mobile.md"
+          },
+          {
+            "type": "page",
             "title": "Monitoring",
             "path": "brain/concepts/monitoring.md",
             "rel": "concepts/monitoring.md"
@@ -706,12 +718,6 @@
           },
           {
             "type": "page",
-            "title": "Operations",
-            "path": "brain/concepts/operations.md",
-            "rel": "concepts/operations.md"
-          },
-          {
-            "type": "page",
             "title": "OS Selection",
             "path": "brain/concepts/os-selection.md",
             "rel": "concepts/os-selection.md"
@@ -721,6 +727,12 @@
             "title": "Performance",
             "path": "brain/concepts/performance.md",
             "rel": "concepts/performance.md"
+          },
+          {
+            "type": "page",
+            "title": "Physics",
+            "path": "brain/concepts/physics.md",
+            "rel": "concepts/physics.md"
           },
           {
             "type": "page",
@@ -742,15 +754,15 @@
           },
           {
             "type": "page",
-            "title": "Product",
-            "path": "brain/concepts/product.md",
-            "rel": "concepts/product.md"
-          },
-          {
-            "type": "page",
             "title": "Productivity",
             "path": "brain/concepts/productivity.md",
             "rel": "concepts/productivity.md"
+          },
+          {
+            "type": "page",
+            "title": "Public Health",
+            "path": "brain/concepts/public-health.md",
+            "rel": "concepts/public-health.md"
           },
           {
             "type": "page",
@@ -760,39 +772,15 @@
           },
           {
             "type": "page",
-            "title": "Quickstart",
-            "path": "brain/concepts/quickstart.md",
-            "rel": "concepts/quickstart.md"
-          },
-          {
-            "type": "page",
             "title": "Reference",
             "path": "brain/concepts/reference.md",
             "rel": "concepts/reference.md"
           },
           {
             "type": "page",
-            "title": "Release",
-            "path": "brain/concepts/release.md",
-            "rel": "concepts/release.md"
-          },
-          {
-            "type": "page",
-            "title": "Remote Theme",
-            "path": "brain/concepts/remote-theme.md",
-            "rel": "concepts/remote-theme.md"
-          },
-          {
-            "type": "page",
             "title": "Research",
             "path": "brain/concepts/research.md",
             "rel": "concepts/research.md"
-          },
-          {
-            "type": "page",
-            "title": "Responsive",
-            "path": "brain/concepts/responsive.md",
-            "rel": "concepts/responsive.md"
           },
           {
             "type": "page",
@@ -805,6 +793,18 @@
             "title": "Ruby",
             "path": "brain/concepts/ruby.md",
             "rel": "concepts/ruby.md"
+          },
+          {
+            "type": "page",
+            "title": "Satire",
+            "path": "brain/concepts/satire.md",
+            "rel": "concepts/satire.md"
+          },
+          {
+            "type": "page",
+            "title": "Science",
+            "path": "brain/concepts/science.md",
+            "rel": "concepts/science.md"
           },
           {
             "type": "page",
@@ -844,12 +844,6 @@
           },
           {
             "type": "page",
-            "title": "Sidebar",
-            "path": "brain/concepts/sidebar.md",
-            "rel": "concepts/sidebar.md"
-          },
-          {
-            "type": "page",
             "title": "Sitemap",
             "path": "brain/concepts/sitemap.md",
             "rel": "concepts/sitemap.md"
@@ -865,6 +859,12 @@
             "title": "Strategy",
             "path": "brain/concepts/strategy.md",
             "rel": "concepts/strategy.md"
+          },
+          {
+            "type": "page",
+            "title": "Supply Chain",
+            "path": "brain/concepts/supply-chain.md",
+            "rel": "concepts/supply-chain.md"
           },
           {
             "type": "page",
@@ -904,12 +904,6 @@
           },
           {
             "type": "page",
-            "title": "Theme",
-            "path": "brain/concepts/theme.md",
-            "rel": "concepts/theme.md"
-          },
-          {
-            "type": "page",
             "title": "Threat Modeling",
             "path": "brain/concepts/threat-modeling.md",
             "rel": "concepts/threat-modeling.md"
@@ -946,9 +940,21 @@
           },
           {
             "type": "page",
+            "title": "Venture Capital",
+            "path": "brain/concepts/venture-capital.md",
+            "rel": "concepts/venture-capital.md"
+          },
+          {
+            "type": "page",
             "title": "Version Control",
             "path": "brain/concepts/version-control.md",
             "rel": "concepts/version-control.md"
+          },
+          {
+            "type": "page",
+            "title": "Visualization",
+            "path": "brain/concepts/visualization.md",
+            "rel": "concepts/visualization.md"
           },
           {
             "type": "page",
@@ -967,12 +973,6 @@
             "title": "WEB Development",
             "path": "brain/concepts/web-development.md",
             "rel": "concepts/web-development.md"
-          },
-          {
-            "type": "page",
-            "title": "Workflow",
-            "path": "brain/concepts/workflow.md",
-            "rel": "concepts/workflow.md"
           },
           {
             "type": "page",

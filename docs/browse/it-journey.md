@@ -9,9 +9,9 @@ nav_exclude: true
 
 # IT Journey - content map
 
-Every published page in [`docs/it-journey/`](../it-journey/) as it appears in the sidebar: **558 pages** across **54 sections** (max depth 5).
+Every published page in [`docs/it-journey/`](../it-journey/) as it appears in the sidebar: **561 pages** across **55 sections** (max depth 5).
 
-- **[Repository & tooling](../it-journey/redirects/README.md)** <small>(54)</small>
+- **[Repository & tooling](../it-journey/redirects/README.md)** <small>(55)</small>
   - **[redirects/](../it-journey/redirects/README.md)** <small>(43)</small>
     - [redirects/](../it-journey/redirects/README.md)
     - **Posts** <small>(42)</small>
@@ -57,10 +57,9 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [VSCode Front Matter: Complete Fork & Development Guide](../it-journey/redirects/posts/2025-08-27-vscode-front-matter-fork-development-setup.md)
       - [Windows Subsystem for Linux (WSL) Setup Guide](../it-journey/redirects/posts/2022-05-21-windows-sub-linux-setup.md)
       - [Working Directories: Backbone of Software Builds](../it-journey/redirects/posts/2025-11-16-working-directories-in-software-development.md)
-  - **[Scripts Directory](../it-journey/scripts/README.md)** <small>(11)</small>
+  - **[Scripts Directory](../it-journey/scripts/README.md)** <small>(12)</small>
     - [Scripts Directory](../it-journey/scripts/README.md)
     - [Core Utility Scripts](../it-journey/scripts/core/README.md)
-    - [Dig scripts](../it-journey/scripts/digs/README.md)
     - [Generated Zer0-to-Hero Script](../it-journey/scripts/generation/zer0-to-hero-generated-README.md)
     - [IT-Journey AI runner & content fleet](../it-journey/scripts/ai/README.md)
     - [PRD MACHINE v2](../it-journey/scripts/prd-machine/README.md)
@@ -71,6 +70,9 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
     - **[Development Scripts](../it-journey/scripts/development/README.md)** <small>(2)</small>
       - [Development Scripts](../it-journey/scripts/development/README.md)
       - [Post Organizer Utility](../it-journey/scripts/development/content/README.md)
+    - **[Dig scripts](../it-journey/scripts/digs/README.md)** <small>(2)</small>
+      - [Dig scripts](../it-journey/scripts/digs/README.md)
+      - [Repository chronicle](../it-journey/scripts/digs/chronicle/README.md)
 - [README - it-journey](../it-journey/README.md)
 - [Astro spike](../it-journey/astro/README.md)
 - [Changelog](../it-journey/CHANGELOG.md)
@@ -94,7 +96,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Digs](../it-journey/_data/brand/sections/dig.md)
       - [Docs](../it-journey/_data/brand/sections/docs.md)
       - [Quests](../it-journey/_data/brand/sections/quest.md)
-- **[Documentation](../it-journey/docs/README.md)** <small>(43)</small>
+- **[Documentation](../it-journey/docs/README.md)** <small>(44)</small>
   - [it-journey documentation](../it-journey/docs/README.md)
   - [Developer Contribution Guide](../it-journey/docs/CONTRIBUTING_DEVELOPER.md)
   - [IT-Journey Pillars in Practice](../it-journey/docs/pillars-in-practice.md)
@@ -128,8 +130,9 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
   - **CMS** <small>(2)</small>
     - [IT-Journey CMS — VS Code extension design & contract](../it-journey/docs/cms/EXTENSION_DESIGN.md)
     - [IT-Journey — Branding & Content-Governance System (plan)](../it-journey/docs/cms/BRANDING_GOVERNANCE_PLAN.md)
-  - **[Git archaeology](../it-journey/docs/git-archaeology/README.md)** <small>(2)</small>
+  - **[Git archaeology](../it-journey/docs/git-archaeology/README.md)** <small>(3)</small>
     - [Git archaeology](../it-journey/docs/git-archaeology/README.md)
+    - [Chronicle ledgers](../it-journey/docs/git-archaeology/chronicle/README.md)
     - [First steps](../it-journey/docs/git-archaeology/000-first-steps/report.md)
   - **Quests** <small>(5)</small>
     - [Character Skills — per-path voices and exercises for the…](../it-journey/docs/quests/CHARACTER_SKILLS.md)
@@ -150,7 +153,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
   - **Standards** <small>(2)</small>
     - [Content Guidelines](../it-journey/docs/standards/CONTENT_GUIDELINES.md)
     - [Frontmatter Standards](../it-journey/docs/standards/FRONTMATTER_STANDARDS.md)
-- **[IT-Journey — Home](../it-journey/pages/home.md)** <small>(441)</small>
+- **[IT-Journey — Home](../it-journey/pages/home.md)** <small>(442)</small>
   - [IT-Journey — Home](../it-journey/pages/home.md)
   - [Categories](../it-journey/pages/categories.md)
   - [IT-Journey Statistics Portal](../it-journey/pages/stats.md)
@@ -178,10 +181,11 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
         - [GitHub Actions Bot](../it-journey/pages/_about/contribute/contributors/github-actions-bot/README.md)
         - [GitHub Copilot](../it-journey/pages/_about/contribute/contributors/copilot/README.md)
         - [YOURDISPLAYNAME](../it-journey/pages/_about/contribute/contributors/_template/README.md)
-  - **[Notes Workbench — Clip, Pin, and Write](../it-journey/pages/_notes/index.md)** <small>(29)</small>
+  - **[Notes Workbench — Clip, Pin, and Write](../it-journey/pages/_notes/index.md)** <small>(30)</small>
     - [Notes Workbench — Clip, Pin, and Write](../it-journey/pages/_notes/index.md)
     - [Front Matter CMS Preview Configuration](../it-journey/pages/_notes/frontmatter-preview-solution.md)
     - [iTerm Tips and Tricks](../it-journey/pages/_notes/2025-01-16-iterm-tips-and-tricks.md)
+    - [Replaying a repository's whole history](../it-journey/pages/_notes/2026-11-21-a-repository-chronicle.md)
     - [Start: IT-Journey Character Initialization Guide](../it-journey/pages/_notes/zero/start.md)
     - [The repository's first six commits](../it-journey/pages/_notes/2026-09-26-first-steps-of-the-repository.md)
     - **[Cheatsheets](../it-journey/pages/_notes/cheatsheets/index.md)** <small>(8)</small>

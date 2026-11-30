@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 247
-projects: 6
+pages: 249
+projects: 8
 tags:
 - brain/concept
 title: Security
@@ -17,25 +17,25 @@ title: Security
 # Security
 
 > [!abstract] Summary
-> 247 pages across 6 projects (Zer0 CMS, IT Journey, Zer0 Mistakes, Personal Site) cover this subject.
+> 249 pages across 8 projects (Lifehacker, IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/zer0-CMS|Zer0 CMS]] (224)
+### [[brain/projects/lifehacker.dev|Lifehacker]] (221)
 
-- [[zer0-CMS/sites/wargames/overthewire/index|Wargames]]
-- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/security|Security Scanning]]
-- [[zer0-CMS/sites/wargames/overthewire/bandit/bandit34|Bandit Level 34]]
-- [[zer0-CMS/sites/wargames/overthewire/bandit/index|Bandit]]
-- [[zer0-CMS/sites/wargames/overthewire/behemoth/behemoth8|Behemoth Level 8]]
-- [[zer0-CMS/sites/wargames/overthewire/blacksun/index|Blacksun]]
-- [[zer0-CMS/sites/wargames/overthewire/formulaone/formulaone6|FormulaOne Level 6]]
-- [[zer0-CMS/sites/wargames/overthewire/leviathan/leviathan7|Leviathan Level 7]]
-- [[zer0-CMS/sites/wargames/overthewire/manpage/manpage7|Manpage Level 7]]
-- [[zer0-CMS/sites/wargames/overthewire/maze/maze9|Maze Level 9]]
-- [[zer0-CMS/sites/wargames/overthewire/narnia/narnia9|Narnia Level 9]]
-- [[zer0-CMS/sites/wargames/overthewire/natas/natas34|Natas Level 34]]
-- and 212 more
+- [[lifehacker.dev/pages/_wargames/index|Wargames]]
+- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/history-politics/2013-04-15-boston-marathon-bombing|Boston Marathon Bombing]]
+- [[lifehacker.dev/pages/_wargames/bandit/index|Bandit]]
+- [[lifehacker.dev/pages/_wargames/blacksun/index|Blacksun]]
+- [[lifehacker.dev/agencies/wargames/index|Wargames — Security Challenges]]
+- [[lifehacker.dev/pages/_wargames/abraxas/index|Abraxas (HES 2011)]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit0|Bandit Level 0]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit1|Bandit Level 1]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit10|Bandit Level 10]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit11|Bandit Level 11]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit12|Bandit Level 12]]
+- [[lifehacker.dev/pages/_wargames/bandit/bandit13|Bandit Level 13]]
+- and 209 more
 
 ### [[brain/projects/it-journey|IT Journey]] (11)
 
@@ -63,6 +63,17 @@ title: Security
 - [[zer0-mistakes/pages/_posts/2026-06-16-favicon-ico-unlocked-door-to-collapse|Your favicon.ico Is an Unlocked Door to Total Collapse]]
 - [[zer0-mistakes/pages/_posts/2026-06-18-trailing-slash-that-could-end-your-company|The Trailing Slash That Could End Your Entire Company]]
 
+### [[brain/projects/zer0-CMS|Zer0 CMS]] (4)
+
+- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/security|Security Scanning]]
+- [[zer0-CMS/sites/zer0-pages/pages/_docs/development/dependency-updates|Dependency Updates]]
+- [[zer0-CMS/sites/zer0-pages/pages/_posts/2026-06-16-favicon-ico-unlocked-door-to-collapse|Your favicon.ico Is an Unlocked Door to Total Collapse]]
+- [[zer0-CMS/sites/zer0-pages/pages/_posts/2026-06-18-trailing-slash-that-could-end-your-company|The Trailing Slash That Could End Your Entire Company]]
+
+### [[brain/projects/bamr87|Fleet Hub]] (1)
+
+- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
+
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 
 - [[bamr87.github.io/pages/_docs/jekyll/jekyll-security|Jekyll - Security]]
@@ -84,4 +95,4 @@ title: Security
 - [[brain/concepts/web|WEB]] (6 shared pages)
 - [[brain/concepts/level-1011-security-compliance|Level 1011 - Security & Compliance]] (5 shared pages)
 - [[brain/concepts/automation|Automation]] (3 shared pages)
-- [[brain/concepts/http|Http]] (3 shared pages)
+- [[brain/concepts/github-actions|Github Actions]] (3 shared pages)

@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 1207,
-    "fingerprint": "9112ae16746b6da2",
+    "file_count": 742,
+    "fingerprint": "84c0b72913f14466",
     "path": "docs/zer0-CMS",
     "present": true,
-    "total_bytes": 6780619
+    "total_bytes": 4739171
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,13 +36,13 @@
   ],
   "navigation": {
     "browse": "docs/browse/zer0-CMS.md",
-    "fingerprint": "59103111812aba85",
+    "fingerprint": "65524dc14c142c6e",
     "index": "zer0-CMS/README.md",
     "max_depth": 6,
-    "pages": 1201,
+    "pages": 739,
     "present": true,
-    "sections": 181,
-    "skipped": 6,
+    "sections": 133,
+    "skipped": 3,
     "title": "Zer0 CMS",
     "top_sections": [
       {
@@ -54,14 +54,14 @@
       },
       {
         "index": "zer0-CMS/content/README.md",
-        "pages": 58,
+        "pages": 59,
         "path": "content",
         "title": "content/ \u2014 the platform",
         "type": "section"
       },
       {
         "index": "zer0-CMS/docs/README.md",
-        "pages": 31,
+        "pages": 34,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
@@ -82,7 +82,7 @@
       },
       {
         "index": null,
-        "pages": 726,
+        "pages": 260,
         "path": "sites",
         "title": "Sites",
         "type": "section"
@@ -124,37 +124,37 @@
   },
   "rollups": {
     "categories": {
-      "zer0-CMS": 1207
+      "zer0-CMS": 742
     },
     "code_languages": [
       "bash",
       "yaml",
       "python",
-      "plaintext",
       "html",
-      "text",
+      "plaintext",
       "javascript",
+      "text",
       "liquid"
     ],
-    "indexed_documents": 1207,
+    "indexed_documents": 742,
     "top_tags": [
-      "security",
-      "wargames",
-      "linux",
-      "ctf",
-      "cybersecurity",
       "jekyll",
-      "obsidian",
       "navigation",
       "github-pages",
-      "united states",
       "ai",
       "docker",
       "concept",
-      "europe",
-      "documentation"
+      "documentation",
+      "obsidian",
+      "deployment",
+      "entity",
+      "bootstrap",
+      "automation",
+      "ui",
+      "accessibility",
+      "analytics"
     ],
-    "total_words": 860816
+    "total_words": 616442
   },
   "schema_version": "1.0",
   "signals": {
@@ -179,7 +179,7 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 731,
+        "doc_count": 262,
         "name": "sites"
       },
       {
@@ -191,11 +191,11 @@
         "name": "packages"
       },
       {
-        "doc_count": 58,
+        "doc_count": 59,
         "name": "content"
       },
       {
-        "doc_count": 31,
+        "doc_count": 34,
         "name": "docs"
       },
       {

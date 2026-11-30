@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 27
+pages: 28
 projects: 4
 tags:
 - brain/concept
@@ -17,11 +17,11 @@ title: GIT
 # GIT
 
 > [!abstract] Summary
-> 27 pages across 4 projects (IT Journey, Zer0 Mistakes, Zer0 CMS, Gitorio) cover this subject.
+> 28 pages across 4 projects (IT Journey, Zer0 Mistakes, Zer0 CMS, Gitorio) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/it-journey|IT Journey]] (16)
+### [[brain/projects/it-journey|IT Journey]] (17)
 
 - [[it-journey/pages/_quests/0001/forge-your-character|Forge Your Character: Crafting Your Contributor Identity]]
 - [[it-journey/pages/_quests/tools/README|Tools Collection - Development Tools & Workflows]]
@@ -34,8 +34,8 @@ title: GIT
 - [[it-journey/pages/_quests/tools/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
 - [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 - [[it-journey/pages/_quests/tools/django-and-git|Conjure a Django Project into a GitHub Vault]]
-- [[it-journey/pages/_digs/2020-07-30-first-steps|The repository's first six commits]]
-- and 4 more
+- [[it-journey/pages/_notes/2026-11-21-a-repository-chronicle|Replaying a repository's whole history]]
+- and 5 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (8)
 
@@ -62,8 +62,8 @@ title: GIT
 - [[brain/concepts/version-control|Version Control]] (13 shared pages)
 - [[brain/concepts/collaboration|Collaboration]] (6 shared pages)
 - [[brain/concepts/github|Github]] (6 shared pages)
+- [[brain/concepts/history|History]] (5 shared pages)
 - [[brain/concepts/cheatsheet|Cheatsheet]] (3 shared pages)
+- [[brain/concepts/code-review|Code Review]] (3 shared pages)
 - [[brain/concepts/reference|Reference]] (3 shared pages)
-- [[brain/concepts/workflow|Workflow]] (3 shared pages)
 - [[brain/concepts/beginner|Beginner]] (2 shared pages)
-- [[brain/concepts/deployment|Deployment]] (2 shared pages)

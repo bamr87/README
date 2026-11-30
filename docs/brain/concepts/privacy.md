@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 14
-projects: 3
+pages: 16
+projects: 4
 tags:
 - brain/concept
 title: Privacy
@@ -16,7 +16,7 @@ title: Privacy
 # Privacy
 
 > [!abstract] Summary
-> 14 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 16 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, Lifehacker, IT Journey) cover this subject.
 
 ## Across the fleet
 
@@ -38,6 +38,11 @@ title: Privacy
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/cookie-consent|Cookie Consent Management]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/posthog-analytics|PostHog Analytics]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2026-04-28-edge-ai-practical-patterns|Edge AI in the Real World: Practical Patterns for Small Models]]
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (2)
+
+- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-02-09-google-buzz-launch|Google Buzz Launch and the 2010 Social Networking Wars]]
+- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/history-politics/2013-06-05-snowden-nsa-revelations|Edward Snowden's NSA Revelations]]
 
 ### [[brain/projects/it-journey|IT Journey]] (1)
 

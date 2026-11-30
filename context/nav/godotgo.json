@@ -5,18 +5,18 @@
   "title": "GodotGo",
   "corpus": "docs/godotgo",
   "counts": {
-    "pages": 31,
-    "sections": 6,
+    "pages": 35,
+    "sections": 7,
     "max_depth": 4,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "1e16c4ff34423103",
+  "fingerprint": "3a629d1a218f61ce",
   "tree": {
     "type": "section",
     "title": "GodotGo",
     "index": "godotgo/README.md",
-    "pages": 31,
+    "pages": 35,
     "children": [
       {
         "type": "page",
@@ -81,7 +81,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "godotgo/docs/README.md",
-        "pages": 15,
+        "pages": 16,
         "children": [
           {
             "type": "page",
@@ -172,7 +172,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "godotgo/docs/adr/README.md",
-            "pages": 3,
+            "pages": 4,
             "children": [
               {
                 "type": "page",
@@ -180,6 +180,12 @@
                 "path": "godotgo/docs/adr/README.md",
                 "rel": "docs/adr/README.md",
                 "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "0002 Shellkeep Original Content",
+                "path": "godotgo/docs/adr/0002-shellkeep-original-content.md",
+                "rel": "docs/adr/0002-shellkeep-original-content.md"
               },
               {
                 "type": "page",
@@ -201,7 +207,7 @@
         "type": "section",
         "title": "Games",
         "rel": "games",
-        "pages": 7,
+        "pages": 10,
         "children": [
           {
             "type": "page",
@@ -266,6 +272,34 @@
                     "folder": "games/orb-run/materials/starter"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Readme",
+            "rel": "games/shellkeep",
+            "index": "godotgo/games/shellkeep/README.md",
+            "pages": 3,
+            "children": [
+              {
+                "type": "page",
+                "title": "Readme",
+                "path": "godotgo/games/shellkeep/README.md",
+                "rel": "games/shellkeep/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Contributing",
+                "path": "godotgo/games/shellkeep/CONTRIBUTING.md",
+                "rel": "games/shellkeep/CONTRIBUTING.md"
+              },
+              {
+                "type": "page",
+                "title": "Porting",
+                "path": "godotgo/games/shellkeep/PORTING.md",
+                "rel": "games/shellkeep/PORTING.md"
               }
             ]
           }

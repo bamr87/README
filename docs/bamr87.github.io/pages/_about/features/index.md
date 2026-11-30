@@ -1,7 +1,7 @@
 ---
 date: 2024-12-08 14:08:06-07:00
 description: Automatically generated index of features across the bamr87 repositories.
-lastmod: 2026-11-23 02:13:40+00:00
+lastmod: 2026-11-30 02:13:40+00:00
 layout: default
 permalink: /about/features/
 sidebar:
@@ -92,6 +92,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Claude Code OTel telemetry in the console and MCP | bamr87 | console, observability, claude-code, otel, mcp | /bamr87/tools/console/claude_telemetry.py |
 | Claude subscription shown as a discounted rate off API list prices | bamr87 | console, cost, claude, observability | /bamr87/tools/console/subscription.py |
 | GitHub Projects in the console: cross-owner aggregation, linked view and guarded write-back | bamr87 | projects, console, github | /bamr87/tools/console/gh_projects.py |
+| Centrally managed loop kill switches | bamr87 | loops, kill-switch, console, governance | /bamr87/tools/console/switches.py |
 | Agentic design patterns map | bamr87 | docs, agents, ai | /bamr87/docs/agentic-patterns/patterns.json |
 | JEV: loop step specs — one spec per agent step, rendered the same in CI and locally | bamr87 | jev, ai, loops, specs | /bamr87/tools/jev/steps/README.md |
 | JEV: run a loop's agent step locally (the loop runner) | bamr87 | jev, ai, loops, local, sandbox | /bamr87/tools/jev/loop.py |
@@ -138,6 +139,16 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | The assistant, observed: its messages, what its sessions did to pages, the pages sharing themselves and its inventory entry, from one document on every surface | bamr87 | console, assistant, observability, agent-inventory, page-bridge, lake, mcp | /assist |
 | Fleet link check: every live link, checked once | bamr87 | links, quality, loop | /bamr87/tools/link_check.py |
 | Site builds: the console published at another address, with the bashOS desktop as its front door | bamr87 | console, frontend, bashos, desktop, portal, instances | /bamr87/tools/console/build-pages.sh |
+| AI analysis of every failed CI run on a pull request | bamr87 | ci, review, ai | /bamr87/.github/scripts/dash-gen/pr_ai_analysis.py |
+| AI review: a pull request that is marked ready gets a review and who does what next | bamr87 | pull-requests, review, ci, ai | /bamr87/.github/workflows/pr-ai-review.yml |
+| Fleet uplift: what one repo improved that the others still lack, captured for the hub and deployed by the loops it already has | bamr87 | uplift, fleet, kits, fan-out, monitoring, cli | /bamr87/tools/uplift.py |
+| Structure contract: the hub's own code held to declared layers and limits | bamr87 | architecture, gate, quality | /bamr87/tools/architecture.py |
+| Focus: the checks a change owes, in one pass | bamr87 | gate, developer-experience | /bamr87/tools/focus.py |
+| The branch model, declared once, and one ruleset per repo that allows only merge commits | bamr87 | branches, protection, governance, standards | /bamr87/tools/branch_policy.py |
+| Stargazer: the open-source radar (stars, trending, like the fleet) | bamr87 | stars, discovery, console, loop, sessions | /bamr87/tools/console/web/src/pages/Stars.tsx |
+| Where every repo deploys, by provider, read from the repos | bamr87 | clouds, deployments, azure, aws, gcp, oidc, iac, platform, portability | /bamr87/tools/fleetcore/clouds.py |
+| Another owner's console: the Harness Console shows the instance FLEET_HOME names | bamr87 | console, instance, adr-0011, bash-365, tenancy, identity | /bamr87/tools/fleetcore/instance.py |
+| Fleet instances created from the framework and kept aligned with it | bamr87 | instance, adr-0011, kit, drift, upgrade, alignment, tenancy | /bamr87/tools/instance_kit.py |
 | Profile & résumé page | bamr87.github.io |  | /bamr87.github.io/README.md |
 | Featured projects table and portfolio pages under pages/ | bamr87.github.io |  | /bamr87.github.io/pages |
 | Dockerfile for local preview | bamr87.github.io |  | /bamr87.github.io/Dockerfile |
@@ -146,6 +157,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Improve-this-page feedback widget | bamr87.github.io |  | /bamr87.github.io/_config.yml |
 | Paginated post index | bamr87.github.io |  | /bamr87.github.io/pages/index.html |
 | Posts timeline and views | bamr87.github.io |  | /bamr87.github.io/pages/_posts/2000-01-01-index.md |
+| Beit Shawarma site preview | bamr87.github.io |  | /bamr87.github.io/beit-shawarma/index.html |
 | Web app (bamr87.github.io/bashcrawl) | bashcrawl |  | /bashcrawl/web/index.html |
 | Classic terminal dungeon | bashcrawl |  | /bashcrawl/entrance |
 | XP/score persistence across modes | bashcrawl |  |  |
@@ -160,7 +172,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Practice Arcade mini-games | bashcrawl |  | /bashcrawl/web/assets/js/arcade.js |
 | Vim Catacombs | bashcrawl |  | /bashcrawl/web/src/arcade/VimStage.tsx |
 | Reference cheatsheets | bashcrawl |  | /bashcrawl/web/src/screens/ReferenceScreen.tsx |
-| 16-bit RPG web UI | bashcrawl |  | /bashcrawl/web/src/app/App.tsx |
+| Web trainer UI: hero, HUD and one shared prompt | bashcrawl |  | /bashcrawl/web/src/app/App.tsx |
 | Training Arena and speed run | bashcrawl |  | /bashcrawl/web/assets/js/plugins/arena.js |
 | Progression: ranks, achievements, daily challenge, bestiary | bashcrawl |  | /bashcrawl/web/assets/js/plugins |
 | Save and load | bashcrawl |  | /bashcrawl/web/assets/js/storage.js |
@@ -172,47 +184,9 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | AI playtest harness | bashcrawl |  | /bashcrawl/src/playtest |
 | Effects layer and chiptune SFX | bashcrawl |  | /bashcrawl/web/src/fx |
 | Feedback widget | bashcrawl |  | /bashcrawl/web/src/chrome/Feedback.tsx |
-| /sh command | bashos |  | /bashos/.claude/commands/sh.md |
-| /explain command | bashos |  | /bashos/.claude/commands/explain.md |
-| /script command | bashos |  | /bashos/.claude/commands/script.md |
-| /debug command | bashos |  | /bashos/.claude/commands/debug.md |
-| /sys command | bashos |  | /bashos/.claude/commands/sys.md |
-| /health command | bashos |  | /bashos/.claude/commands/health.md |
-| /dash command | bashos |  | /bashos/.claude/commands/dash.md |
-| /pipe command | bashos |  | /bashos/.claude/commands/pipe.md |
-| /regex command | bashos |  | /bashos/.claude/commands/regex.md |
-| /cron command | bashos |  | /bashos/.claude/commands/cron.md |
-| /port command | bashos |  | /bashos/.claude/commands/port.md |
-| /audit command | bashos |  | /bashos/.claude/commands/audit.md |
-| Desktop scene: Overview | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Console | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Commands | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Runs | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Health | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Engine | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Side by side | bashos |  | /bashos/src/bashos/gui |
-| Desktop scene: Desktop | bashos |  | /bashos/src/bashos/gui |
-| One-shot CLI and terminal desktop | bashos |  | /bashos/src/bashos |
-| Claude Code OAuth wiring | bashos |  | /bashos/src/bashos |
-| Safety model | bashos |  | /bashos/src/bashos |
-| Optional Docker services | bashos |  | /bashos/docker-compose.yml |
-| chui terminal environment (macOS) | bashos |  | /bashos/chui |
-| Window list and layout serialization | bashos |  | /bashos/src/bashos/gui |
-| OS layer: bashos os install / update / uninstall | bashos |  | /bashos/os/install.sh |
-| Bootable bashOS image (mkosi) | bashos |  | /bashos/os/image/build.sh |
-| Console on the physical monitor | bashos |  | /bashos/os/bin/bashos-console |
-| Harness Console service | bashos |  | /bashos/os/bin/bashos-harness |
-| Managed OpenCode engine, always latest and verified | bashos |  | /bashos/os/install/engine.sh |
-| one-os: a multiboot stick built from a manifest | bashos |  | /bashos/one-os/manifest.yaml |
-| one-os: install an OS onto another drive | bashos |  | /bashos/one-os/lightos/config/includes.chroot/usr/local/bin/oneos-install |
-| one-os: network boot server | bashos |  | /bashos/one-os/netboot/server.py |
-| one-os: deploy SteamOS onto a desktop | bashos |  | /bashos/one-os/lightos/config/includes.chroot/usr/local/bin/oneos-steamos |
-| one-os: VMs you can drive (oneos-vm) | bashos |  | /bashos/one-os/scripts/oneos-vm |
-| one-os: remote sessions (oneos-remote) | bashos |  | /bashos/one-os/scripts/oneos-remote |
-| amrchy: the framework under bashOS | bashos |  | /bashos/os/amrchy/sync.sh |
-| bashOS on Amrchy: the OS layer on Arch | bashos |  | /bashos/os/install/console.sh |
-| The bashOS ISO, its unattended seed and first boot | bashos |  | /bashos/os/iso/build.sh |
-| one-os: machine profiles | bashos |  | /bashos/one-os/scripts/oneos-machine |
+| Home page with a sandbox terminal | bashcrawl |  | /bashcrawl/web/src/screens/LandingScreen.tsx |
+| Usage analytics behind explicit consent | bashcrawl |  | /bashcrawl/web/src/analytics |
+| Production hosting on Azure Static Web Apps | bashcrawl |  | /bashcrawl/.github/workflows/azure-swa.yml |
 | CV data management | cv-pro |  | /cv-pro/app/src/components/cv |
 | LaTeX template system | cv-pro |  | /cv-pro/app/src/lib/latex-templates.ts |
 | AI CV parser | cv-pro |  | /cv-pro/app/src/components/cv/AIParser.tsx |
@@ -242,6 +216,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Terraform root module validates and plans with no cloud credentials | fleet-infra | phase-1 | /fleet-infra/main.tf |
 | A base Helm chart lints cleanly and renders a namespace + deployment | fleet-infra | phase-1 | /fleet-infra/charts/fleet-base |
 | Standard CI gate | fleet-infra | ci | /fleet-infra/.github/workflows/ci.yml |
+| Missions in constitution §1 | fleet-infra |  |  |
 | Shared Kotlin module with a fleet status model and JVM unit tests | fleet-mobile | phase-1 | /fleet-mobile/settings.gradle.kts |
 | Gradle build of the shared module in CI | fleet-mobile | phase-1 | /fleet-mobile/.github/workflows/ci.yml |
 | Standard CI gate | fleet-mobile | ci | /fleet-mobile/.github/workflows/ci.yml |
@@ -263,6 +238,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | PR review, maintenance and release lanes | githubai |  | /githubai/.github/workflows/claude-review.yml |
 | GitHub App relay and org policy | githubai |  | /githubai/app |
 | Constitution missions | githubai |  | /githubai/docs/constitution.md |
+| The agent identity App | githubai |  | /githubai/app/identity |
 | Drag-and-drop canvas | gitorio |  | /gitorio/app/src/canvas |
 | Blueprint → Actions workflow compiler with vitest invariant tests | gitorio |  | /gitorio/app/src/compiler |
 | Demo mode ?demo=1 on a fixture-backed three-repo fleet | gitorio |  | /gitorio/app/src/demo |
@@ -271,11 +247,12 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Docker and VS Code task/debug workflows | gitorio |  | /gitorio/.vscode/tasks.json |
 | Constitution missions | gitorio |  | /gitorio/docs/constitution.md |
 | Framework addon with zero-dependency test runner | godotgo |  | /godotgo/framework/addons |
-| Sample games: orb-run, leap, swarm, shift, cascade | godotgo |  | /godotgo/games |
+| Sample games: orb-run, leap, swarm, shift, cascade, shellkeep | godotgo |  | /godotgo/games |
 | Tools: install_godot, verify, run, export, new_game | godotgo |  | /godotgo/tools |
 | Generated placeholder sprites/sounds/meshes | godotgo |  | /godotgo/tools/gen_assets.py |
 | Docker image and CI verifying every project in parallel | godotgo |  | /godotgo/docker/Dockerfile |
 | Claude Code settings | godotgo |  | /godotgo/.claude/settings.json |
+| Shellkeep: a 3D dungeon crawl that teaches the command line | godotgo |  | /godotgo/games/shellkeep |
 | Jekyll site generation | it-journey | site, jekyll, build | / |
 | Algolia Search indexing | it-journey | search, algolia | /search/ |
 | Auto features index generation | it-journey | automation, features | /about/features/ |
@@ -304,6 +281,8 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Author personas in _data/authors.yml | lifehacker.dev |  | /lifehacker.dev/_data/authors.yml |
 | Page feedback: Improve this page | lifehacker.dev |  | /lifehacker.dev/_config.yml |
 | Constitution missions | lifehacker.dev |  | /lifehacker.dev/docs/constitution.md |
+| Sub-agencies: self-contained site trees under agencies/ | lifehacker.dev |  | /lifehacker.dev/agencies |
+| Wargames agency at /wargames/ | lifehacker.dev |  | /lifehacker.dev/pages/_wargames |
 | TCP connect probe for host:port with timeout, exposed as a CLI subcommand | netprobe | phase-1 | /netprobe/main.go |
 | Standard CI gate | netprobe | ci | /netprobe/.github/workflows/ci.yml |
 | CLI: scan, ingest | ocrmd |  | /ocrmd/ocrmd/cli.py |
@@ -314,6 +293,8 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Structured-data ETL pipelines and destinations | ocrmd |  | /ocrmd/ocrmd/etl.py |
 | Component identification in figures | ocrmd |  | /ocrmd/ocrmd/pipelines/components.yaml |
 | Constitution missions | ocrmd |  | /ocrmd/docs/constitution.md |
+| Phone app for iOS and Android | ocrmd |  | /ocrmd/mobile/ |
+| Paired-device access and the /api/v1 contract | ocrmd |  | /ocrmd/ocrmd/web/v1.py |
 | Agents: scout (env/clock), claimant-a (fast), claimant-b… | outbox |  | /outbox/agents |
 | CLI: init, run, watch, score, suite, relay | outbox |  | /outbox/src/outbox/cli.py |
 | Task families: stale_fact, ambiguous, deadline | outbox |  | /outbox/tasks |
@@ -350,6 +331,8 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Second brain notes | README |  | /README/scripts/context_engine/brain.py |
 | Obsidian views on the site | README | site, mkdocs, obsidian, graph | /brain/ |
 | Vault reads for agents | README |  | /README/mcp/server.py |
+| Vault workspace | README | site, mkdocs, obsidian, workspace | /brain/workspace/ |
+| Atlas and project emblems | README | site, mkdocs, navigation, illustration | /brain/atlas/ |
 | arcade/: React + canvas + Web Audio games | rewind-arcade |  | /rewind-arcade/arcade |
 | emulate/ / retro-pi/ | rewind-arcade |  | /rewind-arcade/emulate |
 | catalog/: cartridge-index (stdlib Python): dumps,… | rewind-arcade |  | /rewind-arcade/catalog |
@@ -386,6 +369,59 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Minimal app binds to 127.0.0.1 only and serves a health route, with te | sec-lab | phase-1 | /sec-lab/pyproject.toml |
 | Standard CI gate | sec-lab | ci | /sec-lab/.github/workflows/ci.yml |
 | Constitution missions | sec-lab |  | /sec-lab/docs/constitution.md |
+| Portable C payload encoder producing JSON readings, with a host test | sensor-mesh | phase-1 | /sensor-mesh/platformio.ini |
+| Standard CI gate | sensor-mesh | ci | /sensor-mesh/.github/workflows/ci.yml |
+| Constitution missions | sensor-mesh |  | /sensor-mesh/docs/constitution.md |
+| Run code | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Stop all | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Log / output panel | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Syntax highlighting | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Server detection | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Keep-alive heartbeat | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Configuration | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Run / Stop commands | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Examples | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Run selection | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Recording | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Beautify / Align | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Tutorial webview | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Constitution missions | vs-sonic-pi |  | /vs-sonic-pi/docs/constitution.md |
+| Wagtail admin: pages, revisions, media, workflows | zer0-CMS | platform, admin, wagtail | /admin/ |
+| Agent suggestions, reviewed in the editor | zer0-CMS | platform, agents, governance | /admin/suggestions/page/ |
+| Agent review as a moderation task | zer0-CMS | platform, agents, workflow | /admin/workflows/ |
+| Agent runs report | zer0-CMS | platform, agents, reports | /admin/reports/agent-runs/ |
+| GraphQL API | zer0-CMS | platform, api, graphql | /graphql/ |
+| REST API: agent runs, graph, suggestions, tools | zer0-CMS | platform, api, rest, openapi | /api/v2/docs/ |
+| MCP server over the one tool registry | zer0-CMS | platform, api, mcp, agents | /mcp/ |
+| Jekyll sites imported and exported byte for byte | zer0-CMS | platform, jekyll, import, export | /zer0-CMS/content/importers/jekyll.py |
+| Health, readiness and version probes | zer0-CMS | platform, ops, probes | /readyz |
+| Request ids, the error envelope and structured logs | zer0-CMS | platform, ops, logging, errors | /api/v2/docs/ |
+| The studio: write, create and publish | zer0-CMS | studio, web, editor, publishing | /studio/write |
+| The studio's review inbox and revisions | zer0-CMS | studio, web, review, agents, governance | /studio/review |
+| Agent runs with a live step timeline | zer0-CMS | studio, web, agents | /studio/ai |
+| The studio's AI area: assistants, pipelines, output schemas, providers and models | zer0-CMS | studio, web, ai, assistants, pipelines, providers | /studio/ai |
+| Briefs, conversations and the editor's AI panel | zer0-CMS | studio, web, ai, briefs, conversations, editor | /studio/create/briefs |
+| The studio's Outbox desk: the belt, arena trials and the claim desk | zer0-CMS | studio, web, outbox, belt, claim-desk, pipelines | /studio/outbox |
+| A site's Voice tab: every layer of its voice, who reads it, and the guard on a text | zer0-CMS | studio, web, sites, voice, brand | /studio/sites |
+| Editorial directives become briefs, and the page that answers one closes it | zer0-CMS | studio, web, sites, briefs, automations, distribution, editorial | /studio/sites |
+| Content switches: the outlets' GitHub Actions loops, read against the hub's map and flipped with a reason | zer0-CMS | studio, web, sites, fleet, switches, github | /studio/sites/switches |
+| Metadata panel: front matter as typed controls | zer0-CMS | extension, editor | /zer0-CMS/src/panel/panelProvider.ts |
+| Dashboard: every site's content in one place | zer0-CMS | extension, dashboard | /zer0-CMS/src/dashboard/dashboardPanel.ts |
+| Governed publishing: draft → guard → approve → publish → ledger | zer0-CMS | extension, governance | /zer0-CMS/src/core/governance/ |
+| Bundled MCP server for the editor's agents | zer0-CMS | extension, mcp | /zer0-CMS/src/mcp/server.ts |
+| HTTP service exposing /healthz and /.well-known/openid-configuration | zer0-id | phase-1 | /zer0-id/go.mod |
+| Standard CI gate | zer0-id | ci | /zer0-id/.github/workflows/ci.yml |
+| Constitution missions | zer0-id |  | /zer0-id/docs/constitution.md |
+| Freestanding kernel object and Multiboot2 header build with host gcc/l | zer0-kernel | phase-1 | /zer0-kernel/Makefile |
+| Standard CI gate | zer0-kernel | ci | /zer0-kernel/.github/workflows/ci.yml |
+| Constitution missions | zer0-kernel |  | /zer0-kernel/docs/constitution.md |
+| Syntax highlighting | zpl-viewer |  | /zpl-viewer/src/providers |
+| Live canvas preview with zoom and paging | zpl-viewer |  | /zpl-viewer/src/previewPanel.ts |
+| Templates, snippets and Barcode Studio | zpl-viewer |  | /zpl-viewer/src/barcode |
+| Formatters, image import, format conversion | zpl-viewer |  | /zpl-viewer/src/formatting.ts |
+| Analysis: metrics, ink coverage, lint rules | zpl-viewer |  | /zpl-viewer/src/analysis |
+| Data merge of {{placeholder}} templates from CSV/TSV/JSON/JSONL | zpl-viewer |  | /zpl-viewer/src/data |
+| Deploy via raw TCP 9100 | zpl-viewer |  | /zpl-viewer/src/deploy |
 
 
 ## Requested / Backlog Features
@@ -417,7 +453,6 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Tag selectors for --target | bamr87 | fanout, cli, selectors | /bamr87/tools/fanout.sh |
 | Copier-style 3-way kit upgrade for hand-edited files | bamr87 | fanout, kits, upgrade | /bamr87/tools/fanout.sh |
 | Governance records lint: amendment status, constitution order, doc links | bamr87 | governance, lint | /bamr87/tools/governance_lint.py |
-| Centrally managed loop kill switches | bamr87 | loops, kill-switch, console, governance | /bamr87/_data/fleet.yml |
 | Fleet activity replay: live and historical animated view of agents, harnesses and containers (proposed) | bamr87 | console, otel, phoenix, epic, observability, activity-log, replay, timeline, docker, storage, visualization | /bamr87/docs/prd/FLEET-ACTIVITY-REPLAY.md |
 | Common harness protocol and platform: one agent-loop contract for console, CI, local and JEV harnesses (proposed) | bamr87 | harness, protocol, agent-loop, mcp, otel, phoenix, a2a, uhp, jev, epic | /bamr87/docs/prd/HARNESS-PROTOCOL.md |
 | Visual evidence standard: screenshots and front-end evidence for tutorials, guides and setup docs | bamr87 | docs, guides, evidence, console, lint, standards | /bamr87/tools/guides_visual_lint.py |
@@ -446,9 +481,9 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Fleet-wide mission statements: one direction and three missions in constitution § 1 | bamr87 | governance, mission, constitution, standards | /bamr87/docs/constitution.md |
 | Missions in constitution §1 | bamr87.github.io |  |  |
 | Missions in constitution §1 | bashcrawl |  |  |
-| one-os: bashOS and Amrchy as bootable systems | bashos |  | /bashos/one-os/docs/epics/0001-bashos-and-amrchy.md |
-| Missions in constitution §1 | bashos |  |  |
 | Template gallery | cv-pro |  | /cv-pro/app/src/lib/latex-templates.ts |
+| JSON Resume interchange | cv-pro |  | /cv-pro/app/src/lib/cv-json.ts |
+| Builder typographic preview | cv-pro |  | /cv-pro/cv/builder/html.ts |
 | Fiscal periods, lock dates and period-close entry | djangoerp |  | /djangoerp/journal/models.py |
 | Fetch company submissions JSON with rate limiting (10 req/s cap) | edgar-pipeline | phase-1 |  |
 | Dagster assets for raw submissions and company facts | edgar-pipeline | phase-2 |  |
@@ -459,7 +494,9 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | GitOps controller bootstrap that reconciles charts/ from main | fleet-infra | phase-2 |  |
 | Per-service Helm charts for fleet apps (ragio-ai, fredgar-ai) | fleet-infra | phase-3 |  |
 | Secrets management via SOPS/age, never plaintext in git | fleet-infra | phase-3 |  |
-| Missions in constitution §1 | fleet-infra |  |  |
+| Rendered-manifest and IaC policy gate in CI | fleet-infra | phase-2, deep-dive |  |
+| Ephemeral k3d smoke install of every chart in CI | fleet-infra | phase-2, deep-dive |  |
+| Namespace security baseline: restricted Pod Security labels and default-deny NetworkPolicy | fleet-infra | phase-3, deep-dive |  |
 | Ktor client fetching hub fleet data | fleet-mobile | phase-2 |  |
 | Android app shell with a repo status list | fleet-mobile | phase-2 |  |
 | iOS target and Compose Multiplatform UI | fleet-mobile | phase-3 |  |
@@ -485,6 +522,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Community release 1.0 | gitorio |  | /gitorio/release-please-config.json |
 | PerfectPixel Studio sprite-sheet import | godotgo |  | /godotgo/framework/addons |
 | Missions in constitution §1 | godotgo |  |  |
+| Shellkeep as the engine for command-line dungeons, with a web build | godotgo |  | /godotgo/games/shellkeep |
 | Blog posts | it-journey |  | /posts/ |
 | Documentation section | it-journey |  | /docs/ |
 | Jupyter notebooks | it-journey |  | /notebooks/ |
@@ -553,6 +591,37 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | SAST workflow (Semgrep + Bandit) publishing SARIF | sec-lab | phase-2 |  |
 | DAST baseline scan with OWASP ZAP in CI against a container | sec-lab | phase-3 |  |
 | Fix write-ups linked per challenge | sec-lab | phase-3 |  |
+| PlatformIO project for esp32dev that builds | sensor-mesh | phase-1 |  |
+| Wi-Fi + MQTT publish loop with reconnect | sensor-mesh | phase-2 |  |
+| BME280 temperature/humidity driver | sensor-mesh | phase-2 |  |
+| OTA firmware updates | sensor-mesh | phase-3 |  |
+| MQTT → OTLP bridge into fleet-observe | sensor-mesh | phase-3 |  |
+| Autocomplete | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Hover documentation | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Error reporting | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Status bar | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Daemon auto-start | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Cue log | vs-sonic-pi |  | /vs-sonic-pi/src |
+| MIDI monitor | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Audio scope | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Multi-buffer workspaces | vs-sonic-pi |  | /vs-sonic-pi/src |
+| Missions in constitution §1 | zer0-CMS |  |  |
+| JWKS endpoint with a generated signing key | zer0-id | phase-1 |  |
+| Authorization code + PKCE flow with a client registry | zer0-id | phase-2 |  |
+| ID token and access token issuance (RS256/EdDSA) | zer0-id | phase-2 |  |
+| WebAuthn passkey registration and login | zer0-id | phase-3 |  |
+| Conformance test run against the OpenID suite | zer0-id | phase-3 |  |
+| Kernel ELF links with a linker script and boots in QEMU (grub-mkrescue | zer0-kernel | phase-1 |  |
+| Serial and VGA text output drivers | zer0-kernel | phase-2 |  |
+| IDT, exceptions and timer interrupts | zer0-kernel | phase-2 |  |
+| Paging and physical frame allocator | zer0-kernel | phase-3 |  |
+| Round-robin scheduler and a minimal shell | zer0-kernel | phase-3 |  |
+| Preview ↔ source navigation | zpl-viewer |  | /zpl-viewer/src/previewPanel.ts |
+| Restricted Mode support | zpl-viewer |  | /zpl-viewer/package.json |
+| Density and orientation transforms | zpl-viewer |  | /zpl-viewer/src/core/pipeline.ts |
+| Diagnostic quick fixes and rule explanations | zpl-viewer |  | /zpl-viewer/src/diagnostics.ts |
+| PDF sheet layout | zpl-viewer |  | /zpl-viewer/src/webview/main.ts |
+| Missions in constitution §1 | zpl-viewer |  |  |
 
 
 ---
@@ -560,4 +629,4 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 *This index is generated automatically by `/scripts/generate_features_index.py`.
 
 
-Last updated: 2026-11-23T02:13:40Z
+Last updated: 2026-11-30T02:13:40Z

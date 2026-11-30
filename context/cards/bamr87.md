@@ -7,9 +7,11 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 88115ff82e9fe123
+source_fingerprint: c7a353202ab93600
 tags:
   - claude-code
+  - code-review
+  - github-actions
   - github-projects
   - governance
   - issue-triage
@@ -19,8 +21,6 @@ tags:
   - openinference
   - opentelemetry
   - phoenix
-  - portfolio
-  - sqlite
 ---
 
 # 👋 Hi, I'm Amr Abdel-Motaleb
@@ -33,7 +33,7 @@ tags:
 | Kind | hub |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bamr87` - 273 docs |
+| Corpus | `docs/bamr87` - 297 docs |
 | External | no |
 
 ## Signals
@@ -43,22 +43,22 @@ tags:
 - has AGENTS.md operating manual
 - has a contribution guide
 - keeps a changelog
-- ~490,068 words across 273 indexed documents
+- ~549,553 words across 297 indexed documents
 - code samples in: bash, text, yaml, plaintext, json, markdown, console, python
 
 ## Navigation
 
-273 published pages in 40 sections (max depth 4) — [browse the full map](../../docs/browse/bamr87.md) · [tree as JSON](../nav/bamr87.json)
+297 published pages in 43 sections (max depth 4) — [browse the full map](../../docs/browse/bamr87.md) · [tree as JSON](../nav/bamr87.json)
 
 - **changelog.d/ — pending changelog entries** (2 pages)
 - **compose/ — the hub's half of the fleet dev stack** (3 pages)
 - **Data** (8 pages)
 - **diagrams/** (4 pages)
-- **Documentation** (171 pages)
-- **evals** (5 pages)
+- **Documentation** (189 pages)
+- **evals** (6 pages)
 - **features/** (4 pages)
-- **Infrastructure** (3 pages)
-- **Pages** (8 pages)
+- **Infrastructure** (7 pages)
+- **Pages** (9 pages)
 - **projects/ — submodule container** (2 pages)
 - **schemas** (2 pages)
 - **tools/** (37 pages)
@@ -71,8 +71,8 @@ tags:
 - [`AGENTS.md`](../../docs/bamr87/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/bamr87/CONTRIBUTING.md)
 - [`CHANGELOG.md`](../../docs/bamr87/CHANGELOG.md)
-- [`docs/adr/0002-agent-step-specs-and-local-runner.md`](../../docs/bamr87/docs/adr/0002-agent-step-specs-and-local-runner.md)
 - [`CATALOG.md`](../../docs/bamr87/CATALOG.md)
+- [`docs/adr/0002-agent-step-specs-and-local-runner.md`](../../docs/bamr87/docs/adr/0002-agent-step-specs-and-local-runner.md)
 
 ## Query this context
 

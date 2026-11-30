@@ -39,5 +39,4 @@ title: PRD
 
 ## Related concepts
 
-- [[brain/concepts/product|Product]] (5 shared pages)
 - [[brain/concepts/architecture|Architecture]] (2 shared pages)

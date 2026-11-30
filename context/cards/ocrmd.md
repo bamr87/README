@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 5cce78e339383902
+source_fingerprint: 0bb3b774bac39419
 tags:
 ---
 
@@ -21,7 +21,7 @@ tags:
 | Kind | tooling |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/ocrmd` - 27 docs |
+| Corpus | `docs/ocrmd` - 31 docs |
 | External | no |
 
 ## Signals
@@ -30,14 +30,14 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~41,338 words across 27 indexed documents
-- code samples in: text, plaintext, sh, python, toml, bash, markdown
+- ~47,707 words across 31 indexed documents
+- code samples in: text, sh, plaintext, python, toml, bash, markdown
 
 ## Navigation
 
-27 published pages in 4 sections (max depth 3) — [browse the full map](../../docs/browse/ocrmd.md) · [tree as JSON](../nav/ocrmd.json)
+31 published pages in 4 sections (max depth 3) — [browse the full map](../../docs/browse/ocrmd.md) · [tree as JSON](../nav/ocrmd.json)
 
-- **Documentation** (20 pages)
+- **Documentation** (23 pages)
 
 ## Key documents
 

@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 31
+pages: 35
 repo: bamr87/godotgo
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: GodotGo
 > [!info] game: `bamr87/godotgo`
 > Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same.
 
-**31** pages collected from commit `1b47214264b7` (2026-11-18).
+**35** pages collected from commit `d5aabf95e953` (2026-11-29).
 
 ## Most connected pages
 
@@ -27,8 +27,8 @@ title: GodotGo
 - [[godotgo/docs/README|godotgo documentation]]
 - [[godotgo/docs/amendments/README|Amendments — godotgo]]
 - [[godotgo/docs/authoring-games|Authoring a game]]
+- [[godotgo/docs/adr/README|Architecture Decision Records]]
 - [[godotgo/framework/addons/godotgo/README|GodotGo framework]]
 - [[godotgo/CLAUDE|godotgo]]
-- [[godotgo/docs/adr/README|Architecture Decision Records]]
 - [[godotgo/docs/amendments/0001-ratify-constitution|0001 — Ratify the constitution]]
 - [[godotgo/docs/amendments/0002-mission-statement|0002 — Missions]]

@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 7
-projects: 3
+pages: 14
+projects: 4
 tags:
 - brain/concept
 title: WEB
@@ -16,9 +16,19 @@ title: WEB
 # WEB
 
 > [!abstract] Summary
-> 7 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 14 pages across 4 projects (Lifehacker, Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/lifehacker.dev|Lifehacker]] (7)
+
+- [[lifehacker.dev/agencies/year-of-ai/2008/_posts/science-technology/2008-09-02-google-chrome-launch|Google Chrome Browser Launch]]
+- [[lifehacker.dev/agencies/year-of-ai/2008/_posts/science-technology/2008-11-19-netflix-streaming-video|Netflix Expands Streaming to Xbox 360]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-01-03-bitcoin-genesis-block-2009|Bitcoin Genesis Block]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-02-09-kindle-ereader-launch-2009|Amazon Kindle E-reader Expansion (2009)]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-05-18-wolfram-alpha-launch-2009|Wolfram Alpha Launch]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-06-03-microsoft-bing-launch-2009|Microsoft Bing Launch]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-09-15-google-chrome-launch-2009|Google Chrome Browser: 2009 Milestones]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 
@@ -41,3 +51,5 @@ title: WEB
 - [[brain/concepts/security|Security]] (6 shared pages)
 - [[brain/concepts/threat-modeling|Threat Modeling]] (6 shared pages)
 - [[brain/concepts/http|Http]] (3 shared pages)
+- [[brain/concepts/supply-chain|Supply Chain]] (3 shared pages)
+- [[brain/concepts/search|Search]] (2 shared pages)

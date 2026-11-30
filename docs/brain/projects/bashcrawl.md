@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 81
+pages: 86
 repo: bamr87/bashcrawl
 tags:
 - brain/project
@@ -16,19 +16,19 @@ title: Bash Crawl
 > [!info] game: `bamr87/bashcrawl`
 > Interactive shell-scripting tutorial — learn Bash by exploring a dungeon.
 
-**81** pages collected from commit `aaa4c540ba6c` (2026-11-19).
+**86** pages collected from commit `82e10814145a` (2026-11-24).
 
 ## Most connected pages
 
 - [[bashcrawl/README|Bashcrawl]]
+- [[bashcrawl/AGENTS|bashcrawl]]
 - [[bashcrawl/docs/README|Bashcrawl documentation]]
 - [[bashcrawl/docs/generated/README|Generated reference]]
+- [[bashcrawl/PRD|PRD — Bashcrawl]]
+- [[bashcrawl/docs/ARCHITECTURE|Bashcrawl architecture]]
 - [[bashcrawl/termforge/README|TermForge]]
-- [[bashcrawl/AGENTS|bashcrawl]]
 - [[bashcrawl/docs/constitution|bashcrawl — Constitution]]
 - [[bashcrawl/docs/termforge/architecture|TermForge Architecture]]
 - [[bashcrawl/docs/PLATFORM|The Bashcrawl Platform]]
 - [[bashcrawl/docs/amendments/README|Amendments — bashcrawl]]
-- [[bashcrawl/PRD|PRD — Bashcrawl]]
-- [[bashcrawl/docs/ARCHITECTURE|Bashcrawl architecture]]
-- [[bashcrawl/docs/schemas/plugin.v1|Plugins v1]]
+- [[bashcrawl/docs/adr/README|Architecture Decision Records]]

@@ -49,4 +49,3 @@ title: Liquid
 - [[brain/concepts/frontend|Frontend]] (2 shared pages)
 - [[brain/concepts/javascript|Javascript]] (2 shared pages)
 - [[brain/concepts/navigation|Navigation]] (2 shared pages)
-- [[brain/concepts/sidebar|Sidebar]] (2 shared pages)

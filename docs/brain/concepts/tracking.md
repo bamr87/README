@@ -46,5 +46,6 @@ title: Tracking
 ## Related concepts
 
 - [[brain/concepts/analytics|Analytics]] (9 shared pages)
+- [[brain/concepts/google|Google]] (3 shared pages)
 - [[brain/concepts/privacy|Privacy]] (3 shared pages)
 - [[brain/concepts/seo|SEO]] (2 shared pages)

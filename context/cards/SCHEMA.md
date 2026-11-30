@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: c8cc015455d28b87
+source_fingerprint: ce4d6f416dd5124f
 tags:
   - agents
   - claude-code
@@ -35,7 +35,7 @@ tags:
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
 - keeps a changelog
-- ~14,516 words across 37 indexed documents
+- ~14,572 words across 37 indexed documents
 - code samples in: plaintext, bash, markdown, python
 
 ## Navigation

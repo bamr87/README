@@ -42,5 +42,3 @@ title: Templates
 ## Related concepts
 
 - [[brain/concepts/jekyll|Jekyll]] (6 shared pages)
-- [[brain/concepts/components|Components]] (3 shared pages)
-- [[brain/concepts/layouts|Layouts]] (3 shared pages)
