@@ -94,12 +94,11 @@ scripts/
 ├── schema_lint.py          # SCHEMA.md pyramid drift gate
 ├── check_tracked_surfaces.py # Integrity gate: surfaces reference tracked files
 ├── fix_mkdocs_links.py     # MkDocs link converter/validator (outside the pipeline)
-├── aggregate_mkdocs.py     # Alternative category-bucketing aggregator (outside the pipeline)
 ├── mkdocs_quality_report.py # MkDocs compatibility/quality analyzer (outside the pipeline)
 ├── analyze_doc_structure.py # Corpus structure analysis utility (outside the pipeline)
 ├── cleanup_docs.py         # Corpus cleanup utility (outside the pipeline)
 ├── wiki-manage.sh          # Wiki.js stack wrapper (see ../WIKIJS-QUICKSTART.md)
-├── context_engine/         # Context engine package (stages 5-7, 10)
+├── context_engine/         # Context engine package (stages 1-2, 4b, 5-7, 10)
 │   ├── config.py           # Shared paths and constants
 │   ├── registry.py         # Fleet registry (_data/projects.yml), clone-target checks + repos.txt sync
 │   ├── collect.py          # Extract, transform, load: repositories -> docs/
@@ -114,6 +113,8 @@ scripts/
 │   ├── ai.py               # Provider-agnostic enrichment (Anthropic/xAI/mock)
 │   ├── hooks.py            # hooks.d/<stage>/ lifecycle runner (allowlisted env)
 │   ├── redact.py           # Secret screen: credential shapes -> [REDACTED:<kind>]
+│   ├── hidden.py           # Ingest screen: drops hidden carriers from crawled pages
+│   ├── screen.py           # Injection screen on facts and AI output (quarantine)
 │   ├── builder.py + cli.py # Orchestration + command-line interface
 │   ├── gather/             # Shallow blobless clones / working trees -> source manifests
 │   ├── analyze/            # Checks -> findings -> health score; framework.py = UPS-DOC rows, review.py = docs review
@@ -560,7 +561,7 @@ python3 scripts/generate_docs_index.py --output custom/path/index.json
 
 ### Context Engine (`context_engine/`)
 
-**Purpose**: Distill the aggregated corpus into the context pyramid — the machinery behind the repo's identity as the monorepo's consolidated README. See `PRD.md` for the product spec and `CLAUDE.md` for architecture notes.
+**Purpose**: Distill the aggregated corpus into the context pyramid — the machinery behind the repo's identity as the monorepo's consolidated README. See `PRD.md` for the product spec and `AGENTS.md` for architecture notes.
 
 **Pipeline** (one `build` run): `registry` → `extractor` (facts, L2) → `navigator` (navigation tree + published surfaces) → `synthesizer` (cards, L1) → `assembler` (apex + root README `AUTO:projects` span + `docs/index.md`, L0) → `indexer` (query index + manifest), with `hooks.d/<stage>/` executables fired between stages.
 
@@ -599,7 +600,7 @@ Dot-directories are the one place published and navigable diverge: `publish_hidd
 
 Derivation rules: titles come from frontmatter `title` → first H1 → humanized filename (a section adopts its index page's title unless the registry names it); `index.md`/`README.md` become the section's landing page; ordering is landing page → pages → subsections, each by explicit frontmatter order (`nav_order`/`order`/`weight`/`sidebar_position`) then title; a folder holding a single page is collapsed into that page; pages below `max_depth` are flattened into the deepest allowed section rather than dropped; `nav_exclude: true` in a page's frontmatter keeps it out. Output carries a content fingerprint and no timestamps, so an unchanged corpus rebuilds to an empty diff.
 
-**Query surfaces**: the same `query.py` API backs the CLI and the MCP server (`../mcp/server.py`, registered in `../.mcp.json` with tools `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`).
+**Query surfaces**: the same `query.py` API backs the CLI and the MCP server (`../mcp/server.py`, registered in `../.mcp.json` with tools `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, and the vault reads `get_note`, `get_neighbours`, `get_hot`, `vault_lint`).
 
 ---
 
@@ -977,7 +978,13 @@ python3 scripts/generate_docs_report.py
 
 | Variable | Description | Required |
 |----------|-------------|----------|
-| `XAI_API_KEY` | API key for AI enrichment in the context engine | No |
+| `ANTHROPIC_API_KEY` | Anthropic key for AI enrichment (`--ai auto` prefers Anthropic) | No |
+| `CLAUDE_CODE_OAUTH_TOKEN` / `ANTHROPIC_AUTH_TOKEN` | Claude Code OAuth instead of an Anthropic key (`claude setup-token`) | No |
+| `XAI_API_KEY` / `GROK_API_KEY` | xAI key, used when no Anthropic credential is set | No |
+| `CONTEXT_AI_MODEL` / `GROK_MODEL` | Override the Anthropic / xAI model | No |
+| `CONTEXT_AI_MAX_CALLS` / `CONTEXT_AI_DEADLINE_S` | Per-build AI budget: call cap (unset = unlimited) and deadline in seconds (default `600`) | No |
+| `CONTEXT_INJECTION_STRICT` | `1` makes `build` exit non-zero when a project was quarantined | No |
+| `CONTEXT_HOOKS_STRICT` / `CONTEXT_HOOK_ENV` | `1` makes hook failures fatal; extra variable names a hook may see | No |
 
 ### File-Based Configuration
 
