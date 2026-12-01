@@ -36,9 +36,8 @@ title: Lifehacker
 ## Concepts
 
 - [[brain/concepts/security|Security]] (221)
-- [[brain/concepts/ctf|CTF]] (220)
 - [[brain/concepts/linux|Linux]] (220)
-- [[brain/concepts/wargames|Wargames]] (220)
+- [[brain/concepts/discovery|Discovery]] (12)
 - [[brain/concepts/physics|Physics]] (12)
 - [[brain/concepts/science|Science]] (12)
 - [[brain/concepts/technology|Technology]] (12)
@@ -55,12 +54,14 @@ title: Lifehacker
 - [[brain/concepts/governance|Governance]] (3)
 - [[brain/concepts/jekyll|Jekyll]] (3)
 - [[brain/concepts/navigation|Navigation]] (3)
+- [[brain/concepts/obsidian|Obsidian]] (3)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (33)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (32)
-- [[brain/projects/it-journey|IT Journey]] (17)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (32)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (30)
+- [[brain/projects/it-journey|IT Journey]] (19)
+- [[brain/projects/bash-365.com|BASH Consulting]] (16)
 - [[brain/projects/bamr87.github.io|Personal Site]] (5)
 - [[brain/projects/bashos|BashOS]] (5)
 - [[brain/projects/bamr87|Fleet Hub]] (4)

@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 11
-projects: 4
+pages: 12
+projects: 5
 tags:
 - brain/concept
 title: Observability
@@ -16,7 +16,7 @@ title: Observability
 # Observability
 
 > [!abstract] Summary
-> 11 pages across 4 projects (IT Journey, Zer0 Mistakes, Fleet Hub, Zer0 CMS) cover this subject.
+> 12 pages across 5 projects (IT Journey, Zer0 Mistakes, Fleet Hub, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -39,6 +39,10 @@ title: Observability
 
 - [[bamr87/pages/posts/2026-09-03-observability-for-ai-agents|Giving Your AI Agents a Flight Recorder]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/production-ai|Production AI: RAG, agents, guardrails, and evals]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/development/2026-04-28-observability-for-small-apps|Observability for Small Apps: Logs, Metrics, and Traces Without the Drama]]
@@ -46,7 +50,6 @@ title: Observability
 ## Related concepts
 
 - [[brain/concepts/monitoring|Monitoring]] (5 shared pages)
-- [[brain/concepts/agentic-ai|Agentic AI]] (2 shared pages)
+- [[brain/concepts/mcp|MCP]] (3 shared pages)
 - [[brain/concepts/claude-code|Claude Code]] (2 shared pages)
-- [[brain/concepts/mcp|MCP]] (2 shared pages)
 - [[brain/concepts/the-agentic-codex-gh-600-study-hub|The Agentic Codex: GH-600 Study Hub]] (2 shared pages)

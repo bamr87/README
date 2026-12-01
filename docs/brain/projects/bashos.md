@@ -35,7 +35,6 @@ title: BashOS
 
 ## Concepts
 
-- [[brain/concepts/agentic-ai|Agentic AI]] (1)
 - [[brain/concepts/ai|AI]] (1)
 - [[brain/concepts/architecture|Architecture]] (1)
 - [[brain/concepts/linux|Linux]] (1)
@@ -45,7 +44,8 @@ title: BashOS
 
 ## Shares concepts with
 
-- [[brain/projects/it-journey|IT Journey]] (7)
+- [[brain/projects/it-journey|IT Journey]] (6)
+- [[brain/projects/bash-365.com|BASH Consulting]] (5)
 - [[brain/projects/lifehacker.dev|Lifehacker]] (5)
 - [[brain/projects/zer0-CMS|Zer0 CMS]] (4)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)

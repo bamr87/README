@@ -1,0 +1,102 @@
+---
+source_file: PRD.md
+source_repo: bash-365/bash-365.com
+source_url: https://github.com/bash-365/bash-365.com/blob/main/PRD.md
+title: PRD — bash-365.com
+---
+# PRD — bash-365.com
+
+> Product requirements for [`bash-365/bash-365.com`](https://github.com/bash-365/bash-365.com).
+> Derived from the README, agent docs, config and code in this repo. Anything not
+> stated in those sources is marked **TBD**; success metrics are proposals.
+
+## 1. Overview / problem
+
+Source for bash-365.com, the site of BASH Consulting (Bourne Again Solutions Hero), a Denver-based IT consulting practice for small and medium businesses. Dual-purpose: a Jekyll marketing/content site on the zer0-mistakes theme, and a VS Code extension (Prompt Orchestrator) that runs the shared prompt library. The site also demonstrates the firm's governed AI content pipeline.
+
+## 2. Target users
+
+- SMB prospects evaluating IT/ERP/AI consulting services
+- The firm, publishing content through the AI pipeline
+- Developers using the Prompt Orchestrator extension (runs from source)
+
+## 3. Goals and non-goals
+
+**Goals**
+
+- Present eight service areas (AI/automation, cloud, ERP, financial systems, data/BI, custom software, IT strategy, managed IT)
+- Publish blog content (corp/erp/muses/tech) through a governed AI pipeline
+- Deploy to both GitHub Pages and Azure Static Web Apps, gated by CI
+
+**Non-goals**
+
+- Publishing internal agent docs on the site (excluded from build)
+- Marketplace publication of the extension (not published)
+
+## 4. Core features (current)
+
+- Jekyll site with `_layouts`/`_includes` overrides and local `_plugins/`
+- Dual deploy: GitHub Pages (safe mode, theme pinned v1.26.0) and Azure SWA (`/api/chat`, PR staging, IaC in `infra/azure/`)
+- `build-validate.yml` builds both stacks and runs the content linter
+- Nightly site-health, weekly content drafts, AI chat proxy
+- `extension/` Prompt Orchestrator (TypeScript)
+- The org brain: BASH's knowledge, rules and repositories as one queryable vault, with a brief for agents contributing to any org repository ([docs/brain.md](docs/brain.md))
+
+## Feature catalog
+
+Every user-facing capability has a stable id in the feature catalog [`features/features.yml`](features/features.yml). Each entry names the PRD requirements it serves (`prd:`); the trace below is the reverse view.
+
+| ID | Feature | Status | Where | Requirements |
+| --- | --- | --- | --- | --- |
+| [B365-001](features/features.yml) | Jekyll site with _layouts/_includes overrides and local _plugins/ | shipped | [`_layouts`](_layouts) · [`README.md`](README.md) | TBD |
+| [B365-002](features/features.yml) | Dual deploy: GitHub Pages (safe mode, theme pinned… | shipped | [`infra/azure`](infra/azure) · [`README.md`](README.md) | NFR2 |
+| [B365-003](features/features.yml) | build-validate.yml builds both stacks and runs the content linter | shipped | [`.github/workflows/build-validate.yml`](dot-github/workflows/build-validate.yml) · [`README.md`](README.md) | FR1 |
+| [B365-004](features/features.yml) | Nightly site-health | shipped | [`api`](api) · [`README.md`](README.md) | TBD |
+| [B365-005](features/features.yml) | extension/ Prompt Orchestrator | shipped | [`extension`](extension) · [`README.md`](README.md) | TBD |
+| [B365-006](features/features.yml) | Layered brand voice: base, campaign overlays, AI-voiced news-desk characters | partial | [`_data/characters.yml`](_data/characters.yml) · [`docs/news-desk.md`](docs/news-desk.md) | FR3 |
+| [B365-007](features/features.yml) | In-character drafting for news-desk personas (stretch goal) | planned | [`.github/prompts/in-character-draft.prompt.md`](dot-github/prompts/in-character-draft.prompt.md) · [`docs/news-desk.md`](docs/news-desk.md) | FR4 |
+| [B365-008](features/features.yml) | Editorial directives are a topic source for the content lanes | shipped | [`scripts/loop/directives.py`](scripts/loop/directives.py) · [`docs/content-loop.md`](docs/content-loop.md) | TBD |
+| [B365-010](features/features.yml) | Org brain: the organization's context source for people and agents | shipped | [`scripts/brain`](scripts/brain) · [`docs/brain.md`](docs/brain.md) | FR5 |
+
+**Requirement → feature trace**
+
+| Requirement | Features |
+| --- | --- |
+| TBD | B365-001, B365-004, B365-005, B365-008 |
+| NFR2 | B365-002 |
+| FR1 | B365-003 |
+| FR3 | B365-006 |
+| FR4 | B365-007 |
+| FR5 | B365-010 |
+
+## 5. Requirements
+
+**Functional**
+
+- FR1: Both production stacks build on every push/PR
+- FR2: Repo docs (README, CLAUDE, AGENTS, CHANGELOG, PRD) are excluded from the built site
+- FR3: Content follows a layered voice (base, campaign overlay, news-desk character) selected in front matter; hard rules and the AI-persona disclosure cannot be overridden by any layer ([brand instructions](dot-github/instructions/brand.instructions.md), [news desk](docs/news-desk.md))
+- FR4 (stretch): News-desk characters can draft their own pieces in character, as disclosed AI personas, for human review; nothing publishes without a human merge ([news desk](docs/news-desk.md))
+- FR5: The repository is the organization's context source: any person or AI agent can query BASH's knowledge, rules and repositories in one place (command line and a read-only MCP server), get a brief before contributing to any org repository, and see each org repository's gaps against an agent-readiness standard that cites the hub's Universal Project Standard ([org brain](docs/brain.md))
+
+**Non-functional**
+
+- NFR1: Ruby ≥ 3.2 (Docker-first local dev)
+- NFR2: Custom plugins do not run on GitHub Pages
+
+## 6. Success metrics (proposed — not defined in sources)
+
+- Inbound consultation inquiries: TBD
+- Site-health check pass rate
+- Content published per month
+
+## 7. Roadmap / open questions
+
+- Which stack is canonical for the apex long-term (see bash-365-apex): TBD
+- News desk, next: recurring character columns (e.g. the security desk's weekly threat roundup, the field desk's shop-floor notes) and a character roster page where readers can follow or subscribe to each persona. To be specced and built in a separate PR ([news desk](docs/news-desk.md)).
+- Cloud phone system with AI call handling: a service offering and content on setting up, configuring and routing a business's calls to a cloud phone system with AI call processing, piloted on BASH's own line first. Not scheduled. Tracked in the epic ([#81](https://github.com/bash-365/bash-365.com/issues/81)), its first backlog slice ([#82](https://github.com/bash-365/bash-365.com/issues/82)) and the hub roadmap as `FF-0045` ([`_data/roadmap.yml`](https://github.com/bamr87/bamr87/blob/main/_data/roadmap.yml)).
+- Azure cloud cost dashboard: a cost dashboard built on BASH's own Azure subscription and shown on the site as a read-only visualization, with a toolkit guide and a campaign written from the build. Not scheduled. Tracked in the epic ([#84](https://github.com/bash-365/bash-365.com/issues/84)), its first backlog slice ([#85](https://github.com/bash-365/bash-365.com/issues/85)), the campaign ([#86](https://github.com/bash-365/bash-365.com/issues/86)) and the hub roadmap as `FF-NEW:azure-cost-dashboard`.
+
+## 8. Links
+
+- [README.md](README.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) · [CHANGELOG.md](CHANGELOG.md)

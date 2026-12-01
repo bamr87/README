@@ -1,0 +1,945 @@
+{
+  "schema_version": "1.0",
+  "engine_version": "1.0.0",
+  "project": "bash-365.com",
+  "title": "BASH Consulting",
+  "corpus": "docs/bash-365.com",
+  "counts": {
+    "pages": 118,
+    "sections": 18,
+    "max_depth": 4,
+    "skipped": 1
+  },
+  "skipped": [
+    "README.md"
+  ],
+  "fingerprint": "579ebfbdf9281d7b",
+  "tree": {
+    "type": "section",
+    "title": "BASH Consulting",
+    "index": "bash-365.com/index.md",
+    "pages": 118,
+    "children": [
+      {
+        "type": "page",
+        "title": "Enterprise-grade IT for Denver small businesses",
+        "path": "bash-365.com/index.md",
+        "rel": "index.md",
+        "is_index": true
+      },
+      {
+        "type": "page",
+        "title": "AGENTS.md \u2014 AI Agent Guide for bash-365.com",
+        "path": "bash-365.com/AGENTS.md",
+        "rel": "AGENTS.md"
+      },
+      {
+        "type": "page",
+        "title": "API",
+        "path": "bash-365.com/api/README.md",
+        "rel": "api/README.md",
+        "folder": "api"
+      },
+      {
+        "type": "page",
+        "title": "BASH Consulting",
+        "path": "bash-365.com/about.md",
+        "rel": "about.md"
+      },
+      {
+        "type": "page",
+        "title": "bash-365.com",
+        "path": "bash-365.com/CLAUDE.md",
+        "rel": "CLAUDE.md"
+      },
+      {
+        "type": "page",
+        "title": "bash-365.com tools",
+        "path": "bash-365.com/tools/README.md",
+        "rel": "tools/README.md",
+        "folder": "tools"
+      },
+      {
+        "type": "page",
+        "title": "Change Log",
+        "path": "bash-365.com/CHANGELOG.md",
+        "rel": "CHANGELOG.md"
+      },
+      {
+        "type": "page",
+        "title": "Code of Conduct",
+        "path": "bash-365.com/CODE_OF_CONDUCT.md",
+        "rel": "CODE_OF_CONDUCT.md"
+      },
+      {
+        "type": "page",
+        "title": "Contact Us",
+        "path": "bash-365.com/contact.md",
+        "rel": "contact.md"
+      },
+      {
+        "type": "page",
+        "title": "Contributing",
+        "path": "bash-365.com/CONTRIBUTING.md",
+        "rel": "CONTRIBUTING.md"
+      },
+      {
+        "type": "page",
+        "title": "How an AI-augmented practice runs",
+        "path": "bash-365.com/ai-operations.md",
+        "rel": "ai-operations.md"
+      },
+      {
+        "type": "page",
+        "title": "PRD \u2014 bash-365.com",
+        "path": "bash-365.com/PRD.md",
+        "rel": "PRD.md"
+      },
+      {
+        "type": "page",
+        "title": "Privacy policy",
+        "path": "bash-365.com/privacy.md",
+        "rel": "privacy.md"
+      },
+      {
+        "type": "page",
+        "title": "Security Policy",
+        "path": "bash-365.com/SECURITY.md",
+        "rel": "SECURITY.md"
+      },
+      {
+        "type": "page",
+        "title": "The BASH toolkit",
+        "path": "bash-365.com/tools.md",
+        "rel": "tools.md"
+      },
+      {
+        "type": "section",
+        "title": "Data",
+        "rel": "_data",
+        "index": "bash-365.com/_data/README.md",
+        "pages": 4,
+        "children": [
+          {
+            "type": "page",
+            "title": "Data Directory",
+            "path": "bash-365.com/_data/README.md",
+            "rel": "_data/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Navigation Data Schema Documentation",
+            "path": "bash-365.com/_data/navigation/README.md",
+            "rel": "_data/navigation/README.md",
+            "folder": "_data/navigation"
+          },
+          {
+            "type": "section",
+            "title": "data/loop/ \u2014 the content loop's data",
+            "rel": "_data/loop",
+            "index": "bash-365.com/_data/loop/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "data/loop/ \u2014 the content loop's data",
+                "path": "bash-365.com/_data/loop/README.md",
+                "rel": "_data/loop/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "data/loop/runs/ \u2014 the loop's ledger, one file per run",
+                "path": "bash-365.com/_data/loop/runs/README.md",
+                "rel": "_data/loop/runs/README.md",
+                "folder": "_data/loop/runs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Documentation",
+        "rel": "docs",
+        "index": "bash-365.com/docs/README.md",
+        "pages": 20,
+        "children": [
+          {
+            "type": "page",
+            "title": "bash-365.com documentation",
+            "path": "bash-365.com/docs/README.md",
+            "rel": "docs/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Automation: scheduled workflows and the AI chat proxy",
+            "path": "bash-365.com/docs/automation.md",
+            "rel": "docs/automation.md"
+          },
+          {
+            "type": "page",
+            "title": "bash-365.com \u2014 Constitution",
+            "path": "bash-365.com/docs/constitution.md",
+            "rel": "docs/constitution.md"
+          },
+          {
+            "type": "page",
+            "title": "Domains and email: the M365 tenant runbook",
+            "path": "bash-365.com/docs/domains-and-email.md",
+            "rel": "docs/domains-and-email.md"
+          },
+          {
+            "type": "page",
+            "title": "LinkedIn Community Management API \u2014 application answers",
+            "path": "bash-365.com/docs/linkedin-api-application.md",
+            "rel": "docs/linkedin-api-application.md"
+          },
+          {
+            "type": "page",
+            "title": "Preacher findings \u2014 week of 2026-09-05",
+            "path": "bash-365.com/docs/preacher-findings.md",
+            "rel": "docs/preacher-findings.md"
+          },
+          {
+            "type": "page",
+            "title": "Preview image pipeline",
+            "path": "bash-365.com/docs/preview-images.md",
+            "rel": "docs/preview-images.md"
+          },
+          {
+            "type": "page",
+            "title": "The BASH news desk: layered voices and AI-voiced characters",
+            "path": "bash-365.com/docs/news-desk.md",
+            "rel": "docs/news-desk.md"
+          },
+          {
+            "type": "page",
+            "title": "The content loop \u2014 the practice's work, turned into content on a cadence",
+            "path": "bash-365.com/docs/content-loop.md",
+            "rel": "docs/content-loop.md"
+          },
+          {
+            "type": "page",
+            "title": "The org brain",
+            "path": "bash-365.com/docs/brain.md",
+            "rel": "docs/brain.md"
+          },
+          {
+            "type": "page",
+            "title": "The preacher \u2014 practicing what we preach, automatically",
+            "path": "bash-365.com/docs/the-preacher.md",
+            "rel": "docs/the-preacher.md"
+          },
+          {
+            "type": "section",
+            "title": "Amendments \u2014 bash-365.com",
+            "rel": "docs/amendments",
+            "index": "bash-365.com/docs/amendments/README.md",
+            "pages": 5,
+            "children": [
+              {
+                "type": "page",
+                "title": "Amendments \u2014 bash-365.com",
+                "path": "bash-365.com/docs/amendments/README.md",
+                "rel": "docs/amendments/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "0001 \u2014 Ratify the constitution",
+                "path": "bash-365.com/docs/amendments/0001-ratify-constitution.md",
+                "rel": "docs/amendments/0001-ratify-constitution.md"
+              },
+              {
+                "type": "page",
+                "title": "0002 \u2014 Missions",
+                "path": "bash-365.com/docs/amendments/0002-mission-statement.md",
+                "rel": "docs/amendments/0002-mission-statement.md"
+              },
+              {
+                "type": "page",
+                "title": "NEW \u2014 Agent merge of mergeable PRs, and a review gate",
+                "path": "bash-365.com/docs/amendments/proposed/agent-merge-review-gate.md",
+                "rel": "docs/amendments/proposed/agent-merge-review-gate.md",
+                "folder": "docs/amendments/proposed"
+              },
+              {
+                "type": "page",
+                "title": "NNNN \u2014 Title of the amendment",
+                "path": "bash-365.com/docs/amendments/0000-template.md",
+                "rel": "docs/amendments/0000-template.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Architecture Decision Records",
+            "rel": "docs/adr",
+            "index": "bash-365.com/docs/adr/README.md",
+            "pages": 4,
+            "children": [
+              {
+                "type": "page",
+                "title": "Architecture Decision Records",
+                "path": "bash-365.com/docs/adr/README.md",
+                "rel": "docs/adr/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "ADR 0001 \u2014 Record architecture decisions",
+                "path": "bash-365.com/docs/adr/0001-record-architecture-decisions.md",
+                "rel": "docs/adr/0001-record-architecture-decisions.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0002 \u2014 The org brain lives in the site repository, read in place",
+                "path": "bash-365.com/docs/adr/0002-org-brain-in-the-site-repository.md",
+                "rel": "docs/adr/0002-org-brain-in-the-site-repository.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR NNNN \u2014 Title in sentence case",
+                "path": "bash-365.com/docs/adr/0000-template.md",
+                "rel": "docs/adr/0000-template.md"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Dot Claude",
+        "rel": "dot-claude",
+        "pages": 10,
+        "children": [
+          {
+            "type": "section",
+            "title": "Skills",
+            "rel": "dot-claude/skills",
+            "pages": 10,
+            "children": [
+              {
+                "type": "page",
+                "title": "Brand",
+                "path": "bash-365.com/dot-claude/skills/brand/SKILL.md",
+                "rel": "dot-claude/skills/brand/SKILL.md",
+                "folder": "dot-claude/skills/brand"
+              },
+              {
+                "type": "page",
+                "title": "Content Editorial",
+                "path": "bash-365.com/dot-claude/skills/content-editorial/SKILL.md",
+                "rel": "dot-claude/skills/content-editorial/SKILL.md",
+                "folder": "dot-claude/skills/content-editorial"
+              },
+              {
+                "type": "page",
+                "title": "Content Loop",
+                "path": "bash-365.com/dot-claude/skills/content-loop/SKILL.md",
+                "rel": "dot-claude/skills/content-loop/SKILL.md",
+                "folder": "dot-claude/skills/content-loop"
+              },
+              {
+                "type": "page",
+                "title": "Linkedin Share",
+                "path": "bash-365.com/dot-claude/skills/linkedin-share/SKILL.md",
+                "rel": "dot-claude/skills/linkedin-share/SKILL.md",
+                "folder": "dot-claude/skills/linkedin-share"
+              },
+              {
+                "type": "page",
+                "title": "Org Brain",
+                "path": "bash-365.com/dot-claude/skills/org-brain/SKILL.md",
+                "rel": "dot-claude/skills/org-brain/SKILL.md",
+                "folder": "dot-claude/skills/org-brain"
+              },
+              {
+                "type": "page",
+                "title": "Org Contribute",
+                "path": "bash-365.com/dot-claude/skills/org-contribute/SKILL.md",
+                "rel": "dot-claude/skills/org-contribute/SKILL.md",
+                "folder": "dot-claude/skills/org-contribute"
+              },
+              {
+                "type": "page",
+                "title": "Shared agent guardrails (cite, don't restate)",
+                "path": "bash-365.com/dot-claude/skills/_shared/quarantine.md",
+                "rel": "dot-claude/skills/_shared/quarantine.md",
+                "folder": "dot-claude/skills/_shared"
+              },
+              {
+                "type": "page",
+                "title": "Toolkit Doc",
+                "path": "bash-365.com/dot-claude/skills/toolkit-doc/SKILL.md",
+                "rel": "dot-claude/skills/toolkit-doc/SKILL.md",
+                "folder": "dot-claude/skills/toolkit-doc"
+              },
+              {
+                "type": "page",
+                "title": "Verify Feature",
+                "path": "bash-365.com/dot-claude/skills/verify-feature/SKILL.md",
+                "rel": "dot-claude/skills/verify-feature/SKILL.md",
+                "folder": "dot-claude/skills/verify-feature"
+              },
+              {
+                "type": "page",
+                "title": "Wikilinks",
+                "path": "bash-365.com/dot-claude/skills/wikilinks/SKILL.md",
+                "rel": "dot-claude/skills/wikilinks/SKILL.md",
+                "folder": "dot-claude/skills/wikilinks"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "GitHub",
+        "rel": "dot-github",
+        "pages": 7,
+        "children": [
+          {
+            "type": "section",
+            "title": "Instructions",
+            "rel": "dot-github/instructions",
+            "pages": 7,
+            "children": [
+              {
+                "type": "page",
+                "title": "Blog Post Instructions",
+                "path": "bash-365.com/dot-github/instructions/posts.instructions.md",
+                "rel": "dot-github/instructions/posts.instructions.md"
+              },
+              {
+                "type": "page",
+                "title": "Content Style Guide",
+                "path": "bash-365.com/dot-github/instructions/content-style.instructions.md",
+                "rel": "dot-github/instructions/content-style.instructions.md"
+              },
+              {
+                "type": "page",
+                "title": "Extension Development Instructions",
+                "path": "bash-365.com/dot-github/instructions/extension.instructions.md",
+                "rel": "dot-github/instructions/extension.instructions.md"
+              },
+              {
+                "type": "page",
+                "title": "Jekyll Theme Override Instructions",
+                "path": "bash-365.com/dot-github/instructions/jekyll-theme.instructions.md",
+                "rel": "dot-github/instructions/jekyll-theme.instructions.md"
+              },
+              {
+                "type": "page",
+                "title": "Prompt & Instruction Authoring",
+                "path": "bash-365.com/dot-github/instructions/prompts.instructions.md",
+                "rel": "dot-github/instructions/prompts.instructions.md"
+              },
+              {
+                "type": "page",
+                "title": "Service Page Instructions",
+                "path": "bash-365.com/dot-github/instructions/services.instructions.md",
+                "rel": "dot-github/instructions/services.instructions.md"
+              },
+              {
+                "type": "page",
+                "title": "The BASH brand",
+                "path": "bash-365.com/dot-github/instructions/brand.instructions.md",
+                "rel": "dot-github/instructions/brand.instructions.md"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Pages",
+        "rel": "pages",
+        "pages": 58,
+        "children": [
+          {
+            "type": "page",
+            "title": "A Legal Form Is a Registration Fact",
+            "path": "bash-365.com/pages/2026-09-10-legal-form-is-a-registration-fact.md",
+            "rel": "pages/2026-09-10-legal-form-is-a-registration-fact.md"
+          },
+          {
+            "type": "page",
+            "title": "Calibrate, Don't Guess: Running an Enrichment Framework at Full Scale",
+            "path": "bash-365.com/pages/2026-09-10-calibrate-dont-guess.md",
+            "rel": "pages/2026-09-10-calibrate-dont-guess.md"
+          },
+          {
+            "type": "page",
+            "title": "Providers Propose, Resolution Disposes: Building an Enrichment Framework",
+            "path": "bash-365.com/pages/2026-09-10-enrichment-framework-providers-propose.md",
+            "rel": "pages/2026-09-10-enrichment-framework-providers-propose.md"
+          },
+          {
+            "type": "page",
+            "title": "Search",
+            "path": "bash-365.com/pages/search.md",
+            "rel": "pages/search.md"
+          },
+          {
+            "type": "page",
+            "title": "There Is No Company Database. There Is a Spine and Some Satellites.",
+            "path": "bash-365.com/pages/2026-09-10-open-company-data-master-list.md",
+            "rel": "pages/2026-09-10-open-company-data-master-list.md"
+          },
+          {
+            "type": "section",
+            "title": "About",
+            "rel": "pages/_about",
+            "pages": 9,
+            "children": [
+              {
+                "type": "page",
+                "title": "Amr Abdel-Motaleb",
+                "path": "bash-365.com/pages/_about/organization/amr.md",
+                "rel": "pages/_about/organization/amr.md",
+                "folder": "pages/_about/organization"
+              },
+              {
+                "type": "section",
+                "title": "Settings",
+                "rel": "pages/_about/settings",
+                "pages": 6,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "Analytics Dashboard",
+                    "path": "bash-365.com/pages/_about/settings/analytics.md",
+                    "rel": "pages/_about/settings/analytics.md",
+                    "icon": "material/chart-line"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Collection Manager",
+                    "path": "bash-365.com/pages/_about/settings/collections.md",
+                    "rel": "pages/_about/settings/collections.md",
+                    "icon": "material/folder-multiple"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Configuration Utility",
+                    "path": "bash-365.com/pages/_about/settings/config.md",
+                    "rel": "pages/_about/settings/config.md",
+                    "icon": "material/cog"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Environment & Build Info",
+                    "path": "bash-365.com/pages/_about/settings/environment.md",
+                    "rel": "pages/_about/settings/environment.md",
+                    "icon": "material/server-network"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Navigation Editor",
+                    "path": "bash-365.com/pages/_about/settings/navigation.md",
+                    "rel": "pages/_about/settings/navigation.md",
+                    "icon": "material/sign-direction"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Theme Customizer",
+                    "path": "bash-365.com/pages/_about/settings/theme.md",
+                    "rel": "pages/_about/settings/theme.md",
+                    "icon": "material/palette"
+                  }
+                ]
+              },
+              {
+                "type": "section",
+                "title": "Site",
+                "rel": "pages/_about/site",
+                "pages": 2,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "Configuration (Legacy)",
+                    "path": "bash-365.com/pages/_about/site/config.md",
+                    "rel": "pages/_about/site/config.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Sitemap",
+                    "path": "bash-365.com/pages/_about/site/sitemap.md",
+                    "rel": "pages/_about/site/sitemap.md"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Case studies",
+            "rel": "pages/_case-studies",
+            "index": "bash-365.com/pages/_case-studies/index.md",
+            "pages": 7,
+            "children": [
+              {
+                "type": "page",
+                "title": "Case studies",
+                "path": "bash-365.com/pages/_case-studies/index.md",
+                "rel": "pages/_case-studies/index.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Automating accounts payable and bank interfaces",
+                "path": "bash-365.com/pages/_case-studies/ap-automation-bank-interfaces.md",
+                "rel": "pages/_case-studies/ap-automation-bank-interfaces.md"
+              },
+              {
+                "type": "page",
+                "title": "Consolidated reporting across multiple ERP systems",
+                "path": "bash-365.com/pages/_case-studies/multi-erp-financial-consolidation.md",
+                "rel": "pages/_case-studies/multi-erp-financial-consolidation.md"
+              },
+              {
+                "type": "page",
+                "title": "From Mfg/Pro to QAD Enterprise Edition without losing data",
+                "path": "bash-365.com/pages/_case-studies/qad-mfgpro-upgrade.md",
+                "rel": "pages/_case-studies/qad-mfgpro-upgrade.md"
+              },
+              {
+                "type": "page",
+                "title": "Getting shop-floor data into the ERP without paper",
+                "path": "bash-365.com/pages/_case-studies/shop-floor-data-syteline.md",
+                "rel": "pages/_case-studies/shop-floor-data-syteline.md"
+              },
+              {
+                "type": "page",
+                "title": "One reporting layer over every general ledger",
+                "path": "bash-365.com/pages/_case-studies/gl-data-warehouse-reporting.md",
+                "rel": "pages/_case-studies/gl-data-warehouse-reporting.md"
+              },
+              {
+                "type": "page",
+                "title": "QuickBooks cleanup and inventory tracking for a distributor",
+                "path": "bash-365.com/pages/_case-studies/quickbooks-distributor-cleanup.md",
+                "rel": "pages/_case-studies/quickbooks-distributor-cleanup.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Services",
+            "rel": "pages/_services",
+            "index": "bash-365.com/pages/_services/index.md",
+            "pages": 9,
+            "children": [
+              {
+                "type": "page",
+                "title": "Services",
+                "path": "bash-365.com/pages/_services/index.md",
+                "rel": "pages/_services/index.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "AI solutions and intelligent automation",
+                "path": "bash-365.com/pages/_services/ai.md",
+                "rel": "pages/_services/ai.md"
+              },
+              {
+                "type": "page",
+                "title": "Cloud architecture",
+                "path": "bash-365.com/pages/_services/cloud.md",
+                "rel": "pages/_services/cloud.md"
+              },
+              {
+                "type": "page",
+                "title": "Data and BI",
+                "path": "bash-365.com/pages/_services/data.md",
+                "rel": "pages/_services/data.md"
+              },
+              {
+                "type": "page",
+                "title": "ERP consulting",
+                "path": "bash-365.com/pages/_services/erp.md",
+                "rel": "pages/_services/erp.md"
+              },
+              {
+                "type": "page",
+                "title": "Finance tech",
+                "path": "bash-365.com/pages/_services/fintech.md",
+                "rel": "pages/_services/fintech.md"
+              },
+              {
+                "type": "page",
+                "title": "IT strategy",
+                "path": "bash-365.com/pages/_services/strat.md",
+                "rel": "pages/_services/strat.md"
+              },
+              {
+                "type": "page",
+                "title": "Managed IT services",
+                "path": "bash-365.com/pages/_services/managed-it.md",
+                "rel": "pages/_services/managed-it.md"
+              },
+              {
+                "type": "page",
+                "title": "Software development",
+                "path": "bash-365.com/pages/_services/dev.md",
+                "rel": "pages/_services/dev.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Toolkit",
+            "rel": "pages/_toolkit",
+            "pages": 28,
+            "children": [
+              {
+                "type": "page",
+                "title": "The BASH engagement method",
+                "path": "bash-365.com/pages/_toolkit/engagement-method.md",
+                "rel": "pages/_toolkit/engagement-method.md",
+                "order": 10.0
+              },
+              {
+                "type": "page",
+                "title": "The small-business IT foundation",
+                "path": "bash-365.com/pages/_toolkit/it-foundations.md",
+                "rel": "pages/_toolkit/it-foundations.md",
+                "order": 10.0
+              },
+              {
+                "type": "page",
+                "title": "The deterministic-first doctrine",
+                "path": "bash-365.com/pages/_toolkit/deterministic-first.md",
+                "rel": "pages/_toolkit/deterministic-first.md",
+                "order": 15.0
+              },
+              {
+                "type": "page",
+                "title": "Running an AI-native consulting practice",
+                "path": "bash-365.com/pages/_toolkit/ai-native-practice.md",
+                "rel": "pages/_toolkit/ai-native-practice.md",
+                "order": 18.0
+              },
+              {
+                "type": "page",
+                "title": "Adopting AI in your business without losing control",
+                "path": "bash-365.com/pages/_toolkit/adopting-ai.md",
+                "rel": "pages/_toolkit/adopting-ai.md",
+                "order": 20.0
+              },
+              {
+                "type": "page",
+                "title": "Production AI: RAG, agents, guardrails, and evals",
+                "path": "bash-365.com/pages/_toolkit/production-ai.md",
+                "rel": "pages/_toolkit/production-ai.md",
+                "order": 20.0
+              },
+              {
+                "type": "page",
+                "title": "The preview image pipeline",
+                "path": "bash-365.com/pages/_toolkit/preview-image-pipeline.md",
+                "rel": "pages/_toolkit/preview-image-pipeline.md",
+                "order": 20.0
+              },
+              {
+                "type": "page",
+                "title": "Building a native Claude context framework",
+                "path": "bash-365.com/pages/_toolkit/claude-context-framework.md",
+                "rel": "pages/_toolkit/claude-context-framework.md",
+                "order": 22.0
+              },
+              {
+                "type": "page",
+                "title": "Easy but hard: qualifying as a BASH partner",
+                "path": "bash-365.com/pages/_toolkit/qualification.md",
+                "rel": "pages/_toolkit/qualification.md",
+                "order": 25.0
+              },
+              {
+                "type": "page",
+                "title": "Cloud landing zones and infrastructure as code",
+                "path": "bash-365.com/pages/_toolkit/cloud-landing-zones.md",
+                "rel": "pages/_toolkit/cloud-landing-zones.md",
+                "order": 30.0
+              },
+              {
+                "type": "page",
+                "title": "Moving to the cloud: a small-business playbook",
+                "path": "bash-365.com/pages/_toolkit/cloud-migration.md",
+                "rel": "pages/_toolkit/cloud-migration.md",
+                "order": 30.0
+              },
+              {
+                "type": "page",
+                "title": "Google Workspace to Microsoft 365 migration",
+                "path": "bash-365.com/pages/_toolkit/google-workspace-to-microsoft-365.md",
+                "rel": "pages/_toolkit/google-workspace-to-microsoft-365.md",
+                "order": 35.0
+              },
+              {
+                "type": "page",
+                "title": "ERP implementation architecture",
+                "path": "bash-365.com/pages/_toolkit/erp-architecture.md",
+                "rel": "pages/_toolkit/erp-architecture.md",
+                "order": 40.0
+              },
+              {
+                "type": "page",
+                "title": "Outgrowing QuickBooks: is it time for ERP?",
+                "path": "bash-365.com/pages/_toolkit/outgrowing-quickbooks.md",
+                "rel": "pages/_toolkit/outgrowing-quickbooks.md",
+                "order": 40.0
+              },
+              {
+                "type": "page",
+                "title": "Closing your books faster with automation",
+                "path": "bash-365.com/pages/_toolkit/faster-close.md",
+                "rel": "pages/_toolkit/faster-close.md",
+                "order": 50.0
+              },
+              {
+                "type": "page",
+                "title": "Record-to-report automation and controls",
+                "path": "bash-365.com/pages/_toolkit/record-to-report.md",
+                "rel": "pages/_toolkit/record-to-report.md",
+                "order": 50.0
+              },
+              {
+                "type": "page",
+                "title": "From spreadsheets to dashboards",
+                "path": "bash-365.com/pages/_toolkit/spreadsheets-to-dashboards.md",
+                "rel": "pages/_toolkit/spreadsheets-to-dashboards.md",
+                "order": 60.0
+              },
+              {
+                "type": "page",
+                "title": "The modern data stack, end to end",
+                "path": "bash-365.com/pages/_toolkit/modern-data-stack.md",
+                "rel": "pages/_toolkit/modern-data-stack.md",
+                "order": 60.0
+              },
+              {
+                "type": "page",
+                "title": "Integration architecture: APIs, events, legacy",
+                "path": "bash-365.com/pages/_toolkit/integration-architecture.md",
+                "rel": "pages/_toolkit/integration-architecture.md",
+                "order": 70.0
+              },
+              {
+                "type": "page",
+                "title": "Making your software talk to each other",
+                "path": "bash-365.com/pages/_toolkit/system-integrations.md",
+                "rel": "pages/_toolkit/system-integrations.md",
+                "order": 70.0
+              },
+              {
+                "type": "page",
+                "title": "Constellation: any shape as interactive light",
+                "path": "bash-365.com/pages/_toolkit/constellation-engine.md",
+                "rel": "pages/_toolkit/constellation-engine.md",
+                "order": 72.0
+              },
+              {
+                "type": "page",
+                "title": "Reviving a legacy system without losing what it knows",
+                "path": "bash-365.com/pages/_toolkit/legacy-system-revival.md",
+                "rel": "pages/_toolkit/legacy-system-revival.md",
+                "order": 75.0
+              },
+              {
+                "type": "page",
+                "title": "Building a 12-month IT roadmap",
+                "path": "bash-365.com/pages/_toolkit/it-roadmap.md",
+                "rel": "pages/_toolkit/it-roadmap.md",
+                "order": 80.0
+              },
+              {
+                "type": "page",
+                "title": "Security architecture for small business",
+                "path": "bash-365.com/pages/_toolkit/security-architecture.md",
+                "rel": "pages/_toolkit/security-architecture.md",
+                "order": 80.0
+              },
+              {
+                "type": "page",
+                "title": "The security baseline every small business needs",
+                "path": "bash-365.com/pages/_toolkit/security-baseline.md",
+                "rel": "pages/_toolkit/security-baseline.md",
+                "order": 90.0
+              },
+              {
+                "type": "page",
+                "title": "Backups and recovery that actually work",
+                "path": "bash-365.com/pages/_toolkit/backup-and-recovery.md",
+                "rel": "pages/_toolkit/backup-and-recovery.md",
+                "order": 95.0
+              },
+              {
+                "type": "page",
+                "title": "The BASH toolkit for partners",
+                "path": "bash-365.com/pages/_toolkit/partners.md",
+                "rel": "pages/_toolkit/partners.md"
+              },
+              {
+                "type": "page",
+                "title": "The BASH toolkit for your business",
+                "path": "bash-365.com/pages/_toolkit/business.md",
+                "rel": "pages/_toolkit/business.md"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Prompt Orchestrator",
+        "rel": "extension",
+        "index": "bash-365.com/extension/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Prompt Orchestrator",
+            "path": "bash-365.com/extension/README.md",
+            "rel": "extension/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Prompt Orchestrator quickstart",
+            "path": "bash-365.com/extension/QUICKSTART.md",
+            "rel": "extension/QUICKSTART.md"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Scripts",
+        "rel": "scripts",
+        "index": "bash-365.com/scripts/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Scripts",
+            "path": "bash-365.com/scripts/README.md",
+            "rel": "scripts/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Features",
+            "path": "bash-365.com/scripts/features/posthog/README.md",
+            "rel": "scripts/features/posthog/README.md",
+            "folder": "scripts/features"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -42,5 +42,6 @@ title: SCHEMA Protocol
 
 - [[brain/projects/it-journey|IT Journey]] (2)
 - [[brain/projects/bamr87|Fleet Hub]] (1)
+- [[brain/projects/bash-365.com|BASH Consulting]] (1)
 - [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (1)

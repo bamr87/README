@@ -15,6 +15,18 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
+- 2026-11-27 [[brain/projects/csv-vscoode|CSV Grid Editor]]: +21 ~0 -0
+    - [[csv-vscoode/AGENTS|csv-vscoode]]
+    - [[csv-vscoode/CHANGELOG|Changelog]]
+    - [[csv-vscoode/CLAUDE|csv-vscoode]]
+- 2026-11-27 [[brain/projects/bash-365-apex|Apex redirect]]: +16 ~0 -0
+    - [[bash-365-apex/AGENTS|bash-365-apex]]
+    - [[bash-365-apex/CHANGELOG|Changelog]]
+    - [[bash-365-apex/CLAUDE|bash-365-apex]]
+- 2026-11-29 [[brain/projects/bash-365.com|BASH Consulting]]: +119 ~0 -0
+    - [[bash-365.com/AGENTS|AGENTS.md — AI Agent Guide for bash-365.com]]
+    - [[bash-365.com/CHANGELOG|Change Log]]
+    - [[bash-365.com/CLAUDE|bash-365.com]]
 - 2026-11-27 [[brain/projects/zer0-CMS|Zer0 CMS]]: +4 ~23 -469
     - [[zer0-CMS/content/switches/README|`switches/` — the content outlets' switches]]
     - [[zer0-CMS/docs/adr/0012-content-lives-in-lifehacker|ADR 0012 — Content lives in lifehacker.dev: five content sites leave this repository for its agencies, and zer0-CMS is the platform that manages them]]
@@ -41,17 +53,6 @@ Read this first. It holds what moved lately and what everything else connects th
     - [[githubai/app/identity/README|The agent identity App]]
     - [[githubai/docs/adr/0006-agent-identity-app|ADR 0006 — The agent identity App: one GitHub identity the maintainer owns, for everything the agents write]]
     - [[githubai/AGENTS|githubai]]
-- 2026-11-27 [[brain/projects/djangoerp|Django ERP]]: +0 ~2 -0
-    - [[djangoerp/AGENTS|djangoerp]]
-    - [[djangoerp/README|DjangoERP]]
-- 2026-11-28 [[brain/projects/cv-pro|CV Pro]]: +0 ~8 -0
-    - [[cv-pro/CHANGELOG|Changelog]]
-    - [[cv-pro/app/CV_BUILDER_FEATURES|CV Builder - Features & Functions Documentation]]
-    - [[cv-pro/app/PRD|CV Builder - Product Requirements Document]]
-- 2026-11-30 [[brain/projects/bamr87.github.io|Personal Site]]: +2 ~3 -0
-    - [[bamr87.github.io/src/beit-shawarma/OWNER-REVIEW|Owner review before launch]]
-    - [[bamr87.github.io/src/beit-shawarma/README|Beit Shawarma website]]
-    - [[bamr87.github.io/AGENTS|bamr87.github.io]]
 
 ## Most linked pages
 
@@ -73,18 +74,18 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Cross-repository concepts
 
-- [[brain/concepts/security|Security]] (8 projects)
-- [[brain/concepts/jekyll|Jekyll]] (6 projects)
+- [[brain/concepts/security|Security]] (9 projects)
+- [[brain/concepts/jekyll|Jekyll]] (7 projects)
+- [[brain/concepts/governance|Governance]] (7 projects)
+- [[brain/concepts/open-source|Open Source]] (7 projects)
+- [[brain/concepts/ai|AI]] (6 projects)
+- [[brain/concepts/python|Python]] (6 projects)
 - [[brain/concepts/github-actions|Github Actions]] (6 projects)
-- [[brain/concepts/governance|Governance]] (6 projects)
-- [[brain/concepts/open-source|Open Source]] (6 projects)
-- [[brain/concepts/ai|AI]] (5 projects)
-- [[brain/concepts/python|Python]] (5 projects)
+- [[brain/concepts/architecture|Architecture]] (6 projects)
+- [[brain/concepts/automation|Automation]] (5 projects)
+- [[brain/concepts/bash|Bash]] (5 projects)
 - [[brain/concepts/search|Search]] (5 projects)
-- [[brain/concepts/architecture|Architecture]] (5 projects)
-- [[brain/concepts/linux|Linux]] (4 projects)
-- [[brain/concepts/automation|Automation]] (4 projects)
-- [[brain/concepts/navigation|Navigation]] (4 projects)
-- [[brain/concepts/github-pages|Github Pages]] (4 projects)
-- [[brain/concepts/bootstrap|Bootstrap]] (4 projects)
-- [[brain/concepts/setup|Setup]] (4 projects)
+- [[brain/concepts/github|Github]] (5 projects)
+- [[brain/concepts/privacy|Privacy]] (5 projects)
+- [[brain/concepts/observability|Observability]] (5 projects)
+- [[brain/concepts/infrastructure|Infrastructure]] (5 projects)

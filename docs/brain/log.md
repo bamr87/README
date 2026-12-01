@@ -15,6 +15,9 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 
 | Date | Project | Commit | Added | Changed | Removed |
 |---|---|---|---:|---:|---:|
+| 2026-11-27 | [[brain/projects/csv-vscoode\|CSV Grid Editor]] | `6978098dffd7` | 21 | 0 | 0 |
+| 2026-11-27 | [[brain/projects/bash-365-apex\|Apex redirect]] | `3dc5fb6fcf06` | 16 | 0 | 0 |
+| 2026-11-29 | [[brain/projects/bash-365.com\|BASH Consulting]] | `aae9a325aa1f` | 119 | 0 | 0 |
 | 2026-11-27 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `092d9e7191ba` | 4 | 23 | 469 |
 | 2026-11-27 | [[brain/projects/SCHEMA\|SCHEMA Protocol]] | `81b84ce7ce5e` | 0 | 3 | 0 |
 | 2026-11-28 | [[brain/projects/ocrmd\|OCRmd]] | `d865d448d053` | 4 | 11 | 0 |

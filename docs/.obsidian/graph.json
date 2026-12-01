@@ -168,6 +168,27 @@
         "rgb": 16766287
       },
       "query": "path:\"zpl-viewer/\""
+    },
+    {
+      "color": {
+        "a": 1,
+        "rgb": 5227511
+      },
+      "query": "path:\"bash-365.com/\""
+    },
+    {
+      "color": {
+        "a": 1,
+        "rgb": 6056896
+      },
+      "query": "path:\"bash-365-apex/\""
+    },
+    {
+      "color": {
+        "a": 1,
+        "rgb": 2533018
+      },
+      "query": "path:\"csv-vscoode/\""
     }
   ],
   "linkDistance": 120,

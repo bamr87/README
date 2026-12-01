@@ -50,5 +50,4 @@ title: Terminal
 - [[brain/concepts/bash|Bash]] (16 shared pages)
 - [[brain/concepts/productivity|Productivity]] (5 shared pages)
 - [[brain/concepts/shortcuts|Shortcuts]] (4 shared pages)
-- [[brain/concepts/zsh|ZSH]] (4 shared pages)
 - [[brain/concepts/linux-fundamentals|Linux Fundamentals]] (2 shared pages)

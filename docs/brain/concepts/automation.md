@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 71
-projects: 4
+pages: 78
+projects: 5
 tags:
 - brain/concept
 title: Automation
@@ -17,7 +17,7 @@ title: Automation
 # Automation
 
 > [!abstract] Summary
-> 71 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, Gitorio) cover this subject.
+> 78 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -64,6 +64,16 @@ title: Automation
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/dependency-updates|Dependency Updates]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2025-01-25-ai-tools-productivity|10 AI Tools That Will Transform Your Productivity in 2025]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (7)
+
+- [[bash-365.com/pages/_toolkit/ai-native-practice|Running an AI-native consulting practice]]
+- [[bash-365.com/pages/_toolkit/deterministic-first|The deterministic-first doctrine]]
+- [[bash-365.com/pages/_toolkit/faster-close|Closing your books faster with automation]]
+- [[bash-365.com/pages/_toolkit/system-integrations|Making your software talk to each other]]
+- [[bash-365.com/pages/_services/dev|Software development]]
+- [[bash-365.com/pages/_toolkit/adopting-ai|Adopting AI in your business without losing control]]
+- [[bash-365.com/pages/_toolkit/preview-image-pipeline|The preview image pipeline]]
+
 ### [[brain/projects/gitorio|Gitorio]] (1)
 
 - [[gitorio/packages/git-with-the-program/posts/2026-10-03-self-maintaining-repo|The Self-Maintaining Repo: Letting AI Write the Words, Never the Rules]]
@@ -72,9 +82,9 @@ title: Automation
 
 - [[brain/concepts/ci-cd|CI CD]] (23 shared pages)
 - [[brain/concepts/github-actions|Github Actions]] (15 shared pages)
+- [[brain/concepts/jekyll|Jekyll]] (9 shared pages)
 - [[brain/concepts/bash|Bash]] (8 shared pages)
-- [[brain/concepts/jekyll|Jekyll]] (8 shared pages)
+- [[brain/concepts/ai|AI]] (7 shared pages)
 - [[brain/concepts/claude-code|Claude Code]] (5 shared pages)
 - [[brain/concepts/devops|Devops]] (5 shared pages)
-- [[brain/concepts/ai|AI]] (4 shared pages)
 - [[brain/concepts/copilot|Copilot]] (4 shared pages)

@@ -47,4 +47,5 @@ title: Physics
 ## Related concepts
 
 - [[brain/concepts/technology|Technology]] (3 shared pages)
+- [[brain/concepts/discovery|Discovery]] (2 shared pages)
 - [[brain/concepts/research|Research]] (2 shared pages)

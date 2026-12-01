@@ -41,4 +41,3 @@ title: Mathjax
 ## Related concepts
 
 - [[brain/concepts/jekyll|Jekyll]] (4 shared pages)
-- [[brain/concepts/latex|Latex]] (4 shared pages)

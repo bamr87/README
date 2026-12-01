@@ -1,0 +1,103 @@
+{
+  "corpus": {
+    "file_count": 21,
+    "fingerprint": "144a9841152b491c",
+    "path": "docs/csv-vscoode",
+    "present": true,
+    "total_bytes": 101478
+  },
+  "engine_version": "1.0.0",
+  "identity": {
+    "headings": [
+      "Why",
+      "Features",
+      "Getting started",
+      "Documentation",
+      "Commands",
+      "Settings",
+      "Requirements",
+      "Built with",
+      "Contributing",
+      "License"
+    ],
+    "readme": "README.md",
+    "summary": "Open CSV, TSV and other delimited files in a spreadsheet-style grid inside VS Code. Edit cells with real undo and save, filter columns the way Excel does, query the file with SQL, and turn repeated cleanup into pipelines you can re-run.",
+    "title": "CSV Grid Editor"
+  },
+  "key_docs": [
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "docs/pipelines.md",
+    "docs/FEATURE-PARITY.md",
+    "docs/grid-editor.md"
+  ],
+  "navigation": {
+    "browse": "docs/browse/csv-vscoode.md",
+    "fingerprint": "eb93bf97dcb23483",
+    "index": "csv-vscoode/README.md",
+    "max_depth": 3,
+    "pages": 21,
+    "present": true,
+    "sections": 2,
+    "skipped": 0,
+    "title": "CSV Grid Editor",
+    "top_sections": [
+      {
+        "index": "csv-vscoode/docs/README.md",
+        "pages": 14,
+        "path": "docs",
+        "title": "Documentation",
+        "type": "section"
+      }
+    ],
+    "tree": "context/nav/csv-vscoode.json"
+  },
+  "project": {
+    "branch": null,
+    "external": false,
+    "kind": "tooling",
+    "name": "csv-vscoode",
+    "registry_description": "CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines.",
+    "repo": "bash-365/csv-vscoode",
+    "status": "active",
+    "topics": [
+      "vscode",
+      "csv",
+      "typescript"
+    ],
+    "url": "https://github.com/bash-365/csv-vscoode"
+  },
+  "rollups": {},
+  "schema_version": "1.0",
+  "signals": {
+    "has_agents_md": true,
+    "has_changelog": true,
+    "has_claude_md": true,
+    "has_contributing": true,
+    "has_schema_md": false,
+    "has_security_policy": false
+  },
+  "structure": {
+    "root_docs": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CLAUDE.md",
+      "CONTRIBUTING.md",
+      "PUBLISHING.md",
+      "README.md"
+    ],
+    "top_dirs": [
+      {
+        "doc_count": 14,
+        "name": "docs"
+      },
+      {
+        "doc_count": 1,
+        "name": "site"
+      }
+    ]
+  }
+}
