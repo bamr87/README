@@ -62,4 +62,5 @@ title: Search
 - [[brain/concepts/seo|SEO]] (6 shared pages)
 - [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/meta|Meta]] (3 shared pages)
+- [[brain/concepts/discovery|Discovery]] (2 shared pages)
 - [[brain/concepts/web|WEB]] (2 shared pages)

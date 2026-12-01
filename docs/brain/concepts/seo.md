@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 29
-projects: 3
+pages: 30
+projects: 4
 tags:
 - brain/concept
 title: SEO
@@ -17,7 +17,7 @@ title: SEO
 # SEO
 
 > [!abstract] Summary
-> 29 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 30 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, BASH Consulting, IT Journey) cover this subject.
 
 ## Across the fleet
 
@@ -46,17 +46,21 @@ title: SEO
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/seo/aieo|AIEO — AI Engine Optimization]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/customization/author-profiles|Author Profiles and About-the-Author Bylines]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/preview-image-pipeline|The preview image pipeline]]
+
 ### [[brain/projects/it-journey|IT Journey]] (1)
 
 - [[it-journey/pages/_quests/0001/seo-optimization|SEO & AI-Citability: Meta Tags, Structured Data & E-E-A-T]]
 
 ## Related concepts
 
+- [[brain/concepts/ai|AI]] (6 shared pages)
 - [[brain/concepts/meta|Meta]] (6 shared pages)
 - [[brain/concepts/search|Search]] (6 shared pages)
 - [[brain/concepts/sitemap|Sitemap]] (6 shared pages)
-- [[brain/concepts/ai|AI]] (5 shared pages)
 - [[brain/concepts/configuration|Configuration]] (4 shared pages)
+- [[brain/concepts/accessibility|Accessibility]] (3 shared pages)
 - [[brain/concepts/collections|Collections]] (3 shared pages)
 - [[brain/concepts/glossary|Glossary]] (3 shared pages)
-- [[brain/concepts/navigation|Navigation]] (3 shared pages)

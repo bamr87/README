@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 9
-projects: 3
+pages: 10
+projects: 4
 tags:
 - brain/concept
 title: Planning
@@ -16,7 +16,7 @@ title: Planning
 # Planning
 
 > [!abstract] Summary
-> 9 pages across 3 projects (Zer0 Mistakes, IT Journey, Zer0 CMS) cover this subject.
+> 10 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -38,6 +38,11 @@ title: Planning
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/business/2026-04-28-scenario-planning-for-small-teams|Scenario Planning for Small Teams: A Practical Operating Rhythm]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/world/2026-04-28-local-resilience-networks|Local Resilience Networks: How Communities Coordinate Before a Crisis]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/it-roadmap|Building a 12-month IT roadmap]]
+
 ## Related concepts
 
+- [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/strategy|Strategy]] (3 shared pages)

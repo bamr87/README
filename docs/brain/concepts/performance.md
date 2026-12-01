@@ -52,5 +52,4 @@ title: Performance
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
 - [[brain/concepts/navigation|Navigation]] (3 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (3 shared pages)
-- [[brain/concepts/ui|UI]] (3 shared pages)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (2 shared pages)

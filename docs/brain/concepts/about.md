@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 5
-projects: 3
+pages: 6
+projects: 4
 tags:
 - brain/concept
 title: About
@@ -16,7 +16,7 @@ title: About
 # About
 
 > [!abstract] Summary
-> 5 pages across 3 projects (IT Journey, Zer0 Mistakes, Personal Site) cover this subject.
+> 6 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -33,6 +33,10 @@ title: About
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 
 - [[bamr87.github.io/pages/_about/about|About]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/about|BASH Consulting]]
 
 ## Related concepts
 

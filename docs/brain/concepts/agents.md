@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 6
-projects: 4
+pages: 8
+projects: 5
 tags:
 - brain/concept
 title: Agents
@@ -16,7 +16,7 @@ title: Agents
 # Agents
 
 > [!abstract] Summary
-> 6 pages across 4 projects (Zer0 Mistakes, SCHEMA Protocol, IT Journey, Zer0 CMS) cover this subject.
+> 8 pages across 5 projects (Zer0 Mistakes, BASH Consulting, SCHEMA Protocol, IT Journey) cover this subject.
 
 ## Across the fleet
 
@@ -25,6 +25,11 @@ title: Agents
 - [[zer0-mistakes/docs/constitution|zer0-mistakes Constitution]]
 - [[zer0-mistakes/fr/docs/development/agents|AGENTS.md — Point d'entrée pour agents IA multi-outils]]
 - [[zer0-mistakes/pages/_docs/development/agents|AGENTS.md — Cross-Tool AI Agent Entry Point]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (2)
+
+- [[bash-365.com/pages/_toolkit/claude-context-framework|Building a native Claude context framework]]
+- [[bash-365.com/pages/_toolkit/production-ai|Production AI: RAG, agents, guardrails, and evals]]
 
 ### [[brain/projects/SCHEMA|SCHEMA Protocol]] (1)
 
@@ -40,5 +45,6 @@ title: Agents
 
 ## Related concepts
 
-- [[brain/concepts/ai|AI]] (3 shared pages)
+- [[brain/concepts/ai|AI]] (4 shared pages)
 - [[brain/concepts/copilot|Copilot]] (3 shared pages)
+- [[brain/concepts/governance|Governance]] (2 shared pages)

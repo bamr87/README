@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 249
-projects: 8
+pages: 255
+projects: 9
 tags:
 - brain/concept
 title: Security
@@ -17,7 +17,7 @@ title: Security
 # Security
 
 > [!abstract] Summary
-> 249 pages across 8 projects (Lifehacker, IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 255 pages across 9 projects (Lifehacker, IT Journey, Zer0 Mistakes, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -63,6 +63,15 @@ title: Security
 - [[zer0-mistakes/pages/_posts/2026-06-16-favicon-ico-unlocked-door-to-collapse|Your favicon.ico Is an Unlocked Door to Total Collapse]]
 - [[zer0-mistakes/pages/_posts/2026-06-18-trailing-slash-that-could-end-your-company|The Trailing Slash That Could End Your Entire Company]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (6)
+
+- [[bash-365.com/pages/_toolkit/it-foundations|The small-business IT foundation]]
+- [[bash-365.com/pages/_toolkit/security-architecture|Security architecture for small business]]
+- [[bash-365.com/pages/_toolkit/backup-and-recovery|Backups and recovery that actually work]]
+- [[bash-365.com/pages/_toolkit/cloud-migration|Moving to the cloud: a small-business playbook]]
+- [[bash-365.com/pages/_toolkit/security-baseline|The security baseline every small business needs]]
+- [[bash-365.com/pages/_services/managed-it|Managed IT services]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (4)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/security|Security Scanning]]
@@ -89,10 +98,10 @@ title: Security
 ## Related concepts
 
 - [[brain/concepts/linux|Linux]] (222 shared pages)
-- [[brain/concepts/ctf|CTF]] (221 shared pages)
-- [[brain/concepts/wargames|Wargames]] (221 shared pages)
 - [[brain/concepts/threat-modeling|Threat Modeling]] (7 shared pages)
 - [[brain/concepts/web|WEB]] (6 shared pages)
 - [[brain/concepts/level-1011-security-compliance|Level 1011 - Security & Compliance]] (5 shared pages)
 - [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/github-actions|Github Actions]] (3 shared pages)
+- [[brain/concepts/http|Http]] (3 shared pages)
+- [[brain/concepts/security-fundamentals-cia-triad-and-defense-in-depth-strategies|Security Fundamentals: CIA Triad and Defense in Depth Strategies]] (3 shared pages)

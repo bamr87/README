@@ -61,6 +61,7 @@ title: Personal Site
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (20)
 - [[brain/projects/zer0-CMS|Zer0 CMS]] (19)
 - [[brain/projects/it-journey|IT Journey]] (18)
+- [[brain/projects/bash-365.com|BASH Consulting]] (6)
 - [[brain/projects/lifehacker.dev|Lifehacker]] (5)
 - [[brain/projects/bashos|BashOS]] (3)
 - [[brain/projects/bamr87|Fleet Hub]] (2)

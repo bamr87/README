@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 126
-projects: 6
+pages: 127
+projects: 7
 tags:
 - brain/concept
 title: Jekyll
@@ -17,7 +17,7 @@ title: Jekyll
 # Jekyll
 
 > [!abstract] Summary
-> 126 pages across 6 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> 127 pages across 7 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
 
 ## Across the fleet
 
@@ -89,13 +89,17 @@ title: Jekyll
 
 - [[bamr87/pages/posts/2026-06-05-welcome|Welcome to the new site]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/preview-image-pipeline|The preview image pipeline]]
+
 ## Related concepts
 
 - [[brain/concepts/docker|Docker]] (27 shared pages)
 - [[brain/concepts/beginner|Beginner]] (12 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (12 shared pages)
 - [[brain/concepts/ruby|Ruby]] (10 shared pages)
+- [[brain/concepts/automation|Automation]] (9 shared pages)
 - [[brain/concepts/frontend|Frontend]] (9 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (9 shared pages)
-- [[brain/concepts/automation|Automation]] (8 shared pages)
 - [[brain/concepts/devops|Devops]] (8 shared pages)

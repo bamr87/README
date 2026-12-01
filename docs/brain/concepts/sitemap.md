@@ -45,3 +45,4 @@ title: Sitemap
 - [[brain/concepts/seo|SEO]] (6 shared pages)
 - [[brain/concepts/navigation|Navigation]] (4 shared pages)
 - [[brain/concepts/meta|Meta]] (3 shared pages)
+- [[brain/concepts/discovery|Discovery]] (2 shared pages)

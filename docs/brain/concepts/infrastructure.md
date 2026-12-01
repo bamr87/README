@@ -1,11 +1,12 @@
 ---
 aliases:
+- Infrastructure
 - infrastructure
 category: brain
 generated: true
 kind: concept
-pages: 9
-projects: 4
+pages: 10
+projects: 5
 tags:
 - brain/concept
 title: Infrastructure
@@ -16,7 +17,7 @@ title: Infrastructure
 # Infrastructure
 
 > [!abstract] Summary
-> 9 pages across 4 projects (Lifehacker, IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 10 pages across 5 projects (Lifehacker, IT Journey, Zer0 Mistakes, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -37,10 +38,16 @@ title: Infrastructure
 - [[zer0-mistakes/fr/posts/world/2026-04-28-urban-resilience-extreme-heat|Résilience urbaine : comment les villes se préparent à la chaleur extrême]]
 - [[zer0-mistakes/pages/_posts/world/2026-04-28-urban-resilience-extreme-heat|Urban Resilience: How Cities Prepare for Extreme Heat]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_services/cloud|Cloud architecture]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/world/2026-04-28-urban-resilience-extreme-heat|Urban Resilience: How Cities Prepare for Extreme Heat]]
 
 ## Related concepts
 
+- [[brain/concepts/aws|AWS]] (3 shared pages)
 - [[brain/concepts/public-health|Public Health]] (3 shared pages)
+- [[brain/concepts/azure|Azure]] (2 shared pages)

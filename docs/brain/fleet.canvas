@@ -12,6 +12,11 @@
   },
   {
    "fromNode": "c-security",
+   "id": "e-security-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-security",
    "id": "e-security-bashos",
    "toNode": "p-bashos"
   },
@@ -47,6 +52,11 @@
   },
   {
    "fromNode": "c-jekyll",
+   "id": "e-jekyll-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-jekyll",
    "id": "e-jekyll-it-journey",
    "toNode": "p-it-journey"
   },
@@ -66,39 +76,14 @@
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-bamr87",
-   "toNode": "p-bamr87"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-github-actions",
-   "id": "e-github-actions-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
    "fromNode": "c-governance",
    "id": "e-governance-bamr87",
    "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-bash-365-com",
+   "toNode": "p-bash-365-com"
   },
   {
    "fromNode": "c-governance",
@@ -132,6 +117,11 @@
   },
   {
    "fromNode": "c-open-source",
+   "id": "e-open-source-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-open-source",
    "id": "e-open-source-bashos",
    "toNode": "p-bashos"
   },
@@ -154,6 +144,11 @@
    "fromNode": "c-open-source",
    "id": "e-open-source-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-bash-365-com",
+   "toNode": "p-bash-365-com"
   },
   {
    "fromNode": "c-ai",
@@ -187,6 +182,11 @@
   },
   {
    "fromNode": "c-python",
+   "id": "e-python-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-python",
    "id": "e-python-fredgar-ai",
    "toNode": "p-fredgar-ai"
   },
@@ -203,6 +203,116 @@
   {
    "fromNode": "c-python",
    "id": "e-python-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-gitorio",
+   "toNode": "p-gitorio"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-github-actions",
+   "id": "e-github-actions-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-bashos",
+   "toNode": "p-bashos"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-architecture",
+   "id": "e-architecture-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-automation",
+   "id": "e-automation-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-automation",
+   "id": "e-automation-gitorio",
+   "toNode": "p-gitorio"
+  },
+  {
+   "fromNode": "c-automation",
+   "id": "e-automation-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-automation",
+   "id": "e-automation-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-automation",
+   "id": "e-automation-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-bash",
+   "id": "e-bash-bamr87-github-io",
+   "toNode": "p-bamr87-github-io"
+  },
+  {
+   "fromNode": "c-bash",
+   "id": "e-bash-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-bash",
+   "id": "e-bash-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-bash",
+   "id": "e-bash-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-bash",
+   "id": "e-bash-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -231,28 +341,128 @@
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-bashos",
-   "toNode": "p-bashos"
+   "fromNode": "c-github",
+   "id": "e-github-bash-365-com",
+   "toNode": "p-bash-365-com"
   },
   {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-it-journey",
+   "fromNode": "c-github",
+   "id": "e-github-gitorio",
+   "toNode": "p-gitorio"
+  },
+  {
+   "fromNode": "c-github",
+   "id": "e-github-it-journey",
    "toNode": "p-it-journey"
   },
   {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-zer0-cms",
+   "fromNode": "c-github",
+   "id": "e-github-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
-   "fromNode": "c-architecture",
-   "id": "e-architecture-zer0-mistakes",
+   "fromNode": "c-github",
+   "id": "e-github-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-privacy",
+   "id": "e-privacy-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-observability",
+   "id": "e-observability-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-observability",
+   "id": "e-observability-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-observability",
+   "id": "e-observability-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-observability",
+   "id": "e-observability-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-observability",
+   "id": "e-observability-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-infrastructure",
+   "id": "e-infrastructure-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-infrastructure",
+   "id": "e-infrastructure-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-infrastructure",
+   "id": "e-infrastructure-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-infrastructure",
+   "id": "e-infrastructure-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-infrastructure",
+   "id": "e-infrastructure-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-agents",
+   "id": "e-agents-schema",
+   "toNode": "p-schema"
+  },
+  {
+   "fromNode": "c-agents",
+   "id": "e-agents-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-agents",
+   "id": "e-agents-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-agents",
+   "id": "e-agents-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-agents",
+   "id": "e-agents-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -274,26 +484,6 @@
    "fromNode": "c-linux",
    "id": "e-linux-lifehacker-dev",
    "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
   },
   {
    "fromNode": "c-navigation",
@@ -376,23 +566,23 @@
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-bash",
-   "id": "e-bash-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
+   "fromNode": "c-seo",
+   "id": "e-seo-bash-365-com",
+   "toNode": "p-bash-365-com"
   },
   {
-   "fromNode": "c-bash",
-   "id": "e-bash-it-journey",
+   "fromNode": "c-seo",
+   "id": "e-seo-it-journey",
    "toNode": "p-it-journey"
   },
   {
-   "fromNode": "c-bash",
-   "id": "e-bash-zer0-cms",
+   "fromNode": "c-seo",
+   "id": "e-seo-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
-   "fromNode": "c-bash",
-   "id": "e-bash-zer0-mistakes",
+   "fromNode": "c-seo",
+   "id": "e-seo-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -434,126 +624,6 @@
    "fromNode": "c-git",
    "id": "e-git-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-github",
-   "id": "e-github-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-github",
-   "id": "e-github-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-github",
-   "id": "e-github-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-github",
-   "id": "e-github-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-markdown",
-   "id": "e-markdown-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
-  },
-  {
-   "fromNode": "c-markdown",
-   "id": "e-markdown-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-markdown",
-   "id": "e-markdown-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-markdown",
-   "id": "e-markdown-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-privacy",
-   "id": "e-privacy-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-privacy",
-   "id": "e-privacy-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-privacy",
-   "id": "e-privacy-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-privacy",
-   "id": "e-privacy-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-web",
-   "id": "e-web-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-web",
-   "id": "e-web-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-web",
-   "id": "e-web-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-web",
-   "id": "e-web-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-yaml",
-   "id": "e-yaml-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-yaml",
-   "id": "e-yaml-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-yaml",
-   "id": "e-yaml-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-yaml",
-   "id": "e-yaml-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-contributing",
-   "id": "e-contributing-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
-  },
-  {
-   "fromNode": "c-contributing",
-   "id": "e-contributing-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-contributing",
-   "id": "e-contributing-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-contributing",
-   "id": "e-contributing-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
   }
  ],
  "nodes": [
@@ -574,8 +644,8 @@
    "id": "p-zer0-mistakes",
    "type": "file",
    "width": 260,
-   "x": 1314,
-   "y": 262
+   "x": 1326,
+   "y": 228
   },
   {
    "color": "5",
@@ -584,8 +654,8 @@
    "id": "p-bashcrawl",
    "type": "file",
    "width": 260,
-   "x": 1152,
-   "y": 537
+   "x": 1198,
+   "y": 476
   },
   {
    "color": "5",
@@ -594,8 +664,8 @@
    "id": "p-scripts",
    "type": "file",
    "width": 260,
-   "x": 894,
-   "y": 769
+   "x": 993,
+   "y": 694
   },
   {
    "color": "5",
@@ -604,8 +674,8 @@
    "id": "p-overthewire-website",
    "type": "file",
    "width": 260,
-   "x": 560,
-   "y": 942
+   "x": 722,
+   "y": 870
   },
   {
    "color": "5",
@@ -614,8 +684,8 @@
    "id": "p-bamr87",
    "type": "file",
    "width": 260,
-   "x": 175,
-   "y": 1042
+   "x": 402,
+   "y": 994
   },
   {
    "color": "5",
@@ -624,8 +694,8 @@
    "id": "p-bamr87-github-io",
    "type": "file",
    "width": 260,
-   "x": -232,
-   "y": 1062
+   "x": 51,
+   "y": 1057
   },
   {
    "color": "5",
@@ -634,8 +704,8 @@
    "id": "p-bashos",
    "type": "file",
    "width": 260,
-   "x": -632,
-   "y": 1001
+   "x": -311,
+   "y": 1057
   },
   {
    "color": "5",
@@ -644,8 +714,8 @@
    "id": "p-cv-pro",
    "type": "file",
    "width": 260,
-   "x": -995,
-   "y": 864
+   "x": -662,
+   "y": 994
   },
   {
    "color": "5",
@@ -654,8 +724,8 @@
    "id": "p-djangoerp",
    "type": "file",
    "width": 260,
-   "x": -1294,
-   "y": 659
+   "x": -982,
+   "y": 870
   },
   {
    "color": "5",
@@ -664,8 +734,8 @@
    "id": "p-fredgar-ai",
    "type": "file",
    "width": 260,
-   "x": -1506,
-   "y": 403
+   "x": -1253,
+   "y": 694
   },
   {
    "color": "5",
@@ -674,8 +744,8 @@
    "id": "p-githubai",
    "type": "file",
    "width": 260,
-   "x": -1616,
-   "y": 115
+   "x": -1458,
+   "y": 476
   },
   {
    "color": "5",
@@ -684,8 +754,8 @@
    "id": "p-gitorio",
    "type": "file",
    "width": 260,
-   "x": -1616,
-   "y": -185
+   "x": -1586,
+   "y": 228
   },
   {
    "color": "5",
@@ -694,8 +764,8 @@
    "id": "p-godotgo",
    "type": "file",
    "width": 260,
-   "x": -1506,
-   "y": -473
+   "x": -1630,
+   "y": -35
   },
   {
    "color": "5",
@@ -704,8 +774,8 @@
    "id": "p-law-ai",
    "type": "file",
    "width": 260,
-   "x": -1294,
-   "y": -729
+   "x": -1586,
+   "y": -298
   },
   {
    "color": "5",
@@ -714,8 +784,8 @@
    "id": "p-lifehacker-dev",
    "type": "file",
    "width": 260,
-   "x": -995,
-   "y": -934
+   "x": -1458,
+   "y": -546
   },
   {
    "color": "5",
@@ -724,8 +794,8 @@
    "id": "p-ocrmd",
    "type": "file",
    "width": 260,
-   "x": -632,
-   "y": -1071
+   "x": -1253,
+   "y": -764
   },
   {
    "color": "5",
@@ -734,8 +804,8 @@
    "id": "p-outbox",
    "type": "file",
    "width": 260,
-   "x": -232,
-   "y": -1132
+   "x": -982,
+   "y": -940
   },
   {
    "color": "5",
@@ -744,8 +814,8 @@
    "id": "p-rewind-arcade",
    "type": "file",
    "width": 260,
-   "x": 175,
-   "y": -1112
+   "x": -662,
+   "y": -1064
   },
   {
    "color": "5",
@@ -754,8 +824,8 @@
    "id": "p-schema",
    "type": "file",
    "width": 260,
-   "x": 560,
-   "y": -1012
+   "x": -311,
+   "y": -1127
   },
   {
    "color": "5",
@@ -764,8 +834,8 @@
    "id": "p-vs-sonic-pi",
    "type": "file",
    "width": 260,
-   "x": 894,
-   "y": -839
+   "x": 51,
+   "y": -1127
   },
   {
    "color": "5",
@@ -774,8 +844,8 @@
    "id": "p-zer0-cms",
    "type": "file",
    "width": 260,
-   "x": 1152,
-   "y": -607
+   "x": 402,
+   "y": -1064
   },
   {
    "color": "5",
@@ -784,8 +854,38 @@
    "id": "p-zpl-viewer",
    "type": "file",
    "width": 260,
-   "x": 1314,
-   "y": -332
+   "x": 722,
+   "y": -940
+  },
+  {
+   "color": "5",
+   "file": "brain/projects/bash-365.com.md",
+   "height": 70,
+   "id": "p-bash-365-com",
+   "type": "file",
+   "width": 260,
+   "x": 993,
+   "y": -764
+  },
+  {
+   "color": "5",
+   "file": "brain/projects/bash-365-apex.md",
+   "height": 70,
+   "id": "p-bash-365-apex",
+   "type": "file",
+   "width": 260,
+   "x": 1198,
+   "y": -546
+  },
+  {
+   "color": "5",
+   "file": "brain/projects/csv-vscoode.md",
+   "height": 70,
+   "id": "p-csv-vscoode",
+   "type": "file",
+   "width": 260,
+   "x": 1326,
+   "y": -298
   },
   {
    "color": "4",
@@ -809,23 +909,13 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/github-actions.md",
-   "height": 60,
-   "id": "c-github-actions",
-   "type": "file",
-   "width": 220,
-   "x": 548,
-   "y": 255
-  },
-  {
-   "color": "4",
    "file": "brain/concepts/governance.md",
    "height": 60,
    "id": "c-governance",
    "type": "file",
    "width": 220,
-   "x": 187,
-   "y": 193
+   "x": 548,
+   "y": 255
   },
   {
    "color": "4",
@@ -834,8 +924,8 @@
    "id": "c-open-source",
    "type": "file",
    "width": 220,
-   "x": 270,
-   "y": 464
+   "x": 187,
+   "y": 193
   },
   {
    "color": "4",
@@ -844,8 +934,8 @@
    "id": "c-ai",
    "type": "file",
    "width": 220,
-   "x": -1,
-   "y": 274
+   "x": 270,
+   "y": 464
   },
   {
    "color": "4",
@@ -854,18 +944,18 @@
    "id": "c-python",
    "type": "file",
    "width": 220,
-   "x": -110,
-   "y": 540
+   "x": -1,
+   "y": 274
   },
   {
    "color": "4",
-   "file": "brain/concepts/search.md",
+   "file": "brain/concepts/github-actions.md",
    "height": 60,
-   "id": "c-search",
+   "id": "c-github-actions",
    "type": "file",
    "width": 220,
-   "x": -219,
-   "y": 274
+   "x": -110,
+   "y": 540
   },
   {
    "color": "4",
@@ -874,18 +964,8 @@
    "id": "c-architecture",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": 464
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/linux.md",
-   "height": 60,
-   "id": "c-linux",
-   "type": "file",
-   "width": 220,
-   "x": -407,
-   "y": 193
+   "x": -219,
+   "y": 274
   },
   {
    "color": "4",
@@ -894,48 +974,8 @@
    "id": "c-automation",
    "type": "file",
    "width": 220,
-   "x": -768,
-   "y": 255
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/navigation.md",
-   "height": 60,
-   "id": "c-navigation",
-   "type": "file",
-   "width": 220,
-   "x": -516,
-   "y": 52
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/github-pages.md",
-   "height": 60,
-   "id": "c-github-pages",
-   "type": "file",
-   "width": 220,
-   "x": -870,
-   "y": -30
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/bootstrap.md",
-   "height": 60,
-   "id": "c-bootstrap",
-   "type": "file",
-   "width": 220,
-   "x": -516,
-   "y": -112
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/setup.md",
-   "height": 60,
-   "id": "c-setup",
-   "type": "file",
-   "width": 220,
-   "x": -768,
-   "y": -315
+   "x": -490,
+   "y": 464
   },
   {
    "color": "4",
@@ -945,6 +985,126 @@
    "type": "file",
    "width": 220,
    "x": -407,
+   "y": 193
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/search.md",
+   "height": 60,
+   "id": "c-search",
+   "type": "file",
+   "width": 220,
+   "x": -768,
+   "y": 255
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/github.md",
+   "height": 60,
+   "id": "c-github",
+   "type": "file",
+   "width": 220,
+   "x": -516,
+   "y": 52
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/privacy.md",
+   "height": 60,
+   "id": "c-privacy",
+   "type": "file",
+   "width": 220,
+   "x": -870,
+   "y": -30
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/observability.md",
+   "height": 60,
+   "id": "c-observability",
+   "type": "file",
+   "width": 220,
+   "x": -516,
+   "y": -112
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/infrastructure.md",
+   "height": 60,
+   "id": "c-infrastructure",
+   "type": "file",
+   "width": 220,
+   "x": -768,
+   "y": -315
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/agents.md",
+   "height": 60,
+   "id": "c-agents",
+   "type": "file",
+   "width": 220,
+   "x": -407,
+   "y": -253
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/linux.md",
+   "height": 60,
+   "id": "c-linux",
+   "type": "file",
+   "width": 220,
+   "x": -490,
+   "y": -524
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/navigation.md",
+   "height": 60,
+   "id": "c-navigation",
+   "type": "file",
+   "width": 220,
+   "x": -219,
+   "y": -334
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/github-pages.md",
+   "height": 60,
+   "id": "c-github-pages",
+   "type": "file",
+   "width": 220,
+   "x": -110,
+   "y": -600
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/bootstrap.md",
+   "height": 60,
+   "id": "c-bootstrap",
+   "type": "file",
+   "width": 220,
+   "x": -1,
+   "y": -334
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/setup.md",
+   "height": 60,
+   "id": "c-setup",
+   "type": "file",
+   "width": 220,
+   "x": 270,
+   "y": -524
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/seo.md",
+   "height": 60,
+   "id": "c-seo",
+   "type": "file",
+   "width": 220,
+   "x": 187,
    "y": -253
   },
   {
@@ -954,74 +1114,14 @@
    "id": "c-obsidian",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": -524
+   "x": 548,
+   "y": -315
   },
   {
    "color": "4",
    "file": "brain/concepts/git.md",
    "height": 60,
    "id": "c-git",
-   "type": "file",
-   "width": 220,
-   "x": -219,
-   "y": -334
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/github.md",
-   "height": 60,
-   "id": "c-github",
-   "type": "file",
-   "width": 220,
-   "x": -110,
-   "y": -600
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/markdown.md",
-   "height": 60,
-   "id": "c-markdown",
-   "type": "file",
-   "width": 220,
-   "x": -1,
-   "y": -334
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/privacy.md",
-   "height": 60,
-   "id": "c-privacy",
-   "type": "file",
-   "width": 220,
-   "x": 270,
-   "y": -524
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/web.md",
-   "height": 60,
-   "id": "c-web",
-   "type": "file",
-   "width": 220,
-   "x": 187,
-   "y": -253
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/yaml.md",
-   "height": 60,
-   "id": "c-yaml",
-   "type": "file",
-   "width": 220,
-   "x": 548,
-   "y": -315
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/contributing.md",
-   "height": 60,
-   "id": "c-contributing",
    "type": "file",
    "width": 220,
    "x": 296,

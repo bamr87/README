@@ -1,0 +1,183 @@
+{
+  "corpus": {
+    "file_count": 119,
+    "fingerprint": "2cbdee30451ea6fb",
+    "path": "docs/bash-365.com",
+    "present": true,
+    "total_bytes": 1094349
+  },
+  "engine_version": "1.0.0",
+  "identity": {
+    "headings": [
+      "Services",
+      "Quick start (Jekyll site)",
+      "Quick start (extension)",
+      "The org brain",
+      "Build and deploy",
+      "The zer0 stack",
+      "Repository layout",
+      "Contributing conventions",
+      "Contact",
+      "License"
+    ],
+    "readme": "README.md",
+    "summary": "The source for bash-365.com \u2014 the site of BASH Consulting (Bourne Again Solutions Hero), a Denver-based IT consulting practice for small and medium businesses. This repository holds three things:",
+    "title": "bash-365.com"
+  },
+  "key_docs": [
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "docs/automation.md"
+  ],
+  "navigation": {
+    "browse": "docs/browse/bash-365.com.md",
+    "fingerprint": "579ebfbdf9281d7b",
+    "index": "bash-365.com/index.md",
+    "max_depth": 4,
+    "pages": 118,
+    "present": true,
+    "sections": 18,
+    "skipped": 1,
+    "title": "BASH Consulting",
+    "top_sections": [
+      {
+        "index": "bash-365.com/_data/README.md",
+        "pages": 4,
+        "path": "_data",
+        "title": "Data",
+        "type": "section"
+      },
+      {
+        "index": "bash-365.com/docs/README.md",
+        "pages": 20,
+        "path": "docs",
+        "title": "Documentation",
+        "type": "section"
+      },
+      {
+        "index": null,
+        "pages": 10,
+        "path": "dot-claude",
+        "title": "Dot Claude",
+        "type": "section"
+      },
+      {
+        "index": null,
+        "pages": 7,
+        "path": "dot-github",
+        "title": "GitHub",
+        "type": "section"
+      },
+      {
+        "index": null,
+        "pages": 58,
+        "path": "pages",
+        "title": "Pages",
+        "type": "section"
+      },
+      {
+        "index": "bash-365.com/extension/README.md",
+        "pages": 2,
+        "path": "extension",
+        "title": "Prompt Orchestrator",
+        "type": "section"
+      },
+      {
+        "index": "bash-365.com/scripts/README.md",
+        "pages": 2,
+        "path": "scripts",
+        "title": "Scripts",
+        "type": "section"
+      }
+    ],
+    "tree": "context/nav/bash-365.com.json"
+  },
+  "project": {
+    "branch": null,
+    "external": false,
+    "kind": "site",
+    "name": "bash-365.com",
+    "registry_description": "BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension.",
+    "repo": "bash-365/bash-365.com",
+    "status": "active",
+    "topics": [
+      "jekyll",
+      "consulting",
+      "small-business",
+      "erp",
+      "governance"
+    ],
+    "url": "https://github.com/bash-365/bash-365.com"
+  },
+  "rollups": {},
+  "schema_version": "1.0",
+  "signals": {
+    "has_agents_md": true,
+    "has_changelog": true,
+    "has_claude_md": true,
+    "has_contributing": true,
+    "has_schema_md": false,
+    "has_security_policy": true
+  },
+  "structure": {
+    "root_docs": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CLAUDE.md",
+      "CODE_OF_CONDUCT.md",
+      "CONTRIBUTING.md",
+      "PRD.md",
+      "README.md",
+      "SECURITY.md",
+      "about.md",
+      "ai-operations.md",
+      "contact.md",
+      "index.md",
+      "privacy.md",
+      "tools.md"
+    ],
+    "top_dirs": [
+      {
+        "doc_count": 58,
+        "name": "pages"
+      },
+      {
+        "doc_count": 20,
+        "name": "docs"
+      },
+      {
+        "doc_count": 10,
+        "name": "dot-claude"
+      },
+      {
+        "doc_count": 7,
+        "name": "dot-github"
+      },
+      {
+        "doc_count": 4,
+        "name": "_data"
+      },
+      {
+        "doc_count": 2,
+        "name": "extension"
+      },
+      {
+        "doc_count": 2,
+        "name": "scripts"
+      },
+      {
+        "doc_count": 1,
+        "name": "api"
+      },
+      {
+        "doc_count": 1,
+        "name": "tools"
+      }
+    ]
+  }
+}

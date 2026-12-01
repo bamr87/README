@@ -44,5 +44,4 @@ title: Level 0001 - Web Fundamentals
 - [[brain/concepts/frontend|Frontend]] (8 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (6 shared pages)
 - [[brain/concepts/web-development|WEB Development]] (5 shared pages)
-- [[brain/concepts/responsive-design|Responsive Design]] (2 shared pages)
 - [[brain/concepts/ruby|Ruby]] (2 shared pages)

@@ -35,7 +35,6 @@ title: IT Journey
 
 ## Concepts
 
-- [[brain/concepts/agentic-ai|Agentic AI]] (31)
 - [[brain/concepts/devops|Devops]] (27)
 - [[brain/concepts/the-agentic-codex-gh-600-study-hub|The Agentic Codex: GH-600 Study Hub]] (27)
 - [[brain/concepts/automation|Automation]] (25)
@@ -55,14 +54,15 @@ title: IT Journey
 - [[brain/concepts/docker|Docker]] (9)
 - [[brain/concepts/level-0101-ci-cd-devops|Level 0101 - CI/CD & DevOps]] (9)
 - [[brain/concepts/level-1101-machine-learning-ai|Level 1101 - Machine Learning & AI]] (9)
+- [[brain/concepts/level-0110-database-mastery|Level 0110 - Database Mastery]] (8)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (90)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (88)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (89)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (86)
+- [[brain/projects/bash-365.com|BASH Consulting]] (26)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (19)
 - [[brain/projects/bamr87.github.io|Personal Site]] (18)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (17)
 - [[brain/projects/bamr87|Fleet Hub]] (7)
-- [[brain/projects/bashos|BashOS]] (7)
+- [[brain/projects/bashos|BashOS]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)
-- [[brain/projects/law-ai|Law AI]] (3)

@@ -1,0 +1,97 @@
+{
+  "corpus": {
+    "file_count": 16,
+    "fingerprint": "33673a7eba1e17b6",
+    "path": "docs/bash-365-apex",
+    "present": true,
+    "total_bytes": 27498
+  },
+  "engine_version": "1.0.0",
+  "identity": {
+    "headings": [
+      "Overview",
+      "Features",
+      "Quick start",
+      "Project structure",
+      "Contributing",
+      "Changelog",
+      "License"
+    ],
+    "readme": "README.md",
+    "summary": "Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages for BASH Consulting.",
+    "title": "bash-365-apex"
+  },
+  "key_docs": [
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+    "docs/constitution.md"
+  ],
+  "navigation": {
+    "browse": "docs/browse/bash-365-apex.md",
+    "fingerprint": "ead5f17231981f4c",
+    "index": "bash-365-apex/README.md",
+    "max_depth": 3,
+    "pages": 16,
+    "present": true,
+    "sections": 3,
+    "skipped": 0,
+    "title": "Apex redirect",
+    "top_sections": [
+      {
+        "index": "bash-365-apex/docs/README.md",
+        "pages": 8,
+        "path": "docs",
+        "title": "Documentation",
+        "type": "section"
+      }
+    ],
+    "tree": "context/nav/bash-365-apex.json"
+  },
+  "project": {
+    "branch": null,
+    "external": false,
+    "kind": "site",
+    "name": "bash-365-apex",
+    "registry_description": "Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 365 DNS host has no ALIAS records.",
+    "repo": "bash-365/bash-365-apex",
+    "status": "active",
+    "topics": [
+      "github-pages",
+      "dns"
+    ],
+    "url": "https://github.com/bash-365/bash-365-apex"
+  },
+  "rollups": {},
+  "schema_version": "1.0",
+  "signals": {
+    "has_agents_md": true,
+    "has_changelog": true,
+    "has_claude_md": true,
+    "has_contributing": true,
+    "has_schema_md": false,
+    "has_security_policy": true
+  },
+  "structure": {
+    "root_docs": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CLAUDE.md",
+      "CODE_OF_CONDUCT.md",
+      "CONTRIBUTING.md",
+      "PRD.md",
+      "README.md",
+      "SECURITY.md"
+    ],
+    "top_dirs": [
+      {
+        "doc_count": 8,
+        "name": "docs"
+      }
+    ]
+  }
+}

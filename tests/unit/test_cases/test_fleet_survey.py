@@ -281,9 +281,11 @@ class TestFleetInventory(unittest.TestCase):
     def test_the_committed_inventory_loads(self):
         entries = load_fleet()
         self.assertGreater(len(entries), 20)
+        # The fleet's owners, as the hub's _data/fleet.yml `owners:` lists them.
+        owners = {"bamr87", "bash-365", "year-of-ai", "ai-world-view"}
         for entry in entries:
             self.assertIsInstance(entry["name"], str)
-            self.assertTrue(entry["repo"].startswith("bamr87/"))
+            self.assertIn(entry["repo"].split("/", 1)[0], owners)
 
     def test_a_numeric_repository_name_stays_a_string(self):
         # A repository called `1987` is a YAML integer until told otherwise.
