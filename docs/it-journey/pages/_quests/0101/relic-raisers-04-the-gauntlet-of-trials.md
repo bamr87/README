@@ -6,10 +6,8 @@ categories:
 - DevOps
 comments: true
 date: '2026-09-14T00:00:00.000Z'
-description: Write characterization trials that pin what a legacy program actually
-  does, capture golden masters, bind the relic in a container so it runs identically
-  anywhere, and make a CI Factory run the gauntlet on every push — before a single
-  line changes.
+description: Pin a legacy program's real behavior with characterization trials and
+  golden masters, containerize the relic, and make CI run the gauntlet on every push
 difficulty: 🔴 Hard
 draft: false
 environment:
@@ -414,4 +412,4 @@ The relic is pinned. Now comes the boss: translate it into a modern tongue, and 
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]] **Previous:** [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]] **Next:** [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic and Prove It Ties Out]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]] **Previous:** [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]] **Next:** [[The Rosetta Ledger: Translate the Relic and Prove It Ties Out]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

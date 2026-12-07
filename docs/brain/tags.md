@@ -11,7 +11,7 @@ title: Tags
 
 # Tags
 
-**2012** tags. A linked tag has a concept note.
+**2013** tags. A linked tag has a concept note.
 
 | Tag | Pages |
 |---|---:|
@@ -20,12 +20,12 @@ title: Tags
 | `cybersecurity` | 222 |
 | [[brain/concepts/ctf\|ctf]] | 221 |
 | [[brain/concepts/wargames\|wargames]] | 221 |
-| `main_quest` | 146 |
-| `gamified-learning` | 145 |
+| `gamified-learning` | 147 |
+| `main_quest` | 147 |
 | `quest-perfection` | 131 |
 | `walkthrough` | 131 |
-| [[brain/concepts/jekyll\|jekyll]] | 126 |
-| `hands-on` | 121 |
+| [[brain/concepts/jekyll\|jekyll]] | 127 |
+| `hands-on` | 122 |
 | `warn` | 73 |
 | [[brain/concepts/automation\|automation]] | 71 |
 | [[brain/concepts/docker\|docker]] | 58 |
@@ -43,7 +43,7 @@ title: Tags
 | `gh-600` | 39 |
 | [[brain/concepts/ui\|ui]] | 38 |
 | `united states` | 38 |
-| [[brain/concepts/bootstrap\|bootstrap]] | 34 |
+| [[brain/concepts/bootstrap\|bootstrap]] | 35 |
 | [[brain/concepts/agentic-ai\|agentic-ai]] | 32 |
 | `elections` | 31 |
 | `music` | 31 |
@@ -66,10 +66,10 @@ title: Tags
 | `0001` | 22 |
 | [[brain/concepts/analytics\|analytics]] | 21 |
 | [[brain/concepts/beginner\|beginner]] | 21 |
+| [[brain/concepts/frontend\|frontend]] | 21 |
 | [[brain/concepts/seo\|seo]] | 21 |
 | `1010` | 20 |
 | `europe` | 20 |
-| [[brain/concepts/frontend\|frontend]] | 20 |
 | [[brain/concepts/reference\|reference]] | 20 |
 | [[brain/concepts/terminal\|terminal]] | 20 |
 | `continental army` | 19 |
@@ -91,6 +91,7 @@ title: Tags
 | `economy` | 17 |
 | `natural disaster` | 17 |
 | `olympics` | 17 |
+| `project-based` | 17 |
 | [[brain/concepts/configuration\|configuration]] | 16 |
 | `frontend-containers` | 16 |
 | [[brain/concepts/github\|github]] | 16 |
@@ -99,12 +100,12 @@ title: Tags
 | [[brain/concepts/manufacturing\|manufacturing]] | 16 |
 | [[brain/concepts/markdown\|markdown]] | 16 |
 | [[brain/concepts/privacy\|privacy]] | 16 |
-| `project-based` | 16 |
 | `remote-theme` | 16 |
 | [[brain/concepts/science\|science]] | 16 |
 | `awards` | 15 |
 | `blockbuster` | 15 |
 | `middle east` | 15 |
+| [[brain/concepts/open-source\|open-source]] | 15 |
 | [[brain/concepts/physics\|physics]] | 15 |
 | `quests` | 15 |
 | `quickstart` | 15 |
@@ -114,7 +115,6 @@ title: Tags
 | `discovery` | 14 |
 | `enlightenment` | 14 |
 | [[brain/concepts/governance\|governance]] | 14 |
-| [[brain/concepts/open-source\|open-source]] | 14 |
 | `systems` | 14 |
 | [[brain/concepts/web\|web]] | 14 |
 | `1000` | 13 |
@@ -179,6 +179,7 @@ title: Tags
 | `styling` | 10 |
 | [[brain/concepts/templates\|templates]] | 10 |
 | [[brain/concepts/troubleshooting\|troubleshooting]] | 10 |
+| `0100` | 9 |
 | `africa` | 9 |
 | `big tech` | 9 |
 | [[brain/concepts/dashboard\|dashboard]] | 9 |
@@ -195,7 +196,6 @@ title: Tags
 | [[brain/concepts/planning\|planning]] | 9 |
 | [[brain/concepts/productivity\|productivity]] | 9 |
 | `responsive` | 9 |
-| `0100` | 8 |
 | `ai-agents` | 8 |
 | `ai-assisted-development` | 8 |
 | `apple` | 8 |
@@ -275,6 +275,7 @@ title: Tags
 | `version` | 7 |
 | [[brain/concepts/visualization\|visualization]] | 7 |
 | `0011` | 6 |
+| [[brain/concepts/about\|about]] | 6 |
 | [[brain/concepts/agents\|agents]] | 6 |
 | `american revolutionary war` | 6 |
 | [[brain/concepts/animation\|animation]] | 6 |
@@ -325,7 +326,6 @@ title: Tags
 | `wcag` | 6 |
 | `web-design` | 6 |
 | `world leaders` | 6 |
-| [[brain/concepts/about\|about]] | 5 |
 | `ai-development` | 5 |
 | `algorithmic-accountability` | 5 |
 | `archaeology` | 5 |
@@ -749,6 +749,7 @@ title: Tags
 | `constitutional reform` | 2 |
 | `consumer-electronics` | 2 |
 | `contribution` | 2 |
+| `contributors` | 2 |
 | `cookbook` | 2 |
 | `court patronage` | 2 |
 | `cricket` | 2 |
@@ -1072,6 +1073,7 @@ title: Tags
 | `canary` | 1 |
 | `capstone` | 1 |
 | `captain-cook` | 1 |
+| `career-development` | 1 |
 | `career-paths` | 1 |
 | `career-planning` | 1 |
 | `caribbean` | 1 |
@@ -1166,7 +1168,6 @@ title: Tags
 | `continental-congress` | 1 |
 | `continuous-improvement` | 1 |
 | `contrapositive` | 1 |
-| `contributors` | 1 |
 | `controversy` | 1 |
 | `conventional-commits` | 1 |
 | `converter` | 1 |

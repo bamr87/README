@@ -6,9 +6,9 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: 'Build the repository''s first CI: a deterministic verification harness
-  with a frozen findings contract, link-checking, and front-matter linting that turns
-  "is it broken?" into one required check.'
+description: 'Build the repo''s first CI gate: a deterministic verification harness
+  with a frozen findings contract, link-checking, and front-matter linting in one
+  check'
 difficulty: 🟡 Medium
 draft: false
 estimated_time: 2-3 hours

@@ -7,8 +7,7 @@ categories:
 comments: true
 date: '2026-09-14T00:00:00.000Z'
 description: Decode a COBOL copybook into a data dictionary, profile the fixed-width
-  file field by field until the two tells surface, and date every layer of the relic's
-  history — with a familiar drafting and the data confirming.
+  file field by field until the tells surface, and date every layer of the relic
 difficulty: 🟡 Medium
 draft: false
 environment:
@@ -378,4 +377,4 @@ The data has said everything it can. Two meanings are still marked HYPOTHESIS, a
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0110/README|Level 0110 (6) - Database Mastery]] **Previous:** [[it-journey/pages/_quests/0011/relic-raisers-01-the-dig-site|The Dig Site: Unearth the Relic and Name What You Do Not Know]] **Next:** [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0110/README|Level 0110 (6) - Database Mastery]] **Previous:** [[The Dig Site: Unearth the Relic and Name What You Do Not Know]] **Next:** [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

@@ -7,9 +7,8 @@ categories:
 - Gaming
 comments: true
 date: '2026-11-06T00:00:00.000Z'
-description: Use Flatpak and Flathub to fill SteamOS with open source games from a
-  reproducible list, bring them into Game Mode with Steam Input, and add indie builds
-  and the Rewind Arcade to your library.
+description: Fill SteamOS with open source games from a reproducible Flathub list,
+  wire them into Game Mode with Steam Input, and add indie builds to your library
 difficulty: 🟡 Medium
 draft: false
 environment:

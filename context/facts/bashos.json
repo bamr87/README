@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 2688,
-    "fingerprint": "86bb7f9bd080297d",
+    "file_count": 2689,
+    "fingerprint": "0d1f20413e71a8df",
     "path": "docs/bashos",
     "present": true,
-    "total_bytes": 17357086
+    "total_bytes": 17385140
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,10 +36,10 @@
   ],
   "navigation": {
     "browse": "docs/browse/bashos.md",
-    "fingerprint": "4d85a535505921e1",
+    "fingerprint": "9ff3bbccf73d347f",
     "index": "bashos/README.md",
     "max_depth": 6,
-    "pages": 2688,
+    "pages": 2689,
     "present": true,
     "sections": 78,
     "skipped": 0,
@@ -54,7 +54,7 @@
       },
       {
         "index": "bashos/docs/README.md",
-        "pages": 30,
+        "pages": 31,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
@@ -96,7 +96,7 @@
   },
   "rollups": {
     "categories": {
-      "bashos": 2688
+      "bashos": 2689
     },
     "code_languages": [
       "plaintext",
@@ -108,7 +108,7 @@
       "ini",
       "text"
     ],
-    "indexed_documents": 2688,
+    "indexed_documents": 2689,
     "top_tags": [
       "ai",
       "agentic-ai",
@@ -120,7 +120,7 @@
       "open-source",
       "system-design"
     ],
-    "total_words": 2117942
+    "total_words": 2122362
   },
   "schema_version": "1.0",
   "signals": {
@@ -150,7 +150,7 @@
         "name": "one-os"
       },
       {
-        "doc_count": 30,
+        "doc_count": 31,
         "name": "docs"
       },
       {

@@ -16,7 +16,7 @@ title: IT Journey
 > [!info] site: `bamr87/it-journey`
 > Educational IT platform with quests, blog posts, and technical documentation.
 
-**561** pages collected from commit `0bba1dfff63d` (2026-11-29).
+**561** pages collected from commit `4b518cbd83e4` (2026-12-06).
 
 ## Most connected pages
 
@@ -40,14 +40,14 @@ title: IT Journey
 - [[brain/concepts/the-agentic-codex-gh-600-study-hub|The Agentic Codex: GH-600 Study Hub]] (27)
 - [[brain/concepts/automation|Automation]] (25)
 - [[brain/concepts/ci-cd|CI CD]] (23)
+- [[brain/concepts/jekyll|Jekyll]] (22)
 - [[brain/concepts/bash|Bash]] (21)
-- [[brain/concepts/jekyll|Jekyll]] (21)
 - [[brain/concepts/git|GIT]] (17)
 - [[brain/concepts/github-actions|Github Actions]] (17)
 - [[brain/concepts/terminal|Terminal]] (17)
 - [[brain/concepts/beginner|Beginner]] (15)
+- [[brain/concepts/frontend|Frontend]] (15)
 - [[brain/concepts/python|Python]] (15)
-- [[brain/concepts/frontend|Frontend]] (14)
 - [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (12)
 - [[brain/concepts/security|Security]] (11)
 - [[brain/concepts/navigation|Navigation]] (10)

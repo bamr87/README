@@ -6,9 +6,9 @@ categories:
 - DevOps
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: 'Give your loop the discipline of OFF-by-default: a gate job that checks
-  a kill-switch variable and auth before anything runs, least-privilege permissions,
-  and the caller-permissions rule that kills whole workflows at startup.'
+description: Make your loop OFF by default with a gate job that checks a kill switch
+  and auth before anything runs, least-privilege permissions, and caller-permission
+  rules
 difficulty: 🟡 Medium
 draft: false
 estimated_time: 1-2 hours

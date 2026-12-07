@@ -60,7 +60,7 @@ title: Docker
 - [[it-journey/pages/_quests/0001/barodybroject-stack-analysis|Technology Stack Analysis: Barodybroject]]
 - [[it-journey/pages/_quests/0001/it-journey-stack-analysis|Stack Attack Analysis: IT-Journey]]
 - [[it-journey/pages/_quests/0100/frontend-docker|Dockering Jekyll with Bootstrap 5]]
-- [[it-journey/pages/_quests/0101/second-shift-server-resurrection|The Second Shift: Resurrect an Ancient Tower as Your Home Server]]
+- [[it-journey/pages/_quests/0101/second-shift-server-resurrection|The Second Shift: Resurrect an Old Tower as a Home Server]]
 
 ## Related concepts
 

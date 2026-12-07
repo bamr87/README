@@ -7,8 +7,7 @@ categories:
 comments: true
 date: '2026-06-28T00:00:00.000Z'
 description: Raise a Jekyll site on a remote theme and GitHub Pages, encode a machine-readable
-  brand and voice, and teach it to write a shareable dispatch at the end of every
-  working session.
+  brand voice, and have it write a dispatch after every working session
 difficulty: 🟢 Easy
 draft: false
 estimated_time: 1-2 hours

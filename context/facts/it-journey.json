@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 561,
-    "fingerprint": "827cff70f1d1c3b7",
+    "fingerprint": "bf95451aeaf5dba2",
     "path": "docs/it-journey",
     "present": true,
-    "total_bytes": 8348232
+    "total_bytes": 8346822
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,7 +36,7 @@
   ],
   "navigation": {
     "browse": "docs/browse/it-journey.md",
-    "fingerprint": "c2631f6f650d82db",
+    "fingerprint": "65e430d6cd438861",
     "index": "it-journey/README.md",
     "max_depth": 5,
     "pages": 561,
@@ -107,8 +107,8 @@
     ],
     "indexed_documents": 561,
     "top_tags": [
-      "main_quest",
       "gamified-learning",
+      "main_quest",
       "walkthrough",
       "quest-perfection",
       "hands-on",
@@ -123,7 +123,7 @@
       "automation",
       "game-developer"
     ],
-    "total_words": 1041169
+    "total_words": 1041272
   },
   "schema_version": "1.0",
   "signals": {

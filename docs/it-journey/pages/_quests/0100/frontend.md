@@ -1,6 +1,9 @@
 ---
 author: GPT and bamr87
-categories: []
+categories:
+- Quests
+- Frontend
+- Web Development
 date: '2024-03-12T19:51:39.000Z'
 description: Venture into the Frontend Forests to build a Jekyll site, weave in Bootstrap
   for styling and scripts, then preview and deploy your enchanted creation.
@@ -35,7 +38,14 @@ slug: frontend-forests
 source_file: pages/_quests/0100/frontend.md
 source_repo: bamr87/it-journey
 source_url: https://github.com/bamr87/it-journey/blob/main/pages/_quests/0100/frontend.md
-tags: []
+tags:
+- '0100'
+- jekyll
+- bootstrap
+- frontend
+- main_quest
+- hands-on
+- gamified-learning
 title: 'Frontend Forests: Building a Jekyll Site with Bootstrap'
 type: default
 ---

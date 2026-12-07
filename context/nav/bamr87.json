@@ -5,18 +5,18 @@
   "title": "Fleet Hub",
   "corpus": "docs/bamr87",
   "counts": {
-    "pages": 297,
-    "sections": 43,
+    "pages": 311,
+    "sections": 45,
     "max_depth": 4,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "ef4306a6d1581b14",
+  "fingerprint": "66240fb22a32bc7e",
   "tree": {
     "type": "section",
     "title": "Fleet Hub",
     "index": "bamr87/README.md",
-    "pages": 297,
+    "pages": 311,
     "children": [
       {
         "type": "page",
@@ -254,7 +254,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "bamr87/docs/README.md",
-        "pages": 189,
+        "pages": 196,
         "children": [
           {
             "type": "page",
@@ -481,6 +481,12 @@
           },
           {
             "type": "page",
+            "title": "Kilo Code in the hub \u2014 local models do the work, Opus orchestrates\u2026",
+            "path": "bamr87/docs/KILO.md",
+            "rel": "docs/KILO.md"
+          },
+          {
+            "type": "page",
             "title": "Link check",
             "path": "bamr87/docs/LINK-CHECK.md",
             "rel": "docs/LINK-CHECK.md"
@@ -574,6 +580,12 @@
             "title": "Security posture",
             "path": "bamr87/docs/SECURITY-POSTURE.md",
             "rel": "docs/SECURITY-POSTURE.md"
+          },
+          {
+            "type": "page",
+            "title": "Settings \u2014 one framework for configuration, runtime settings\u2026",
+            "path": "bamr87/docs/SETTINGS.md",
+            "rel": "docs/SETTINGS.md"
           },
           {
             "type": "page",
@@ -874,7 +886,7 @@
             "title": "Amendments \u2014 bamr87",
             "rel": "docs/amendments",
             "index": "bamr87/docs/amendments/README.md",
-            "pages": 43,
+            "pages": 46,
             "children": [
               {
                 "type": "page",
@@ -1113,6 +1125,24 @@
               },
               {
                 "type": "page",
+                "title": "0039 \u2014 Every fleet repo ships VS Code tooling and aligned Claude Code\u2026",
+                "path": "bamr87/docs/amendments/0039-vscode-and-claude-commands.md",
+                "rel": "docs/amendments/0039-vscode-and-claude-commands.md"
+              },
+              {
+                "type": "page",
+                "title": "0040 \u2014 The console PR queue's merge and close stay disabled (completes\u2026",
+                "path": "bamr87/docs/amendments/0040-pr-queue-actions-stay-disabled.md",
+                "rel": "docs/amendments/0040-pr-queue-actions-stay-disabled.md"
+              },
+              {
+                "type": "page",
+                "title": "0041 \u2014 The fleet's standard UI/UX toolkit for new and reworked\u2026",
+                "path": "bamr87/docs/amendments/0041-standard-ui-ux-toolkit.md",
+                "rel": "docs/amendments/0041-standard-ui-ux-toolkit.md"
+              },
+              {
+                "type": "page",
                 "title": "NNNN \u2014 Title of the amendment",
                 "path": "bamr87/docs/amendments/0000-template.md",
                 "rel": "docs/amendments/0000-template.md"
@@ -1152,7 +1182,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "bamr87/docs/adr/README.md",
-            "pages": 21,
+            "pages": 23,
             "children": [
               {
                 "type": "page",
@@ -1268,6 +1298,18 @@
                 "title": "ADR 0018 \u2014 Clouds are fleet targets: providers declared once\u2026",
                 "path": "bamr87/docs/adr/0018-clouds-as-fleet-targets.md",
                 "rel": "docs/adr/0018-clouds-as-fleet-targets.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0021 \u2014 One settings framework: every setting declared once as a\u2026",
+                "path": "bamr87/docs/adr/0021-one-settings-framework.md",
+                "rel": "docs/adr/0021-one-settings-framework.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0023 \u2014 The edge-only Mac: the Mac runs no containers, x870e holds\u2026",
+                "path": "bamr87/docs/adr/0023-edge-only-mac.md",
+                "rel": "docs/adr/0023-edge-only-mac.md"
               },
               {
                 "type": "page",
@@ -1473,7 +1515,7 @@
         "title": "evals",
         "rel": "evals",
         "index": "bamr87/evals/README.md",
-        "pages": 6,
+        "pages": 8,
         "children": [
           {
             "type": "page",
@@ -1501,6 +1543,20 @@
             "path": "bamr87/evals/jev-classify/SCHEMA.md",
             "rel": "evals/jev-classify/SCHEMA.md",
             "folder": "evals/jev-classify"
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 jev-merge-judge",
+            "path": "bamr87/evals/jev-merge-judge/SCHEMA.md",
+            "rel": "evals/jev-merge-judge/SCHEMA.md",
+            "folder": "evals/jev-merge-judge"
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 jev-tier1-local",
+            "path": "bamr87/evals/jev-tier1-local/SCHEMA.md",
+            "rel": "evals/jev-tier1-local/SCHEMA.md",
+            "folder": "evals/jev-tier1-local"
           },
           {
             "type": "page",
@@ -1567,7 +1623,7 @@
         "title": "Infrastructure",
         "rel": "infra",
         "index": "bamr87/infra/README.md",
-        "pages": 7,
+        "pages": 9,
         "children": [
           {
             "type": "page",
@@ -1630,6 +1686,28 @@
                     "rel": "infra/azure/portal/SCHEMA.md"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "infra/ollama \u2014 the local-model server",
+            "rel": "infra/ollama",
+            "index": "bamr87/infra/ollama/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "infra/ollama \u2014 the local-model server",
+                "path": "bamr87/infra/ollama/README.md",
+                "rel": "infra/ollama/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 infra/ollama",
+                "path": "bamr87/infra/ollama/SCHEMA.md",
+                "rel": "infra/ollama/SCHEMA.md"
               }
             ]
           }
@@ -1768,7 +1846,7 @@
         "title": "tools/",
         "rel": "tools",
         "index": "bamr87/tools/README.md",
-        "pages": 37,
+        "pages": 40,
         "children": [
           {
             "type": "page",
@@ -1802,7 +1880,7 @@
             "title": "Harness Console",
             "rel": "tools/console",
             "index": "bamr87/tools/console/README.md",
-            "pages": 11,
+            "pages": 14,
             "children": [
               {
                 "type": "page",
@@ -1898,6 +1976,35 @@
                     "title": "SCHEMA \u2014 tools/console/web",
                     "path": "bamr87/tools/console/web/SCHEMA.md",
                     "rel": "tools/console/web/SCHEMA.md"
+                  }
+                ]
+              },
+              {
+                "type": "section",
+                "title": "tools/console/ux \u2014 the UX harness",
+                "rel": "tools/console/ux",
+                "index": "bamr87/tools/console/ux/README.md",
+                "pages": 3,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "tools/console/ux \u2014 the UX harness",
+                    "path": "bamr87/tools/console/ux/README.md",
+                    "rel": "tools/console/ux/README.md",
+                    "is_index": true
+                  },
+                  {
+                    "type": "page",
+                    "title": "SCHEMA \u2014 tools/console/ux",
+                    "path": "bamr87/tools/console/ux/SCHEMA.md",
+                    "rel": "tools/console/ux/SCHEMA.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "SCHEMA \u2014 tools/console/ux/evals",
+                    "path": "bamr87/tools/console/ux/evals/SCHEMA.md",
+                    "rel": "tools/console/ux/evals/SCHEMA.md",
+                    "folder": "tools/console/ux/evals"
                   }
                 ]
               }

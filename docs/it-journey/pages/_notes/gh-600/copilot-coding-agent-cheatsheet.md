@@ -3,9 +3,8 @@ author: IT-Journey Team
 categories:
 - Notes
 date: '2026-05-17T00:00:00.000Z'
-description: Quick reference for activating, configuring, and constraining the GitHub
-  Copilot coding agent — including AGENTS.md structure, copilot-instructions.md, and
-  permission scopes.
+description: 'Quick reference for activating, configuring, and constraining the GitHub
+  Copilot coding agent: AGENTS.md, copilot-instructions.md, and permission scopes'
 draft: false
 lastmod: '2026-05-17T00:00:00.000Z'
 layout: default

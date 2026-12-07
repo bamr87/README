@@ -5,18 +5,18 @@
   "title": "BashOS",
   "corpus": "docs/bashos",
   "counts": {
-    "pages": 2688,
+    "pages": 2689,
     "sections": 78,
     "max_depth": 6,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "4d85a535505921e1",
+  "fingerprint": "9ff3bbccf73d347f",
   "tree": {
     "type": "section",
     "title": "BashOS",
     "index": "bashos/README.md",
-    "pages": 2688,
+    "pages": 2689,
     "children": [
       {
         "type": "page",
@@ -103,7 +103,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "bashos/docs/README.md",
-        "pages": 30,
+        "pages": 31,
         "children": [
           {
             "type": "page",
@@ -147,6 +147,13 @@
             "title": "one-os",
             "path": "bashos/docs/ONE-OS.md",
             "rel": "docs/ONE-OS.md"
+          },
+          {
+            "type": "page",
+            "title": "Plan: Amrchy as bashOS's foundation",
+            "path": "bashos/docs/plans/amrchy-foundation.md",
+            "rel": "docs/plans/amrchy-foundation.md",
+            "folder": "docs/plans"
           },
           {
             "type": "page",

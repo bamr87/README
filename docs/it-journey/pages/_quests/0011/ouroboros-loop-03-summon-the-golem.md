@@ -6,9 +6,8 @@ categories:
 - AI/ML
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: 'Drive Claude Code from GitHub Actions as an oath-bound worker: one composite
-  action for auth and invocation, a named agent role file, a prompt that is a contract,
-  and a report artifact — while git stays in the workflow''s hands.'
+description: Drive Claude Code from GitHub Actions as an oath-bound worker with a
+  composite action, a named agent role, a contract prompt, and a report artifact
 difficulty: 🟡 Medium
 draft: false
 estimated_time: 1-2 hours

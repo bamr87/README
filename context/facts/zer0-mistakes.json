@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 561,
-    "fingerprint": "1a84359e0027d3e8",
+    "fingerprint": "771ec4714e8815e5",
     "path": "docs/zer0-mistakes",
     "present": true,
-    "total_bytes": 4085122
+    "total_bytes": 4088165
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,7 +36,7 @@
   ],
   "navigation": {
     "browse": "docs/browse/zer0-mistakes.md",
-    "fingerprint": "7e9fd46afee7a7b2",
+    "fingerprint": "e9fbee46c1cbe60d",
     "index": "zer0-mistakes/README.md",
     "max_depth": 6,
     "pages": 559,
@@ -165,7 +165,7 @@
       "accessibility",
       "installation"
     ],
-    "total_words": 494269
+    "total_words": 494731
   },
   "schema_version": "1.0",
   "signals": {

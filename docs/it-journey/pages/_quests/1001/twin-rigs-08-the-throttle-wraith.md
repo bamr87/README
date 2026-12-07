@@ -7,9 +7,8 @@ categories:
 - Gaming
 comments: true
 date: '2026-11-06T00:00:00.000Z'
-description: Stream a game from the desktop to the Pi, log a 30-minute session with
-  MangoHud, analyze it with a script that compares the start with the end, and fix
-  what you find until both rigs hold their speed.
+description: Stream from desktop to Pi, log a 30-minute MangoHud session, compare
+  start against end with a script, and fix what you find until both rigs hold speed
 difficulty: ⚔️ Epic
 draft: false
 environment:

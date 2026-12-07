@@ -6,9 +6,8 @@ categories:
 - Leadership
 comments: true
 date: '2026-09-14T00:00:00.000Z'
-description: Find the people and documents that remember why a relic works the way
-  it does, run a knowledge-capture interview that asks for the why, and turn the answers
-  into decision records a familiar drafts and a script refuses to accept without evidence.
+description: Find who remembers why a relic works, run a knowledge-capture interview
+  that asks for the why, and turn answers into evidence-backed decision records
 difficulty: 🟡 Medium
 draft: false
 environment:

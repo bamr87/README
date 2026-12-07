@@ -6,10 +6,8 @@ categories:
 - DevOps
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: 'Teach your loop to survive its own appetite: mana budgets sized to real
-  rate limits, date-rotated windows that sweep big sets a few items a day, cross-run
-  coverage that certifies only a complete sweep, and a Watchtower digest to scry it
-  all.'
+description: Teach your loop to survive its appetite with budgets sized to rate limits,
+  date-rotated windows, cross-run coverage, and a Watchtower digest to scry it all
 difficulty: 🔴 Hard
 draft: false
 estimated_time: 2-3 hours

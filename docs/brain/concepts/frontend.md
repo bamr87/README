@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 20
+pages: 21
 projects: 3
 tags:
 - brain/concept
@@ -16,11 +16,11 @@ title: Frontend
 # Frontend
 
 > [!abstract] Summary
-> 20 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 21 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/it-journey|IT Journey]] (14)
+### [[brain/projects/it-journey|IT Journey]] (15)
 
 - [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
 - [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]]
@@ -34,7 +34,7 @@ title: Frontend
 - [[it-journey/pages/_quests/0100/jekyll-component-refactoring|The Artisan's Forge: Refactoring Jekyll Theme Components]]
 - [[it-journey/pages/_quests/0101/jekyll-quest-tracking|Jekyll Quest Tracking: Building Dynamic Collection Layouts]]
 - [[it-journey/pages/_quests/0010/terminal-artificer-frontend-building|Terminal Artificer: Forging the Glass Interface]]
-- and 2 more
+- and 3 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 
@@ -50,11 +50,11 @@ title: Frontend
 
 ## Related concepts
 
-- [[brain/concepts/jekyll|Jekyll]] (9 shared pages)
+- [[brain/concepts/jekyll|Jekyll]] (10 shared pages)
 - [[brain/concepts/beginner|Beginner]] (8 shared pages)
 - [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (8 shared pages)
 - [[brain/concepts/web-development|WEB Development]] (5 shared pages)
 - [[brain/concepts/css|CSS]] (4 shared pages)
+- [[brain/concepts/bootstrap|Bootstrap]] (3 shared pages)
 - [[brain/concepts/html|Html]] (3 shared pages)
 - [[brain/concepts/javascript|Javascript]] (3 shared pages)
-- [[brain/concepts/bootstrap|Bootstrap]] (2 shared pages)

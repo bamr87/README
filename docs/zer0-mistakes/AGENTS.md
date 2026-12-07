@@ -2,9 +2,9 @@
 source_file: AGENTS.md
 source_repo: bamr87/zer0-mistakes
 source_url: https://github.com/bamr87/zer0-mistakes/blob/main/AGENTS.md
-title: AGENTS.md — AI Agent Guide for zer0-mistakes
+title: zer0-mistakes
 ---
-# AGENTS.md — AI Agent Guide for zer0-mistakes
+# zer0-mistakes
 
 > zer0-mistakes's direction is to become the ultimate open home for all things Jekyll themes and GitHub Pages craft: data, tools, resources and transparency, with Docker-first setup, privacy-first features, and an AI-friendly theme for everyone ([constitution](docs/constitution.md) §1).
 

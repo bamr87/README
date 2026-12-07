@@ -96,36 +96,6 @@
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-governance",
-   "id": "e-governance-bamr87",
-   "toNode": "p-bamr87"
-  },
-  {
-   "fromNode": "c-governance",
-   "id": "e-governance-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-governance",
-   "id": "e-governance-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-governance",
-   "id": "e-governance-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-governance",
-   "id": "e-governance-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-governance",
-   "id": "e-governance-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
    "fromNode": "c-open-source",
    "id": "e-open-source-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
@@ -153,6 +123,36 @@
   {
    "fromNode": "c-open-source",
    "id": "e-open-source-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-gitorio",
+   "toNode": "p-gitorio"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-governance",
+   "id": "e-governance-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -819,9 +819,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/governance.md",
+   "file": "brain/concepts/open-source.md",
    "height": 60,
-   "id": "c-governance",
+   "id": "c-open-source",
    "type": "file",
    "width": 220,
    "x": 187,
@@ -829,9 +829,9 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/open-source.md",
+   "file": "brain/concepts/governance.md",
    "height": 60,
-   "id": "c-open-source",
+   "id": "c-governance",
    "type": "file",
    "width": 220,
    "x": 270,

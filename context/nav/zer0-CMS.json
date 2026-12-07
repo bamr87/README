@@ -5,8 +5,8 @@
   "title": "Zer0 CMS",
   "corpus": "docs/zer0-CMS",
   "counts": {
-    "pages": 739,
-    "sections": 133,
+    "pages": 744,
+    "sections": 135,
     "max_depth": 6,
     "skipped": 3
   },
@@ -15,12 +15,12 @@
     "sites/zer0-demo-cookbook/README.md",
     "sites/zer0-demo-garden/README.md"
   ],
-  "fingerprint": "65524dc14c142c6e",
+  "fingerprint": "3b60391fe4011702",
   "tree": {
     "type": "section",
     "title": "Zer0 CMS",
     "index": "zer0-CMS/README.md",
-    "pages": 739,
+    "pages": 744,
     "children": [
       {
         "type": "page",
@@ -65,13 +65,6 @@
         "title": "Security Policy",
         "path": "zer0-CMS/SECURITY.md",
         "rel": "SECURITY.md"
-      },
-      {
-        "type": "page",
-        "title": "Verify",
-        "path": "zer0-CMS/verify/recordings/README.md",
-        "rel": "verify/recordings/README.md",
-        "folder": "verify"
       },
       {
         "type": "page",
@@ -2024,7 +2017,7 @@
         "title": "content/ \u2014 the platform",
         "rel": "content",
         "index": "zer0-CMS/content/README.md",
-        "pages": 59,
+        "pages": 61,
         "children": [
           {
             "type": "page",
@@ -2103,13 +2096,6 @@
           },
           {
             "type": "page",
-            "title": "ops/ \u2014 the operational baseline",
-            "path": "zer0-CMS/content/ops/README.md",
-            "rel": "content/ops/README.md",
-            "folder": "content/ops"
-          },
-          {
-            "type": "page",
             "title": "outbox/ \u2014 events between the planes",
             "path": "zer0-CMS/content/outbox/README.md",
             "rel": "content/outbox/README.md",
@@ -2121,6 +2107,13 @@
             "path": "zer0-CMS/content/outboxdesk/README.md",
             "rel": "content/outboxdesk/README.md",
             "folder": "content/outboxdesk"
+          },
+          {
+            "type": "page",
+            "title": "reputation/ \u2014 a site's Google Business Profile, its reviews and the\u2026",
+            "path": "zer0-CMS/content/reputation/README.md",
+            "rel": "content/reputation/README.md",
+            "folder": "content/reputation"
           },
           {
             "type": "page",
@@ -2467,6 +2460,29 @@
           },
           {
             "type": "section",
+            "title": "ops/ \u2014 the operational baseline",
+            "rel": "content/ops",
+            "index": "zer0-CMS/content/ops/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "ops/ \u2014 the operational baseline",
+                "path": "zer0-CMS/content/ops/README.md",
+                "rel": "content/ops/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "ops/gcp/ \u2014 where a Google credential would be mounted, and never kept",
+                "path": "zer0-CMS/content/ops/gcp/README.md",
+                "rel": "content/ops/gcp/README.md",
+                "folder": "content/ops/gcp"
+              }
+            ]
+          },
+          {
+            "type": "section",
             "title": "research/ \u2014 the research library",
             "rel": "content/research",
             "index": "zer0-CMS/content/research/README.md",
@@ -2520,7 +2536,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "zer0-CMS/docs/README.md",
-        "pages": 34,
+        "pages": 36,
         "children": [
           {
             "type": "page",
@@ -2628,7 +2644,7 @@
             "title": "Architecture decision records",
             "rel": "docs/adr",
             "index": "zer0-CMS/docs/adr/README.md",
-            "pages": 13,
+            "pages": 14,
             "children": [
               {
                 "type": "page",
@@ -2708,6 +2724,12 @@
                 "title": "ADR 0013 \u2014 Content switches: the platform holds a credential that\u2026",
                 "path": "zer0-CMS/docs/adr/0013-content-switches.md",
                 "rel": "docs/adr/0013-content-switches.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0014 \u2014 Reputation: a site's Google Business Profile, its reviews\u2026",
+                "path": "zer0-CMS/docs/adr/0014-reputation.md",
+                "rel": "docs/adr/0014-reputation.md"
               }
             ]
           },
@@ -2715,13 +2737,19 @@
             "type": "section",
             "title": "Plan",
             "rel": "docs/plan",
-            "pages": 6,
+            "pages": 7,
             "children": [
               {
                 "type": "page",
                 "title": "Agent-Native Headless CMS: Rails + Django/Wagtail",
                 "path": "zer0-CMS/docs/plan/agent-native-design.md",
                 "rel": "docs/plan/agent-native-design.md"
+              },
+              {
+                "type": "page",
+                "title": "Business packages: zer0-CMS for a business's whole online presence",
+                "path": "zer0-CMS/docs/plan/business-packages.md",
+                "rel": "docs/plan/business-packages.md"
               },
               {
                 "type": "page",
@@ -5783,6 +5811,28 @@
             "path": "zer0-CMS/tools/workspace/README.md",
             "rel": "tools/workspace/README.md",
             "folder": "tools/workspace"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Verify",
+        "rel": "verify",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Demos",
+            "path": "zer0-CMS/verify/demos/reputation/README.md",
+            "rel": "verify/demos/reputation/README.md",
+            "folder": "verify/demos"
+          },
+          {
+            "type": "page",
+            "title": "verify/recordings/ \u2014 the model answers the browser scenarios' platform\u2026",
+            "path": "zer0-CMS/verify/recordings/README.md",
+            "rel": "verify/recordings/README.md",
+            "folder": "verify/recordings"
           }
         ]
       },

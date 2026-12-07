@@ -15,43 +15,39 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
-- 2026-11-27 [[brain/projects/zer0-CMS|Zer0 CMS]]: +4 ~23 -469
-    - [[zer0-CMS/content/switches/README|`switches/` — the content outlets' switches]]
-    - [[zer0-CMS/docs/adr/0012-content-lives-in-lifehacker|ADR 0012 — Content lives in lifehacker.dev: five content sites leave this repository for its agencies, and zer0-CMS is the platform that manages them]]
-    - [[zer0-CMS/docs/adr/0013-content-switches|ADR 0013 — Content switches: the platform holds a credential that writes the outlets' Actions variables, and records every flip as an event]]
-- 2026-11-27 [[brain/projects/SCHEMA|SCHEMA Protocol]]: +0 ~3 -0
-    - [[SCHEMA/AGENTS|SCHEMA]]
-    - [[SCHEMA/CHANGELOG|Changelog]]
-    - [[SCHEMA/README|Pyramid Schema (SCHEMA.md)]]
-- 2026-11-28 [[brain/projects/ocrmd|OCRmd]]: +4 ~11 -0
-    - [[ocrmd/docs/adr/0002-phone-app-as-a-paired-client|ADR 0002 — The phone app is a paired client of the operator's own ocrmd]]
-    - [[ocrmd/docs/mobile|The phone app]]
-    - [[ocrmd/docs/reference/api|`/api/v1` reference]]
-- 2026-11-29 [[brain/projects/lifehacker.dev|Lifehacker]]: +2044 ~12 -0
-    - [[lifehacker.dev/agencies/1987/CHANGELOG|Changelog]]
-    - [[lifehacker.dev/agencies/1987/CLAUDE|CLAUDE.md]]
-    - [[lifehacker.dev/agencies/1987/README|1987]]
-- 2026-11-29 [[brain/projects/godotgo|GodotGo]]: +4 ~9 -0
-    - [[godotgo/docs/adr/0002-shellkeep-original-content|0002 Shellkeep Original Content]]
-    - [[godotgo/games/shellkeep/CONTRIBUTING|Contributing]]
-    - [[godotgo/games/shellkeep/PORTING|Porting]]
-- 2026-11-27 [[brain/projects/gitorio|Gitorio]]: +0 ~1 -0
-    - [[gitorio/README|⚙ GitFactory]]
-- 2026-11-23 [[brain/projects/githubai|GitHub AI]]: +2 ~9 -0
-    - [[githubai/app/identity/README|The agent identity App]]
-    - [[githubai/docs/adr/0006-agent-identity-app|ADR 0006 — The agent identity App: one GitHub identity the maintainer owns, for everything the agents write]]
-    - [[githubai/AGENTS|githubai]]
-- 2026-11-27 [[brain/projects/djangoerp|Django ERP]]: +0 ~2 -0
-    - [[djangoerp/AGENTS|djangoerp]]
-    - [[djangoerp/README|DjangoERP]]
-- 2026-11-28 [[brain/projects/cv-pro|CV Pro]]: +0 ~8 -0
-    - [[cv-pro/CHANGELOG|Changelog]]
-    - [[cv-pro/app/CV_BUILDER_FEATURES|CV Builder - Features & Functions Documentation]]
-    - [[cv-pro/app/PRD|CV Builder - Product Requirements Document]]
-- 2026-11-30 [[brain/projects/bamr87.github.io|Personal Site]]: +2 ~3 -0
-    - [[bamr87.github.io/src/beit-shawarma/OWNER-REVIEW|Owner review before launch]]
-    - [[bamr87.github.io/src/beit-shawarma/README|Beit Shawarma website]]
-    - [[bamr87.github.io/AGENTS|bamr87.github.io]]
+- 2026-12-03 [[brain/projects/zpl-viewer|ZPL Viewer]]: +13 ~12 -0
+    - [[zpl-viewer/CONTRIBUTING|Contributing]]
+    - [[zpl-viewer/docs/RELEASING|Releasing]]
+    - [[zpl-viewer/docs/adr/0002-esbuild-vitest-toolchain|ADR 0002 — Build, lint and test with esbuild, ESLint flat config and Vitest]]
+- 2026-12-05 [[brain/projects/zer0-CMS|Zer0 CMS]]: +5 ~8 -0
+    - [[zer0-CMS/content/ops/gcp/README|`ops/gcp/` — where a Google credential would be mounted, and never kept]]
+    - [[zer0-CMS/content/reputation/README|`reputation/` — a site's Google Business Profile, its reviews and the replies to them]]
+    - [[zer0-CMS/docs/adr/0014-reputation|ADR 0014 — Reputation: a site's Google Business Profile, its reviews, and replies a person approves]]
+- 2026-12-01 [[brain/projects/rewind-arcade|Rewind Arcade]]: +0 ~1 -0
+    - [[rewind-arcade/emulate/docs/steamos|SteamOS]]
+- 2026-12-06 [[brain/projects/lifehacker.dev|Lifehacker]]: +7 ~1 -0
+    - [[lifehacker.dev/pages/_docs/oauth-first-until-it-quietly-isnt|OAuth First, Until It Quietly Isn't]]
+    - [[lifehacker.dev/pages/_docs/the-fallback-that-mails-your-key-on-a-postcard|The Fallback That Mails Your Key on a Postcard]]
+    - [[lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye|The Index That Reads YAML by Eye]]
+- 2026-12-05 [[brain/projects/law-ai|Law AI]]: +0 ~1 -0
+    - [[law-ai/docs/ui-ux|Law AI UI / UX]]
+- 2026-12-05 [[brain/projects/godotgo|GodotGo]]: +0 ~2 -0
+    - [[godotgo/docs/framework|The GodotGo framework]]
+    - [[godotgo/docs/reference/framework-api|Framework API reference]]
+- 2026-12-05 [[brain/projects/fredgar-ai|Fredgar AI]]: +2 ~5 -0
+    - [[fredgar-ai/docs/adr/0002-absorb-edgar-pipeline|ADR 0002 — Absorb bamr87/edgar-pipeline as the edgar-pipeline/ subproject]]
+    - [[fredgar-ai/edgar-pipeline/README|EDGAR pipeline]]
+    - [[fredgar-ai/AGENTS|fredgar-ai]]
+- 2026-12-03 [[brain/projects/bashos|BashOS]]: +1 ~10 -0
+    - [[bashos/docs/plans/amrchy-foundation|Plan: Amrchy as bashOS's foundation]]
+    - [[bashos/README|bashOS]]
+    - [[bashos/chui/README|chui]]
+- 2026-12-07 [[brain/projects/bamr87.github.io|Personal Site]]: +0 ~1 -0
+    - [[bamr87.github.io/pages/_about/features/index|Features Index (Consolidated)]]
+- 2026-12-07 [[brain/projects/bamr87|Fleet Hub]]: +14 ~44 -0
+    - [[bamr87/docs/KILO|Kilo Code in the hub — local models do the work, Opus orchestrates, Sonnet validates]]
+    - [[bamr87/docs/SETTINGS|Settings — one framework for configuration, runtime settings, integrations and preferences]]
+    - [[bamr87/docs/adr/0021-one-settings-framework|ADR 0021 — One settings framework: every setting declared once as a typed model, and the console's Settings built from it]]
 
 ## Most linked pages
 
@@ -76,8 +72,8 @@ Read this first. It holds what moved lately and what everything else connects th
 - [[brain/concepts/security|Security]] (8 projects)
 - [[brain/concepts/jekyll|Jekyll]] (6 projects)
 - [[brain/concepts/github-actions|Github Actions]] (6 projects)
-- [[brain/concepts/governance|Governance]] (6 projects)
 - [[brain/concepts/open-source|Open Source]] (6 projects)
+- [[brain/concepts/governance|Governance]] (6 projects)
 - [[brain/concepts/ai|AI]] (5 projects)
 - [[brain/concepts/python|Python]] (5 projects)
 - [[brain/concepts/search|Search]] (5 projects)

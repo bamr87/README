@@ -1,7 +1,7 @@
 ---
 date: 2024-12-08 14:08:06-07:00
 description: Automatically generated index of features across the bamr87 repositories.
-lastmod: 2026-11-30 02:13:40+00:00
+lastmod: 2026-12-07 02:13:19+00:00
 layout: default
 permalink: /about/features/
 sidebar:
@@ -103,7 +103,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Fleet PR review workflow with one sticky summary | bamr87 | ci, governance, review | /bamr87/.github/workflows/pr-review.yml |
 | Quest Log showcase: every deep-dived repo gets an article, two LinkedIn drafts and a better first screen | bamr87 | deep-dive, showcase, linkedin, content, routine | /bamr87/.claude/skills/deep-dive-showcase/SKILL.md |
 | The editor is a front door: every harness surface from VS Code through tools/dash | bamr87 | vscode, editor, dash, debug, developer-experience | /bamr87/.vscode/launch.json |
-| Workloads placed across fleet nodes, with OpenTofu for node infrastructure | bamr87 | platform, nodes, forge, opentofu, iac, docker, placement, offload, console, mcp, tui | /bamr87/tools/fleetcore/nodes.py |
+| Workloads placed across fleet nodes, with OpenTofu for node infrastructure | bamr87 | platform, nodes, x870e, opentofu, iac, docker, placement, offload, console, mcp, tui | /bamr87/tools/fleetcore/nodes.py |
 | Run a loop's agent step locally from the console, the TUI and the MCP (loop-run) | bamr87 | console, tui, mcp, jev, loops, local | /loops/repo_scout |
 | JEV: the fleet doctor's step spec and local dry run (P3, step 1) | bamr87 | jev, ai, loops, local, fleet-pulse | /bamr87/tools/jev/steps/fleet-pulse/doctor.yml |
 | JEV: the evolution agent's step spec and local dry run (P3, step 2) | bamr87 | jev, ai, loops, local, repo-evolution | /bamr87/tools/jev/steps/repo-evolution/evolve.yml |
@@ -149,6 +149,12 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Where every repo deploys, by provider, read from the repos | bamr87 | clouds, deployments, azure, aws, gcp, oidc, iac, platform, portability | /bamr87/tools/fleetcore/clouds.py |
 | Another owner's console: the Harness Console shows the instance FLEET_HOME names | bamr87 | console, instance, adr-0011, bash-365, tenancy, identity | /bamr87/tools/fleetcore/instance.py |
 | Fleet instances created from the framework and kept aligned with it | bamr87 | instance, adr-0011, kit, drift, upgrade, alignment, tenancy | /bamr87/tools/instance_kit.py |
+| Local model tier: Kilo Code routes work to the node's pinned model under an Opus orchestrator, and JEV shadows tier 1 on it | bamr87 | local-llm, kilo-code, jev, evals, on-premise | /bamr87/kilo.jsonc |
+| PR queue as decisions: groups, one pull request in full, questions answered in the console, and the same tools for agents | bamr87 | console, pull-requests, decisions, mcp, fleetcore, governance | /bamr87/tools/console/web/src/pages/PrQueue.tsx |
+| Evaluators in Phoenix: span, session and JEV-outcome annotations, eval runs as experiments, and a local-model merge-intent judge | bamr87 | observability, phoenix, evals, jev, local-llm | /bamr87/.github/scripts/dash-gen/phoenix_evals.py |
+| The console says what its signals, health verdict, switch map and green drafts are really waiting on, and names every page and control plainly | bamr87 | console, ux, overview, switches, pr-queue, accessibility | /overview |
+| The UX harness: every page judged against the fleet's UX contract, its history, its own evals, and a live session an agent and a person share | bamr87 | ux, harness, mcp, claude-code, standards, evals, observability | /bamr87/tools/console/ux/README.md |
+| The assistant in every section: a brief per console page, the page's own questions in the dock, and Ask about… on a job, a pull request, a project and a workflow | bamr87 | console, assistant, mcp, claude-code, section-briefs | /assist |
 | Profile & résumé page | bamr87.github.io |  | /bamr87.github.io/README.md |
 | Featured projects table and portfolio pages under pages/ | bamr87.github.io |  | /bamr87.github.io/pages |
 | Dockerfile for local preview | bamr87.github.io |  | /bamr87.github.io/Dockerfile |
@@ -231,6 +237,8 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Core finance formulas and ratio metrics | fredgar-ai | metrics, ratios, valuation | /fredgar-ai/src/warehouse/services/finance_formulas.py |
 | FRED transforms and vintages | fredgar-ai | macro, fred, transforms, vintages | /fredgar-ai/src/public_data/services/transforms.py |
 | Company metric vs macro overlay | fredgar-ai | macro, fred, charts | /fredgar-ai/src/warehouse/services/macro_overlay.py |
+| Python package with an EDGAR User-Agent config and tests | fredgar-ai | edgar-pipeline, phase-1 | /fredgar-ai/edgar-pipeline/src/edgar_pipeline/config.py |
+| CI gate for the EDGAR pipeline | fredgar-ai | edgar-pipeline, ci | /fredgar-ai/.github/workflows/ci.yml |
 | One-command install of the Claude lanes | githubai |  | /githubai/setup |
 | Repo-type profiles | githubai |  | /githubai/profiles |
 | Issue triage | githubai |  | /githubai/.github/workflows/claude-triage.yml |
@@ -405,6 +413,7 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | A site's Voice tab: every layer of its voice, who reads it, and the guard on a text | zer0-CMS | studio, web, sites, voice, brand | /studio/sites |
 | Editorial directives become briefs, and the page that answers one closes it | zer0-CMS | studio, web, sites, briefs, automations, distribution, editorial | /studio/sites |
 | Content switches: the outlets' GitHub Actions loops, read against the hub's map and flipped with a reason | zer0-CMS | studio, web, sites, fleet, switches, github | /studio/sites/switches |
+| Reputation: a site's Google Business Profile, its reviews, and AI-drafted replies a person approves | zer0-CMS | studio, web, reputation, google, reviews, agents, mcp | /studio/reputation |
 | Metadata panel: front matter as typed controls | zer0-CMS | extension, editor | /zer0-CMS/src/panel/panelProvider.ts |
 | Dashboard: every site's content in one place | zer0-CMS | extension, dashboard | /zer0-CMS/src/dashboard/dashboardPanel.ts |
 | Governed publishing: draft → guard → approve → publish → ledger | zer0-CMS | extension, governance | /zer0-CMS/src/core/governance/ |
@@ -415,13 +424,6 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Freestanding kernel object and Multiboot2 header build with host gcc/l | zer0-kernel | phase-1 | /zer0-kernel/Makefile |
 | Standard CI gate | zer0-kernel | ci | /zer0-kernel/.github/workflows/ci.yml |
 | Constitution missions | zer0-kernel |  | /zer0-kernel/docs/constitution.md |
-| Syntax highlighting | zpl-viewer |  | /zpl-viewer/src/providers |
-| Live canvas preview with zoom and paging | zpl-viewer |  | /zpl-viewer/src/previewPanel.ts |
-| Templates, snippets and Barcode Studio | zpl-viewer |  | /zpl-viewer/src/barcode |
-| Formatters, image import, format conversion | zpl-viewer |  | /zpl-viewer/src/formatting.ts |
-| Analysis: metrics, ink coverage, lint rules | zpl-viewer |  | /zpl-viewer/src/analysis |
-| Data merge of {{placeholder}} templates from CSV/TSV/JSON/JSONL | zpl-viewer |  | /zpl-viewer/src/data |
-| Deploy via raw TCP 9100 | zpl-viewer |  | /zpl-viewer/src/deploy |
 
 
 ## Requested / Backlog Features
@@ -479,8 +481,11 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | On-premise compute node: local LLMs and Claude Code sessions on Amr's own machine (planned) | bamr87 | platform, nodes, local-llm, claude-code, weekly, housekeeping, cost | /bamr87/docs/ONPREM-COMPUTE.md |
 | Repository about section: a consistent public site map in every repo | bamr87 | governance, docs, readme, portfolio, standards | /bamr87/docs/ABOUT-SECTION.md |
 | Fleet-wide mission statements: one direction and three missions in constitution § 1 | bamr87 | governance, mission, constitution, standards | /bamr87/docs/constitution.md |
+| Every fleet repo ships VS Code tooling and aligned Claude Code slash commands that cross-reference | bamr87 | governance, vscode, editor, claude, slash-commands, developer-experience, standards | /bamr87/docs/constitution.md |
+| The fleet's standard UI/UX toolkit for new and reworked React/web surfaces | bamr87 | governance, frontend, ui, ux, design-system, accessibility, react, tailwind, shadcn, playwright, standards | /bamr87/docs/constitution.md |
 | Missions in constitution §1 | bamr87.github.io |  |  |
 | Missions in constitution §1 | bashcrawl |  |  |
+| Bashcrawl as the source of the 3D dungeon crawl | bashcrawl |  | /bashcrawl/scripts |
 | Template gallery | cv-pro |  | /cv-pro/app/src/lib/latex-templates.ts |
 | JSON Resume interchange | cv-pro |  | /cv-pro/app/src/lib/cv-json.ts |
 | Builder typographic preview | cv-pro |  | /cv-pro/cv/builder/html.ts |
@@ -512,6 +517,12 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Advanced / growth features | fredgar-ai |  |  |
 | Institutional holdings (13F) | fredgar-ai |  |  |
 | Watchlist and new-filing alerts | fredgar-ai |  |  |
+| Fetch company submissions JSON with rate limiting (10 req/s cap) | fredgar-ai | edgar-pipeline, phase-1 |  |
+| Dagster assets for raw submissions and company facts | fredgar-ai | edgar-pipeline, phase-2 |  |
+| dbt project on DuckDB with staging and mart models | fredgar-ai | edgar-pipeline, phase-2 |  |
+| MLflow-tracked baseline model on filing features | fredgar-ai | edgar-pipeline, phase-3 |  |
+| Export marts consumed by fredgar-ai and law-ai | fredgar-ai | edgar-pipeline, phase-3 |  |
+| Constitution missions (edgar-pipeline) | fredgar-ai | edgar-pipeline, governance |  |
 | Harness Studio live map (Observe over fleetgraph/v1) | gitorio |  | /gitorio/app/src/map |
 | Design fragments from the blueprint editor | gitorio |  | /gitorio/app/src/canvas |
 | Manage via confirm-gated hub console ops | gitorio |  | /gitorio/app/src/fleet |
@@ -559,6 +570,9 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | Bubble Tea TUI dashboard combining probes | netprobe | phase-3 |  |
 | JSON output for scripting | netprobe | phase-3 |  |
 | Missions in constitution §1 | netprobe |  |  |
+| HTTP probe | netprobe | phase-3 |  |
+| Ping (TCP-connect, ICMP where permitted) | netprobe | phase-2 |  |
+| Configurable probe timeout | netprobe | phase-1 |  |
 | On-machine vision pass (local VLM cross-check) | ocrmd |  | /ocrmd/ocrmd/llm.py |
 | Structure-aware digital-PDF path | ocrmd |  | /ocrmd/ocrmd/pdfsrc.py |
 | Table-structure reconstruction for camera scans | ocrmd |  | /ocrmd/ocrmd/ocr.py |
@@ -611,17 +625,15 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 | ID token and access token issuance (RS256/EdDSA) | zer0-id | phase-2 |  |
 | WebAuthn passkey registration and login | zer0-id | phase-3 |  |
 | Conformance test run against the OpenID suite | zer0-id | phase-3 |  |
+| Signing-key rotation with JWKS overlap | zer0-id | phase-4 |  |
+| Persistent storage with SQLite backend | zer0-id | phase-4 |  |
+| Structured auth audit log | zer0-id | phase-4 |  |
+| Accessible passkey login UI | zer0-id | phase-4 |  |
 | Kernel ELF links with a linker script and boots in QEMU (grub-mkrescue | zer0-kernel | phase-1 |  |
 | Serial and VGA text output drivers | zer0-kernel | phase-2 |  |
 | IDT, exceptions and timer interrupts | zer0-kernel | phase-2 |  |
 | Paging and physical frame allocator | zer0-kernel | phase-3 |  |
 | Round-robin scheduler and a minimal shell | zer0-kernel | phase-3 |  |
-| Preview ↔ source navigation | zpl-viewer |  | /zpl-viewer/src/previewPanel.ts |
-| Restricted Mode support | zpl-viewer |  | /zpl-viewer/package.json |
-| Density and orientation transforms | zpl-viewer |  | /zpl-viewer/src/core/pipeline.ts |
-| Diagnostic quick fixes and rule explanations | zpl-viewer |  | /zpl-viewer/src/diagnostics.ts |
-| PDF sheet layout | zpl-viewer |  | /zpl-viewer/src/webview/main.ts |
-| Missions in constitution §1 | zpl-viewer |  |  |
 
 
 ---
@@ -629,4 +641,4 @@ The site runbook contains a validator `scripts/validate_features.py` and a workf
 *This index is generated automatically by `/scripts/generate_features_index.py`.
 
 
-Last updated: 2026-11-30T02:13:40Z
+Last updated: 2026-12-07T02:13:19Z

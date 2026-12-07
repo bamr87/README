@@ -6,9 +6,9 @@ categories:
 - DevOps
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: 'Build your first autonomous loop from scratch: a tiny repo of runnable
-  recipes, a deterministic checker, a date-rotating daily workflow, and a committed
-  ledger — the observe→check→record cycle every larger engine grows from.'
+description: 'Build your first autonomous loop: runnable recipes, a deterministic
+  checker, a date-rotating daily workflow, and a committed ledger that records every
+  check'
 difficulty: 🟢 Easy
 draft: false
 environment:

@@ -40,3 +40,9 @@ title: bashos documentation
 | [`docs/adr/`](adr/README.md) | Decisions for bashos that are hard to reverse — the stack, data model, security model, public interfaces, and any relaxation of a gate — one file each. |
 | [`docs/amendments/`](amendments/README.md) | The append-only log of changes to [the constitution](constitution.md). |
 | [`docs/frontend/`](frontend/README.md) | The proposals for evolving `bashos gui` into an OS shell — multi-window, side-by-side and desktop metaphors — with the PRD, spec, roadmap and PostHog research behind them. |
+
+### `docs/plans/`
+
+| Document | What it covers |
+| --- | --- |
+| [`docs/plans/amrchy-foundation.md`](plans/amrchy-foundation.md) | bashOS stops carrying its own operating-system machinery and becomes an Amrchy product: the framework owns the machine (install, packages, updates, migrations, desktop, agents), and bashOS ships its AI runtime, policy and surfaces through… |

@@ -1,8 +1,10 @@
 ---
+author: IT-Journey Team
 categories:
 - about
 date: '2024-03-12T19:51:39.000Z'
-description: User-facing features and educational tools available on IT-Journey platform.
+description: Tour the learning features behind IT-Journey, from gamified quests and
+  progress tracking to search, documentation, and community tools for every learner
 draft: false
 excerpt: Comprehensive list of learning features, educational tools, and community
   capabilities.

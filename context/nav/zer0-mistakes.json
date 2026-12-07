@@ -14,7 +14,7 @@
     "pages/_about/README.md",
     "pages/_about/features/README.md"
   ],
-  "fingerprint": "7e9fd46afee7a7b2",
+  "fingerprint": "e9fbee46c1cbe60d",
   "tree": {
     "type": "section",
     "title": "Zer0 Mistakes",
@@ -151,16 +151,10 @@
       },
       {
         "type": "page",
-        "title": "zer0-mistakes",
+        "title": "zer0-mistakes (README)",
         "path": "zer0-mistakes/README.md",
         "rel": "README.md",
         "is_index": true
-      },
-      {
-        "type": "page",
-        "title": "AGENTS.md \u2014 AI Agent Guide for zer0-mistakes",
-        "path": "zer0-mistakes/AGENTS.md",
-        "rel": "AGENTS.md"
       },
       {
         "type": "page",
@@ -199,6 +193,12 @@
         "title": "Security Policy",
         "path": "zer0-mistakes/SECURITY.md",
         "rel": "SECURITY.md"
+      },
+      {
+        "type": "page",
+        "title": "zer0-mistakes (AGENTS)",
+        "path": "zer0-mistakes/AGENTS.md",
+        "rel": "AGENTS.md"
       },
       {
         "type": "page",

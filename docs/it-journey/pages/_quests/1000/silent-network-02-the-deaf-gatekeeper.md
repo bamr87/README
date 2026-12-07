@@ -7,9 +7,9 @@ categories:
 - Troubleshooting
 comments: true
 date: '2026-11-13T00:00:00.000Z'
-description: A PC waits for a PXE server that says it is running. Learn to check sockets
-  instead of status pages, why a Python thread can die silently, how to keep a listener
-  alive through errors, and why firmware can boot from a port Linux cannot drive.
+description: 'A PC waits on a PXE server that claims to be running: check sockets,
+  not status pages, keep a Python listener alive through errors, and trace firmware
+  ports'
 difficulty: 🟡 Medium
 draft: false
 environment:

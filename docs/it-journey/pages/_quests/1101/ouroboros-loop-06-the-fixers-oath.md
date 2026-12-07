@@ -6,10 +6,8 @@ categories:
 - AI/ML
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: Grant your loop write access — safely. A fixer golem repairs only issues
-  the sealed evidence witnessed, keeps each edit only when a deterministic score holds-or-rises,
-  aborts honestly on partial evidence, and trips a circuit breaker before looping
-  forever.
+description: 'Grant your loop write access safely: a fixer golem repairs only witnessed
+  issues, keeps edits only when a deterministic score holds, and trips a circuit breaker'
 difficulty: 🔴 Hard
 draft: false
 estimated_time: 2-4 hours

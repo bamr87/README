@@ -6,9 +6,9 @@ title: Architecture Decision Records
 ---
 # Architecture Decision Records
 
-> The decisions about zpl-viewer that are hard to reverse, one numbered record each, with the format every new ADR follows.
+> The decisions about Label Studio that are hard to reverse, one numbered record each, with the format every new ADR follows.
 
-This directory records decisions for zpl-viewer that are hard to reverse: the stack, data model, security model, public interfaces, and any relaxation of a gate. Add an ADR in the same PR as the change it justifies.
+This directory records decisions for Label Studio that are hard to reverse: the stack, data model, security model, public interfaces, and any relaxation of a gate. Add an ADR in the same PR as the change it justifies.
 
 ## Format
 
@@ -22,3 +22,4 @@ This directory records decisions for zpl-viewer that are hard to reverse: the st
 | ID | Title | Status |
 | --- | --- | --- |
 | 0001 | [Record architecture decisions](0001-record-architecture-decisions.md) | accepted |
+| 0002 | [Build, lint and test with esbuild, ESLint flat config and Vitest](0002-esbuild-vitest-toolchain.md) | proposed |

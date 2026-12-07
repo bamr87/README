@@ -28,7 +28,7 @@
   ],
   "counts": {
     "projects": 23,
-    "pages": 8611
+    "pages": 8653
   },
   "projects": {
     "it-journey": {
@@ -41,7 +41,7 @@
       "sections": 55,
       "max_depth": 5,
       "skipped": 0,
-      "fingerprint": "c2631f6f650d82db"
+      "fingerprint": "65e430d6cd438861"
     },
     "zer0-mistakes": {
       "title": "Zer0 Mistakes",
@@ -53,7 +53,7 @@
       "sections": 95,
       "max_depth": 6,
       "skipped": 2,
-      "fingerprint": "7e9fd46afee7a7b2"
+      "fingerprint": "e9fbee46c1cbe60d"
     },
     "bashcrawl": {
       "title": "Bash Crawl",
@@ -97,11 +97,11 @@
       "tree": "context/nav/bamr87.json",
       "browse": "docs/browse/bamr87.md",
       "registered": true,
-      "pages": 297,
-      "sections": 43,
+      "pages": 311,
+      "sections": 45,
       "max_depth": 4,
       "skipped": 0,
-      "fingerprint": "ef4306a6d1581b14"
+      "fingerprint": "66240fb22a32bc7e"
     },
     "bamr87.github.io": {
       "title": "Personal Site",
@@ -121,11 +121,11 @@
       "tree": "context/nav/bashos.json",
       "browse": "docs/browse/bashos.md",
       "registered": true,
-      "pages": 2688,
+      "pages": 2689,
       "sections": 78,
       "max_depth": 6,
       "skipped": 0,
-      "fingerprint": "4d85a535505921e1"
+      "fingerprint": "9ff3bbccf73d347f"
     },
     "cv-pro": {
       "title": "CV Pro",
@@ -157,11 +157,11 @@
       "tree": "context/nav/fredgar-ai.json",
       "browse": "docs/browse/fredgar-ai.md",
       "registered": true,
-      "pages": 38,
+      "pages": 40,
       "sections": 6,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "6acbd5f9b5a9273f"
+      "fingerprint": "22f4688694195dbc"
     },
     "githubai": {
       "title": "GitHub AI",
@@ -217,11 +217,11 @@
       "tree": "context/nav/lifehacker.dev.json",
       "browse": "docs/browse/lifehacker.dev.md",
       "registered": true,
-      "pages": 2179,
+      "pages": 2186,
       "sections": 231,
       "max_depth": 6,
       "skipped": 4,
-      "fingerprint": "c5f1b577d1400b37"
+      "fingerprint": "8f9d07640dda39df"
     },
     "ocrmd": {
       "title": "OCRmd",
@@ -289,11 +289,11 @@
       "tree": "context/nav/zer0-CMS.json",
       "browse": "docs/browse/zer0-CMS.md",
       "registered": true,
-      "pages": 739,
-      "sections": 133,
+      "pages": 744,
+      "sections": 135,
       "max_depth": 6,
       "skipped": 3,
-      "fingerprint": "65524dc14c142c6e"
+      "fingerprint": "3b60391fe4011702"
     },
     "zpl-viewer": {
       "title": "ZPL Viewer",
@@ -301,11 +301,11 @@
       "tree": "context/nav/zpl-viewer.json",
       "browse": "docs/browse/zpl-viewer.md",
       "registered": true,
-      "pages": 21,
+      "pages": 34,
       "sections": 4,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "3ceea4ec609f20a5"
+      "fingerprint": "d8d83296055b5bc5"
     },
     "adr": {
       "title": "Adr",

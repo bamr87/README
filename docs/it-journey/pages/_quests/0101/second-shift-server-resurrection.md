@@ -6,9 +6,8 @@ categories:
 - Medium
 comments: true
 date: '2026-08-15T18:00:00.000Z'
-description: Repurpose a decade-old desktop into an always-available Docker host —
-  Wake-on-LAN necromancy, a boot-to-tmux console, LAN-scoped firewalling, and the
-  honest limits of old silicon.
+description: Repurpose a decade-old desktop into an always-on Docker host with Wake-on-LAN,
+  a boot-to-tmux console, LAN-scoped firewalling, and honest hardware limits
 difficulty: 🟡 Medium
 draft: false
 environment:
@@ -81,7 +80,7 @@ tags:
 - devops
 - hands-on
 - gamified-learning
-title: 'The Second Shift: Resurrect an Ancient Tower as Your Home Server'
+title: 'The Second Shift: Resurrect an Old Tower as a Home Server'
 validation_criteria:
   completion_requirements:
   - All primary objectives completed

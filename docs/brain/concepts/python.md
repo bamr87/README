@@ -23,9 +23,9 @@ title: Python
 ### [[brain/projects/it-journey|IT Journey]] (15)
 
 - [[it-journey/pages/_quests/0111/relic-raisers-06-the-strangler-fig|The Strangler Fig: Put a Modern Gate in Front of the Relic]]
-- [[it-journey/pages/_quests/0110/relic-raisers-02-the-strata|The Strata: Read the Copybook, Then Let the Data Testify]]
 - [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]]
-- [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic and Prove It Ties Out]]
+- [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic, Prove It Ties Out]]
+- [[it-journey/pages/_quests/0110/relic-raisers-02-the-strata|The Strata: Read the Copybook, Then Let the Data Testify]]
 - [[it-journey/pages/_quests/1100/etl-pipeline-design|ETL Pipeline Design: Scalable Python Data Pipelines]]
 - [[it-journey/pages/_quests/1110/design-patterns|Software Design Patterns: Gang of Four and Modern Patterns]]
 - [[it-journey/pages/_quests/1110/domain-driven-design|Domain-Driven Design: Modeling the Business in Code]]

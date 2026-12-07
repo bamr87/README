@@ -6,9 +6,8 @@ categories:
 - AI/ML
 comments: true
 date: '2026-09-14T00:00:00.000Z'
-description: 'Compile and run a 1997 COBOL aging program on your own machine, ask
-  an AI familiar to read it, and learn the raiser''s first discipline: every reading
-  is a hypothesis until the relic itself testifies.'
+description: Compile and run a 1997 COBOL aging program, ask an AI familiar to read
+  it, and learn that every reading is a hypothesis until the relic itself testifies
 difficulty: 🟢 Easy
 draft: false
 environment:
@@ -87,7 +86,7 @@ tags:
 - ai-assisted
 - hands-on
 - gamified-learning
-title: 'The Dig Site: Unearth the Relic and Name What You Do Not Know'
+title: 'The Dig Site: Unearth the Relic, Name What You Do Not Know'
 validation_criteria:
   completion_requirements:
   - The relic compiles, runs, and produces the aging report shown in this chapter

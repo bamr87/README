@@ -9,7 +9,7 @@ nav_exclude: true
 
 # BashOS - content map
 
-Every published page in [`docs/bashos/`](../bashos/) as it appears in the sidebar: **2,688 pages** across **78 sections** (max depth 6).
+Every published page in [`docs/bashos/`](../bashos/) as it appears in the sidebar: **2,689 pages** across **78 sections** (max depth 6).
 
 - [bashOS (README)](../bashos/README.md)
 - [bashos (AGENTS)](../bashos/AGENTS.md)
@@ -23,7 +23,7 @@ Every published page in [`docs/bashos/`](../bashos/) as it appears in the sideba
   - **Documentation** <small>(2)</small>
     - [Keyboard](../bashos/chui/docs/KEYS.md)
     - [Rebuild / deploy](../bashos/chui/docs/REBUILD.md)
-- **[Documentation](../bashos/docs/README.md)** <small>(30)</small>
+- **[Documentation](../bashos/docs/README.md)** <small>(31)</small>
   - [bashos documentation](../bashos/docs/README.md)
   - [amrchy, the framework under bashOS](../bashos/docs/AMRCHY.md)
   - [bashOS Services](../bashos/docs/SERVICES.md)
@@ -31,6 +31,7 @@ Every published page in [`docs/bashos/`](../bashos/) as it appears in the sideba
   - [bashOS, the operating system](../bashos/docs/OS.md)
   - [bashOS: a reference architecture for the agent appliance](../bashos/docs/ARCHITECTURE.md)
   - [one-os](../bashos/docs/ONE-OS.md)
+  - [Plan: Amrchy as bashOS's foundation](../bashos/docs/plans/amrchy-foundation.md)
   - [The bashOS Desktop](../bashos/docs/DESKTOP.md)
   - [The bashOS Desktop — a tour](../bashos/docs/DESKTOP-TOUR.md)
   - [The bashOS Orchestration Harness](../bashos/docs/HARNESS.md)

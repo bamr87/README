@@ -6,9 +6,9 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: 'Wire authentication and secrets so the robot can act but never escalate:
-  OAuth versus API keys, a least-privilege bot PAT with no admin scope, and a *_ENABLED
-  kill switch on every automation.'
+description: 'Wire auth and secrets so the robot can act but never escalate: OAuth
+  versus API keys, a least-privilege bot PAT, and a *_ENABLED kill switch on every
+  lane'
 difficulty: 🔴 Hard
 draft: false
 estimated_time: 3-4 hours

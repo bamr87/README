@@ -2,9 +2,9 @@
 source_file: tools/README.md
 source_repo: bamr87/zpl-viewer
 source_url: https://github.com/bamr87/zpl-viewer/blob/main/tools/README.md
-title: zpl-viewer tools
+title: label-studio tools
 ---
-# zpl-viewer tools
+# label-studio tools
 
 > Operator scripts vendored from the bamr87 hub; nothing here ships to users, and nothing here is edited in this repo.
 

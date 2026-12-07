@@ -6,10 +6,8 @@ categories:
 - Backend
 comments: true
 date: '2026-09-14T00:00:00.000Z'
-description: 'Grow a modern HTTP gate around the COBOL relic: it answers from the
-  relic by default, runs the reconciled port in shadow and logs every mismatch, cuts
-  over by a flag and rolls back by a flag — and learns to validate at the door when
-  a familiar''s review finds a hazard.'
+description: 'Grow a modern HTTP gate around the COBOL relic: serve from the relic,
+  shadow the port and log mismatches, then cut over and roll back with a single flag'
 difficulty: 🔴 Hard
 draft: false
 environment:
@@ -541,4 +539,4 @@ The relic lives behind a gate it never knew was built. One chapter remains: leav
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Previous:** [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic and Prove It Ties Out]] **Next:** [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave the Lore Where the Next One Digs]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Previous:** [[The Rosetta Ledger: Translate the Relic and Prove It Ties Out]] **Next:** [[Write for the Archaeologist: Leave the Lore Where the Next One Digs]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

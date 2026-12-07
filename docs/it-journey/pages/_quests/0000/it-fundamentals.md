@@ -1,6 +1,9 @@
 ---
 author: IT-Journey Team
-categories: []
+categories:
+- Quests
+- Init-World
+- Foundation
 date: '2023-11-25T14:12:43.000Z'
 description: 'Build core IT skills hands-on: file management, operating systems, networking
   basics, scripting, cloud, containers, and Git version control.'

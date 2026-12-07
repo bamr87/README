@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Zer0 CMS - content map
 
-Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the sidebar: **739 pages** across **133 sections** (max depth 6).
+Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the sidebar: **744 pages** across **135 sections** (max depth 6).
 
 - [zer0-CMS (README)](../zer0-CMS/README.md)
 - [Attribution](../zer0-CMS/ATTRIBUTION.md)
@@ -18,7 +18,6 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
 - [Contributor Covenant Code of Conduct](../zer0-CMS/CODE_OF_CONDUCT.md)
 - [Schemas](../zer0-CMS/schemas/events/README.md)
 - [Security Policy](../zer0-CMS/SECURITY.md)
-- [Verify](../zer0-CMS/verify/recordings/README.md)
 - [zer0-CMS (AGENTS)](../zer0-CMS/AGENTS.md)
 - [zer0-CMS (CLAUDE)](../zer0-CMS/CLAUDE.md)
 - [zer0-CMS — Product requirements](../zer0-CMS/PRD.md)
@@ -312,7 +311,7 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
     - **[Test Suite for Installation Wizard](../zer0-CMS/apps/parodynews/test/README.md)** <small>(2)</small>
       - [Test Suite for Installation Wizard](../zer0-CMS/apps/parodynews/test/README.md)
       - [Installation Wizard Test Infrastructure](../zer0-CMS/apps/parodynews/test/TEST_INFRASTRUCTURE.md)
-- **[content/ — the platform](../zer0-CMS/content/README.md)** <small>(59)</small>
+- **[content/ — the platform](../zer0-CMS/content/README.md)** <small>(61)</small>
   - [content/ — the platform](../zer0-CMS/content/README.md)
   - [accounts/ — how people sign in, and what they sign in with](../zer0-CMS/content/accounts/README.md)
   - [AGENTS.md — the content plane (content/)](../zer0-CMS/content/AGENTS.md)
@@ -324,9 +323,9 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
   - [jobs/ — background work a person starts and follows](../zer0-CMS/content/jobs/README.md)
   - [mcpserver/ — the content plane over MCP](../zer0-CMS/content/mcp_server/README.md)
   - [newsroom/ — operating a news site](../zer0-CMS/content/newsroom/README.md)
-  - [ops/ — the operational baseline](../zer0-CMS/content/ops/README.md)
   - [outbox/ — events between the planes](../zer0-CMS/content/outbox/README.md)
   - [outboxdesk/ — the outbox desk](../zer0-CMS/content/outboxdesk/README.md)
+  - [reputation/ — a site's Google Business Profile, its reviews and the…](../zer0-CMS/content/reputation/README.md)
   - [sites/ — the sites the platform manages](../zer0-CMS/content/sites/README.md)
   - [switches/ — the content outlets' switches](../zer0-CMS/content/switches/README.md)
   - [voice/ — a site's voice, composed in one place](../zer0-CMS/content/voice/README.md)
@@ -377,6 +376,9 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
     - **Data** <small>(2)</small>
       - [Article Writer](../zer0-CMS/content/ideas/data/article_writer.md)
       - [Brainstormer](../zer0-CMS/content/ideas/data/brainstormer.md)
+  - **[ops/ — the operational baseline](../zer0-CMS/content/ops/README.md)** <small>(2)</small>
+    - [ops/ — the operational baseline](../zer0-CMS/content/ops/README.md)
+    - [ops/gcp/ — where a Google credential would be mounted, and never kept](../zer0-CMS/content/ops/gcp/README.md)
   - **[research/ — the research library](../zer0-CMS/content/research/README.md)** <small>(5)</small>
     - [research/ — the research library](../zer0-CMS/content/research/README.md)
     - **Data** <small>(4)</small>
@@ -384,7 +386,7 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
       - [Fact Checker](../zer0-CMS/content/research/data/fact_checker.md)
       - [Research Brief](../zer0-CMS/content/research/data/research_brief.md)
       - [Summarizer](../zer0-CMS/content/research/data/summarizer.md)
-- **[Documentation](../zer0-CMS/docs/README.md)** <small>(34)</small>
+- **[Documentation](../zer0-CMS/docs/README.md)** <small>(36)</small>
   - [zer0-CMS documentation](../zer0-CMS/docs/README.md)
   - [Architecture](../zer0-CMS/docs/ARCHITECTURE.md)
   - [Configuration](../zer0-CMS/docs/CONFIG.md)
@@ -401,7 +403,7 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
     - [0002 — Retire the Rails invariants](../zer0-CMS/docs/amendments/0002-retire-the-rails-invariants.md)
     - [0003 — Missions](../zer0-CMS/docs/amendments/0003-mission-statement.md)
     - [NNNN — Title of the amendment](../zer0-CMS/docs/amendments/0000-template.md)
-  - **[Architecture decision records](../zer0-CMS/docs/adr/README.md)** <small>(13)</small>
+  - **[Architecture decision records](../zer0-CMS/docs/adr/README.md)** <small>(14)</small>
     - [Architecture decision records](../zer0-CMS/docs/adr/README.md)
     - [ADR 0001 — Target architecture: a content plane, an experience plane…](../zer0-CMS/docs/adr/0001-target-architecture.md)
     - [ADR 0002 — One home: zer0-CMS is where the zer0 stack lives, and…](../zer0-CMS/docs/adr/0002-one-home-cutover.md)
@@ -415,8 +417,10 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
     - [ADR 0010 — Voice: one scoped, versioned voice per site, resolved for…](../zer0-CMS/docs/adr/0010-voice.md)
     - [ADR 0012 — Content lives in lifehacker.dev: five content sites leave…](../zer0-CMS/docs/adr/0012-content-lives-in-lifehacker.md)
     - [ADR 0013 — Content switches: the platform holds a credential that…](../zer0-CMS/docs/adr/0013-content-switches.md)
-  - **Plan** <small>(6)</small>
+    - [ADR 0014 — Reputation: a site's Google Business Profile, its reviews…](../zer0-CMS/docs/adr/0014-reputation.md)
+  - **Plan** <small>(7)</small>
     - [Agent-Native Headless CMS: Rails + Django/Wagtail](../zer0-CMS/docs/plan/agent-native-design.md)
+    - [Business packages: zer0-CMS for a business's whole online presence](../zer0-CMS/docs/plan/business-packages.md)
     - [Newsroom and journalism platform — discovery](../zer0-CMS/docs/plan/newsroom-journalism-discovery.md)
     - [PLAN: zer0-CMS → one Python platform with a React frontend (ADR 0006)](../zer0-CMS/docs/plan/PLAN.md)
     - [TARGET — what zer0-CMS is being rebuilt into](../zer0-CMS/docs/plan/TARGET.md)
@@ -880,6 +884,9 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
 - **Tools** <small>(2)</small>
   - [tools/history](../zer0-CMS/tools/history/README.md)
   - [tools/workspace — bin/zer0](../zer0-CMS/tools/workspace/README.md)
+- **Verify** <small>(2)</small>
+  - [Demos](../zer0-CMS/verify/demos/reputation/README.md)
+  - [verify/recordings/ — the model answers the browser scenarios' platform…](../zer0-CMS/verify/recordings/README.md)
 - **[web/ — the React frontend](../zer0-CMS/web/README.md)** <small>(2)</small>
   - [web/ — the React frontend](../zer0-CMS/web/README.md)
   - [web/site — the site renderer](../zer0-CMS/web/site/README.md)

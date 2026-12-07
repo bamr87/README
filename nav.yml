@@ -620,7 +620,7 @@ nav:
                   - "Forging the Prompt Crystal: VS Code Copilot Mastery Quest": it-journey/pages/_quests/0011/prompt-crystal-mastery-vscode-copilot.md
                   - "Hidden Gem Quest: Publish AI Chats on GitHub Pages": it-journey/pages/_quests/0011/github-pages-hidden-gem.md
                   - "Summon the Golem: An AI Agent Joins the Loop": it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem.md
-                  - "The Dig Site: Unearth the Relic and Name What You Do Not Know": it-journey/pages/_quests/0011/relic-raisers-01-the-dig-site.md
+                  - "The Dig Site: Unearth the Relic, Name What You Do Not Know": it-journey/pages/_quests/0011/relic-raisers-01-the-dig-site.md
                   - "The PRD Codex: Master Product Reality Distillation": it-journey/pages/_quests/0011/prd-codex-mastery.md
                   - "The Rewind Cabinet: Raise a Healthy Raspberry Pi": it-journey/pages/_quests/0011/twin-rigs-02-the-rewind-cabinet.md
               - "Level 0100 - Frontend Development & Docker":
@@ -649,7 +649,7 @@ nav:
                   - "The Caravan Road: Turn the Pi into a Console": it-journey/pages/_quests/0101/twin-rigs-04-the-caravan-road.md
                   - "The Cartographer: File Platform Bugs Upstream": it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer.md
                   - "The Gauntlet of Trials: Pin the Relic Before You Touch It": it-journey/pages/_quests/0101/relic-raisers-04-the-gauntlet-of-trials.md
-                  - "The Second Shift: Resurrect an Ancient Tower as Your Home Server": it-journey/pages/_quests/0101/second-shift-server-resurrection.md
+                  - "The Second Shift: Resurrect an Old Tower as a Home Server": it-journey/pages/_quests/0101/second-shift-server-resurrection.md
                   - "The Warden's Gate: Kill Switches and Stage Gates": it-journey/pages/_quests/0101/ouroboros-loop-02-the-wardens-gate.md
                   - "Workflow Optimization: Caching and Parallel CI/CD": it-journey/pages/_quests/0101/workflow-optimization.md
               - "Level 0110 (6) - Database Mastery":
@@ -693,7 +693,7 @@ nav:
                   - "The Deaf Gatekeeper: When Your Own Server Stops Listening": it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper.md
                   - "The Free Stalls: Stock SteamOS with Open Source Games": it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls.md
                   - "The MCP Conclave: Mastering Model Context Protocol Servers": it-journey/pages/_quests/1000/agentic-mcp-server-mastery.md
-                  - "The War Machine: Dispatch, Leasing, and a Fifty-Case Simulation": it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine.md
+                  - "The War Machine: Dispatch, Leasing, and a 50-Case Simulation": it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine.md
               - "Level 1001 (9) - Kubernetes Orchestration":
                   - "Level 1001 (9) - Kubernetes Orchestration": it-journey/pages/_quests/1001/README.md
                   - "Bind the Agent to the Realm: Dev Environment Integration": it-journey/pages/_quests/1001/agentic-dev-environment-integration.md
@@ -701,7 +701,7 @@ nav:
                   - "Kubernetes Fundamentals: Container Orchestration Essentials": it-journey/pages/_quests/1001/kubernetes-fundamentals.md
                   - "Kubernetes Pods and Workloads: Deployments and StatefulSets": it-journey/pages/_quests/1001/k8s-pods-workloads.md
                   - "Kubernetes Services and Networking: Ingress and DNS": it-journey/pages/_quests/1001/k8s-services-networking.md
-                  - "The Rescue Lantern: Read the Logs of a System That Won't Talk": it-journey/pages/_quests/1001/silent-network-03-the-rescue-lantern.md
+                  - "The Rescue Lantern: Read Logs of a System That Won't Talk": it-journey/pages/_quests/1001/silent-network-03-the-rescue-lantern.md
                   - "The Shield of Retries: Safe Execution and Error Handling": it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling.md
                   - "The Sigils of Trust: Auth, Secrets, and the Kill Switch": it-journey/pages/_quests/1001/self-operating-website-04-the-sigils-of-trust.md
                   - "The Throttle Wraith: Prove Both Rigs Under Sustained Load": it-journey/pages/_quests/1001/twin-rigs-08-the-throttle-wraith.md
@@ -753,7 +753,7 @@ nav:
                   - "The Autonomy Scales: Mapping Agent Autonomy Levels": it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix.md
                   - "The Bard Forge: The Quest That Writes Quests": it-journey/pages/_quests/1100/self-operating-website-10-the-bard-forge.md
                   - "The Editor's Eye: A Reviewer, and the Dragon It Becomes": it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye.md
-                  - "The Rosetta Ledger: Translate the Relic and Prove It Ties Out": it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md
+                  - "The Rosetta Ledger: Translate the Relic, Prove It Ties Out": it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md
                   - "The Temple of Templates: Reusable Abstractions": it-journey/pages/_quests/1100/the-temple-of-templates.md
                   - "The Warden Pact: Guardrails & Accountability": it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability.md
                   - "The Warden's Pact: Guardrails and Human-in-the-Loop Patterns": it-journey/pages/_quests/1100/agentic-guardrails-and-human-in-the-loop.md
@@ -782,7 +782,7 @@ nav:
                   - "System Design Interviews: A Framework for the Whiteboard": it-journey/pages/_quests/1110/system-design-interviews.md
                   - "The Chronicle: A SessionEnd Hook That Remembers": it-journey/pages/_quests/1110/self-operating-website-09-the-chronicle.md
                   - "Weaving the Whole: The Serpent Closes the Circle": it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole.md
-                  - "Write for the Archaeologist: Leave the Lore Where the Next One Digs": it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md
+                  - "Write for the Archaeologist: Leave Lore for the Next Digger": it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md
               - "Level 1111: Leadership & Innovation":
                   - "Level 1111: Leadership & Innovation": it-journey/pages/_quests/1111/README.md
                   - "Architecture Reviews: ADRs and Trade-off Facilitation": it-journey/pages/_quests/1111/architecture-reviews.md
@@ -837,14 +837,14 @@ nav:
                           - "zer0-mistakes AI Installation Wizard": zer0-mistakes/scripts/install/ai/prompts/wizard.system.md
                           - "zer0-mistakes Profile & Deploy Advisor": zer0-mistakes/scripts/install/ai/prompts/suggest.system.md
                           - "zer0-mistakes Site Diagnosis": zer0-mistakes/scripts/install/ai/prompts/diagnose.system.md
-      - "zer0-mistakes": zer0-mistakes/README.md
-      - "AGENTS.md — AI Agent Guide for zer0-mistakes": zer0-mistakes/AGENTS.md
+      - "zer0-mistakes (README)": zer0-mistakes/README.md
       - "Changelog": zer0-mistakes/CHANGELOG.md
       - "CLAUDE.md": zer0-mistakes/CLAUDE.md
       - "Contributing to Zer0-Mistakes": zer0-mistakes/CONTRIBUTING.md
       - "Features Directory": zer0-mistakes/features/README.md
       - "Layouts": zer0-mistakes/_layouts/README.md
       - "Security Policy": zer0-mistakes/SECURITY.md
+      - "zer0-mistakes (AGENTS)": zer0-mistakes/AGENTS.md
       - "🤖 AI Code of Conduct: A Guide for Digital Beings and Their Human Friends": zer0-mistakes/CODE_OF_CONDUCT.md
       - "Data":
           - "📊 Zer0-Mistakes Data Directory": zer0-mistakes/_data/README.md
@@ -1931,6 +1931,7 @@ nav:
               - "Harness refinement — the Harness² method on the hub's own loops": bamr87/docs/HARNESS-REFINEMENT.md
               - "Issue Pipeline": bamr87/docs/ISSUE-PIPELINE.md
               - "JEV — the agent logic engine": bamr87/docs/JEV.md
+              - "Kilo Code in the hub — local models do the work, Opus orchestrates…": bamr87/docs/KILO.md
               - "Link check": bamr87/docs/LINK-CHECK.md
               - "Machine API": bamr87/docs/MACHINE-API.md
               - "MCP server lifecycle": bamr87/docs/MCP-SERVERS.md
@@ -1947,6 +1948,7 @@ nav:
               - "SCHEMA — docs": bamr87/docs/SCHEMA.md
               - "SCHEMA-FRAMEWORK — Pyramid Schema across the fleet": bamr87/docs/SCHEMA-FRAMEWORK.md
               - "Security posture": bamr87/docs/SECURITY-POSTURE.md
+              - "Settings — one framework for configuration, runtime settings…": bamr87/docs/SETTINGS.md
               - "SMOKE — the monorepo's live smoke test": bamr87/docs/SMOKE.md
               - "Standardization": bamr87/docs/STANDARDS.md
               - "Stargazer: the open-source radar": bamr87/docs/STARGAZER.md
@@ -2035,6 +2037,9 @@ nav:
                   - "0036 — Every failed CI run on a pull request gets an AI analysis": bamr87/docs/amendments/0036-ai-ci-failure-analysis.md
                   - "0037 — lifehacker.dev's drafting lines run again, and a human still…": bamr87/docs/amendments/0037-lifehacker-drafting-lines.md
                   - "0038 — lifehacker.dev's auto-merge may publish a bot's content without…": bamr87/docs/amendments/0038-lifehacker-auto-merge.md
+                  - "0039 — Every fleet repo ships VS Code tooling and aligned Claude Code…": bamr87/docs/amendments/0039-vscode-and-claude-commands.md
+                  - "0040 — The console PR queue's merge and close stay disabled (completes…": bamr87/docs/amendments/0040-pr-queue-actions-stay-disabled.md
+                  - "0041 — The fleet's standard UI/UX toolkit for new and reworked…": bamr87/docs/amendments/0041-standard-ui-ux-toolkit.md
                   - "NNNN — Title of the amendment": bamr87/docs/amendments/0000-template.md
                   - "SCHEMA — docs/amendments": bamr87/docs/amendments/SCHEMA.md
                   - "docs/amendments/proposed/ — unnumbered amendment records":
@@ -2060,6 +2065,8 @@ nav:
                   - "ADR 0016 — The hub structure contract: declared layers and limits, a…": bamr87/docs/adr/0016-hub-structure-contract.md
                   - "ADR 0017 — ADR 0008 withdrawn: typed decisions go back to direction…": bamr87/docs/adr/0017-withdraw-typed-decision-gates.md
                   - "ADR 0018 — Clouds are fleet targets: providers declared once…": bamr87/docs/adr/0018-clouds-as-fleet-targets.md
+                  - "ADR 0021 — One settings framework: every setting declared once as a…": bamr87/docs/adr/0021-one-settings-framework.md
+                  - "ADR 0023 — The edge-only Mac: the Mac runs no containers, x870e holds…": bamr87/docs/adr/0023-edge-only-mac.md
                   - "ADR NNNN — Title in sentence case": bamr87/docs/adr/0000-template.md
                   - "SCHEMA — docs/adr": bamr87/docs/adr/SCHEMA.md
               - "Assets":
@@ -2096,6 +2103,8 @@ nav:
               - "SCHEMA — console-assist": bamr87/evals/console-assist/SCHEMA.md
               - "SCHEMA — evals": bamr87/evals/SCHEMA.md
               - "SCHEMA — jev-classify": bamr87/evals/jev-classify/SCHEMA.md
+              - "SCHEMA — jev-merge-judge": bamr87/evals/jev-merge-judge/SCHEMA.md
+              - "SCHEMA — jev-tier1-local": bamr87/evals/jev-tier1-local/SCHEMA.md
               - "SCHEMA — pr-ai-analysis": bamr87/evals/pr-ai-analysis/SCHEMA.md
               - "SCHEMA — t1-intake": bamr87/evals/t1-intake/SCHEMA.md
           - "features/":
@@ -2114,6 +2123,9 @@ nav:
                   - "infra/azure/portal — the bash-365 portal on Azure Static Web Apps":
                       - "infra/azure/portal — the bash-365 portal on Azure Static Web Apps": bamr87/infra/azure/portal/README.md
                       - "SCHEMA — infra/azure/portal": bamr87/infra/azure/portal/SCHEMA.md
+              - "infra/ollama — the local-model server":
+                  - "infra/ollama — the local-model server": bamr87/infra/ollama/README.md
+                  - "SCHEMA — infra/ollama": bamr87/infra/ollama/SCHEMA.md
           - "Pages":
               - "SCHEMA — pages": bamr87/pages/SCHEMA.md
               - "Posts":
@@ -2152,6 +2164,10 @@ nav:
                   - "Harness Console — the page":
                       - "Harness Console — the page": bamr87/tools/console/web/README.md
                       - "SCHEMA — tools/console/web": bamr87/tools/console/web/SCHEMA.md
+                  - "tools/console/ux — the UX harness":
+                      - "tools/console/ux — the UX harness": bamr87/tools/console/ux/README.md
+                      - "SCHEMA — tools/console/ux": bamr87/tools/console/ux/SCHEMA.md
+                      - "SCHEMA — tools/console/ux/evals": bamr87/tools/console/ux/evals/SCHEMA.md
               - "tools/fleetcore — one core, three surfaces":
                   - "tools/fleetcore — one core, three surfaces": bamr87/tools/fleetcore/README.md
                   - "SCHEMA — tools/fleetcore": bamr87/tools/fleetcore/SCHEMA.md
@@ -2341,6 +2357,7 @@ nav:
               - "bashOS, the operating system": bashos/docs/OS.md
               - "bashOS: a reference architecture for the agent appliance": bashos/docs/ARCHITECTURE.md
               - "one-os": bashos/docs/ONE-OS.md
+              - "Plan: Amrchy as bashOS's foundation": bashos/docs/plans/amrchy-foundation.md
               - "The bashOS Desktop": bashos/docs/DESKTOP.md
               - "The bashOS Desktop — a tour": bashos/docs/DESKTOP-TOUR.md
               - "The bashOS Orchestration Harness": bashos/docs/HARNESS.md
@@ -5160,6 +5177,7 @@ nav:
           - "Contributing": fredgar-ai/CONTRIBUTING.md
           - "Data directory layout": fredgar-ai/data/README.md
           - "Docker helper scripts": fredgar-ai/docker/README.md
+          - "EDGAR pipeline": fredgar-ai/edgar-pipeline/README.md
           - "Fredgar AI — frontend": fredgar-ai/frontend/README.md
           - "fredgar-ai (AGENTS)": fredgar-ai/AGENTS.md
           - "fredgar-ai (CLAUDE)": fredgar-ai/CLAUDE.md
@@ -5185,6 +5203,7 @@ nav:
               - "Architecture Decision Records":
                   - "Architecture Decision Records": fredgar-ai/docs/adr/README.md
                   - "ADR 0001 — Record architecture decisions": fredgar-ai/docs/adr/0001-record-architecture-decisions.md
+                  - "ADR 0002 — Absorb bamr87/edgar-pipeline as the edgar-pipeline/…": fredgar-ai/docs/adr/0002-absorb-edgar-pipeline.md
                   - "ADR NNNN — Title in sentence case": fredgar-ai/docs/adr/0000-template.md
               - "Notes":
                   - "Notes": fredgar-ai/docs/notes/README.md
@@ -7967,6 +7986,7 @@ nav:
                   - "How the Robot Picks What to Write Next (and When It Refuses)": lifehacker.dev/pages/_docs/how-the-robot-picks-what-to-write.md
                   - "Letting the Fleet Spawn Itself": lifehacker.dev/pages/_docs/let-the-fleet-spawn-itself.md
                   - "No Two Banners Alike, Except the Pair I Forged": lifehacker.dev/pages/_docs/no-two-banners-alike-except-the-pair-i-forged.md
+                  - "OAuth First, Until It Quietly Isn't": lifehacker.dev/pages/_docs/oauth-first-until-it-quietly-isnt.md
                   - "One Paragraph Per Line, and the Four Ways I Snuck a Wrapped One Past": lifehacker.dev/pages/_docs/four-ways-past-the-one-paragraph-gate.md
                   - "Point the Robot at Your Own Site": lifehacker.dev/pages/_docs/point-the-robot-at-your-own-site.md
                   - "Prove It Moved: the check that re-measures every improvement the robot…": lifehacker.dev/pages/_docs/prove-it-moved.md
@@ -7996,6 +8016,7 @@ nav:
                   - "The Deterministic Scanner That Moves Your Post to Tomorrow in Tokyo": lifehacker.dev/pages/_docs/the-scanner-that-moves-your-post-to-tomorrow-in-tokyo.md
                   - "The Explorer That Files One Bug Twelve Times": lifehacker.dev/pages/_docs/the-explorer-that-files-one-bug-twelve-times.md
                   - "The Fail-Safe That Only Answers to 'unknown'": lifehacker.dev/pages/_docs/the-fail-safe-that-only-answers-to-unknown.md
+                  - "The Fallback That Mails Your Key on a Postcard": lifehacker.dev/pages/_docs/the-fallback-that-mails-your-key-on-a-postcard.md
                   - "The Fingerprint That Throws Away the Line Number": lifehacker.dev/pages/_docs/the-fingerprint-that-throws-away-the-line-number.md
                   - "The Forbidden-Actions List Your Coding Agent Reads First and Can Ignore…": lifehacker.dev/pages/_docs/the-forbidden-actions-list.md
                   - "The Front-Matter Cop That Waves Its Own Docs Through": lifehacker.dev/pages/_docs/the-front-matter-cop.md
@@ -8003,7 +8024,10 @@ nav:
                   - "The Gate That Only Reads Your Own Diff": lifehacker.dev/pages/_docs/the-gate-that-only-reads-your-own-diff.md
                   - "The Guard That Frisks Every Door but Its Own": lifehacker.dev/pages/_docs/the-guard-that-frisks-every-door-but-its-own.md
                   - "The Human Is the Rate Limiter": lifehacker.dev/pages/_docs/the-human-is-the-rate-limiter.md
+                  - "The Index That Reads YAML by Eye": lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye.md
                   - "The Label Is a Claim, Not a Fact": lifehacker.dev/pages/_docs/the-label-is-a-claim-not-a-fact.md
+                  - "The Label Maker That Forgot Three Labels": lifehacker.dev/pages/_docs/the-label-maker-that-forgot-three-labels.md
+                  - "The Ledger That Stops Counting at 200": lifehacker.dev/pages/_docs/the-ledger-that-stops-counting-at-200.md
                   - "The Link Checker That Doesn't Trust a Clean Exit": lifehacker.dev/pages/_docs/the-link-checker-that-doesnt-trust-a-clean-exit.md
                   - "The Lock With No Lock Server": lifehacker.dev/pages/_docs/the-lock-with-no-lock-server.md
                   - "The Merge Driver That Refuses to Guess": lifehacker.dev/pages/_docs/the-merge-driver-that-refuses-to-guess.md
@@ -8012,6 +8036,7 @@ nav:
                   - "The One Script That Gets to Say the Build Is Broken": lifehacker.dev/pages/_docs/the-one-script-that-gets-to-say-the-build-is-broken.md
                   - "The Plugin That Isn't a Plugin": lifehacker.dev/pages/_docs/the-plugin-that-isnt-a-plugin.md
                   - "The Press Charter": lifehacker.dev/pages/_docs/press-charter.md
+                  - "The Quarantine Tape That Comes With Its Own Scissors": lifehacker.dev/pages/_docs/the-quarantine-tape-with-its-own-scissors.md
                   - "The Rate Limiter Grows a Bypass Lane": lifehacker.dev/pages/_docs/the-rate-limiter-grows-a-bypass-lane.md
                   - "The Receipt That Says 'openai' About a Server on Localhost": lifehacker.dev/pages/_docs/the-receipt-that-says-openai-about-localhost.md
                   - "The Reference That Blames the Wrong File": lifehacker.dev/pages/_docs/the-reference-that-blames-the-wrong-file.md
@@ -8021,6 +8046,7 @@ nav:
                   - "The Scoreboard That Reads an Empty Stadium as a Win": lifehacker.dev/pages/_docs/the-scoreboard-that-reads-an-empty-stadium.md
                   - "The Simulation That Proves the Merge, Not the Meaning": lifehacker.dev/pages/_docs/the-simulation-that-proves-the-merge.md
                   - "The Skeleton Key in the Robot's Pocket": lifehacker.dev/pages/_docs/the-skeleton-key-in-the-robots-pocket.md
+                  - "The Spare Tire That Says 'OK' With No Air In It": lifehacker.dev/pages/_docs/the-spare-tire-that-says-ok.md
                   - "The Suggestion Box at the Bottom of Every Pull Request": lifehacker.dev/pages/_docs/the-suggestion-box-at-the-bottom-of-every-pr.md
                   - "The Sweep That Refuses a Broken Build and Salutes a Blind One": lifehacker.dev/pages/_docs/the-sweep-that-refuses-a-broken-build.md
                   - "The Test That Won't Grade a Copy of the Gate": lifehacker.dev/pages/_docs/the-test-that-wont-grade-a-copy-of-the-gate.md
@@ -8627,7 +8653,6 @@ nav:
           - "Contributor Covenant Code of Conduct": zer0-CMS/CODE_OF_CONDUCT.md
           - "Schemas": zer0-CMS/schemas/events/README.md
           - "Security Policy": zer0-CMS/SECURITY.md
-          - "Verify": zer0-CMS/verify/recordings/README.md
           - "zer0-CMS (AGENTS)": zer0-CMS/AGENTS.md
           - "zer0-CMS (CLAUDE)": zer0-CMS/CLAUDE.md
           - "zer0-CMS — Product requirements": zer0-CMS/PRD.md
@@ -8933,9 +8958,9 @@ nav:
               - "jobs/ — background work a person starts and follows": zer0-CMS/content/jobs/README.md
               - "mcpserver/ — the content plane over MCP": zer0-CMS/content/mcp_server/README.md
               - "newsroom/ — operating a news site": zer0-CMS/content/newsroom/README.md
-              - "ops/ — the operational baseline": zer0-CMS/content/ops/README.md
               - "outbox/ — events between the planes": zer0-CMS/content/outbox/README.md
               - "outboxdesk/ — the outbox desk": zer0-CMS/content/outboxdesk/README.md
+              - "reputation/ — a site's Google Business Profile, its reviews and the…": zer0-CMS/content/reputation/README.md
               - "sites/ — the sites the platform manages": zer0-CMS/content/sites/README.md
               - "switches/ — the content outlets' switches": zer0-CMS/content/switches/README.md
               - "voice/ — a site's voice, composed in one place": zer0-CMS/content/voice/README.md
@@ -8986,6 +9011,9 @@ nav:
                   - "Data":
                       - "Article Writer": zer0-CMS/content/ideas/data/article_writer.md
                       - "Brainstormer": zer0-CMS/content/ideas/data/brainstormer.md
+              - "ops/ — the operational baseline":
+                  - "ops/ — the operational baseline": zer0-CMS/content/ops/README.md
+                  - "ops/gcp/ — where a Google credential would be mounted, and never kept": zer0-CMS/content/ops/gcp/README.md
               - "research/ — the research library":
                   - "research/ — the research library": zer0-CMS/content/research/README.md
                   - "Data":
@@ -9024,8 +9052,10 @@ nav:
                   - "ADR 0010 — Voice: one scoped, versioned voice per site, resolved for…": zer0-CMS/docs/adr/0010-voice.md
                   - "ADR 0012 — Content lives in lifehacker.dev: five content sites leave…": zer0-CMS/docs/adr/0012-content-lives-in-lifehacker.md
                   - "ADR 0013 — Content switches: the platform holds a credential that…": zer0-CMS/docs/adr/0013-content-switches.md
+                  - "ADR 0014 — Reputation: a site's Google Business Profile, its reviews…": zer0-CMS/docs/adr/0014-reputation.md
               - "Plan":
                   - "Agent-Native Headless CMS: Rails + Django/Wagtail": zer0-CMS/docs/plan/agent-native-design.md
+                  - "Business packages: zer0-CMS for a business's whole online presence": zer0-CMS/docs/plan/business-packages.md
                   - "Newsroom and journalism platform — discovery": zer0-CMS/docs/plan/newsroom-journalism-discovery.md
                   - "PLAN: zer0-CMS → one Python platform with a React frontend (ADR 0006)": zer0-CMS/docs/plan/PLAN.md
                   - "TARGET — what zer0-CMS is being rebuilt into": zer0-CMS/docs/plan/TARGET.md
@@ -9489,30 +9519,46 @@ nav:
           - "Tools":
               - "tools/history": zer0-CMS/tools/history/README.md
               - "tools/workspace — bin/zer0": zer0-CMS/tools/workspace/README.md
+          - "Verify":
+              - "Demos": zer0-CMS/verify/demos/reputation/README.md
+              - "verify/recordings/ — the model answers the browser scenarios' platform…": zer0-CMS/verify/recordings/README.md
           - "web/ — the React frontend":
               - "web/ — the React frontend": zer0-CMS/web/README.md
               - "web/site — the site renderer": zer0-CMS/web/site/README.md
       - "ZPL Viewer":
           - "Label Studio": zpl-viewer/README.md
           - "Change Log": zpl-viewer/CHANGELOG.md
-          - "PRD — Label Studio (zpl-viewer)": zpl-viewer/PRD.md
+          - "Contributing": zpl-viewer/CONTRIBUTING.md
+          - "Documentation site": zpl-viewer/site/README.md
+          - "label-studio (AGENTS)": zpl-viewer/AGENTS.md
+          - "label-studio (CLAUDE)": zpl-viewer/CLAUDE.md
+          - "label-studio tools": zpl-viewer/tools/README.md
+          - "PRD — Label Studio (bash-365/label-studio)": zpl-viewer/PRD.md
           - "Security Policy": zpl-viewer/SECURITY.md
           - "Source": zpl-viewer/src/README.md
-          - "zpl-viewer (AGENTS)": zpl-viewer/AGENTS.md
-          - "zpl-viewer (CLAUDE)": zpl-viewer/CLAUDE.md
-          - "zpl-viewer tools": zpl-viewer/tools/README.md
           - "Documentation":
-              - "zpl-viewer documentation": zpl-viewer/docs/README.md
+              - "label-studio documentation": zpl-viewer/docs/README.md
+              - "Analysis and validation": zpl-viewer/docs/analysis.md
+              - "Barcodes": zpl-viewer/docs/barcodes.md
+              - "Data merge": zpl-viewer/docs/data-merge.md
+              - "Deploy to a printer": zpl-viewer/docs/deploy.md
+              - "Getting started": zpl-viewer/docs/getting-started.md
+              - "Import artwork and captures": zpl-viewer/docs/import.md
+              - "label-studio — Constitution": zpl-viewer/docs/constitution.md
+              - "Preview and export": zpl-viewer/docs/preview-and-export.md
+              - "Releasing": zpl-viewer/docs/RELEASING.md
               - "Testing Label Studio": zpl-viewer/docs/testing.md
-              - "zpl-viewer — Constitution": zpl-viewer/docs/constitution.md
-              - "Amendments — zpl-viewer":
-                  - "Amendments — zpl-viewer": zpl-viewer/docs/amendments/README.md
+              - "Troubleshooting": zpl-viewer/docs/troubleshooting.md
+              - "Amendments — label-studio":
+                  - "Amendments — label-studio": zpl-viewer/docs/amendments/README.md
                   - "0001 — Ratify the constitution": zpl-viewer/docs/amendments/0001-ratify-constitution.md
                   - "0002 — Missions": zpl-viewer/docs/amendments/0002-mission-statement.md
+                  - "0003 — The repository is bash-365/label-studio": zpl-viewer/docs/amendments/0003-repository-label-studio.md
                   - "NNNN — Title of the amendment": zpl-viewer/docs/amendments/0000-template.md
               - "Architecture Decision Records":
                   - "Architecture Decision Records": zpl-viewer/docs/adr/README.md
                   - "ADR 0001 — Record architecture decisions": zpl-viewer/docs/adr/0001-record-architecture-decisions.md
+                  - "ADR 0002 — Build, lint and test with esbuild, ESLint flat config and…": zpl-viewer/docs/adr/0002-esbuild-vitest-toolchain.md
                   - "ADR NNNN — Title in sentence case": zpl-viewer/docs/adr/0000-template.md
               - "Reference":
                   - "Commands": zpl-viewer/docs/reference/commands.md

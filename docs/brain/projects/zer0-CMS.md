@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 742
+pages: 747
 repo: bamr87/zer0-CMS
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Zer0 CMS
 > [!info] app: `bamr87/zer0-CMS`
 > Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites.
 
-**742** pages collected from commit `092d9e7191ba` (2026-11-27).
+**747** pages collected from commit `7060d58944d4` (2026-12-05).
 
 ## Most connected pages
 
@@ -25,9 +25,9 @@ title: Zer0 CMS
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/index|Features]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/index|Documentation]]
 - [[zer0-CMS/apps/aieo/README|AIEO — AI Engine Optimization]]
+- [[zer0-CMS/docs/adr/README|Architecture decision records]]
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/sources/wizard-topples-capitalist-dominance|Wizard Topples Capitalist Dominance Ingeniously]]
 - [[zer0-CMS/apps/parodynews/docs/README|Documentation]]
-- [[zer0-CMS/docs/adr/README|Architecture decision records]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/jekyll/index|Jekyll]]
 - [[zer0-CMS/apps/parodynews/README|Parody News]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/index|Development]]

@@ -41,14 +41,16 @@ Fast, scannable reference cards for the tools you reach for every day. These are
 ## Command line
 
 - **[Bash Cheatsheet](/notes/cheatsheets/bash-cheatsheet/)** — essential commands, variables, functions, and control-flow patterns for the shell.
+- **[[it-journey/pages/_notes/cheatsheets/bash-complete-reference|Complete Bash Reference]]** — the deep end: built-ins, expansion, process control, text processing, and networking.
+- **[[it-journey/pages/_notes/cheatsheets/terminal-shortcuts|Terminal Shortcuts]]** — keyboard shortcuts for navigating and editing in Bash, Zsh, and PowerShell on macOS, Linux, and Windows.
 - **[PowerShell Cheatsheet](/notes/cheatsheets/powershell/)** — scripting reference for Windows system administration and automation.
+- **[[it-journey/pages/_notes/cheatsheets/powershell-profile|PowerShell Profile Setup]]** — persistent environment variables, a gist-synced profile, and reloading the shell.
 
 ## Content authoring
 
 - **[Markdown Cheatsheet](/notes/cheatsheets/markdown/)** — Markdown, Kramdown, and Jekyll-flavored syntax for writing content.
+- **[[it-journey/pages/_notes/cheatsheets/mathjax-symbols|Math Symbols with MathJax]]** — wire up MathJax in Jekyll and write inline and block LaTeX-style notation.
 
 ---
 
-> 💡 Looking to *learn* these tools rather than look them up? Start with the
-> [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals quest]] or browse the
-> [[it-journey/pages/_quests/home|full quest map]].
+> 💡 Looking to *learn* these tools rather than look them up? Start with the [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals quest]] or browse the [[it-journey/pages/_quests/home|full quest map]].

@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 35,
-    "fingerprint": "693b29698f96ef6b",
+    "fingerprint": "027746f3faa8f49a",
     "path": "docs/godotgo",
     "present": true,
-    "total_bytes": 174275
+    "total_bytes": 175018
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -87,7 +87,7 @@
     ],
     "indexed_documents": 35,
     "top_tags": [],
-    "total_words": 25264
+    "total_words": 25392
   },
   "schema_version": "1.0",
   "signals": {

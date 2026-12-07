@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 24455e3880c5c9aa
+source_fingerprint: d2ae0af9c390378d
 tags:
   - conditional
   - diagnosis
@@ -42,7 +42,7 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~395,345 words across 309 indexed documents
+- ~395,519 words across 309 indexed documents
 - code samples in: bash, plaintext, json, mermaid, python, yaml, sql, cypher
 
 ## Navigation

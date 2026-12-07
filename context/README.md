@@ -30,24 +30,24 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 | [bashcrawl](cards/bashcrawl.md) | game | active | 86 | 16 | Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. |
 | [scripts](cards/scripts.md) | tooling | active | 25 | 5 | Automation scripts for forking, linting, stashing, and project management across the fleet. |
 | [OverTheWire-website](cards/OverTheWire-website.md) | site | active | 232 | 17 | OverTheWire wargame guides and security-challenge documentation (external reference corpus). |
-| [bamr87](cards/bamr87.md) | hub | active | 297 | 43 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
+| [bamr87](cards/bamr87.md) | hub | active | 311 | 45 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
 | [bamr87.github.io](cards/bamr87.github.io.md) | site | active | 98 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
-| [bashos](cards/bashos.md) | tooling | active | 2688 | 78 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
+| [bashos](cards/bashos.md) | tooling | active | 2689 | 78 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
 | [cv-pro](cards/cv-pro.md) | app | active | 33 | 6 | CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the R… |
 | [djangoerp](cards/djangoerp.md) | app | active | 23 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
-| [fredgar-ai](cards/fredgar-ai.md) | app | active | 38 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
+| [fredgar-ai](cards/fredgar-ai.md) | app | active | 40 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
 | [githubai](cards/githubai.md) | tooling | active | 56 | 10 | Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut re… |
 | [gitorio](cards/gitorio.md) | app | active | 145 | 37 | Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude … |
 | [godotgo](cards/godotgo.md) | game | active | 35 | 7 | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the s… |
 | [law-ai](cards/law-ai.md) | app | active | 309 | 75 | Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first vi… |
-| [lifehacker.dev](cards/lifehacker.dev.md) | site | active | 2183 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
+| [lifehacker.dev](cards/lifehacker.dev.md) | site | active | 2190 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
 | [ocrmd](cards/ocrmd.md) | tooling | active | 31 | 4 | Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-te… |
 | [outbox](cards/outbox.md) | tooling | active | 23 | 4 | Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay… |
 | [rewind-arcade](cards/rewind-arcade.md) | game | active | 81 | 12 | Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. |
 | [SCHEMA](cards/SCHEMA.md) | tooling | active | 37 | 10 | Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up repo structure instead of guessi… |
 | [vs-sonic-pi](cards/vs-sonic-pi.md) | tooling | active | 118 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
-| [zer0-CMS](cards/zer0-CMS.md) | app | active | 742 | 133 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
-| [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 21 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
+| [zer0-CMS](cards/zer0-CMS.md) | app | active | 747 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
+| [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
 
 ### README - it-journey
 
@@ -105,8 +105,8 @@ Amr's profile README and fleet control-plane monorepo: ~40 project submodules, s
 
 - Repository: [bamr87/bamr87](https://github.com/bamr87/bamr87)
 - Card: [context/cards/bamr87.md](cards/bamr87.md) · Facts: [context/facts/bamr87.json](facts/bamr87.json)
-- Corpus: [`docs/bamr87/`](../docs/bamr87/) (297 documents)
-- Navigation: [tree](nav/bamr87.json) · [content map](../docs/browse/bamr87.md) — 297 pages in 43 sections
+- Corpus: [`docs/bamr87/`](../docs/bamr87/) (311 documents)
+- Navigation: [tree](nav/bamr87.json) · [content map](../docs/browse/bamr87.md) — 311 pages in 45 sections
 
 ### Profile & Résumé
 
@@ -123,8 +123,8 @@ Terminal-first AI runtime that routes Claude slash commands through a LangGraph 
 
 - Repository: [bamr87/bashos](https://github.com/bamr87/bashos)
 - Card: [context/cards/bashos.md](cards/bashos.md) · Facts: [context/facts/bashos.json](facts/bashos.json)
-- Corpus: [`docs/bashos/`](../docs/bashos/) (2688 documents)
-- Navigation: [tree](nav/bashos.json) · [content map](../docs/browse/bashos.md) — 2688 pages in 78 sections
+- Corpus: [`docs/bashos/`](../docs/bashos/) (2689 documents)
+- Navigation: [tree](nav/bashos.json) · [content map](../docs/browse/bashos.md) — 2689 pages in 78 sections
 
 ### cv-pro — the CV machine and its builder, in one repository
 
@@ -150,8 +150,8 @@ Django + React app for exploring SEC EDGAR company data and FRED macro series, w
 
 - Repository: [bamr87/fredgar-ai](https://github.com/bamr87/fredgar-ai)
 - Card: [context/cards/fredgar-ai.md](cards/fredgar-ai.md) · Facts: [context/facts/fredgar-ai.json](facts/fredgar-ai.json)
-- Corpus: [`docs/fredgar-ai/`](../docs/fredgar-ai/) (38 documents)
-- Navigation: [tree](nav/fredgar-ai.json) · [content map](../docs/browse/fredgar-ai.md) — 38 pages in 6 sections
+- Corpus: [`docs/fredgar-ai/`](../docs/fredgar-ai/) (40 documents)
+- Navigation: [tree](nav/fredgar-ai.json) · [content map](../docs/browse/fredgar-ai.md) — 40 pages in 6 sections
 
 ### GitHubAI — the Claude Code SDLC framework
 
@@ -195,8 +195,8 @@ Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mi
 
 - Repository: [bamr87/lifehacker.dev](https://github.com/bamr87/lifehacker.dev)
 - Card: [context/cards/lifehacker.dev.md](cards/lifehacker.dev.md) · Facts: [context/facts/lifehacker.dev.json](facts/lifehacker.dev.json)
-- Corpus: [`docs/lifehacker.dev/`](../docs/lifehacker.dev/) (2183 documents)
-- Navigation: [tree](nav/lifehacker.dev.json) · [content map](../docs/browse/lifehacker.dev.md) — 2179 pages in 231 sections
+- Corpus: [`docs/lifehacker.dev/`](../docs/lifehacker.dev/) (2190 documents)
+- Navigation: [tree](nav/lifehacker.dev.json) · [content map](../docs/browse/lifehacker.dev.md) — 2186 pages in 231 sections
 
 ### ocrmd
 
@@ -249,8 +249,8 @@ Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS 
 
 - Repository: [bamr87/zer0-CMS](https://github.com/bamr87/zer0-CMS)
 - Card: [context/cards/zer0-CMS.md](cards/zer0-CMS.md) · Facts: [context/facts/zer0-CMS.json](facts/zer0-CMS.json)
-- Corpus: [`docs/zer0-CMS/`](../docs/zer0-CMS/) (742 documents)
-- Navigation: [tree](nav/zer0-CMS.json) · [content map](../docs/browse/zer0-CMS.md) — 739 pages in 133 sections
+- Corpus: [`docs/zer0-CMS/`](../docs/zer0-CMS/) (747 documents)
+- Navigation: [tree](nav/zer0-CMS.json) · [content map](../docs/browse/zer0-CMS.md) — 744 pages in 135 sections
 
 ### Label Studio
 
@@ -258,8 +258,8 @@ Label Studio: offline VS Code extension to read, preview, create, merge and depl
 
 - Repository: [bamr87/zpl-viewer](https://github.com/bamr87/zpl-viewer)
 - Card: [context/cards/zpl-viewer.md](cards/zpl-viewer.md) · Facts: [context/facts/zpl-viewer.json](facts/zpl-viewer.json)
-- Corpus: [`docs/zpl-viewer/`](../docs/zpl-viewer/) (21 documents)
-- Navigation: [tree](nav/zpl-viewer.json) · [content map](../docs/browse/zpl-viewer.md) — 21 pages in 4 sections
+- Corpus: [`docs/zpl-viewer/`](../docs/zpl-viewer/) (34 documents)
+- Navigation: [tree](nav/zpl-viewer.json) · [content map](../docs/browse/zpl-viewer.md) — 34 pages in 4 sections
 
 ## Query this context
 

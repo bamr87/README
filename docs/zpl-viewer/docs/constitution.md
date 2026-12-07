@@ -2,9 +2,9 @@
 source_file: docs/constitution.md
 source_repo: bamr87/zpl-viewer
 source_url: https://github.com/bamr87/zpl-viewer/blob/main/docs/constitution.md
-title: zpl-viewer — Constitution
+title: label-studio — Constitution
 ---
-# zpl-viewer — Constitution
+# label-studio — Constitution
 
 > The rules every change to this repo must satisfy, whoever makes it — a human or an AI agent.
 > Agents read this before [AGENTS.md](../AGENTS.md) conventions, the [PRD](../PRD.md), or the

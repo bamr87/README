@@ -47,7 +47,7 @@ OverTheWire wargame guides and security-challenge documentation (external refere
 
 ### [👋 Hi, I'm Amr Abdel-Motaleb](bamr87/README.md)
 
-Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(297 documents, 43 sections)*
+Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(311 documents, 45 sections)*
 
 [Content map](browse/bamr87.md)
 
@@ -59,7 +59,7 @@ Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built
 
 ### [bashOS](bashos/README.md)
 
-Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine. *(2688 documents, 78 sections)*
+Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine. *(2689 documents, 78 sections)*
 
 [Content map](browse/bashos.md)
 
@@ -77,7 +77,7 @@ Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, 
 
 ### [Fredgar AI](fredgar-ai/README.md)
 
-Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. *(38 documents, 6 sections)*
+Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. *(40 documents, 6 sections)*
 
 [Content map](browse/fredgar-ai.md)
 
@@ -107,7 +107,7 @@ Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j kn
 
 ### [lifehacker.dev](lifehacker.dev/index.md)
 
-Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2183 documents, 231 sections)*
+Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2190 documents, 231 sections)*
 
 [Content map](browse/lifehacker.dev.md)
 
@@ -143,13 +143,13 @@ VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover 
 
 ### [zer0-CMS](zer0-CMS/README.md)
 
-Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. *(742 documents, 133 sections)*
+Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. *(747 documents, 135 sections)*
 
 [Content map](browse/zer0-CMS.md)
 
 ### [Label Studio](zpl-viewer/README.md)
 
-Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels. *(21 documents, 4 sections)*
+Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels. *(34 documents, 4 sections)*
 
 [Content map](browse/zpl-viewer.md)
 

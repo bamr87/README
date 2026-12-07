@@ -5,7 +5,7 @@
   "title": "Lifehacker",
   "corpus": "docs/lifehacker.dev",
   "counts": {
-    "pages": 2179,
+    "pages": 2186,
     "sections": 231,
     "max_depth": 6,
     "skipped": 4
@@ -16,12 +16,12 @@
     "agencies/irony-works/README.md",
     "agencies/wargames/README.md"
   ],
-  "fingerprint": "c5f1b577d1400b37",
+  "fingerprint": "8f9d07640dda39df",
   "tree": {
     "type": "section",
     "title": "Lifehacker",
     "index": "lifehacker.dev/index.md",
-    "pages": 2179,
+    "pages": 2186,
     "children": [
       {
         "type": "page",
@@ -13068,7 +13068,7 @@
         "type": "section",
         "title": "Pages",
         "rel": "pages",
-        "pages": 321,
+        "pages": 328,
         "children": [
           {
             "type": "page",
@@ -13141,7 +13141,7 @@
             "title": "Docs",
             "rel": "pages/_docs",
             "index": "lifehacker.dev/pages/_docs/index.md",
-            "pages": 76,
+            "pages": 83,
             "children": [
               {
                 "type": "page",
@@ -13215,6 +13215,12 @@
                 "title": "No Two Banners Alike, Except the Pair I Forged",
                 "path": "lifehacker.dev/pages/_docs/no-two-banners-alike-except-the-pair-i-forged.md",
                 "rel": "pages/_docs/no-two-banners-alike-except-the-pair-i-forged.md"
+              },
+              {
+                "type": "page",
+                "title": "OAuth First, Until It Quietly Isn't",
+                "path": "lifehacker.dev/pages/_docs/oauth-first-until-it-quietly-isnt.md",
+                "rel": "pages/_docs/oauth-first-until-it-quietly-isnt.md"
               },
               {
                 "type": "page",
@@ -13392,6 +13398,12 @@
               },
               {
                 "type": "page",
+                "title": "The Fallback That Mails Your Key on a Postcard",
+                "path": "lifehacker.dev/pages/_docs/the-fallback-that-mails-your-key-on-a-postcard.md",
+                "rel": "pages/_docs/the-fallback-that-mails-your-key-on-a-postcard.md"
+              },
+              {
+                "type": "page",
                 "title": "The Fingerprint That Throws Away the Line Number",
                 "path": "lifehacker.dev/pages/_docs/the-fingerprint-that-throws-away-the-line-number.md",
                 "rel": "pages/_docs/the-fingerprint-that-throws-away-the-line-number.md"
@@ -13434,9 +13446,27 @@
               },
               {
                 "type": "page",
+                "title": "The Index That Reads YAML by Eye",
+                "path": "lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye.md",
+                "rel": "pages/_docs/the-index-that-reads-yaml-by-eye.md"
+              },
+              {
+                "type": "page",
                 "title": "The Label Is a Claim, Not a Fact",
                 "path": "lifehacker.dev/pages/_docs/the-label-is-a-claim-not-a-fact.md",
                 "rel": "pages/_docs/the-label-is-a-claim-not-a-fact.md"
+              },
+              {
+                "type": "page",
+                "title": "The Label Maker That Forgot Three Labels",
+                "path": "lifehacker.dev/pages/_docs/the-label-maker-that-forgot-three-labels.md",
+                "rel": "pages/_docs/the-label-maker-that-forgot-three-labels.md"
+              },
+              {
+                "type": "page",
+                "title": "The Ledger That Stops Counting at 200",
+                "path": "lifehacker.dev/pages/_docs/the-ledger-that-stops-counting-at-200.md",
+                "rel": "pages/_docs/the-ledger-that-stops-counting-at-200.md"
               },
               {
                 "type": "page",
@@ -13485,6 +13515,12 @@
                 "title": "The Press Charter",
                 "path": "lifehacker.dev/pages/_docs/press-charter.md",
                 "rel": "pages/_docs/press-charter.md"
+              },
+              {
+                "type": "page",
+                "title": "The Quarantine Tape That Comes With Its Own Scissors",
+                "path": "lifehacker.dev/pages/_docs/the-quarantine-tape-with-its-own-scissors.md",
+                "rel": "pages/_docs/the-quarantine-tape-with-its-own-scissors.md"
               },
               {
                 "type": "page",
@@ -13539,6 +13575,12 @@
                 "title": "The Skeleton Key in the Robot's Pocket",
                 "path": "lifehacker.dev/pages/_docs/the-skeleton-key-in-the-robots-pocket.md",
                 "rel": "pages/_docs/the-skeleton-key-in-the-robots-pocket.md"
+              },
+              {
+                "type": "page",
+                "title": "The Spare Tire That Says 'OK' With No Air In It",
+                "path": "lifehacker.dev/pages/_docs/the-spare-tire-that-says-ok.md",
+                "rel": "pages/_docs/the-spare-tire-that-says-ok.md"
               },
               {
                 "type": "page",

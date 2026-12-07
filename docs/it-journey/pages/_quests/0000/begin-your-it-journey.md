@@ -1,6 +1,9 @@
 ---
 author: IT-Journey Team
-categories: []
+categories:
+- Quests
+- Init-World
+- Career-Development
 date: '2023-11-25T14:12:43.000Z'
 description: Survey the major IT domains, from development to cloud and security,
   pick the specialization that fits you, and chart your first learning plan.
