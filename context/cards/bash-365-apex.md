@@ -33,6 +33,8 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
+- ~3,695 words across 16 indexed documents
+- code samples in: bash
 
 ## Navigation
 

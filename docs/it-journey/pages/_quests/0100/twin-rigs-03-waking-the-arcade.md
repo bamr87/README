@@ -8,8 +8,7 @@ categories:
 comments: true
 date: '2026-11-06T00:00:00.000Z'
 description: Install the Rewind Arcade stack on a Raspberry Pi, trace a launch through
-  ES-DE, RetroArch, and a libretro core, boot a legal homebrew game, and tune emulators
-  through configuration instead of code.
+  ES-DE, RetroArch, and libretro, boot legal homebrew, and tune emulators by config
 difficulty: 🟡 Medium
 draft: false
 environment:

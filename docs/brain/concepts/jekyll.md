@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 127
+pages: 128
 projects: 7
 tags:
 - brain/concept
@@ -17,7 +17,7 @@ title: Jekyll
 # Jekyll
 
 > [!abstract] Summary
-> 127 pages across 7 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> 128 pages across 7 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
 
 ## Across the fleet
 
@@ -53,7 +53,7 @@ title: Jekyll
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/customization/layouts|Layouts]]
 - and 15 more
 
-### [[brain/projects/it-journey|IT Journey]] (21)
+### [[brain/projects/it-journey|IT Journey]] (22)
 
 - [[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle|Epic Quest: Zer0-to-Her0 CMStyle]]
 - [[it-journey/README|README - it-journey]]
@@ -67,7 +67,7 @@ title: Jekyll
 - [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
 - [[it-journey/pages/_quests/0100/jekyll-component-refactoring|The Artisan's Forge: Refactoring Jekyll Theme Components]]
 - [[it-journey/pages/_quests/0101/jekyll-quest-tracking|Jekyll Quest Tracking: Building Dynamic Collection Layouts]]
-- and 9 more
+- and 10 more
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (7)
 
@@ -96,10 +96,10 @@ title: Jekyll
 ## Related concepts
 
 - [[brain/concepts/docker|Docker]] (27 shared pages)
+- [[brain/concepts/bootstrap|Bootstrap]] (13 shared pages)
 - [[brain/concepts/beginner|Beginner]] (12 shared pages)
-- [[brain/concepts/bootstrap|Bootstrap]] (12 shared pages)
+- [[brain/concepts/frontend|Frontend]] (10 shared pages)
 - [[brain/concepts/ruby|Ruby]] (10 shared pages)
 - [[brain/concepts/automation|Automation]] (9 shared pages)
-- [[brain/concepts/frontend|Frontend]] (9 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (9 shared pages)
 - [[brain/concepts/devops|Devops]] (8 shared pages)

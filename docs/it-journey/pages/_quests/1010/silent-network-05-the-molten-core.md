@@ -8,10 +8,8 @@ categories:
 - Hardware
 comments: true
 date: '2026-11-13T00:00:00.000Z'
-description: A driver can exist upstream and still be missing on your machine. Identify
-  every network chip, find which kernel first carried its driver, prove it on a newer
-  live system, and reach that kernel through the update channel instead of fighting
-  a read-only OS.
+description: Identify every network chip, find the kernel that first carried its driver,
+  prove it on a live system, and reach it through updates, not a read-only fight
 difficulty: 🔴 Hard
 draft: false
 environment:

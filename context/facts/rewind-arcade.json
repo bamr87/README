@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 81,
-    "fingerprint": "ca30dd97c6053089",
+    "fingerprint": "9e83a3f4cef98746",
     "path": "docs/rewind-arcade",
     "present": true,
-    "total_bytes": 408965
+    "total_bytes": 409549
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -109,7 +109,7 @@
     ],
     "indexed_documents": 81,
     "top_tags": [],
-    "total_words": 58912
+    "total_words": 59020
   },
   "schema_version": "1.0",
   "signals": {

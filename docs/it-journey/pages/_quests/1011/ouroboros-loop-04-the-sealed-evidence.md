@@ -7,10 +7,9 @@ categories:
 - AI/ML
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: 'The boss chapter: make forged evidence architecturally impossible. Mint
-  trial results in deterministic workflow steps, seal them before any agent wakes,
-  restore them after — and learn why an agent can never authenticate the trials it
-  is judged by.'
+description: 'The boss chapter: mint trial results in deterministic workflow steps
+  and seal them before any agent wakes, so forged evidence becomes architecturally
+  impossible'
 difficulty: 🔴 Hard
 draft: false
 estimated_time: 2-3 hours

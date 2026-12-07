@@ -6,9 +6,9 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: Give every automation role a named agent — persona, tools, and hard rules
-  — distinct from the skills that hold the procedure, and add a routine that reviews
-  the agents and skills themselves.
+description: Give every automation role a named agent with persona, tools, and hard
+  rules, kept apart from the skills holding procedure, plus a routine that audits
+  both
 difficulty: 🟡 Medium
 draft: false
 estimated_time: 2-3 hours

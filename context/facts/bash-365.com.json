@@ -114,7 +114,40 @@
     ],
     "url": "https://github.com/bash-365/bash-365.com"
   },
-  "rollups": {},
+  "rollups": {
+    "categories": {
+      "bash-365.com": 119
+    },
+    "code_languages": [
+      "bash",
+      "yaml",
+      "plaintext",
+      "mermaid",
+      "python",
+      "text",
+      "liquid",
+      "js"
+    ],
+    "indexed_documents": 119,
+    "top_tags": [
+      "small-business",
+      "automation",
+      "toolkit",
+      "ai",
+      "security",
+      "partners",
+      "entity-resolution",
+      "migration",
+      "master-data",
+      "governance",
+      "cloud",
+      "guardrails",
+      "controls",
+      "small business",
+      "python"
+    ],
+    "total_words": 154721
+  },
   "schema_version": "1.0",
   "signals": {
     "has_agents_md": true,

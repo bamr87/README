@@ -6,9 +6,8 @@ categories:
 - Planning
 comments: true
 date: '2026-11-06T00:00:00.000Z'
-description: Learn what every part in a gaming PC and a Raspberry Pi does, choose
-  a tier for each rig, and write a parts ledger that a Python script checks for costly
-  mistakes before you buy anything.
+description: Learn what every part in a gaming PC and a Raspberry Pi does, pick a
+  tier for each rig, and write a parts ledger a Python script checks before you buy
 difficulty: 🟢 Easy
 draft: false
 environment:

@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Fleet Hub - content map
 
-Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sidebar: **297 pages** across **43 sections** (max depth 4).
+Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sidebar: **311 pages** across **45 sections** (max depth 4).
 
 - [👋 Hi, I'm Amr Abdel-Motaleb](../bamr87/README.md)
 - [bamr87 (AGENTS)](../bamr87/AGENTS.md)
@@ -44,7 +44,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **[diagrams/pipeline-map/](../bamr87/diagrams/pipeline-map/README.md)** <small>(2)</small>
     - [diagrams/pipeline-map/](../bamr87/diagrams/pipeline-map/README.md)
     - [SCHEMA — diagrams/pipeline-map](../bamr87/diagrams/pipeline-map/SCHEMA.md)
-- **[Documentation](../bamr87/docs/README.md)** <small>(189)</small>
+- **[Documentation](../bamr87/docs/README.md)** <small>(196)</small>
   - [bamr87 documentation](../bamr87/docs/README.md)
   - [About section — the repository site map](../bamr87/docs/ABOUT-SECTION.md)
   - [Agent Verification — proving features work the way a user experiences…](../bamr87/docs/VERIFICATION.md)
@@ -82,6 +82,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [Harness refinement — the Harness² method on the hub's own loops](../bamr87/docs/HARNESS-REFINEMENT.md)
   - [Issue Pipeline](../bamr87/docs/ISSUE-PIPELINE.md)
   - [JEV — the agent logic engine](../bamr87/docs/JEV.md)
+  - [Kilo Code in the hub — local models do the work, Opus orchestrates…](../bamr87/docs/KILO.md)
   - [Link check](../bamr87/docs/LINK-CHECK.md)
   - [Machine API](../bamr87/docs/MACHINE-API.md)
   - [MCP server lifecycle](../bamr87/docs/MCP-SERVERS.md)
@@ -98,6 +99,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [SCHEMA — docs](../bamr87/docs/SCHEMA.md)
   - [SCHEMA-FRAMEWORK — Pyramid Schema across the fleet](../bamr87/docs/SCHEMA-FRAMEWORK.md)
   - [Security posture](../bamr87/docs/SECURITY-POSTURE.md)
+  - [Settings — one framework for configuration, runtime settings…](../bamr87/docs/SETTINGS.md)
   - [SMOKE — the monorepo's live smoke test](../bamr87/docs/SMOKE.md)
   - [Standardization](../bamr87/docs/STANDARDS.md)
   - [Stargazer: the open-source radar](../bamr87/docs/STARGAZER.md)
@@ -146,7 +148,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
       - [Routing](../bamr87/docs/agentic-patterns/patterns/02-routing.md)
       - [SCHEMA — docs/agentic-patterns/patterns](../bamr87/docs/agentic-patterns/patterns/SCHEMA.md)
       - [Tool Use (Function Calling)](../bamr87/docs/agentic-patterns/patterns/05-tool-use.md)
-  - **[Amendments — bamr87](../bamr87/docs/amendments/README.md)** <small>(43)</small>
+  - **[Amendments — bamr87](../bamr87/docs/amendments/README.md)** <small>(46)</small>
     - [Amendments — bamr87](../bamr87/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../bamr87/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Assign sequential ids at merge, not in a pull request](../bamr87/docs/amendments/0002-conflict-free-numbering.md)
@@ -186,12 +188,15 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [0036 — Every failed CI run on a pull request gets an AI analysis](../bamr87/docs/amendments/0036-ai-ci-failure-analysis.md)
     - [0037 — lifehacker.dev's drafting lines run again, and a human still…](../bamr87/docs/amendments/0037-lifehacker-drafting-lines.md)
     - [0038 — lifehacker.dev's auto-merge may publish a bot's content without…](../bamr87/docs/amendments/0038-lifehacker-auto-merge.md)
+    - [0039 — Every fleet repo ships VS Code tooling and aligned Claude Code…](../bamr87/docs/amendments/0039-vscode-and-claude-commands.md)
+    - [0040 — The console PR queue's merge and close stay disabled (completes…](../bamr87/docs/amendments/0040-pr-queue-actions-stay-disabled.md)
+    - [0041 — The fleet's standard UI/UX toolkit for new and reworked…](../bamr87/docs/amendments/0041-standard-ui-ux-toolkit.md)
     - [NNNN — Title of the amendment](../bamr87/docs/amendments/0000-template.md)
     - [SCHEMA — docs/amendments](../bamr87/docs/amendments/SCHEMA.md)
     - **[docs/amendments/proposed/ — unnumbered amendment records](../bamr87/docs/amendments/proposed/README.md)** <small>(2)</small>
       - [docs/amendments/proposed/ — unnumbered amendment records](../bamr87/docs/amendments/proposed/README.md)
       - [SCHEMA — docs/amendments/proposed](../bamr87/docs/amendments/proposed/SCHEMA.md)
-  - **[Architecture Decision Records](../bamr87/docs/adr/README.md)** <small>(21)</small>
+  - **[Architecture Decision Records](../bamr87/docs/adr/README.md)** <small>(23)</small>
     - [Architecture Decision Records](../bamr87/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../bamr87/docs/adr/0001-record-architecture-decisions.md)
     - [ADR 0002 — Agent step specs and the local loop runner](../bamr87/docs/adr/0002-agent-step-specs-and-local-runner.md)
@@ -211,6 +216,8 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [ADR 0016 — The hub structure contract: declared layers and limits, a…](../bamr87/docs/adr/0016-hub-structure-contract.md)
     - [ADR 0017 — ADR 0008 withdrawn: typed decisions go back to direction…](../bamr87/docs/adr/0017-withdraw-typed-decision-gates.md)
     - [ADR 0018 — Clouds are fleet targets: providers declared once…](../bamr87/docs/adr/0018-clouds-as-fleet-targets.md)
+    - [ADR 0021 — One settings framework: every setting declared once as a…](../bamr87/docs/adr/0021-one-settings-framework.md)
+    - [ADR 0023 — The edge-only Mac: the Mac runs no containers, x870e holds…](../bamr87/docs/adr/0023-edge-only-mac.md)
     - [ADR NNNN — Title in sentence case](../bamr87/docs/adr/0000-template.md)
     - [SCHEMA — docs/adr](../bamr87/docs/adr/SCHEMA.md)
   - **Assets** <small>(2)</small>
@@ -242,11 +249,13 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [Critical review: MeMo: Memory as a Model (arXiv:2605.15156v2)](../bamr87/docs/research/2026-11-23-memo-paper-review.md)
     - [SCHEMA — docs/research](../bamr87/docs/research/SCHEMA.md)
     - [vs-sonic-pi outside research (deep-dive cycle 1, day 12)](../bamr87/docs/research/2026-11-10-vs-sonic-pi-deep-dive.md)
-- **[evals](../bamr87/evals/README.md)** <small>(6)</small>
+- **[evals](../bamr87/evals/README.md)** <small>(8)</small>
   - [evals](../bamr87/evals/README.md)
   - [SCHEMA — console-assist](../bamr87/evals/console-assist/SCHEMA.md)
   - [SCHEMA — evals](../bamr87/evals/SCHEMA.md)
   - [SCHEMA — jev-classify](../bamr87/evals/jev-classify/SCHEMA.md)
+  - [SCHEMA — jev-merge-judge](../bamr87/evals/jev-merge-judge/SCHEMA.md)
+  - [SCHEMA — jev-tier1-local](../bamr87/evals/jev-tier1-local/SCHEMA.md)
   - [SCHEMA — pr-ai-analysis](../bamr87/evals/pr-ai-analysis/SCHEMA.md)
   - [SCHEMA — t1-intake](../bamr87/evals/t1-intake/SCHEMA.md)
 - **[features/](../bamr87/features/README.md)** <small>(4)</small>
@@ -255,7 +264,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **[features/features.d/ — pending feature entries](../bamr87/features/features.d/README.md)** <small>(2)</small>
     - [features/features.d/ — pending feature entries](../bamr87/features/features.d/README.md)
     - [SCHEMA — features/features.d](../bamr87/features/features.d/SCHEMA.md)
-- **[Infrastructure](../bamr87/infra/README.md)** <small>(7)</small>
+- **[Infrastructure](../bamr87/infra/README.md)** <small>(9)</small>
   - [infra — the fleet's infrastructure as code](../bamr87/infra/README.md)
   - [SCHEMA — infra](../bamr87/infra/SCHEMA.md)
   - [SCHEMA — infra/node](../bamr87/infra/node/SCHEMA.md)
@@ -265,6 +274,9 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - **[infra/azure/portal — the bash-365 portal on Azure Static Web Apps](../bamr87/infra/azure/portal/README.md)** <small>(2)</small>
       - [infra/azure/portal — the bash-365 portal on Azure Static Web Apps](../bamr87/infra/azure/portal/README.md)
       - [SCHEMA — infra/azure/portal](../bamr87/infra/azure/portal/SCHEMA.md)
+  - **[infra/ollama — the local-model server](../bamr87/infra/ollama/README.md)** <small>(2)</small>
+    - [infra/ollama — the local-model server](../bamr87/infra/ollama/README.md)
+    - [SCHEMA — infra/ollama](../bamr87/infra/ollama/SCHEMA.md)
 - **Pages** <small>(9)</small>
   - [SCHEMA — pages](../bamr87/pages/SCHEMA.md)
   - **Posts** <small>(4)</small>
@@ -283,12 +295,12 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
 - **[schemas](../bamr87/schemas/README.md)** <small>(2)</small>
   - [schemas](../bamr87/schemas/README.md)
   - [SCHEMA — schemas](../bamr87/schemas/SCHEMA.md)
-- **[tools/](../bamr87/tools/README.md)** <small>(37)</small>
+- **[tools/](../bamr87/tools/README.md)** <small>(40)</small>
   - [tools/](../bamr87/tools/README.md)
   - [SCHEMA — fleet](../bamr87/tools/fleet/SCHEMA.md)
   - [SCHEMA — observability](../bamr87/tools/observability/SCHEMA.md)
   - [SCHEMA — tools](../bamr87/tools/SCHEMA.md)
-  - **[Harness Console](../bamr87/tools/console/README.md)** <small>(11)</small>
+  - **[Harness Console](../bamr87/tools/console/README.md)** <small>(14)</small>
     - [Harness Console](../bamr87/tools/console/README.md)
     - [SCHEMA — tools/console](../bamr87/tools/console/SCHEMA.md)
     - [SCHEMA — tools/console/backend](../bamr87/tools/console/backend/SCHEMA.md)
@@ -303,6 +315,10 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - **[Harness Console — the page](../bamr87/tools/console/web/README.md)** <small>(2)</small>
       - [Harness Console — the page](../bamr87/tools/console/web/README.md)
       - [SCHEMA — tools/console/web](../bamr87/tools/console/web/SCHEMA.md)
+    - **[tools/console/ux — the UX harness](../bamr87/tools/console/ux/README.md)** <small>(3)</small>
+      - [tools/console/ux — the UX harness](../bamr87/tools/console/ux/README.md)
+      - [SCHEMA — tools/console/ux](../bamr87/tools/console/ux/SCHEMA.md)
+      - [SCHEMA — tools/console/ux/evals](../bamr87/tools/console/ux/evals/SCHEMA.md)
   - **[tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)** <small>(2)</small>
     - [tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)
     - [SCHEMA — tools/fleetcore](../bamr87/tools/fleetcore/SCHEMA.md)

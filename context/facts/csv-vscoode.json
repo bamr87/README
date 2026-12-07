@@ -70,7 +70,21 @@
     ],
     "url": "https://github.com/bash-365/csv-vscoode"
   },
-  "rollups": {},
+  "rollups": {
+    "categories": {
+      "csv-vscoode": 21
+    },
+    "code_languages": [
+      "bash",
+      "json",
+      "js",
+      "sql",
+      "python"
+    ],
+    "indexed_documents": 21,
+    "top_tags": [],
+    "total_words": 14431
+  },
   "schema_version": "1.0",
   "signals": {
     "has_agents_md": true,

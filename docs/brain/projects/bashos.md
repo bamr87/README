@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 2688
+pages: 2689
 repo: bamr87/bashos
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: BashOS
 > [!info] tooling: `bamr87/bashos`
 > Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine.
 
-**2688** pages collected from commit `2680f58f3a3d` (2026-11-19).
+**2689** pages collected from commit `53fa60e5151e` (2026-12-03).
 
 ## Most connected pages
 

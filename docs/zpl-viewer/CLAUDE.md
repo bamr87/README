@@ -2,9 +2,9 @@
 source_file: CLAUDE.md
 source_repo: bamr87/zpl-viewer
 source_url: https://github.com/bamr87/zpl-viewer/blob/main/CLAUDE.md
-title: zpl-viewer
+title: label-studio
 ---
-# zpl-viewer
+# label-studio
 
 The canonical agent instructions for this repo are in [AGENTS.md](AGENTS.md). Claude Code loads them through the import below; add nothing else here.
 

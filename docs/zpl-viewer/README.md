@@ -8,7 +8,7 @@ title: Label Studio
 
 > Label Studio's direction is to become the ultimate open home for all things thermal labels: data, tools, resources and transparency, with offline ZPL II and EPL2 preview, authoring, analysis, merge and deploy for everyone ([constitution](docs/constitution.md) §1).
 
-[![CI](https://github.com/bamr87/zpl-viewer/actions/workflows/ci.yml/badge.svg)](https://github.com/bamr87/zpl-viewer/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/bamr87/zpl-viewer)](LICENSE)
+[![CI](https://github.com/bash-365/label-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/bash-365/label-studio/actions/workflows/ci.yml) [![Docs](https://img.shields.io/badge/docs-bash--365.github.io-informational)](https://bash-365.github.io/label-studio/) [![Release](https://img.shields.io/github/v/release/bash-365/label-studio)](https://github.com/bash-365/label-studio/releases/latest) [![License](https://img.shields.io/github/license/bash-365/label-studio)](LICENSE)
 
 ## Overview
 
@@ -30,19 +30,33 @@ A VS Code extension for everything that happens to a thermal label before it com
 | **Integrate** | `{{placeholder}}` templates merged against CSV/TSV/JSON/JSONL with a filter pipeline and mapping checks. |
 | **Deploy** | Send to a printer over raw TCP 9100, a device path, or a spool directory — converting the language if needed. |
 
+## Install
+
+Label Studio is published as `bash-365.label-studio`. Until its Visual Studio Marketplace and Open VSX listings are live, install it from a release:
+
+1. Download `label-studio-<version>.vsix` from the [latest release](https://github.com/bash-365/label-studio/releases/latest). Releases up to 0.4.0 are named `zpl-viewer-<version>.vsix`.
+2. In VS Code, run **Extensions: Install from VSIX…** and pick the file, or run `code --install-extension label-studio-<version>.vsix`.
+
+If you installed a `zpl-viewer` build before, uninstall it first with `code --uninstall-extension zpl-viewer.zpl-viewer`. The extension's identity changed when it moved to the bash-365 organization, so VS Code treats the two as different extensions. Your `labelStudio.*` settings carry over unchanged.
+
+The user guide, reference and a live demo are at **[bash-365.github.io/label-studio](https://bash-365.github.io/label-studio/)**.
+
 ## Quick start
 
 Build it from a clone and launch it in an Extension Development Host — the same commands as [AGENTS.md](AGENTS.md#stack--commands):
 
 ```bash
-npm ci                       # install dependencies (Node 20)
-npm run watch                # webpack watch for both bundles; then F5 to launch the Extension Development Host
-npm run compile              # webpack build → dist/extension.js + dist/webview/
-npm run lint                 # eslint src --ext ts
-npm run test:unit            # unit + renderer draw-call tests (compile-tests + c8/mocha)
+npm ci                       # install dependencies (Node 22)
+npm run watch                # esbuild watch for every bundle; then F5 to launch the Extension Development Host
+npm run compile              # development build → out/extension.js + out/webview/
+npm run build                # typecheck (host, webview, tests) + production bundles; what CI and vsce run
+npm run lint                 # eslint . (flat config: eslint.config.mjs)
+npm test                     # Vitest: unit + renderer draw-call tests (test:unit is an alias)
+npm run test:coverage        # the same, failing below the coverage floor in vitest.config.mts
 npm run test:integration     # VS Code extension-host suite (@vscode/test-electron)
 npm run test:e2e             # Playwright webview tests (first: npx playwright install chromium)
-npm test                     # full pipeline: unit + integration + e2e
+npm run test:all             # full pipeline: coverage + integration + e2e
+npm run package:vsix         # build and package <name>-<version>.vsix
 npm run docs:reference       # regenerate docs/reference/*.md from package.json contributes
 ```
 
@@ -62,7 +76,7 @@ The **Label Studio** view in the activity bar lists the labels, data sources, pr
 | **ZPL II** | `.zpl`, `.zpl2`, `.prn`, `.lbl` | Zebra and compatible printers (Honeywell ZSim, TSC ZPL emulation). |
 | **EPL2** | `.epl`, `.epl2` | Eltron / Zebra LP-TLP series, TSC EPL emulation. |
 
-`.prn` and `.lbl` files are sniffed: whichever language the content looks like wins.
+`.prn` and `.lbl` files open as ZPL in the editor; for an EPL capture, switch the editor's language mode to EPL. The **Labels** tree reads the start of each such file and lists it under the language its content looks like.
 
 Both languages parse into one shared intermediate representation, so preview, export, analysis, merge and deploy work identically for either — and a label written in one can be converted to the other.
 
@@ -210,7 +224,9 @@ Graphics take a short detour on the way into the IR: `renderer/graphics.ts` unwr
 
 ## Documentation
 
-The [documentation index](docs/README.md) lists every document in the repository. Start with [docs/testing.md](docs/testing.md) for how the extension is tested, [src/README.md](src/README.md) for the module guide, and the generated [commands](docs/reference/commands.md), [settings](docs/reference/settings.md) and [keybindings](docs/reference/keybindings.md) reference.
+The published documentation is at [bash-365.github.io/label-studio](https://bash-365.github.io/label-studio/): guides, the command and settings reference, the changelog and a live demo that renders ZPL with the extension's own parser and renderer. It is built from `docs/` by the Astro site in [`site/`](site/README.md).
+
+In the repository, the [documentation index](docs/README.md) lists every document. Start with [docs/testing.md](docs/testing.md) for how the extension is tested, [src/README.md](src/README.md) for the module guide, and the generated [commands](docs/reference/commands.md), [settings](docs/reference/settings.md) and [keybindings](docs/reference/keybindings.md) reference.
 
 ## Project structure
 
@@ -235,11 +251,15 @@ The [documentation index](docs/README.md) lists every document in the repository
 │   ├── image/                           # PNG/BMP decode, 1-bit conversion, transforms
 │   ├── importers/                       # Bitmap → graphic field, printer captures
 │   ├── deploy/                          # Printer profiles + transports
-│   ├── ui/                              # Commands, tree views, barcode studio host
-│   └── webview/                         # Preview + studio webview bundles
-├── src/test/                            # Unit / renderer / integration / e2e + fixtures
-├── docs/                                # Docs index, ADRs, testing guide, generated reference
-├── scripts/                             # gen-reference-docs.mjs, smoke-test.mjs
+│   └── ui/                              # Commands, tree views, barcode studio host
+├── webview/                             # Preview + studio webview entry points and HTML
+├── test/                                # Unit / renderer (Vitest), integration, e2e, fixtures, evidence
+├── esbuild.mjs                          # Builds out/extension.js and out/webview/ (and test bundles)
+├── eslint.config.mjs, vitest.config.mts # Lint and unit-test configuration
+├── docs/                                # User guides, releasing, testing, ADRs, generated reference
+├── site/                                # Documentation site (Astro + Starlight), built from docs/
+├── media/                               # Marketplace, activity-bar and file icons
+├── scripts/                             # Reference-doc and harness generators, publish helpers
 ├── tools/                               # Vendored fleet tools (prose gate, docs index)
 ├── features/, verify/                   # Feature index + user-scenario verification kit
 ├── .github/workflows/ci.yml             # 3-OS CI matrix
@@ -252,7 +272,7 @@ The build, lint and test commands are the [Quick start](#quick-start) block; [AG
 
 ## Contributing
 
-Contributions are welcome via pull request. Use [Conventional Commits](https://www.conventionalcommits.org/) and keep the CI checks green. The fleet-wide workflow is described in the hub's [CONTRIBUTING.md](https://github.com/bamr87/bamr87/blob/main/CONTRIBUTING.md). AI agents should start with [AGENTS.md](AGENTS.md).
+Contributions are welcome via pull request: [CONTRIBUTING.md](CONTRIBUTING.md) covers setup, the layers and the conventions, and [docs/RELEASING.md](docs/RELEASING.md) how a release is cut and published. The fleet-wide workflow is described in the hub's [CONTRIBUTING.md](https://github.com/bamr87/bamr87/blob/main/CONTRIBUTING.md). AI agents should start with [AGENTS.md](AGENTS.md).
 
 ## Changelog
 

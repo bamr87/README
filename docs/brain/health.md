@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**230** unresolved link targets, **3181** orphan pages, **499** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**233** unresolved link targets, **3186** orphan pages, **500** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -82,18 +82,18 @@ title: Vault health
 
 | Project | Orphan pages |
 |---|---:|
-| lifehacker.dev | 1042 |
+| lifehacker.dev | 1043 |
 | bashos | 632 |
-| zer0-CMS | 384 |
+| zer0-CMS | 386 |
 | zer0-mistakes | 241 |
 | OverTheWire-website | 230 |
 | law-ai | 98 |
 | vs-sonic-pi | 90 |
-| it-journey | 86 |
-| bamr87 | 79 |
+| it-journey | 85 |
+| bamr87 | 83 |
 | bamr87.github.io | 70 |
 | gitorio | 55 |
-| bash-365.com | 43 |
+| bash-365.com | 42 |
 | bashcrawl | 40 |
 | SCHEMA | 22 |
 | githubai | 12 |
@@ -138,10 +138,10 @@ title: Vault health
 | 0002 — Missions | 13 |
 | Arts & Culture | 13 |
 | Branding | 13 |
+| contributing | 13 |
 | FAQ | 13 |
 | Repository DNA | 13 |
-| contributing | 12 |
-| Getting Started | 11 |
+| Getting Started | 12 |
 | Documentation | 10 |
 | Gaming | 10 |
 | History & Politics | 10 |
@@ -151,9 +151,9 @@ title: Vault health
 | 0003 — Missions | 8 |
 | Index | 8 |
 | Scripts | 8 |
+| Troubleshooting | 8 |
 | About | 7 |
 | Navigation | 7 |
-| Troubleshooting | 7 |
 | AGENTS.md | 5 |
 | Amr Abdel-Motaleb | 5 |
 | bamr87 | 5 |

@@ -7,9 +7,8 @@ categories:
 - Systemd
 comments: true
 date: '2026-11-13T00:00:00.000Z'
-description: 'The broken install has no network, so you cannot reach it. Boot a rescue
-  system with your SSH key, mount the install read-only, and read its journal offline:
-  every boot, every service, every error, without starting it.'
+description: Boot a rescue system with your SSH key, mount the broken install read-only,
+  and read its journal offline to trace every boot, service, and error safely
 difficulty: 🔴 Hard
 draft: false
 environment:
@@ -85,7 +84,7 @@ tags:
 - main_quest
 - hands-on
 - gamified-learning
-title: 'The Rescue Lantern: Read the Logs of a System That Won''t Talk'
+title: 'The Rescue Lantern: Read Logs of a System That Won''t Talk'
 validation_criteria:
   completion_requirements:
   - The boot list and network log lines of an installed system, read while it was

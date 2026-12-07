@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 38,
-    "fingerprint": "049b0e7f09d863cc",
+    "file_count": 40,
+    "fingerprint": "5cff892acab775ec",
     "path": "docs/fredgar-ai",
     "present": true,
-    "total_bytes": 284728
+    "total_bytes": 300895
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,10 +36,10 @@
   ],
   "navigation": {
     "browse": "docs/browse/fredgar-ai.md",
-    "fingerprint": "6acbd5f9b5a9273f",
+    "fingerprint": "22f4688694195dbc",
     "index": "fredgar-ai/README.md",
     "max_depth": 3,
-    "pages": 38,
+    "pages": 40,
     "present": true,
     "sections": 6,
     "skipped": 0,
@@ -47,7 +47,7 @@
     "top_sections": [
       {
         "index": "fredgar-ai/docs/README.md",
-        "pages": 27,
+        "pages": 28,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
@@ -68,7 +68,7 @@
   },
   "rollups": {
     "categories": {
-      "fredgar-ai": 38
+      "fredgar-ai": 40
     },
     "code_languages": [
       "bash",
@@ -78,7 +78,7 @@
       "mermaid",
       "sql"
     ],
-    "indexed_documents": 38,
+    "indexed_documents": 40,
     "top_tags": [
       "entity-resolution",
       "master-data",
@@ -96,7 +96,7 @@
       "sec-edgar",
       "wikidata"
     ],
-    "total_words": 38301
+    "total_words": 40790
   },
   "schema_version": "1.0",
   "signals": {
@@ -119,7 +119,7 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 27,
+        "doc_count": 28,
         "name": "docs"
       },
       {
@@ -129,6 +129,10 @@
       {
         "doc_count": 1,
         "name": "docker"
+      },
+      {
+        "doc_count": 1,
+        "name": "edgar-pipeline"
       },
       {
         "doc_count": 1,

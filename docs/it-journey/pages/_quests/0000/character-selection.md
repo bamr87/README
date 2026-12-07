@@ -1,6 +1,9 @@
 ---
 author: IT-Journey Team
-categories: []
+categories:
+- Quests
+- Init-World
+- Career-Development
 date: '2023-11-25T14:12:43.000Z'
 description: Explore eight RPG-styled IT character classes, from Developer to DevOps
   Engineer, and choose the specialization and learning path that fits you.

@@ -11,7 +11,7 @@
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "c2631f6f650d82db",
+  "fingerprint": "65e430d6cd438861",
   "tree": {
     "type": "section",
     "title": "IT Journey",
@@ -2677,7 +2677,7 @@
                   },
                   {
                     "type": "page",
-                    "title": "The Dig Site: Unearth the Relic and Name What You Do Not Know",
+                    "title": "The Dig Site: Unearth the Relic, Name What You Do Not Know",
                     "path": "it-journey/pages/_quests/0011/relic-raisers-01-the-dig-site.md",
                     "rel": "pages/_quests/0011/relic-raisers-01-the-dig-site.md"
                   },
@@ -2859,7 +2859,7 @@
                   },
                   {
                     "type": "page",
-                    "title": "The Second Shift: Resurrect an Ancient Tower as Your Home Server",
+                    "title": "The Second Shift: Resurrect an Old Tower as a Home Server",
                     "path": "it-journey/pages/_quests/0101/second-shift-server-resurrection.md",
                     "rel": "pages/_quests/0101/second-shift-server-resurrection.md"
                   },
@@ -3135,7 +3135,7 @@
                   },
                   {
                     "type": "page",
-                    "title": "The War Machine: Dispatch, Leasing, and a Fifty-Case Simulation",
+                    "title": "The War Machine: Dispatch, Leasing, and a 50-Case Simulation",
                     "path": "it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine.md",
                     "rel": "pages/_quests/1000/self-operating-website-03-the-war-machine.md"
                   }
@@ -3187,7 +3187,7 @@
                   },
                   {
                     "type": "page",
-                    "title": "The Rescue Lantern: Read the Logs of a System That Won't Talk",
+                    "title": "The Rescue Lantern: Read Logs of a System That Won't Talk",
                     "path": "it-journey/pages/_quests/1001/silent-network-03-the-rescue-lantern.md",
                     "rel": "pages/_quests/1001/silent-network-03-the-rescue-lantern.md"
                   },
@@ -3511,7 +3511,7 @@
                   },
                   {
                     "type": "page",
-                    "title": "The Rosetta Ledger: Translate the Relic and Prove It Ties Out",
+                    "title": "The Rosetta Ledger: Translate the Relic, Prove It Ties Out",
                     "path": "it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md",
                     "rel": "pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md"
                   },
@@ -3693,7 +3693,7 @@
                   },
                   {
                     "type": "page",
-                    "title": "Write for the Archaeologist: Leave the Lore Where the Next One Digs",
+                    "title": "Write for the Archaeologist: Leave Lore for the Next Digger",
                     "path": "it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md",
                     "rel": "pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md"
                   }

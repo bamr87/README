@@ -428,7 +428,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Forging the Prompt Crystal: VS Code Copilot Mastery Quest](../it-journey/pages/_quests/0011/prompt-crystal-mastery-vscode-copilot.md)
       - [Hidden Gem Quest: Publish AI Chats on GitHub Pages](../it-journey/pages/_quests/0011/github-pages-hidden-gem.md)
       - [Summon the Golem: An AI Agent Joins the Loop](../it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem.md)
-      - [The Dig Site: Unearth the Relic and Name What You Do Not Know](../it-journey/pages/_quests/0011/relic-raisers-01-the-dig-site.md)
+      - [The Dig Site: Unearth the Relic, Name What You Do Not Know](../it-journey/pages/_quests/0011/relic-raisers-01-the-dig-site.md)
       - [The PRD Codex: Master Product Reality Distillation](../it-journey/pages/_quests/0011/prd-codex-mastery.md)
       - [The Rewind Cabinet: Raise a Healthy Raspberry Pi](../it-journey/pages/_quests/0011/twin-rigs-02-the-rewind-cabinet.md)
     - **[Level 0100 - Frontend Development & Docker](../it-journey/pages/_quests/0100/README.md)** <small>(10)</small>
@@ -457,7 +457,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Caravan Road: Turn the Pi into a Console](../it-journey/pages/_quests/0101/twin-rigs-04-the-caravan-road.md)
       - [The Cartographer: File Platform Bugs Upstream](../it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer.md)
       - [The Gauntlet of Trials: Pin the Relic Before You Touch It](../it-journey/pages/_quests/0101/relic-raisers-04-the-gauntlet-of-trials.md)
-      - [The Second Shift: Resurrect an Ancient Tower as Your Home Server](../it-journey/pages/_quests/0101/second-shift-server-resurrection.md)
+      - [The Second Shift: Resurrect an Old Tower as a Home Server](../it-journey/pages/_quests/0101/second-shift-server-resurrection.md)
       - [The Warden's Gate: Kill Switches and Stage Gates](../it-journey/pages/_quests/0101/ouroboros-loop-02-the-wardens-gate.md)
       - [Workflow Optimization: Caching and Parallel CI/CD](../it-journey/pages/_quests/0101/workflow-optimization.md)
     - **[Level 0110 (6) - Database Mastery](../it-journey/pages/_quests/0110/README.md)** <small>(11)</small>
@@ -501,7 +501,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Deaf Gatekeeper: When Your Own Server Stops Listening](../it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper.md)
       - [The Free Stalls: Stock SteamOS with Open Source Games](../it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls.md)
       - [The MCP Conclave: Mastering Model Context Protocol Servers](../it-journey/pages/_quests/1000/agentic-mcp-server-mastery.md)
-      - [The War Machine: Dispatch, Leasing, and a Fifty-Case Simulation](../it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine.md)
+      - [The War Machine: Dispatch, Leasing, and a 50-Case Simulation](../it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine.md)
     - **[Level 1001 (9) - Kubernetes Orchestration](../it-journey/pages/_quests/1001/README.md)** <small>(12)</small>
       - [Level 1001 (9) - Kubernetes Orchestration](../it-journey/pages/_quests/1001/README.md)
       - [Bind the Agent to the Realm: Dev Environment Integration](../it-journey/pages/_quests/1001/agentic-dev-environment-integration.md)
@@ -509,7 +509,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Kubernetes Fundamentals: Container Orchestration Essentials](../it-journey/pages/_quests/1001/kubernetes-fundamentals.md)
       - [Kubernetes Pods and Workloads: Deployments and StatefulSets](../it-journey/pages/_quests/1001/k8s-pods-workloads.md)
       - [Kubernetes Services and Networking: Ingress and DNS](../it-journey/pages/_quests/1001/k8s-services-networking.md)
-      - [The Rescue Lantern: Read the Logs of a System That Won't Talk](../it-journey/pages/_quests/1001/silent-network-03-the-rescue-lantern.md)
+      - [The Rescue Lantern: Read Logs of a System That Won't Talk](../it-journey/pages/_quests/1001/silent-network-03-the-rescue-lantern.md)
       - [The Shield of Retries: Safe Execution and Error Handling](../it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling.md)
       - [The Sigils of Trust: Auth, Secrets, and the Kill Switch](../it-journey/pages/_quests/1001/self-operating-website-04-the-sigils-of-trust.md)
       - [The Throttle Wraith: Prove Both Rigs Under Sustained Load](../it-journey/pages/_quests/1001/twin-rigs-08-the-throttle-wraith.md)
@@ -561,7 +561,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Autonomy Scales: Mapping Agent Autonomy Levels](../it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix.md)
       - [The Bard Forge: The Quest That Writes Quests](../it-journey/pages/_quests/1100/self-operating-website-10-the-bard-forge.md)
       - [The Editor's Eye: A Reviewer, and the Dragon It Becomes](../it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye.md)
-      - [The Rosetta Ledger: Translate the Relic and Prove It Ties Out](../it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md)
+      - [The Rosetta Ledger: Translate the Relic, Prove It Ties Out](../it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md)
       - [The Temple of Templates: Reusable Abstractions](../it-journey/pages/_quests/1100/the-temple-of-templates.md)
       - [The Warden Pact: Guardrails & Accountability](../it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability.md)
       - [The Warden's Pact: Guardrails and Human-in-the-Loop Patterns](../it-journey/pages/_quests/1100/agentic-guardrails-and-human-in-the-loop.md)
@@ -590,7 +590,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [System Design Interviews: A Framework for the Whiteboard](../it-journey/pages/_quests/1110/system-design-interviews.md)
       - [The Chronicle: A SessionEnd Hook That Remembers](../it-journey/pages/_quests/1110/self-operating-website-09-the-chronicle.md)
       - [Weaving the Whole: The Serpent Closes the Circle](../it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole.md)
-      - [Write for the Archaeologist: Leave the Lore Where the Next One Digs](../it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md)
+      - [Write for the Archaeologist: Leave Lore for the Next Digger](../it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md)
     - **[Level 1111: Leadership & Innovation](../it-journey/pages/_quests/1111/README.md)** <small>(10)</small>
       - [Level 1111: Leadership & Innovation](../it-journey/pages/_quests/1111/README.md)
       - [Architecture Reviews: ADRs and Trade-off Facilitation](../it-journey/pages/_quests/1111/architecture-reviews.md)

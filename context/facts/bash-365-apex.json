@@ -66,7 +66,17 @@
     ],
     "url": "https://github.com/bash-365/bash-365-apex"
   },
-  "rollups": {},
+  "rollups": {
+    "categories": {
+      "bash-365-apex": 16
+    },
+    "code_languages": [
+      "bash"
+    ],
+    "indexed_documents": 16,
+    "top_tags": [],
+    "total_words": 3695
+  },
   "schema_version": "1.0",
   "signals": {
     "has_agents_md": true,

@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 742,
-    "fingerprint": "84c0b72913f14466",
+    "file_count": 747,
+    "fingerprint": "1ad66b37a9e2b17f",
     "path": "docs/zer0-CMS",
     "present": true,
-    "total_bytes": 4739171
+    "total_bytes": 4797857
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,12 +36,12 @@
   ],
   "navigation": {
     "browse": "docs/browse/zer0-CMS.md",
-    "fingerprint": "65524dc14c142c6e",
+    "fingerprint": "3b60391fe4011702",
     "index": "zer0-CMS/README.md",
     "max_depth": 6,
-    "pages": 739,
+    "pages": 744,
     "present": true,
-    "sections": 133,
+    "sections": 135,
     "skipped": 3,
     "title": "Zer0 CMS",
     "top_sections": [
@@ -54,14 +54,14 @@
       },
       {
         "index": "zer0-CMS/content/README.md",
-        "pages": 59,
+        "pages": 61,
         "path": "content",
         "title": "content/ \u2014 the platform",
         "type": "section"
       },
       {
         "index": "zer0-CMS/docs/README.md",
-        "pages": 34,
+        "pages": 36,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
@@ -102,6 +102,13 @@
         "type": "section"
       },
       {
+        "index": null,
+        "pages": 2,
+        "path": "verify",
+        "title": "Verify",
+        "type": "section"
+      },
+      {
         "index": "zer0-CMS/web/README.md",
         "pages": 2,
         "path": "web",
@@ -124,7 +131,7 @@
   },
   "rollups": {
     "categories": {
-      "zer0-CMS": 742
+      "zer0-CMS": 747
     },
     "code_languages": [
       "bash",
@@ -136,7 +143,7 @@
       "text",
       "liquid"
     ],
-    "indexed_documents": 742,
+    "indexed_documents": 747,
     "top_tags": [
       "jekyll",
       "navigation",
@@ -154,7 +161,7 @@
       "accessibility",
       "analytics"
     ],
-    "total_words": 616442
+    "total_words": 625240
   },
   "schema_version": "1.0",
   "signals": {
@@ -191,11 +198,11 @@
         "name": "packages"
       },
       {
-        "doc_count": 59,
+        "doc_count": 61,
         "name": "content"
       },
       {
-        "doc_count": 34,
+        "doc_count": 36,
         "name": "docs"
       },
       {
@@ -212,11 +219,11 @@
       },
       {
         "doc_count": 2,
-        "name": "web"
+        "name": "verify"
       },
       {
-        "doc_count": 1,
-        "name": "schemas"
+        "doc_count": 2,
+        "name": "web"
       }
     ]
   }

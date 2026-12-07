@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 34
+pages: 35
 projects: 4
 tags:
 - brain/concept
@@ -17,7 +17,7 @@ title: Bootstrap
 # Bootstrap
 
 > [!abstract] Summary
-> 34 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> 35 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
 
 ## Across the fleet
 
@@ -48,11 +48,12 @@ title: Bootstrap
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/2000-01-01-index|Zer0-Mistakes News Network: Building Dynamic News Sites with Jekyll]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/2025-01-10-bootstrap-5-components|Bootstrap 5 Components for Modern Jekyll Themes]]
 
-### [[brain/projects/it-journey|IT Journey]] (3)
+### [[brain/projects/it-journey|IT Journey]] (4)
 
 - [[it-journey/pages/_quests/0001/bootstrap-framework|Bootstrap Framework: Build Responsive Sites Fast]]
 - [[it-journey/pages/_quests/0001/stating-the-stats|Forging the Stats Portal: Data Analytics Quest]]
 - [[it-journey/pages/_quests/0100/frontend-docker|Dockering Jekyll with Bootstrap 5]]
+- [[it-journey/pages/_quests/0100/frontend|Frontend Forests: Building a Jekyll Site with Bootstrap]]
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 
@@ -60,11 +61,11 @@ title: Bootstrap
 
 ## Related concepts
 
+- [[brain/concepts/jekyll|Jekyll]] (13 shared pages)
 - [[brain/concepts/css|CSS]] (12 shared pages)
-- [[brain/concepts/jekyll|Jekyll]] (12 shared pages)
 - [[brain/concepts/docker|Docker]] (9 shared pages)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (8 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (6 shared pages)
 - [[brain/concepts/tutorial|Tutorial]] (6 shared pages)
 - [[brain/concepts/customization|Customization]] (3 shared pages)
-- [[brain/concepts/performance|Performance]] (3 shared pages)
+- [[brain/concepts/frontend|Frontend]] (3 shared pages)

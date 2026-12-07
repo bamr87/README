@@ -6,9 +6,8 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: 'Add a reviewer that improves each draft in place, then fight the boss:
-  the synchronize self-retrigger loop that reviews its own edits forever, and the
-  loop-breaker and smuggle guard that tame it.'
+description: Add a reviewer that improves each draft in place, then defeat the synchronize
+  self-retrigger loop with a loop-breaker and a smuggle guard that keep it honest
 difficulty: 🔴 Hard
 draft: false
 estimated_time: 3-4 hours

@@ -9,28 +9,41 @@ nav_exclude: true
 
 # ZPL Viewer - content map
 
-Every published page in [`docs/zpl-viewer/`](../zpl-viewer/) as it appears in the sidebar: **21 pages** across **4 sections** (max depth 3).
+Every published page in [`docs/zpl-viewer/`](../zpl-viewer/) as it appears in the sidebar: **34 pages** across **4 sections** (max depth 3).
 
 - [Label Studio](../zpl-viewer/README.md)
 - [Change Log](../zpl-viewer/CHANGELOG.md)
-- [PRD — Label Studio (zpl-viewer)](../zpl-viewer/PRD.md)
+- [Contributing](../zpl-viewer/CONTRIBUTING.md)
+- [Documentation site](../zpl-viewer/site/README.md)
+- [label-studio (AGENTS)](../zpl-viewer/AGENTS.md)
+- [label-studio (CLAUDE)](../zpl-viewer/CLAUDE.md)
+- [label-studio tools](../zpl-viewer/tools/README.md)
+- [PRD — Label Studio (bash-365/label-studio)](../zpl-viewer/PRD.md)
 - [Security Policy](../zpl-viewer/SECURITY.md)
 - [Source](../zpl-viewer/src/README.md)
-- [zpl-viewer (AGENTS)](../zpl-viewer/AGENTS.md)
-- [zpl-viewer (CLAUDE)](../zpl-viewer/CLAUDE.md)
-- [zpl-viewer tools](../zpl-viewer/tools/README.md)
-- **[Documentation](../zpl-viewer/docs/README.md)** <small>(13)</small>
-  - [zpl-viewer documentation](../zpl-viewer/docs/README.md)
+- **[Documentation](../zpl-viewer/docs/README.md)** <small>(24)</small>
+  - [label-studio documentation](../zpl-viewer/docs/README.md)
+  - [Analysis and validation](../zpl-viewer/docs/analysis.md)
+  - [Barcodes](../zpl-viewer/docs/barcodes.md)
+  - [Data merge](../zpl-viewer/docs/data-merge.md)
+  - [Deploy to a printer](../zpl-viewer/docs/deploy.md)
+  - [Getting started](../zpl-viewer/docs/getting-started.md)
+  - [Import artwork and captures](../zpl-viewer/docs/import.md)
+  - [label-studio — Constitution](../zpl-viewer/docs/constitution.md)
+  - [Preview and export](../zpl-viewer/docs/preview-and-export.md)
+  - [Releasing](../zpl-viewer/docs/RELEASING.md)
   - [Testing Label Studio](../zpl-viewer/docs/testing.md)
-  - [zpl-viewer — Constitution](../zpl-viewer/docs/constitution.md)
-  - **[Amendments — zpl-viewer](../zpl-viewer/docs/amendments/README.md)** <small>(4)</small>
-    - [Amendments — zpl-viewer](../zpl-viewer/docs/amendments/README.md)
+  - [Troubleshooting](../zpl-viewer/docs/troubleshooting.md)
+  - **[Amendments — label-studio](../zpl-viewer/docs/amendments/README.md)** <small>(5)</small>
+    - [Amendments — label-studio](../zpl-viewer/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../zpl-viewer/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Missions](../zpl-viewer/docs/amendments/0002-mission-statement.md)
+    - [0003 — The repository is bash-365/label-studio](../zpl-viewer/docs/amendments/0003-repository-label-studio.md)
     - [NNNN — Title of the amendment](../zpl-viewer/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../zpl-viewer/docs/adr/README.md)** <small>(3)</small>
+  - **[Architecture Decision Records](../zpl-viewer/docs/adr/README.md)** <small>(4)</small>
     - [Architecture Decision Records](../zpl-viewer/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../zpl-viewer/docs/adr/0001-record-architecture-decisions.md)
+    - [ADR 0002 — Build, lint and test with esbuild, ESLint flat config and…](../zpl-viewer/docs/adr/0002-esbuild-vitest-toolchain.md)
     - [ADR NNNN — Title in sentence case](../zpl-viewer/docs/adr/0000-template.md)
   - **Reference** <small>(3)</small>
     - [Commands](../zpl-viewer/docs/reference/commands.md)

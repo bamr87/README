@@ -37,7 +37,7 @@ title: Architecture
 
 - [[it-journey/pages/_quests/1111/README|Level 1111: Leadership & Innovation]]
 - [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]]
-- [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave the Lore Where the Next One Digs]]
+- [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave Lore for the Next Digger]]
 - [[it-journey/pages/_quests/1111/architecture-reviews|Architecture Reviews: ADRs and Trade-off Facilitation]]
 
 ### [[brain/projects/bash-365.com|BASH Consulting]] (2)

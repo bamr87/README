@@ -31,7 +31,7 @@ title: Github Actions
 - [[it-journey/pages/_quests/tools/mastering-version-control-workflows|Mastering Version Control Workflows: The Grand Merge Ritual]]
 - [[it-journey/pages/_quests/0101/github-actions-basics|GitHub Actions Basics: Workflow Automation for Modern DevOps]]
 - [[it-journey/pages/_quests/0100/self-operating-website-02-the-proving-grounds|The Proving Grounds: The Repo's First CI Gate]]
-- [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a Fifty-Case Simulation]]
+- [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]]
 - [[it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye|The Editor's Eye: A Reviewer, and the Dragon It Becomes]]
 - [[it-journey/pages/_quests/1010/link-to-the-future-automated-hyperlink-checking-and-error-reporting|Link to the Future: Automated Hyperlink Guardian Quest]]
 - [[it-journey/pages/_quests/1110/404-hunting|404 Hunting: Binary Wards for Unbreakable Links]]

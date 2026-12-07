@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 15
+pages: 16
 projects: 7
 tags:
 - brain/concept
@@ -16,11 +16,11 @@ title: Open Source
 # Open Source
 
 > [!abstract] Summary
-> 15 pages across 7 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
+> 16 pages across 7 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/it-journey|IT Journey]] (8)
+### [[brain/projects/it-journey|IT Journey]] (9)
 
 - [[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle|Epic Quest: Zer0-to-Her0 CMStyle]]
 - [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]]
@@ -30,6 +30,7 @@ title: Open Source
 - [[it-journey/pages/_about/contribute/contributing|Contributing to IT-Journey]]
 - [[it-journey/pages/_about/purpose|Purpose — Free, Open IT Education for Everyone]]
 - [[it-journey/pages/_about/about|About IT-Journey — From zer0 to her0]]
+- [[it-journey/pages/_about/profile/bamr87|bamr87]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 
@@ -58,7 +59,7 @@ title: Open Source
 
 ## Related concepts
 
-- [[brain/concepts/about|About]] (3 shared pages)
+- [[brain/concepts/about|About]] (4 shared pages)
 - [[brain/concepts/ethics|Ethics]] (3 shared pages)
 - [[brain/concepts/fintech|Fintech]] (3 shared pages)
 - [[brain/concepts/architecture|Architecture]] (2 shared pages)

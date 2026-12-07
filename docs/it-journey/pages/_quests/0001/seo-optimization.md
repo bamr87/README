@@ -8,8 +8,7 @@ categories:
 comments: true
 date: '2025-11-29T22:51:57.000Z'
 description: 'Master technical SEO and AI-citability for Jekyll: meta tags, sitemaps,
-  JSON-LD structured data, E-E-A-T author signals, and a score-fix-rescore loop that
-  makes any website AI-citable.'
+  JSON-LD, E-E-A-T author signals, and a score-fix-rescore loop for any website'
 difficulty: 🟡 Medium
 draft: false
 environment:

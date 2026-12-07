@@ -7,10 +7,9 @@ categories:
 - AI/ML
 comments: true
 date: '2026-07-06T00:00:00.000Z'
-description: 'The capstone: assemble walk, fix, and merge into one self-perfecting
-  engine. Auto-merge that waits for every check except its own, a smuggle guard that
-  keeps content PRs content-only, and a full turn of the loop with zero human hands
-  on the fix.'
+description: 'The capstone: weave walk, fix, and merge into one self-perfecting engine
+  with gated auto-merge, a content-only smuggle guard, and zero human hands on the
+  fix'
 difficulty: ⚔️ Epic
 draft: false
 estimated_time: 4-6 hours

@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 38
+pages: 40
 repo: bamr87/fredgar-ai
 tags:
 - brain/project
@@ -16,22 +16,22 @@ title: Fredgar AI
 > [!info] app: `bamr87/fredgar-ai`
 > Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries.
 
-**38** pages collected from commit `0de06e6de6d6` (2026-11-22).
+**40** pages collected from commit `7a566261c949` (2026-12-05).
 
 ## Most connected pages
 
 - [[fredgar-ai/README|Fredgar AI]]
 - [[fredgar-ai/docs/api-and-cli|API and CLI]]
 - [[fredgar-ai/docs/constitution|fredgar-ai — Constitution]]
+- [[fredgar-ai/AGENTS|fredgar-ai]]
 - [[fredgar-ai/docs/README|fredgar-ai documentation]]
 - [[fredgar-ai/docs/amendments/README|Amendments — fredgar-ai]]
 - [[fredgar-ai/docs/distributed-storage|Distributed extract storage — specification]]
 - [[fredgar-ai/docs/notes/README|Notes]]
-- [[fredgar-ai/AGENTS|fredgar-ai]]
 - [[fredgar-ai/docs/amendments/0002-mission-statement|0002 — Missions]]
 - [[fredgar-ai/frontend/README|Fredgar AI — frontend]]
-- [[fredgar-ai/docs/architecture|Architecture]]
-- [[fredgar-ai/CLAUDE|fredgar-ai]]
+- [[fredgar-ai/PRD|Product Requirements Document (PRD): Fredgar AI]]
+- [[fredgar-ai/docs/adr/README|Architecture Decision Records]]
 
 ## Concepts
 

@@ -9,20 +9,21 @@ nav_exclude: true
 
 # Fredgar AI - content map
 
-Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in the sidebar: **38 pages** across **6 sections** (max depth 3).
+Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in the sidebar: **40 pages** across **6 sections** (max depth 3).
 
 - [Fredgar AI](../fredgar-ai/README.md)
 - [Changelog](../fredgar-ai/CHANGELOG.md)
 - [Contributing](../fredgar-ai/CONTRIBUTING.md)
 - [Data directory layout](../fredgar-ai/data/README.md)
 - [Docker helper scripts](../fredgar-ai/docker/README.md)
+- [EDGAR pipeline](../fredgar-ai/edgar-pipeline/README.md)
 - [Fredgar AI — frontend](../fredgar-ai/frontend/README.md)
 - [fredgar-ai (AGENTS)](../fredgar-ai/AGENTS.md)
 - [fredgar-ai (CLAUDE)](../fredgar-ai/CLAUDE.md)
 - [fredgar-ai tools](../fredgar-ai/tools/README.md)
 - [Product Requirements Document (PRD): Fredgar AI](../fredgar-ai/PRD.md)
 - [Security Policy](../fredgar-ai/SECURITY.md)
-- **[Documentation](../fredgar-ai/docs/README.md)** <small>(27)</small>
+- **[Documentation](../fredgar-ai/docs/README.md)** <small>(28)</small>
   - [fredgar-ai documentation](../fredgar-ai/docs/README.md)
   - [API and CLI](../fredgar-ai/docs/api-and-cli.md)
   - [Architecture](../fredgar-ai/docs/architecture.md)
@@ -38,9 +39,10 @@ Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in th
     - [0001 — Ratify the constitution](../fredgar-ai/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Missions](../fredgar-ai/docs/amendments/0002-mission-statement.md)
     - [NNNN — Title of the amendment](../fredgar-ai/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../fredgar-ai/docs/adr/README.md)** <small>(3)</small>
+  - **[Architecture Decision Records](../fredgar-ai/docs/adr/README.md)** <small>(4)</small>
     - [Architecture Decision Records](../fredgar-ai/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../fredgar-ai/docs/adr/0001-record-architecture-decisions.md)
+    - [ADR 0002 — Absorb bamr87/edgar-pipeline as the edgar-pipeline/…](../fredgar-ai/docs/adr/0002-absorb-edgar-pipeline.md)
     - [ADR NNNN — Title in sentence case](../fredgar-ai/docs/adr/0000-template.md)
   - **[Notes](../fredgar-ai/docs/notes/README.md)** <small>(5)</small>
     - [Notes](../fredgar-ai/docs/notes/README.md)

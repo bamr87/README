@@ -24,6 +24,7 @@ title: Bash
 
 - [[it-journey/pages/_quests/0000/bashcrawl/cellar|Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet]]
 - [[it-journey/pages/_quests/0000/bashcrawl/rift|Bashcrawl Rift: Pipes, Redirection, and the Final Boss]]
+- [[it-journey/pages/_notes/cheatsheets/index|Cheatsheets]]
 - [[it-journey/pages/_quests/0000/bashcrawl/armoury|Bashcrawl Armoury: File Permissions and Script Execution]]
 - [[it-journey/pages/_quests/0000/bashcrawl/chamber|Bashcrawl Chamber: Bash Arithmetic and the Statue Boss]]
 - [[it-journey/pages/_quests/0000/bashcrawl/entrance|Bashcrawl Entrance: Your First Terminal Commands]]
@@ -33,7 +34,6 @@ title: Bash
 - [[it-journey/pages/_quests/0000/bashcrawl/workshop|Bashcrawl Workshop: File Management Fundamentals]]
 - [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
 - [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]]
-- [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]]
 - and 9 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)

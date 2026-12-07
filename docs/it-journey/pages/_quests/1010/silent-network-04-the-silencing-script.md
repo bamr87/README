@@ -8,9 +8,8 @@ categories:
 - Troubleshooting
 comments: true
 date: '2026-11-13T00:00:00.000Z'
-description: Trace a stopped NetworkManager to a D-Bus call and a helper script that
-  fails halfway under set -e. Fix the installed system before its first boot through
-  its /etc overlay, prove it with a log line, and take the evidence upstream.
+description: Trace a stopped NetworkManager to a helper script that fails under set
+  -e, fix it through the /etc overlay before first boot, and prove it with a log line
 difficulty: 🔴 Hard
 draft: false
 environment:

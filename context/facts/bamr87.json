@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 297,
-    "fingerprint": "c7a353202ab93600",
+    "file_count": 311,
+    "fingerprint": "838fd85b68c56d75",
     "path": "docs/bamr87",
     "present": true,
-    "total_bytes": 3579626
+    "total_bytes": 3772346
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -30,17 +30,17 @@
     "AGENTS.md",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
-    "CATALOG.md",
-    "docs/adr/0002-agent-step-specs-and-local-runner.md"
+    "PRD.md",
+    "CATALOG.md"
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.md",
-    "fingerprint": "ef4306a6d1581b14",
+    "fingerprint": "66240fb22a32bc7e",
     "index": "bamr87/README.md",
     "max_depth": 4,
-    "pages": 297,
+    "pages": 311,
     "present": true,
-    "sections": 43,
+    "sections": 45,
     "skipped": 0,
     "title": "Fleet Hub",
     "top_sections": [
@@ -74,14 +74,14 @@
       },
       {
         "index": "bamr87/docs/README.md",
-        "pages": 189,
+        "pages": 196,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
       },
       {
         "index": "bamr87/evals/README.md",
-        "pages": 6,
+        "pages": 8,
         "path": "evals",
         "title": "evals",
         "type": "section"
@@ -95,7 +95,7 @@
       },
       {
         "index": "bamr87/infra/README.md",
-        "pages": 7,
+        "pages": 9,
         "path": "infra",
         "title": "Infrastructure",
         "type": "section"
@@ -123,7 +123,7 @@
       },
       {
         "index": "bamr87/tools/README.md",
-        "pages": 37,
+        "pages": 40,
         "path": "tools",
         "title": "tools/",
         "type": "section"
@@ -144,7 +144,7 @@
   },
   "rollups": {
     "categories": {
-      "bamr87": 297
+      "bamr87": 311
     },
     "code_languages": [
       "bash",
@@ -156,7 +156,7 @@
       "console",
       "python"
     ],
-    "indexed_documents": 297,
+    "indexed_documents": 311,
     "top_tags": [
       "claude-code",
       "governance",
@@ -174,7 +174,7 @@
       "github-actions",
       "code-review"
     ],
-    "total_words": 549553
+    "total_words": 580104
   },
   "schema_version": "1.0",
   "signals": {
@@ -198,16 +198,20 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 189,
+        "doc_count": 196,
         "name": "docs"
       },
       {
-        "doc_count": 37,
+        "doc_count": 40,
         "name": "tools"
       },
       {
         "doc_count": 14,
         "name": "specs"
+      },
+      {
+        "doc_count": 9,
+        "name": "infra"
       },
       {
         "doc_count": 9,
@@ -218,11 +222,7 @@
         "name": "_data"
       },
       {
-        "doc_count": 7,
-        "name": "infra"
-      },
-      {
-        "doc_count": 6,
+        "doc_count": 8,
         "name": "evals"
       },
       {

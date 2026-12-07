@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 6
+pages: 7
 projects: 4
 tags:
 - brain/concept
@@ -16,14 +16,15 @@ title: About
 # About
 
 > [!abstract] Summary
-> 6 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
+> 7 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/it-journey|IT Journey]] (2)
+### [[brain/projects/it-journey|IT Journey]] (3)
 
 - [[it-journey/pages/_about/purpose|Purpose — Free, Open IT Education for Everyone]]
 - [[it-journey/pages/_about/about|About IT-Journey — From zer0 to her0]]
+- [[it-journey/pages/_about/profile/bamr87|bamr87]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 
@@ -40,7 +41,7 @@ title: About
 
 ## Related concepts
 
-- [[brain/concepts/open-source|Open Source]] (3 shared pages)
+- [[brain/concepts/open-source|Open Source]] (4 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (2 shared pages)
 - [[brain/concepts/docker|Docker]] (2 shared pages)
 - [[brain/concepts/getting-started|Getting Started]] (2 shared pages)

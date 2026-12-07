@@ -6,9 +6,8 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: Stand up the autopilot proper — OODA dispatch, serverless git-ref CAS
-  leasing, RICE triage, tiered pipelines, and a fifty-case end-to-end simulation that
-  proves the fleet before it ever ships.
+description: 'Stand up the autopilot: OODA dispatch, git-ref CAS leasing, RICE triage,
+  tiered pipelines, and a fifty-case simulation that proves the fleet before it ships'
 difficulty: ⚔️ Epic
 draft: false
 estimated_time: 4-6 hours
@@ -68,7 +67,7 @@ tags:
 - automation
 - ci-cd
 - gamified-learning
-title: 'The War Machine: Dispatch, Leasing, and a Fifty-Case Simulation'
+title: 'The War Machine: Dispatch, Leasing, and a 50-Case Simulation'
 ---
 
 *The scouts have returned. In [[it-journey/pages/_quests/0100/self-operating-website-02-the-proving-grounds|Chapter II — The Proving Grounds]] you taught your realm to look at itself — to survey the terrain, score its own weaknesses, and write an honest ledger of what was broken. But a ledger is not a campaign. A pile of grievances is not an army. Today you build the **War Machine**: the thing that decides what to fight, claims a single battle so no two soldiers swing at the same foe, and rehearses fifty skirmishes in a war-room sandbox before a single real blade is drawn.*

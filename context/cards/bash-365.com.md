@@ -9,11 +9,18 @@ generated_by: context_engine 1.0.0
 enrichment: heuristic
 source_fingerprint: 2cbdee30451ea6fb
 tags:
+  - ai
+  - automation
+  - cloud
   - consulting
+  - controls
+  - entity-resolution
   - erp
   - governance
+  - guardrails
   - jekyll
-  - small-business
+  - master-data
+  - migration
 ---
 
 # bash-365.com
@@ -36,6 +43,8 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
+- ~154,721 words across 119 indexed documents
+- code samples in: bash, yaml, plaintext, mermaid, python, text, liquid, js
 
 ## Navigation
 

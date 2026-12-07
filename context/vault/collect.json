@@ -19,17 +19,17 @@
   },
   "bamr87": {
     "branch": "main",
-    "commit": "96a4f19b54a26cf795fe4034d405aca07f96d480",
-    "commit_date": "2026-11-30",
-    "pages": 297,
+    "commit": "7aef570a5fe6e5643fba5e2971853a01a2f37037",
+    "commit_date": "2026-12-07",
+    "pages": 311,
     "repo": "bamr87/bamr87",
     "status": "live",
-    "tracked_markdown": 683
+    "tracked_markdown": 707
   },
   "bamr87.github.io": {
     "branch": "main",
-    "commit": "643d20eb0389f5440b301347e9912738cb16f1c9",
-    "commit_date": "2026-11-30",
+    "commit": "3652151dbd0a33fd4b9ba211c640c3df286d11f7",
+    "commit_date": "2026-12-07",
     "pages": 98,
     "repo": "bamr87/bamr87.github.io",
     "status": "live",
@@ -55,8 +55,8 @@
   },
   "bashcrawl": {
     "branch": "main",
-    "commit": "82e10814145a93974f79fa8dd3f40ee8efc870d2",
-    "commit_date": "2026-11-24",
+    "commit": "d1d3954de7827bff9037161435a646613113f3f7",
+    "commit_date": "2026-12-05",
     "pages": 86,
     "repo": "bamr87/bashcrawl",
     "status": "live",
@@ -64,12 +64,12 @@
   },
   "bashos": {
     "branch": "main",
-    "commit": "2680f58f3a3d07a6844b2159cb377c546a0842dd",
-    "commit_date": "2026-11-19",
-    "pages": 2688,
+    "commit": "53fa60e5151ed36ef5377004048d9beb4bd6f8e0",
+    "commit_date": "2026-12-03",
+    "pages": 2689,
     "repo": "bamr87/bashos",
     "status": "live",
-    "tracked_markdown": 2704
+    "tracked_markdown": 2705
   },
   "csv-vscoode": {
     "branch": "main",
@@ -82,8 +82,8 @@
   },
   "cv-pro": {
     "branch": "main",
-    "commit": "dcbcf553e8305dc21efd22018b087c630e7902b5",
-    "commit_date": "2026-11-28",
+    "commit": "508d9f137e943f7468aa884c408c9ca0029b620e",
+    "commit_date": "2026-12-05",
     "pages": 33,
     "repo": "bamr87/cv-pro",
     "status": "live",
@@ -100,17 +100,17 @@
   },
   "fredgar-ai": {
     "branch": "main",
-    "commit": "0de06e6de6d6843caa2e6a477b309d28b9052fcc",
-    "commit_date": "2026-11-22",
-    "pages": 38,
+    "commit": "7a566261c94984877e33fb71f2d498ee78dbd0fd",
+    "commit_date": "2026-12-05",
+    "pages": 40,
     "repo": "bamr87/fredgar-ai",
     "status": "live",
-    "tracked_markdown": 94
+    "tracked_markdown": 96
   },
   "githubai": {
     "branch": "main",
-    "commit": "fcc689bb1916f5d5512512e71bdec672aa931ce5",
-    "commit_date": "2026-11-23",
+    "commit": "24496750c799885989e2c5f89394a197280d06c7",
+    "commit_date": "2026-12-05",
     "pages": 56,
     "repo": "bamr87/githubai",
     "status": "live",
@@ -127,8 +127,8 @@
   },
   "godotgo": {
     "branch": "main",
-    "commit": "d5aabf95e9538e631a056e7a6df1fe33a0dc3b94",
-    "commit_date": "2026-11-29",
+    "commit": "032ac0429dae7b847c6ca6240aef633dd263e38d",
+    "commit_date": "2026-12-05",
     "pages": 35,
     "repo": "bamr87/godotgo",
     "status": "live",
@@ -136,17 +136,17 @@
   },
   "it-journey": {
     "branch": "main",
-    "commit": "0bba1dfff63d7a72238113f534b3b4a2d25c1b14",
-    "commit_date": "2026-11-29",
+    "commit": "4b518cbd83e4d8773e9efe849ff213b99bd8f6b1",
+    "commit_date": "2026-12-06",
     "pages": 561,
     "repo": "bamr87/it-journey",
     "status": "live",
-    "tracked_markdown": 1101
+    "tracked_markdown": 1109
   },
   "law-ai": {
     "branch": "main",
-    "commit": "7eccd05052132417939c3ff1d205be90ccd57c87",
-    "commit_date": "2026-11-19",
+    "commit": "28c8b03d1092de209f3ee26f13a15eb764aaa7e5",
+    "commit_date": "2026-12-05",
     "pages": 309,
     "repo": "bamr87/law-ai",
     "status": "live",
@@ -154,12 +154,12 @@
   },
   "lifehacker.dev": {
     "branch": "main",
-    "commit": "777512d9bfd7afe2351b75cc650323d429e55983",
-    "commit_date": "2026-11-29",
-    "pages": 2183,
+    "commit": "8be6154b47ac2ea8381efd7e4a99fb7726486225",
+    "commit_date": "2026-12-06",
+    "pages": 2190,
     "repo": "bamr87/lifehacker.dev",
     "status": "live",
-    "tracked_markdown": 3057
+    "tracked_markdown": 3091
   },
   "ocrmd": {
     "branch": "main",
@@ -181,8 +181,8 @@
   },
   "rewind-arcade": {
     "branch": "main",
-    "commit": "8a853869af23e44b6c00e3f1887cdd0ca70d1216",
-    "commit_date": "2026-11-18",
+    "commit": "3901666a66f7d8dfbed0adea3ce81739fc63932b",
+    "commit_date": "2026-12-01",
     "pages": 81,
     "repo": "bamr87/rewind-arcade",
     "status": "live",
@@ -199,8 +199,8 @@
   },
   "vs-sonic-pi": {
     "branch": "main",
-    "commit": "b105cda8fbe22dd749fbded290a3f2a08fca95d7",
-    "commit_date": "2026-11-18",
+    "commit": "36ae592171c072a891eba5322bbc8293b7b1362e",
+    "commit_date": "2026-12-01",
     "pages": 118,
     "repo": "bamr87/vs-sonic-pi",
     "status": "live",
@@ -208,17 +208,17 @@
   },
   "zer0-CMS": {
     "branch": "main",
-    "commit": "092d9e7191bab2fd76d24fc15ca82242e3bf424c",
-    "commit_date": "2026-11-27",
-    "pages": 742,
+    "commit": "7060d58944d4f4a5c70315defbe324675c5a5b57",
+    "commit_date": "2026-12-05",
+    "pages": 747,
     "repo": "bamr87/zer0-CMS",
     "status": "live",
-    "tracked_markdown": 976
+    "tracked_markdown": 981
   },
   "zer0-mistakes": {
     "branch": "main",
-    "commit": "a3658e079bf3789d5bee84d04222579643ac8828",
-    "commit_date": "2026-11-27",
+    "commit": "213b9b2609fb08438bfda0cd97761c7462dfb5fd",
+    "commit_date": "2026-12-06",
     "pages": 561,
     "repo": "bamr87/zer0-mistakes",
     "status": "live",
@@ -226,11 +226,11 @@
   },
   "zpl-viewer": {
     "branch": "main",
-    "commit": "c3d4f9229f5f230c11ba3a15b33dd767979d353c",
-    "commit_date": "2026-11-19",
-    "pages": 21,
+    "commit": "96d13a96b6e28d9513e55d4a6d7fa8c5bf2c2ce4",
+    "commit_date": "2026-12-03",
+    "pages": 34,
     "repo": "bamr87/zpl-viewer",
     "status": "live",
-    "tracked_markdown": 25
+    "tracked_markdown": 38
   }
 }

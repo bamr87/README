@@ -46,7 +46,7 @@ title: Automation
 - [[it-journey/pages/_quests/0010/bash-scripting|Bash Incantations: Level 0010 Scripting Quest]]
 - [[it-journey/pages/_quests/0100/self-operating-website-02-the-proving-grounds|The Proving Grounds: The Repo's First CI Gate]]
 - [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]]
-- [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a Fifty-Case Simulation]]
+- [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]]
 - [[it-journey/pages/_quests/1001/self-operating-website-04-the-sigils-of-trust|The Sigils of Trust: Auth, Secrets, and the Kill Switch]]
 - [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]]
 - [[it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye|The Editor's Eye: A Reviewer, and the Dragon It Becomes]]

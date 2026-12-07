@@ -22,11 +22,11 @@ title: Markdown
 
 ### [[brain/projects/it-journey|IT Journey]] (7)
 
+- [[it-journey/pages/_notes/cheatsheets/index|Cheatsheets]]
 - [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]]
 - [[it-journey/pages/_quests/0001/advanced-markdown|Advanced Markdown: Tables, Footnotes & Kramdown]]
 - [[it-journey/pages/_quests/0000/markdown-mastery|Markdown Mastery: Content Formatting Fundamentals]]
 - [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
-- [[it-journey/pages/_notes/cheatsheets/index|Cheatsheets]]
 - [[it-journey/docs/prose-oneline-universal|Making one-paragraph-per-line universal across repos]]
 - [[it-journey/pages/_notes/cheatsheets/markdown|Markdown Cheatsheet]]
 

@@ -6,9 +6,8 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: 'Keep the product thin: tell a product bug from a platform bug, and file
-  the platform one upstream as a maintainer-ready issue instead of patching around
-  it in your own repo.'
+description: 'Keep the product thin: tell product bugs from platform bugs and file
+  platform ones upstream as maintainer-ready issues instead of patching around them'
 difficulty: 🟡 Medium
 draft: false
 estimated_time: 2-3 hours

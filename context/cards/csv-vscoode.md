@@ -33,6 +33,8 @@ tags:
 - has AGENTS.md operating manual
 - has a contribution guide
 - keeps a changelog
+- ~14,431 words across 21 indexed documents
+- code samples in: bash, json, js, sql, python
 
 ## Navigation
 

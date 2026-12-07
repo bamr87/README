@@ -6,9 +6,8 @@ categories:
 - Architecture
 comments: true
 date: '2026-09-14T00:00:00.000Z'
-description: 'Close the campaign by making the revived system legible to whoever comes
-  next: a map, a runbook, decision records for every choice you made, a roadmap that
-  says what stays and what changes, and one script that runs every gate.'
+description: Make the revived system legible to whoever comes next with a map, a runbook,
+  decision records, a roadmap of what changes, and one script that runs every gate
 difficulty: ⚔️ Epic
 draft: false
 environment:
@@ -86,7 +85,7 @@ tags:
 - architecture
 - project-based
 - gamified-learning
-title: 'Write for the Archaeologist: Leave the Lore Where the Next One Digs'
+title: 'Write for the Archaeologist: Leave Lore for the Next Digger'
 validation_criteria:
   completion_requirements:
   - README.md runbook with run, verify, and roll-back sections, every command taken

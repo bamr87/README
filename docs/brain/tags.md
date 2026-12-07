@@ -11,7 +11,7 @@ title: Tags
 
 # Tags
 
-**2124** tags. A linked tag has a concept note.
+**2125** tags. A linked tag has a concept note.
 
 | Tag | Pages |
 |---|---:|
@@ -20,12 +20,12 @@ title: Tags
 | `cybersecurity` | 222 |
 | `ctf` | 221 |
 | `wargames` | 221 |
-| `main_quest` | 146 |
-| `gamified-learning` | 145 |
+| `gamified-learning` | 147 |
+| `main_quest` | 147 |
 | `quest-perfection` | 131 |
 | `walkthrough` | 131 |
-| [[brain/concepts/jekyll\|jekyll]] | 127 |
-| `hands-on` | 121 |
+| [[brain/concepts/jekyll\|jekyll]] | 128 |
+| `hands-on` | 122 |
 | [[brain/concepts/automation\|automation]] | 78 |
 | `warn` | 73 |
 | [[brain/concepts/docker\|docker]] | 58 |
@@ -43,7 +43,7 @@ title: Tags
 | `gh-600` | 39 |
 | `ui` | 38 |
 | `united states` | 38 |
-| [[brain/concepts/bootstrap\|bootstrap]] | 34 |
+| [[brain/concepts/bootstrap\|bootstrap]] | 35 |
 | `agentic-ai` | 32 |
 | `elections` | 31 |
 | `music` | 31 |
@@ -67,10 +67,10 @@ title: Tags
 | [[brain/concepts/analytics\|analytics]] | 22 |
 | [[brain/concepts/seo\|seo]] | 22 |
 | [[brain/concepts/beginner\|beginner]] | 21 |
+| [[brain/concepts/frontend\|frontend]] | 21 |
 | `1010` | 20 |
 | [[brain/concepts/architecture\|architecture]] | 20 |
 | `europe` | 20 |
-| [[brain/concepts/frontend\|frontend]] | 20 |
 | [[brain/concepts/reference\|reference]] | 20 |
 | [[brain/concepts/terminal\|terminal]] | 20 |
 | `continental army` | 19 |
@@ -95,19 +95,19 @@ title: Tags
 | `natural disaster` | 17 |
 | `olympics` | 17 |
 | [[brain/concepts/privacy\|privacy]] | 17 |
+| `project-based` | 17 |
 | [[brain/concepts/configuration\|configuration]] | 16 |
 | `frontend-containers` | 16 |
 | `internet` | 16 |
 | `level-0100` | 16 |
 | [[brain/concepts/markdown\|markdown]] | 16 |
-| `project-based` | 16 |
+| [[brain/concepts/open-source\|open-source]] | 16 |
 | `remote-theme` | 16 |
 | [[brain/concepts/science\|science]] | 16 |
 | `awards` | 15 |
 | `blockbuster` | 15 |
 | [[brain/concepts/discovery\|discovery]] | 15 |
 | `middle east` | 15 |
-| [[brain/concepts/open-source\|open-source]] | 15 |
 | [[brain/concepts/physics\|physics]] | 15 |
 | `quests` | 15 |
 | `quickstart` | 15 |
@@ -184,6 +184,7 @@ title: Tags
 | `styling` | 10 |
 | [[brain/concepts/templates\|templates]] | 10 |
 | [[brain/concepts/troubleshooting\|troubleshooting]] | 10 |
+| `0100` | 9 |
 | `africa` | 9 |
 | [[brain/concepts/ai-assisted-development\|ai-assisted-development]] | 9 |
 | `big tech` | 9 |
@@ -199,7 +200,6 @@ title: Tags
 | [[brain/concepts/productivity\|productivity]] | 9 |
 | `responsive` | 9 |
 | `small-business` | 9 |
-| `0100` | 8 |
 | [[brain/concepts/agents\|agents]] | 8 |
 | `ai-agents` | 8 |
 | `apple` | 8 |
@@ -235,6 +235,7 @@ title: Tags
 | `viral` | 8 |
 | [[brain/concepts/web-development\|web-development]] | 8 |
 | [[brain/concepts/writing\|writing]] | 8 |
+| [[brain/concepts/about\|about]] | 7 |
 | [[brain/concepts/animation\|animation]] | 7 |
 | `arab spring` | 7 |
 | `asia` | 7 |
@@ -282,7 +283,6 @@ title: Tags
 | `version` | 7 |
 | [[brain/concepts/visualization\|visualization]] | 7 |
 | `0011` | 6 |
-| [[brain/concepts/about\|about]] | 6 |
 | `american revolutionary war` | 6 |
 | `api-development` | 6 |
 | `assets` | 6 |
@@ -775,6 +775,7 @@ title: Tags
 | `constitutional reform` | 2 |
 | `consumer-electronics` | 2 |
 | `contribution` | 2 |
+| `contributors` | 2 |
 | `cookbook` | 2 |
 | `court patronage` | 2 |
 | `cricket` | 2 |
@@ -1124,6 +1125,7 @@ title: Tags
 | `canvas` | 1 |
 | `capstone` | 1 |
 | `captain-cook` | 1 |
+| `career-development` | 1 |
 | `career-paths` | 1 |
 | `career-planning` | 1 |
 | `caribbean` | 1 |
@@ -1222,7 +1224,6 @@ title: Tags
 | `continental-congress` | 1 |
 | `continuous-improvement` | 1 |
 | `contrapositive` | 1 |
-| `contributors` | 1 |
 | `controversy` | 1 |
 | `conventional-commits` | 1 |
 | `converter` | 1 |

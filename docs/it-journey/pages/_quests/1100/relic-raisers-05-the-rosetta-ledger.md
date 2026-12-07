@@ -6,9 +6,8 @@ categories:
 - Data Engineering
 comments: true
 date: '2026-09-14T00:00:00.000Z'
-description: 'Have a familiar port the COBOL relic to Python, then build the reconciliation
-  that judges it: the first port is fluent and wrong three ways, and only a ledger
-  that ties out line for line — not the prose — breaks the Plausible Ghost.'
+description: Have a familiar port the COBOL relic to Python, then build a reconciliation
+  ledger that ties out line for line and exposes the fluent port's hidden bugs
 difficulty: 🔴 Hard
 draft: false
 environment:
@@ -85,7 +84,7 @@ tags:
 - boss-fight
 - problem-solving
 - gamified-learning
-title: 'The Rosetta Ledger: Translate the Relic and Prove It Ties Out'
+title: 'The Rosetta Ledger: Translate the Relic, Prove It Ties Out'
 validation_criteria:
   completion_requirements:
   - reconcile.py reports three mismatches against the first port and RECONCILED against

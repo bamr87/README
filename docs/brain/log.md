@@ -15,9 +15,19 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 
 | Date | Project | Commit | Added | Changed | Removed |
 |---|---|---|---:|---:|---:|
-| 2026-11-27 | [[brain/projects/csv-vscoode\|CSV Grid Editor]] | `6978098dffd7` | 21 | 0 | 0 |
-| 2026-11-27 | [[brain/projects/bash-365-apex\|Apex redirect]] | `3dc5fb6fcf06` | 16 | 0 | 0 |
-| 2026-11-29 | [[brain/projects/bash-365.com\|BASH Consulting]] | `aae9a325aa1f` | 119 | 0 | 0 |
+| 2026-12-03 | [[brain/projects/zpl-viewer\|ZPL Viewer]] | `96d13a96b6e2` | 13 | 12 | 0 |
+| 2026-12-05 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `7060d58944d4` | 5 | 8 | 0 |
+| 2026-12-01 | [[brain/projects/rewind-arcade\|Rewind Arcade]] | `3901666a66f7` | 0 | 1 | 0 |
+| 2026-12-06 | [[brain/projects/lifehacker.dev\|Lifehacker]] | `8be6154b47ac` | 7 | 1 | 0 |
+| 2026-12-05 | [[brain/projects/law-ai\|Law AI]] | `28c8b03d1092` | 0 | 1 | 0 |
+| 2026-12-05 | [[brain/projects/godotgo\|GodotGo]] | `032ac0429dae` | 0 | 2 | 0 |
+| 2026-12-05 | [[brain/projects/fredgar-ai\|Fredgar AI]] | `7a566261c949` | 2 | 5 | 0 |
+| 2026-12-03 | [[brain/projects/bashos\|BashOS]] | `53fa60e5151e` | 1 | 10 | 0 |
+| 2026-12-07 | [[brain/projects/bamr87.github.io\|Personal Site]] | `3652151dbd0a` | 0 | 1 | 0 |
+| 2026-12-07 | [[brain/projects/bamr87\|Fleet Hub]] | `7aef570a5fe6` | 14 | 44 | 0 |
+| 2026-12-06 | [[brain/projects/it-journey\|IT Journey]] | `4b518cbd83e4` | 0 | 57 | 0 |
+| 2026-12-06 | [[brain/projects/zer0-mistakes\|Zer0 Mistakes]] | `213b9b2609fb` | 0 | 4 | 0 |
+| 2026-12-05 | [[brain/projects/bashcrawl\|Bash Crawl]] | `d1d3954de782` | 0 | 1 | 0 |
 | 2026-11-27 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `092d9e7191ba` | 4 | 23 | 469 |
 | 2026-11-27 | [[brain/projects/SCHEMA\|SCHEMA Protocol]] | `81b84ce7ce5e` | 0 | 3 | 0 |
 | 2026-11-28 | [[brain/projects/ocrmd\|OCRmd]] | `d865d448d053` | 4 | 11 | 0 |

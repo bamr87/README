@@ -5,18 +5,18 @@
   "title": "ZPL Viewer",
   "corpus": "docs/zpl-viewer",
   "counts": {
-    "pages": 21,
+    "pages": 34,
     "sections": 4,
     "max_depth": 3,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "3ceea4ec609f20a5",
+  "fingerprint": "d8d83296055b5bc5",
   "tree": {
     "type": "section",
     "title": "ZPL Viewer",
     "index": "zpl-viewer/README.md",
-    "pages": 21,
+    "pages": 34,
     "children": [
       {
         "type": "page",
@@ -33,7 +33,39 @@
       },
       {
         "type": "page",
-        "title": "PRD \u2014 Label Studio (zpl-viewer)",
+        "title": "Contributing",
+        "path": "zpl-viewer/CONTRIBUTING.md",
+        "rel": "CONTRIBUTING.md"
+      },
+      {
+        "type": "page",
+        "title": "Documentation site",
+        "path": "zpl-viewer/site/README.md",
+        "rel": "site/README.md",
+        "folder": "site"
+      },
+      {
+        "type": "page",
+        "title": "label-studio (AGENTS)",
+        "path": "zpl-viewer/AGENTS.md",
+        "rel": "AGENTS.md"
+      },
+      {
+        "type": "page",
+        "title": "label-studio (CLAUDE)",
+        "path": "zpl-viewer/CLAUDE.md",
+        "rel": "CLAUDE.md"
+      },
+      {
+        "type": "page",
+        "title": "label-studio tools",
+        "path": "zpl-viewer/tools/README.md",
+        "rel": "tools/README.md",
+        "folder": "tools"
+      },
+      {
+        "type": "page",
+        "title": "PRD \u2014 Label Studio (bash-365/label-studio)",
         "path": "zpl-viewer/PRD.md",
         "rel": "PRD.md"
       },
@@ -51,37 +83,72 @@
         "folder": "src"
       },
       {
-        "type": "page",
-        "title": "zpl-viewer (AGENTS)",
-        "path": "zpl-viewer/AGENTS.md",
-        "rel": "AGENTS.md"
-      },
-      {
-        "type": "page",
-        "title": "zpl-viewer (CLAUDE)",
-        "path": "zpl-viewer/CLAUDE.md",
-        "rel": "CLAUDE.md"
-      },
-      {
-        "type": "page",
-        "title": "zpl-viewer tools",
-        "path": "zpl-viewer/tools/README.md",
-        "rel": "tools/README.md",
-        "folder": "tools"
-      },
-      {
         "type": "section",
         "title": "Documentation",
         "rel": "docs",
         "index": "zpl-viewer/docs/README.md",
-        "pages": 13,
+        "pages": 24,
         "children": [
           {
             "type": "page",
-            "title": "zpl-viewer documentation",
+            "title": "label-studio documentation",
             "path": "zpl-viewer/docs/README.md",
             "rel": "docs/README.md",
             "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Analysis and validation",
+            "path": "zpl-viewer/docs/analysis.md",
+            "rel": "docs/analysis.md"
+          },
+          {
+            "type": "page",
+            "title": "Barcodes",
+            "path": "zpl-viewer/docs/barcodes.md",
+            "rel": "docs/barcodes.md"
+          },
+          {
+            "type": "page",
+            "title": "Data merge",
+            "path": "zpl-viewer/docs/data-merge.md",
+            "rel": "docs/data-merge.md"
+          },
+          {
+            "type": "page",
+            "title": "Deploy to a printer",
+            "path": "zpl-viewer/docs/deploy.md",
+            "rel": "docs/deploy.md"
+          },
+          {
+            "type": "page",
+            "title": "Getting started",
+            "path": "zpl-viewer/docs/getting-started.md",
+            "rel": "docs/getting-started.md"
+          },
+          {
+            "type": "page",
+            "title": "Import artwork and captures",
+            "path": "zpl-viewer/docs/import.md",
+            "rel": "docs/import.md"
+          },
+          {
+            "type": "page",
+            "title": "label-studio \u2014 Constitution",
+            "path": "zpl-viewer/docs/constitution.md",
+            "rel": "docs/constitution.md"
+          },
+          {
+            "type": "page",
+            "title": "Preview and export",
+            "path": "zpl-viewer/docs/preview-and-export.md",
+            "rel": "docs/preview-and-export.md"
+          },
+          {
+            "type": "page",
+            "title": "Releasing",
+            "path": "zpl-viewer/docs/RELEASING.md",
+            "rel": "docs/RELEASING.md"
           },
           {
             "type": "page",
@@ -91,20 +158,20 @@
           },
           {
             "type": "page",
-            "title": "zpl-viewer \u2014 Constitution",
-            "path": "zpl-viewer/docs/constitution.md",
-            "rel": "docs/constitution.md"
+            "title": "Troubleshooting",
+            "path": "zpl-viewer/docs/troubleshooting.md",
+            "rel": "docs/troubleshooting.md"
           },
           {
             "type": "section",
-            "title": "Amendments \u2014 zpl-viewer",
+            "title": "Amendments \u2014 label-studio",
             "rel": "docs/amendments",
             "index": "zpl-viewer/docs/amendments/README.md",
-            "pages": 4,
+            "pages": 5,
             "children": [
               {
                 "type": "page",
-                "title": "Amendments \u2014 zpl-viewer",
+                "title": "Amendments \u2014 label-studio",
                 "path": "zpl-viewer/docs/amendments/README.md",
                 "rel": "docs/amendments/README.md",
                 "is_index": true
@@ -123,6 +190,12 @@
               },
               {
                 "type": "page",
+                "title": "0003 \u2014 The repository is bash-365/label-studio",
+                "path": "zpl-viewer/docs/amendments/0003-repository-label-studio.md",
+                "rel": "docs/amendments/0003-repository-label-studio.md"
+              },
+              {
+                "type": "page",
                 "title": "NNNN \u2014 Title of the amendment",
                 "path": "zpl-viewer/docs/amendments/0000-template.md",
                 "rel": "docs/amendments/0000-template.md"
@@ -134,7 +207,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "zpl-viewer/docs/adr/README.md",
-            "pages": 3,
+            "pages": 4,
             "children": [
               {
                 "type": "page",
@@ -148,6 +221,12 @@
                 "title": "ADR 0001 \u2014 Record architecture decisions",
                 "path": "zpl-viewer/docs/adr/0001-record-architecture-decisions.md",
                 "rel": "docs/adr/0001-record-architecture-decisions.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0002 \u2014 Build, lint and test with esbuild, ESLint flat config and\u2026",
+                "path": "zpl-viewer/docs/adr/0002-esbuild-vitest-toolchain.md",
+                "rel": "docs/adr/0002-esbuild-vitest-toolchain.md"
               },
               {
                 "type": "page",

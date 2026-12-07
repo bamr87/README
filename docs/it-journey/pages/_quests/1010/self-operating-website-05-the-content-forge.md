@@ -6,9 +6,8 @@ categories:
 - DevOps
 comments: true
 date: '2026-06-28T00:00:00.000Z'
-description: Teach the site to write its own scrolls from a backlog — and to refuse
-  to publish what it cannot verify. The Prime Directive, plus one-writer-per-collection
-  concurrency control.
+description: Teach the site to write its own scrolls from a backlog and refuse to
+  publish what it cannot verify, with one-writer-per-collection concurrency control
 difficulty: 🔴 Hard
 draft: false
 estimated_time: 3-4 hours

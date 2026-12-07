@@ -4,8 +4,7 @@ categories:
 - Notes
 date: '2026-05-17T00:00:00.000Z'
 description: Quick reference mapping GitHub-native signals to acceptance criteria
-  types — for defining machine-verifiable success criteria in agent evaluation (GH-600
-  Domain 4).
+  types, for defining machine-verifiable success criteria in GH-600 agent evaluation
 draft: false
 lastmod: '2026-05-17T00:00:00.000Z'
 layout: default

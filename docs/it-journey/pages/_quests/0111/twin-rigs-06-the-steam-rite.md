@@ -7,9 +7,8 @@ categories:
 - Gaming
 comments: true
 date: '2026-11-06T00:00:00.000Z'
-description: Write Valve's recovery image to a USB drive, protect your other drives,
-  install SteamOS on a dedicated SSD, learn Game Mode, Desktop Mode, and the read-only
-  root, then run a game through Proton.
+description: Write Valve's recovery image to USB, install SteamOS on a dedicated SSD,
+  learn Game Mode, Desktop Mode, and the read-only root, then run a game via Proton
 difficulty: 🔴 Hard
 draft: false
 environment:

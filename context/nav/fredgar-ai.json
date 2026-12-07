@@ -5,18 +5,18 @@
   "title": "Fredgar AI",
   "corpus": "docs/fredgar-ai",
   "counts": {
-    "pages": 38,
+    "pages": 40,
     "sections": 6,
     "max_depth": 3,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "6acbd5f9b5a9273f",
+  "fingerprint": "22f4688694195dbc",
   "tree": {
     "type": "section",
     "title": "Fredgar AI",
     "index": "fredgar-ai/README.md",
-    "pages": 38,
+    "pages": 40,
     "children": [
       {
         "type": "page",
@@ -50,6 +50,13 @@
         "path": "fredgar-ai/docker/README.md",
         "rel": "docker/README.md",
         "folder": "docker"
+      },
+      {
+        "type": "page",
+        "title": "EDGAR pipeline",
+        "path": "fredgar-ai/edgar-pipeline/README.md",
+        "rel": "edgar-pipeline/README.md",
+        "folder": "edgar-pipeline"
       },
       {
         "type": "page",
@@ -94,7 +101,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "fredgar-ai/docs/README.md",
-        "pages": 27,
+        "pages": 28,
         "children": [
           {
             "type": "page",
@@ -196,7 +203,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "fredgar-ai/docs/adr/README.md",
-            "pages": 3,
+            "pages": 4,
             "children": [
               {
                 "type": "page",
@@ -210,6 +217,12 @@
                 "title": "ADR 0001 \u2014 Record architecture decisions",
                 "path": "fredgar-ai/docs/adr/0001-record-architecture-decisions.md",
                 "rel": "docs/adr/0001-record-architecture-decisions.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0002 \u2014 Absorb bamr87/edgar-pipeline as the edgar-pipeline/\u2026",
+                "path": "fredgar-ai/docs/adr/0002-absorb-edgar-pipeline.md",
+                "rel": "docs/adr/0002-absorb-edgar-pipeline.md"
               },
               {
                 "type": "page",

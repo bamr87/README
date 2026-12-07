@@ -6,9 +6,9 @@ categories:
 - Hard
 comments: true
 date: '2026-11-08T23:30:00.000Z'
-description: 'Boot computers with no disk and no USB stick: learn how PXE, DHCP, TFTP,
-  UEFI HTTP Boot and iPXE fit together, build a boot server in QEMU, and take it onto
-  a real LAN with ProxyDHCP.'
+description: 'Boot computers with no disk or USB: learn how PXE, DHCP, TFTP, UEFI
+  HTTP Boot and iPXE fit together, build a boot server in QEMU, then take it onto
+  a LAN'
 difficulty: 🔴 Hard
 draft: false
 environment:
