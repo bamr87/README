@@ -1,0 +1,41 @@
+# .kilocodeignore - GENERATED from _data/projects.yml.
+# Do not hand-edit: update the registry, then run
+#   python3 -m scripts.context_engine sync
+# The code index skips the corpus copies of fleet repositories (each is indexed
+# from its own checkout) and the machine-readable surfaces derived from them.
+# External projects stay indexed: their copy is the only one in the fleet.
+
+# Corpus copies of fleet repositories
+/docs/scripts/
+/docs/bashcrawl/
+/docs/zer0-mistakes/
+/docs/it-journey/
+/docs/bamr87/
+/docs/bamr87.github.io/
+/docs/bashos/
+/docs/cv-pro/
+/docs/djangoerp/
+/docs/fredgar-ai/
+/docs/githubai/
+/docs/gitorio/
+/docs/godotgo/
+/docs/law-ai/
+/docs/lifehacker.dev/
+/docs/ocrmd/
+/docs/outbox/
+/docs/rewind-arcade/
+/docs/SCHEMA/
+/docs/vs-sonic-pi/
+/docs/zer0-CMS/
+/docs/zpl-viewer/
+
+# Derived from the corpus
+/context/facts/
+/context/index/
+/context/nav/
+/context/sources/
+/context/vault/
+/docs/browse/
+/docs/docs_index.json
+/docs/results/
+/nav.yml
