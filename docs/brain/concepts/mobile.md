@@ -45,4 +45,3 @@ title: Mobile
 ## Related concepts
 
 - [[brain/concepts/navigation|Navigation]] (3 shared pages)
-- [[brain/concepts/ui|UI]] (3 shared pages)

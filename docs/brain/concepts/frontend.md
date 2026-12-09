@@ -55,6 +55,6 @@ title: Frontend
 - [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (8 shared pages)
 - [[brain/concepts/web-development|WEB Development]] (5 shared pages)
 - [[brain/concepts/css|CSS]] (4 shared pages)
+- [[brain/concepts/accessibility|Accessibility]] (3 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (3 shared pages)
 - [[brain/concepts/html|Html]] (3 shared pages)
-- [[brain/concepts/javascript|Javascript]] (3 shared pages)

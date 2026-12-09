@@ -42,4 +42,5 @@ title: Visualization
 - [[brain/concepts/dashboard|Dashboard]] (3 shared pages)
 - [[brain/concepts/data-science|Data Science]] (3 shared pages)
 - [[brain/concepts/machine-learning|Machine Learning]] (3 shared pages)
+- [[brain/concepts/metrics|Metrics]] (3 shared pages)
 - [[brain/concepts/statistics|Statistics]] (3 shared pages)

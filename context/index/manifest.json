@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:34:11+00:00",
+  "generated_at": "2026-12-07T06:48:54+00:00",
   "engine_version": "1.0.0",
   "enrichment": "heuristic",
   "project_enrichment": {
@@ -7,8 +7,11 @@
     "SCHEMA": "heuristic",
     "bamr87": "heuristic",
     "bamr87.github.io": "heuristic",
+    "bash-365-apex": "heuristic",
+    "bash-365.com": "heuristic",
     "bashcrawl": "heuristic",
     "bashos": "heuristic",
+    "csv-vscoode": "heuristic",
     "cv-pro": "heuristic",
     "djangoerp": "heuristic",
     "fredgar-ai": "heuristic",
@@ -27,7 +30,7 @@
     "zer0-mistakes": "heuristic",
     "zpl-viewer": "heuristic"
   },
-  "project_count": 23,
+  "project_count": 26,
   "fingerprints": {
     "scripts": "1e955c9c0aa2f843",
     "bashcrawl": "b2a654ef91864ae2",
@@ -51,13 +54,16 @@
     "SCHEMA": "ce4d6f416dd5124f",
     "vs-sonic-pi": "e68e32b938d92812",
     "zer0-CMS": "1ad66b37a9e2b17f",
-    "zpl-viewer": "764db7217d4928f5"
+    "zpl-viewer": "764db7217d4928f5",
+    "bash-365.com": "2cbdee30451ea6fb",
+    "bash-365-apex": "33673a7eba1e17b6",
+    "csv-vscoode": "144a9841152b491c"
   },
   "corpus_index_present": true,
-  "corpus_index_generated_at": "2026-12-07T03:33:54.562340",
+  "corpus_index_generated_at": "2026-12-07T06:48:43.962059",
   "navigation": {
-    "pages": 8653,
-    "corpora": 23,
+    "pages": 8811,
+    "corpora": 26,
     "fingerprints": {
       "it-journey": "65e430d6cd438861",
       "zer0-mistakes": "e9fbee46c1cbe60d",
@@ -81,7 +87,10 @@
       "SCHEMA": "634834bc9517ea23",
       "vs-sonic-pi": "3b6f3f4d049a2c4d",
       "zer0-CMS": "3b60391fe4011702",
-      "zpl-viewer": "d8d83296055b5bc5"
+      "zpl-viewer": "d8d83296055b5bc5",
+      "bash-365.com": "579ebfbdf9281d7b",
+      "bash-365-apex": "ead5f17231981f4c",
+      "csv-vscoode": "eb93bf97dcb23483"
     }
   }
 }

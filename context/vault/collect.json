@@ -35,6 +35,24 @@
     "status": "live",
     "tracked_markdown": 165
   },
+  "bash-365-apex": {
+    "branch": "main",
+    "commit": "3dc5fb6fcf06933d1ab975440725eb96fe501781",
+    "commit_date": "2026-11-27",
+    "pages": 16,
+    "repo": "bash-365/bash-365-apex",
+    "status": "live",
+    "tracked_markdown": 19
+  },
+  "bash-365.com": {
+    "branch": "main",
+    "commit": "aae9a325aa1f349d4c2ad7309a51f1b749d15fef",
+    "commit_date": "2026-11-29",
+    "pages": 119,
+    "repo": "bash-365/bash-365.com",
+    "status": "live",
+    "tracked_markdown": 288
+  },
   "bashcrawl": {
     "branch": "main",
     "commit": "d1d3954de7827bff9037161435a646613113f3f7",
@@ -52,6 +70,15 @@
     "repo": "bamr87/bashos",
     "status": "live",
     "tracked_markdown": 2705
+  },
+  "csv-vscoode": {
+    "branch": "main",
+    "commit": "6978098dffd7b3d23db962c9a706636fb69a1d17",
+    "commit_date": "2026-11-27",
+    "pages": 21,
+    "repo": "bash-365/csv-vscoode",
+    "status": "live",
+    "tracked_markdown": 21
   },
   "cv-pro": {
     "branch": "main",

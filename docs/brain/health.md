@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**233** unresolved link targets, **3138** orphan pages, **484** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**233** unresolved link targets, **3186** orphan pages, **500** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -93,6 +93,7 @@ title: Vault health
 | bamr87 | 83 |
 | bamr87.github.io | 70 |
 | gitorio | 55 |
+| bash-365.com | 42 |
 | bashcrawl | 40 |
 | SCHEMA | 22 |
 | githubai | 12 |
@@ -101,6 +102,8 @@ title: Vault health
 | fredgar-ai | 7 |
 | outbox | 6 |
 | godotgo | 5 |
+| bash-365-apex | 3 |
+| csv-vscoode | 3 |
 | ocrmd | 3 |
 | scripts | 3 |
 | zpl-viewer | 3 |
@@ -117,28 +120,28 @@ title: Vault health
 | Neovim | 50 |
 | Omarchy CLI | 50 |
 | TUIs | 50 |
+| 0001 — Ratify the constitution | 42 |
 | CLAUDE.md | 42 |
-| 0001 — Ratify the constitution | 40 |
+| NNNN — Title of the amendment | 41 |
+| Changelog | 40 |
 | AI | 39 |
 | Dotfiles | 39 |
-| NNNN — Title of the amendment | 39 |
-| Changelog | 38 |
 | Windows VM | 28 |
-| Architecture Decision Records | 23 |
+| Architecture Decision Records | 26 |
+| ADR 0001 — Record architecture decisions | 24 |
+| ADR NNNN — Title in sentence case | 23 |
 | Terminal | 22 |
-| ADR 0001 — Record architecture decisions | 21 |
-| ADR NNNN — Title in sentence case | 20 |
-| Security Policy | 19 |
+| Security Policy | 21 |
 | People | 15 |
 | Prompt | 15 |
 | GUIs | 14 |
+| 0002 — Missions | 13 |
 | Arts & Culture | 13 |
 | Branding | 13 |
+| contributing | 13 |
 | FAQ | 13 |
 | Repository DNA | 13 |
-| 0002 — Missions | 12 |
-| Getting Started | 11 |
-| contributing | 10 |
+| Getting Started | 12 |
 | Documentation | 10 |
 | Gaming | 10 |
 | History & Politics | 10 |
@@ -147,20 +150,22 @@ title: Vault health
 | Architecture | 9 |
 | 0003 — Missions | 8 |
 | Index | 8 |
+| Scripts | 8 |
+| Troubleshooting | 8 |
 | About | 7 |
 | Navigation | 7 |
-| scripts | 7 |
-| Troubleshooting | 7 |
 | AGENTS.md | 5 |
+| Amr Abdel-Motaleb | 5 |
 | bamr87 | 5 |
+| Code of Conduct | 5 |
 | Home | 5 |
+| NEW — Agent merge of mergeable PRs, and a review gate | 5 |
 | Omarchy na... | 5 |
 | SCHEMA — docs | 5 |
 | Tags | 5 |
 | Testing | 5 |
 | {{title}} | 5 |
 | <% tp.file.title %> | 5 |
-| Amr Abdel-Motaleb | 4 |
 | Avisos | 4 |
 | Categories | 4 |
 | Contact | 4 |
@@ -172,5 +177,3 @@ title: Vault health
 | features/ | 4 |
 | Geography | 4 |
 | Government & Politics | 4 |
-| GUI | 4 |
-| History | 4 |

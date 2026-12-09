@@ -63,6 +63,9 @@ Every governed directory carries a `SCHEMA.md` (structure table + rules), mirror
 | [vs-sonic-pi](context/cards/vs-sonic-pi.md) | tooling | active | 118 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
 | [zer0-CMS](context/cards/zer0-CMS.md) | app | active | 747 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](context/cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
+| [bash-365.com](context/cards/bash-365.com.md) | site | active | 119 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
+| [bash-365-apex](context/cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
+| [csv-vscoode](context/cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |
 <!-- AUTO:projects:end -->
 
 Full picture: [context/README.md](context/README.md) — the consolidated README this repo exists to produce.

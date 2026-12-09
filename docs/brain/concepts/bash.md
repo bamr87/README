@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 29
-projects: 4
+pages: 30
+projects: 5
 tags:
 - brain/concept
 title: Bash
@@ -16,7 +16,7 @@ title: Bash
 # Bash
 
 > [!abstract] Summary
-> 29 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
+> 30 pages across 5 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -53,6 +53,10 @@ title: Bash
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/scripts|Scripts]]
 - [[zer0-CMS/sites/zer0-pages/pages/_notes/bash-shortcuts|Bash Terminal Shortcuts]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/index|Enterprise-grade IT for Denver small businesses]]
+
 ## Related concepts
 
 - [[brain/concepts/terminal|Terminal]] (16 shared pages)
@@ -60,6 +64,5 @@ title: Bash
 - [[brain/concepts/linux|Linux]] (4 shared pages)
 - [[brain/concepts/productivity|Productivity]] (4 shared pages)
 - [[brain/concepts/shortcuts|Shortcuts]] (4 shared pages)
-- [[brain/concepts/zsh|ZSH]] (4 shared pages)
 - [[brain/concepts/reference|Reference]] (3 shared pages)
 - [[brain/concepts/devops|Devops]] (2 shared pages)

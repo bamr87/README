@@ -52,6 +52,6 @@ title: Configuration
 - [[brain/concepts/dashboard|Dashboard]] (3 shared pages)
 - [[brain/concepts/features|Features]] (3 shared pages)
 - [[brain/concepts/setup|Setup]] (3 shared pages)
-- [[brain/concepts/ui|UI]] (3 shared pages)
 - [[brain/concepts/yaml|Yaml]] (3 shared pages)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (2 shared pages)
+- [[brain/concepts/customization|Customization]] (2 shared pages)

@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 9
-projects: 3
+pages: 11
+projects: 4
 tags:
 - brain/concept
 title: MCP
@@ -16,7 +16,7 @@ title: MCP
 # MCP
 
 > [!abstract] Summary
-> 9 pages across 3 projects (IT Journey, BashOS, Fredgar AI) cover this subject.
+> 11 pages across 4 projects (IT Journey, BASH Consulting, BashOS, Fredgar AI) cover this subject.
 
 ## Across the fleet
 
@@ -30,6 +30,11 @@ title: MCP
 - [[it-journey/pages/_quests/1010/query-traffic-with-mcp|Query Your Traffic with the GA MCP Tools]]
 - [[it-journey/pages/_quests/1010/analytics-mcp-setup|Connect Google Analytics to Your AI Agent via MCP]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (2)
+
+- [[bash-365.com/pages/_toolkit/production-ai|Production AI: RAG, agents, guardrails, and evals]]
+- [[bash-365.com/pages/2026-09-10-open-company-data-master-list|There Is No Company Database. There Is a Spine and Some Satellites.]]
+
 ### [[brain/projects/bashos|BashOS]] (1)
 
 - [[bashos/docs/ARCHITECTURE|bashOS: a reference architecture for the agent appliance]]
@@ -40,6 +45,5 @@ title: MCP
 
 ## Related concepts
 
-- [[brain/concepts/agentic-ai|Agentic AI]] (5 shared pages)
-- [[brain/concepts/observability|Observability]] (2 shared pages)
+- [[brain/concepts/observability|Observability]] (3 shared pages)
 - [[brain/concepts/the-agentic-codex-gh-600-study-hub|The Agentic Codex: GH-600 Study Hub]] (2 shared pages)

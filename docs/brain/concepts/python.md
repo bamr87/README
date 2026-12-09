@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 27
-projects: 5
+pages: 29
+projects: 6
 tags:
 - brain/concept
 title: Python
@@ -16,7 +16,7 @@ title: Python
 # Python
 
 > [!abstract] Summary
-> 27 pages across 5 projects (IT Journey, Zer0 Mistakes, Personal Site, Fredgar AI) cover this subject.
+> 29 pages across 6 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -51,6 +51,11 @@ title: Python
 - [[bamr87.github.io/pages/_notebooks/html_md_doc_scrapper|HTML to markdown web scraping]]
 - [[bamr87.github.io/pages/_notes/html_md_doc_scrapper|HTML to markdown web scraping]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (2)
+
+- [[bash-365.com/pages/2026-09-10-calibrate-dont-guess|Calibrate, Don't Guess: Running an Enrichment Framework at Full Scale]]
+- [[bash-365.com/pages/2026-09-10-enrichment-framework-providers-propose|Providers Propose, Resolution Disposes: Building an Enrichment Framework]]
+
 ### [[brain/projects/fredgar-ai|Fredgar AI]] (2)
 
 - [[fredgar-ai/docs/notes/2026-09-10-calibrate-dont-guess|Calibrate, Don't Guess: Running an Enrichment Framework at Full Scale]]
@@ -68,3 +73,4 @@ title: Python
 - [[brain/concepts/docker|Docker]] (2 shared pages)
 - [[brain/concepts/html|Html]] (2 shared pages)
 - [[brain/concepts/markdown|Markdown]] (2 shared pages)
+- [[brain/concepts/metrics|Metrics]] (2 shared pages)

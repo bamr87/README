@@ -42,6 +42,7 @@ title: Supply Chain
 - [[brain/concepts/manufacturing|Manufacturing]] (4 shared pages)
 - [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/finance|Finance]] (3 shared pages)
+- [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/security|Security]] (3 shared pages)
 - [[brain/concepts/threat-modeling|Threat Modeling]] (3 shared pages)
 - [[brain/concepts/web|WEB]] (3 shared pages)

@@ -29,9 +29,10 @@ nav:
       - "Workspace": brain/workspace.md
       - "Concepts":
           - "About": brain/concepts/about.md
-          - "Agentic AI": brain/concepts/agentic-ai.md
+          - "Accessibility": brain/concepts/accessibility.md
           - "Agents": brain/concepts/agents.md
           - "AI": brain/concepts/ai.md
+          - "AI Assisted Development": brain/concepts/ai-assisted-development.md
           - "AI Ethics and Responsible AI: Bias Detection, Fairness & Governance": brain/concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance.md
           - "Alerting Systems: Alertmanager, Routing, and On-Call": brain/concepts/alerting-systems-alertmanager-routing-and-on-call.md
           - "Analytics": brain/concepts/analytics.md
@@ -45,6 +46,8 @@ nav:
           - "article:pacing-and-time-management": brain/concepts/article-pacing-and-time-management.md
           - "Authoring": brain/concepts/authoring.md
           - "Automation": brain/concepts/automation.md
+          - "AWS": brain/concepts/aws.md
+          - "Azure": brain/concepts/azure.md
           - "Bash": brain/concepts/bash.md
           - "Beginner": brain/concepts/beginner.md
           - "Bootstrap": brain/concepts/bootstrap.md
@@ -66,15 +69,16 @@ nav:
           - "Contributing": brain/concepts/contributing.md
           - "Copilot": brain/concepts/copilot.md
           - "CSS": brain/concepts/css.md
-          - "CTF": brain/concepts/ctf.md
           - "Customization": brain/concepts/customization.md
           - "Dashboard": brain/concepts/dashboard.md
+          - "Data": brain/concepts/data.md
           - "Data Quality Engineering: Testing, Validation & Monitoring Frameworks": brain/concepts/data-quality-engineering-testing-validation-monitoring-frameworks.md
           - "Data Science": brain/concepts/data-science.md
           - "Data Visualization": brain/concepts/data-visualization.md
           - "Deployment": brain/concepts/deployment.md
           - "Development": brain/concepts/development.md
           - "Devops": brain/concepts/devops.md
+          - "Discovery": brain/concepts/discovery.md
           - "Docker": brain/concepts/docker.md
           - "Ethics": brain/concepts/ethics.md
           - "ETL Pipeline Design: Build Scalable Data Pipelines with Python": brain/concepts/etl-pipeline-design-build-scalable-data-pipelines-with-python.md
@@ -100,7 +104,6 @@ nav:
           - "Javascript": brain/concepts/javascript.md
           - "Jekyll": brain/concepts/jekyll.md
           - "Jupyter": brain/concepts/jupyter.md
-          - "Latex": brain/concepts/latex.md
           - "Level 0001 - Web Fundamentals": brain/concepts/level-0001-web-fundamentals.md
           - "Level 0101 - CI/CD & DevOps": brain/concepts/level-0101-ci-cd-devops.md
           - "Level 0110 - Database Mastery": brain/concepts/level-0110-database-mastery.md
@@ -123,6 +126,7 @@ nav:
           - "MCP": brain/concepts/mcp.md
           - "Mermaid": brain/concepts/mermaid.md
           - "Meta": brain/concepts/meta.md
+          - "Metrics": brain/concepts/metrics.md
           - "MLOps Engineering: CI/CD Pipelines for Machine Learning Production": brain/concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production.md
           - "Mobile": brain/concepts/mobile.md
           - "Monitoring": brain/concepts/monitoring.md
@@ -132,6 +136,7 @@ nav:
           - "Obsidian": brain/concepts/obsidian.md
           - "Onboarding": brain/concepts/onboarding.md
           - "Open Source": brain/concepts/open-source.md
+          - "Operations": brain/concepts/operations.md
           - "OS Selection": brain/concepts/os-selection.md
           - "Performance": brain/concepts/performance.md
           - "Physics": brain/concepts/physics.md
@@ -143,9 +148,7 @@ nav:
           - "Python": brain/concepts/python.md
           - "Reference": brain/concepts/reference.md
           - "Research": brain/concepts/research.md
-          - "Responsive Design": brain/concepts/responsive-design.md
           - "Ruby": brain/concepts/ruby.md
-          - "Satire": brain/concepts/satire.md
           - "Science": brain/concepts/science.md
           - "Search": brain/concepts/search.md
           - "Security": brain/concepts/security.md
@@ -168,19 +171,19 @@ nav:
           - "Tracking": brain/concepts/tracking.md
           - "Troubleshooting": brain/concepts/troubleshooting.md
           - "Tutorial": brain/concepts/tutorial.md
-          - "UI": brain/concepts/ui.md
-          - "Venture Capital": brain/concepts/venture-capital.md
+          - "Validation": brain/concepts/validation.md
           - "Version Control": brain/concepts/version-control.md
           - "Visualization": brain/concepts/visualization.md
-          - "Wargames": brain/concepts/wargames.md
           - "WEB": brain/concepts/web.md
           - "WEB Development": brain/concepts/web-development.md
           - "Writing": brain/concepts/writing.md
           - "Yaml": brain/concepts/yaml.md
-          - "ZSH": brain/concepts/zsh.md
       - "Projects":
+          - "Apex redirect": brain/projects/bash-365-apex.md
+          - "BASH Consulting": brain/projects/bash-365.com.md
           - "Bash Crawl": brain/projects/bashcrawl.md
           - "BashOS": brain/projects/bashos.md
+          - "CSV Grid Editor": brain/projects/csv-vscoode.md
           - "CV Pro": brain/projects/cv-pro.md
           - "Django ERP": brain/projects/djangoerp.md
           - "Fleet Hub": brain/projects/bamr87.md
@@ -9564,6 +9567,188 @@ nav:
                   - "Commands": zpl-viewer/docs/reference/commands.md
                   - "Keybindings": zpl-viewer/docs/reference/keybindings.md
                   - "Settings": zpl-viewer/docs/reference/settings.md
+  - "BASH Consulting":
+      - "BASH Consulting":
+          - "Enterprise-grade IT for Denver small businesses": bash-365.com/index.md
+          - "AGENTS.md — AI Agent Guide for bash-365.com": bash-365.com/AGENTS.md
+          - "API": bash-365.com/api/README.md
+          - "BASH Consulting": bash-365.com/about.md
+          - "bash-365.com": bash-365.com/CLAUDE.md
+          - "bash-365.com tools": bash-365.com/tools/README.md
+          - "Change Log": bash-365.com/CHANGELOG.md
+          - "Code of Conduct": bash-365.com/CODE_OF_CONDUCT.md
+          - "Contact Us": bash-365.com/contact.md
+          - "Contributing": bash-365.com/CONTRIBUTING.md
+          - "How an AI-augmented practice runs": bash-365.com/ai-operations.md
+          - "PRD — bash-365.com": bash-365.com/PRD.md
+          - "Privacy policy": bash-365.com/privacy.md
+          - "Security Policy": bash-365.com/SECURITY.md
+          - "The BASH toolkit": bash-365.com/tools.md
+          - "Data":
+              - "Data Directory": bash-365.com/_data/README.md
+              - "Navigation Data Schema Documentation": bash-365.com/_data/navigation/README.md
+              - "data/loop/ — the content loop's data":
+                  - "data/loop/ — the content loop's data": bash-365.com/_data/loop/README.md
+                  - "data/loop/runs/ — the loop's ledger, one file per run": bash-365.com/_data/loop/runs/README.md
+          - "Documentation":
+              - "bash-365.com documentation": bash-365.com/docs/README.md
+              - "Automation: scheduled workflows and the AI chat proxy": bash-365.com/docs/automation.md
+              - "bash-365.com — Constitution": bash-365.com/docs/constitution.md
+              - "Domains and email: the M365 tenant runbook": bash-365.com/docs/domains-and-email.md
+              - "LinkedIn Community Management API — application answers": bash-365.com/docs/linkedin-api-application.md
+              - "Preacher findings — week of 2026-09-05": bash-365.com/docs/preacher-findings.md
+              - "Preview image pipeline": bash-365.com/docs/preview-images.md
+              - "The BASH news desk: layered voices and AI-voiced characters": bash-365.com/docs/news-desk.md
+              - "The content loop — the practice's work, turned into content on a cadence": bash-365.com/docs/content-loop.md
+              - "The org brain": bash-365.com/docs/brain.md
+              - "The preacher — practicing what we preach, automatically": bash-365.com/docs/the-preacher.md
+              - "Amendments — bash-365.com":
+                  - "Amendments — bash-365.com": bash-365.com/docs/amendments/README.md
+                  - "0001 — Ratify the constitution": bash-365.com/docs/amendments/0001-ratify-constitution.md
+                  - "0002 — Missions": bash-365.com/docs/amendments/0002-mission-statement.md
+                  - "NEW — Agent merge of mergeable PRs, and a review gate": bash-365.com/docs/amendments/proposed/agent-merge-review-gate.md
+                  - "NNNN — Title of the amendment": bash-365.com/docs/amendments/0000-template.md
+              - "Architecture Decision Records":
+                  - "Architecture Decision Records": bash-365.com/docs/adr/README.md
+                  - "ADR 0001 — Record architecture decisions": bash-365.com/docs/adr/0001-record-architecture-decisions.md
+                  - "ADR 0002 — The org brain lives in the site repository, read in place": bash-365.com/docs/adr/0002-org-brain-in-the-site-repository.md
+                  - "ADR NNNN — Title in sentence case": bash-365.com/docs/adr/0000-template.md
+          - "Dot Claude":
+              - "Skills":
+                  - "Brand": bash-365.com/dot-claude/skills/brand/SKILL.md
+                  - "Content Editorial": bash-365.com/dot-claude/skills/content-editorial/SKILL.md
+                  - "Content Loop": bash-365.com/dot-claude/skills/content-loop/SKILL.md
+                  - "Linkedin Share": bash-365.com/dot-claude/skills/linkedin-share/SKILL.md
+                  - "Org Brain": bash-365.com/dot-claude/skills/org-brain/SKILL.md
+                  - "Org Contribute": bash-365.com/dot-claude/skills/org-contribute/SKILL.md
+                  - "Shared agent guardrails (cite, don't restate)": bash-365.com/dot-claude/skills/_shared/quarantine.md
+                  - "Toolkit Doc": bash-365.com/dot-claude/skills/toolkit-doc/SKILL.md
+                  - "Verify Feature": bash-365.com/dot-claude/skills/verify-feature/SKILL.md
+                  - "Wikilinks": bash-365.com/dot-claude/skills/wikilinks/SKILL.md
+          - "GitHub":
+              - "Instructions":
+                  - "Blog Post Instructions": bash-365.com/dot-github/instructions/posts.instructions.md
+                  - "Content Style Guide": bash-365.com/dot-github/instructions/content-style.instructions.md
+                  - "Extension Development Instructions": bash-365.com/dot-github/instructions/extension.instructions.md
+                  - "Jekyll Theme Override Instructions": bash-365.com/dot-github/instructions/jekyll-theme.instructions.md
+                  - "Prompt & Instruction Authoring": bash-365.com/dot-github/instructions/prompts.instructions.md
+                  - "Service Page Instructions": bash-365.com/dot-github/instructions/services.instructions.md
+                  - "The BASH brand": bash-365.com/dot-github/instructions/brand.instructions.md
+          - "Pages":
+              - "A Legal Form Is a Registration Fact": bash-365.com/pages/2026-09-10-legal-form-is-a-registration-fact.md
+              - "Calibrate, Don't Guess: Running an Enrichment Framework at Full Scale": bash-365.com/pages/2026-09-10-calibrate-dont-guess.md
+              - "Providers Propose, Resolution Disposes: Building an Enrichment Framework": bash-365.com/pages/2026-09-10-enrichment-framework-providers-propose.md
+              - "Search": bash-365.com/pages/search.md
+              - "There Is No Company Database. There Is a Spine and Some Satellites.": bash-365.com/pages/2026-09-10-open-company-data-master-list.md
+              - "About":
+                  - "Amr Abdel-Motaleb": bash-365.com/pages/_about/organization/amr.md
+                  - "Settings":
+                      - "Analytics Dashboard": bash-365.com/pages/_about/settings/analytics.md
+                      - "Collection Manager": bash-365.com/pages/_about/settings/collections.md
+                      - "Configuration Utility": bash-365.com/pages/_about/settings/config.md
+                      - "Environment & Build Info": bash-365.com/pages/_about/settings/environment.md
+                      - "Navigation Editor": bash-365.com/pages/_about/settings/navigation.md
+                      - "Theme Customizer": bash-365.com/pages/_about/settings/theme.md
+                  - "Site":
+                      - "Configuration (Legacy)": bash-365.com/pages/_about/site/config.md
+                      - "Sitemap": bash-365.com/pages/_about/site/sitemap.md
+              - "Case studies":
+                  - "Case studies": bash-365.com/pages/_case-studies/index.md
+                  - "Automating accounts payable and bank interfaces": bash-365.com/pages/_case-studies/ap-automation-bank-interfaces.md
+                  - "Consolidated reporting across multiple ERP systems": bash-365.com/pages/_case-studies/multi-erp-financial-consolidation.md
+                  - "From Mfg/Pro to QAD Enterprise Edition without losing data": bash-365.com/pages/_case-studies/qad-mfgpro-upgrade.md
+                  - "Getting shop-floor data into the ERP without paper": bash-365.com/pages/_case-studies/shop-floor-data-syteline.md
+                  - "One reporting layer over every general ledger": bash-365.com/pages/_case-studies/gl-data-warehouse-reporting.md
+                  - "QuickBooks cleanup and inventory tracking for a distributor": bash-365.com/pages/_case-studies/quickbooks-distributor-cleanup.md
+              - "Services":
+                  - "Services": bash-365.com/pages/_services/index.md
+                  - "AI solutions and intelligent automation": bash-365.com/pages/_services/ai.md
+                  - "Cloud architecture": bash-365.com/pages/_services/cloud.md
+                  - "Data and BI": bash-365.com/pages/_services/data.md
+                  - "ERP consulting": bash-365.com/pages/_services/erp.md
+                  - "Finance tech": bash-365.com/pages/_services/fintech.md
+                  - "IT strategy": bash-365.com/pages/_services/strat.md
+                  - "Managed IT services": bash-365.com/pages/_services/managed-it.md
+                  - "Software development": bash-365.com/pages/_services/dev.md
+              - "Toolkit":
+                  - "The BASH engagement method": bash-365.com/pages/_toolkit/engagement-method.md
+                  - "The small-business IT foundation": bash-365.com/pages/_toolkit/it-foundations.md
+                  - "The deterministic-first doctrine": bash-365.com/pages/_toolkit/deterministic-first.md
+                  - "Running an AI-native consulting practice": bash-365.com/pages/_toolkit/ai-native-practice.md
+                  - "Adopting AI in your business without losing control": bash-365.com/pages/_toolkit/adopting-ai.md
+                  - "Production AI: RAG, agents, guardrails, and evals": bash-365.com/pages/_toolkit/production-ai.md
+                  - "The preview image pipeline": bash-365.com/pages/_toolkit/preview-image-pipeline.md
+                  - "Building a native Claude context framework": bash-365.com/pages/_toolkit/claude-context-framework.md
+                  - "Easy but hard: qualifying as a BASH partner": bash-365.com/pages/_toolkit/qualification.md
+                  - "Cloud landing zones and infrastructure as code": bash-365.com/pages/_toolkit/cloud-landing-zones.md
+                  - "Moving to the cloud: a small-business playbook": bash-365.com/pages/_toolkit/cloud-migration.md
+                  - "Google Workspace to Microsoft 365 migration": bash-365.com/pages/_toolkit/google-workspace-to-microsoft-365.md
+                  - "ERP implementation architecture": bash-365.com/pages/_toolkit/erp-architecture.md
+                  - "Outgrowing QuickBooks: is it time for ERP?": bash-365.com/pages/_toolkit/outgrowing-quickbooks.md
+                  - "Closing your books faster with automation": bash-365.com/pages/_toolkit/faster-close.md
+                  - "Record-to-report automation and controls": bash-365.com/pages/_toolkit/record-to-report.md
+                  - "From spreadsheets to dashboards": bash-365.com/pages/_toolkit/spreadsheets-to-dashboards.md
+                  - "The modern data stack, end to end": bash-365.com/pages/_toolkit/modern-data-stack.md
+                  - "Integration architecture: APIs, events, legacy": bash-365.com/pages/_toolkit/integration-architecture.md
+                  - "Making your software talk to each other": bash-365.com/pages/_toolkit/system-integrations.md
+                  - "Constellation: any shape as interactive light": bash-365.com/pages/_toolkit/constellation-engine.md
+                  - "Reviving a legacy system without losing what it knows": bash-365.com/pages/_toolkit/legacy-system-revival.md
+                  - "Building a 12-month IT roadmap": bash-365.com/pages/_toolkit/it-roadmap.md
+                  - "Security architecture for small business": bash-365.com/pages/_toolkit/security-architecture.md
+                  - "The security baseline every small business needs": bash-365.com/pages/_toolkit/security-baseline.md
+                  - "Backups and recovery that actually work": bash-365.com/pages/_toolkit/backup-and-recovery.md
+                  - "The BASH toolkit for partners": bash-365.com/pages/_toolkit/partners.md
+                  - "The BASH toolkit for your business": bash-365.com/pages/_toolkit/business.md
+          - "Prompt Orchestrator":
+              - "Prompt Orchestrator": bash-365.com/extension/README.md
+              - "Prompt Orchestrator quickstart": bash-365.com/extension/QUICKSTART.md
+          - "Scripts":
+              - "Scripts": bash-365.com/scripts/README.md
+              - "Features": bash-365.com/scripts/features/posthog/README.md
+      - "Apex redirect":
+          - "bash-365-apex (README)": bash-365-apex/README.md
+          - "bash-365-apex (AGENTS)": bash-365-apex/AGENTS.md
+          - "bash-365-apex (CLAUDE)": bash-365-apex/CLAUDE.md
+          - "Changelog": bash-365-apex/CHANGELOG.md
+          - "Code of Conduct": bash-365-apex/CODE_OF_CONDUCT.md
+          - "Contributing": bash-365-apex/CONTRIBUTING.md
+          - "PRD — bash-365-apex": bash-365-apex/PRD.md
+          - "Security Policy": bash-365-apex/SECURITY.md
+          - "Documentation":
+              - "bash-365-apex documentation": bash-365-apex/docs/README.md
+              - "bash-365-apex — Constitution": bash-365-apex/docs/constitution.md
+              - "Amendments — bash-365-apex":
+                  - "Amendments — bash-365-apex": bash-365-apex/docs/amendments/README.md
+                  - "0001 — Ratify the constitution": bash-365-apex/docs/amendments/0001-ratify-constitution.md
+                  - "NNNN — Title of the amendment": bash-365-apex/docs/amendments/0000-template.md
+              - "Architecture Decision Records":
+                  - "Architecture Decision Records": bash-365-apex/docs/adr/README.md
+                  - "ADR 0001 — Record architecture decisions": bash-365-apex/docs/adr/0001-record-architecture-decisions.md
+                  - "ADR NNNN — Title in sentence case": bash-365-apex/docs/adr/0000-template.md
+      - "CSV Grid Editor":
+          - "CSV Grid Editor": csv-vscoode/README.md
+          - "Changelog": csv-vscoode/CHANGELOG.md
+          - "Contributing": csv-vscoode/CONTRIBUTING.md
+          - "csv-vscoode (AGENTS)": csv-vscoode/AGENTS.md
+          - "csv-vscoode (CLAUDE)": csv-vscoode/CLAUDE.md
+          - "Documentation site": csv-vscoode/site/README.md
+          - "Publishing Guide": csv-vscoode/PUBLISHING.md
+          - "Documentation":
+              - "CSV Grid Editor documentation": csv-vscoode/docs/README.md
+              - "Analysis": csv-vscoode/docs/analysis.md
+              - "Feature parity analysis": csv-vscoode/docs/FEATURE-PARITY.md
+              - "Filtering, search and sort": csv-vscoode/docs/filtering-and-search.md
+              - "Getting started": csv-vscoode/docs/getting-started.md
+              - "Keyboard shortcuts": csv-vscoode/docs/keyboard-shortcuts.md
+              - "Pipelines": csv-vscoode/docs/pipelines.md
+              - "Releasing": csv-vscoode/docs/RELEASING.md
+              - "Settings": csv-vscoode/docs/settings.md
+              - "The grid editor": csv-vscoode/docs/grid-editor.md
+              - "Troubleshooting": csv-vscoode/docs/troubleshooting.md
+              - "Architecture Decision Records":
+                  - "Architecture Decision Records": csv-vscoode/docs/adr/README.md
+                  - "ADR 0001 — Record architecture decisions": csv-vscoode/docs/adr/0001-record-architecture-decisions.md
+                  - "ADR NNNN — Title in sentence case": csv-vscoode/docs/adr/0000-template.md
   - "Reference":
       - "Adr":
           - "Architecture Decision Records": adr/README.md
@@ -9605,6 +9790,9 @@ nav:
       - "VS Sonic Pi": browse/vs-sonic-pi.md
       - "Zer0 CMS": browse/zer0-CMS.md
       - "ZPL Viewer": browse/zpl-viewer.md
+      - "BASH Consulting": browse/bash-365.com.md
+      - "Apex redirect": browse/bash-365-apex.md
+      - "CSV Grid Editor": browse/csv-vscoode.md
       - "Adr": browse/adr.md
       - "Amendments": browse/amendments.md
       - "Brain": browse/brain.md

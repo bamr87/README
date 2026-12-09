@@ -42,9 +42,9 @@ title: Zer0 CMS
 - [[brain/concepts/docker|Docker]] (11)
 - [[brain/concepts/obsidian|Obsidian]] (10)
 - [[brain/concepts/deployment|Deployment]] (9)
+- [[brain/concepts/accessibility|Accessibility]] (8)
 - [[brain/concepts/automation|Automation]] (8)
 - [[brain/concepts/bootstrap|Bootstrap]] (8)
-- [[brain/concepts/ui|UI]] (8)
 - [[brain/concepts/analytics|Analytics]] (6)
 - [[brain/concepts/ci-cd|CI CD]] (6)
 - [[brain/concepts/seo|SEO]] (6)
@@ -58,11 +58,11 @@ title: Zer0 CMS
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (112)
-- [[brain/projects/it-journey|IT Journey]] (88)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (32)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (111)
+- [[brain/projects/it-journey|IT Journey]] (86)
+- [[brain/projects/bash-365.com|BASH Consulting]] (30)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (30)
 - [[brain/projects/bamr87.github.io|Personal Site]] (19)
 - [[brain/projects/bamr87|Fleet Hub]] (6)
 - [[brain/projects/law-ai|Law AI]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)
-- [[brain/projects/bashos|BashOS]] (4)

@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 18
-projects: 5
+pages: 20
+projects: 6
 tags:
 - brain/concept
 title: Architecture
@@ -16,7 +16,7 @@ title: Architecture
 # Architecture
 
 > [!abstract] Summary
-> 18 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BashOS) cover this subject.
+> 20 pages across 6 projects (Zer0 Mistakes, IT Journey, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -39,6 +39,11 @@ title: Architecture
 - [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]]
 - [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave Lore for the Next Digger]]
 - [[it-journey/pages/_quests/1111/architecture-reviews|Architecture Reviews: ADRs and Trade-off Facilitation]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (2)
+
+- [[bash-365.com/pages/_toolkit/engagement-method|The BASH engagement method]]
+- [[bash-365.com/pages/_toolkit/erp-architecture|ERP implementation architecture]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 

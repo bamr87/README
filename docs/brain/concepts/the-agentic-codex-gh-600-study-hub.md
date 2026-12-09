@@ -41,7 +41,6 @@ title: 'The Agentic Codex: GH-600 Study Hub'
 
 ## Related concepts
 
-- [[brain/concepts/agentic-ai|Agentic AI]] (20 shared pages)
 - [[brain/concepts/level-1100-data-templates|Level 1100 - Data & Templates]] (4 shared pages)
 - [[brain/concepts/mcp|MCP]] (2 shared pages)
 - [[brain/concepts/observability|Observability]] (2 shared pages)

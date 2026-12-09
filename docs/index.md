@@ -153,6 +153,24 @@ Label Studio: offline VS Code extension to read, preview, create, merge and depl
 
 [Content map](browse/zpl-viewer.md)
 
+### [bash-365.com](bash-365.com/index.md)
+
+BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension. *(119 documents, 18 sections)*
+
+[Content map](browse/bash-365.com.md)
+
+### [bash-365-apex](bash-365-apex/README.md)
+
+Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 365 DNS host has no ALIAS records. *(16 documents, 3 sections)*
+
+[Content map](browse/bash-365-apex.md)
+
+### [CSV Grid Editor](csv-vscoode/README.md)
+
+CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines. *(21 documents, 2 sections)*
+
+[Content map](browse/csv-vscoode.md)
+
 ---
 
 ## Browse and reports

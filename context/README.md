@@ -48,6 +48,9 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 | [vs-sonic-pi](cards/vs-sonic-pi.md) | tooling | active | 118 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
 | [zer0-CMS](cards/zer0-CMS.md) | app | active | 747 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
+| [bash-365.com](cards/bash-365.com.md) | site | active | 119 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
+| [bash-365-apex](cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
+| [csv-vscoode](cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |
 
 ### README - it-journey
 
@@ -260,6 +263,36 @@ Label Studio: offline VS Code extension to read, preview, create, merge and depl
 - Card: [context/cards/zpl-viewer.md](cards/zpl-viewer.md) · Facts: [context/facts/zpl-viewer.json](facts/zpl-viewer.json)
 - Corpus: [`docs/zpl-viewer/`](../docs/zpl-viewer/) (34 documents)
 - Navigation: [tree](nav/zpl-viewer.json) · [content map](../docs/browse/zpl-viewer.md) — 34 pages in 4 sections
+
+### bash-365.com
+
+BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension.
+
+- Repository: [bash-365/bash-365.com](https://github.com/bash-365/bash-365.com)
+- Card: [context/cards/bash-365.com.md](cards/bash-365.com.md) · Facts: [context/facts/bash-365.com.json](facts/bash-365.com.json)
+- Corpus: [`docs/bash-365.com/`](../docs/bash-365.com/) (119 documents)
+- Navigation: [tree](nav/bash-365.com.json) · [content map](../docs/browse/bash-365.com.md) — 118 pages in 18 sections
+- Topics: jekyll, consulting, small-business, erp, governance
+
+### bash-365-apex
+
+Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 365 DNS host has no ALIAS records.
+
+- Repository: [bash-365/bash-365-apex](https://github.com/bash-365/bash-365-apex)
+- Card: [context/cards/bash-365-apex.md](cards/bash-365-apex.md) · Facts: [context/facts/bash-365-apex.json](facts/bash-365-apex.json)
+- Corpus: [`docs/bash-365-apex/`](../docs/bash-365-apex/) (16 documents)
+- Navigation: [tree](nav/bash-365-apex.json) · [content map](../docs/browse/bash-365-apex.md) — 16 pages in 3 sections
+- Topics: github-pages, dns
+
+### CSV Grid Editor
+
+CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines.
+
+- Repository: [bash-365/csv-vscoode](https://github.com/bash-365/csv-vscoode)
+- Card: [context/cards/csv-vscoode.md](cards/csv-vscoode.md) · Facts: [context/facts/csv-vscoode.json](facts/csv-vscoode.json)
+- Corpus: [`docs/csv-vscoode/`](../docs/csv-vscoode/) (21 documents)
+- Navigation: [tree](nav/csv-vscoode.json) · [content map](../docs/browse/csv-vscoode.md) — 21 pages in 2 sections
+- Topics: vscode, csv, typescript
 
 ## Query this context
 

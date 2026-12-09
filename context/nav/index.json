@@ -24,11 +24,14 @@
     "SCHEMA",
     "vs-sonic-pi",
     "zer0-CMS",
-    "zpl-viewer"
+    "zpl-viewer",
+    "bash-365.com",
+    "bash-365-apex",
+    "csv-vscoode"
   ],
   "counts": {
-    "projects": 23,
-    "pages": 8653
+    "projects": 26,
+    "pages": 8811
   },
   "projects": {
     "it-journey": {
@@ -307,6 +310,42 @@
       "skipped": 0,
       "fingerprint": "d8d83296055b5bc5"
     },
+    "bash-365.com": {
+      "title": "BASH Consulting",
+      "corpus": "docs/bash-365.com",
+      "tree": "context/nav/bash-365.com.json",
+      "browse": "docs/browse/bash-365.com.md",
+      "registered": true,
+      "pages": 118,
+      "sections": 18,
+      "max_depth": 4,
+      "skipped": 1,
+      "fingerprint": "579ebfbdf9281d7b"
+    },
+    "bash-365-apex": {
+      "title": "Apex redirect",
+      "corpus": "docs/bash-365-apex",
+      "tree": "context/nav/bash-365-apex.json",
+      "browse": "docs/browse/bash-365-apex.md",
+      "registered": true,
+      "pages": 16,
+      "sections": 3,
+      "max_depth": 3,
+      "skipped": 0,
+      "fingerprint": "ead5f17231981f4c"
+    },
+    "csv-vscoode": {
+      "title": "CSV Grid Editor",
+      "corpus": "docs/csv-vscoode",
+      "tree": "context/nav/csv-vscoode.json",
+      "browse": "docs/browse/csv-vscoode.md",
+      "registered": true,
+      "pages": 21,
+      "sections": 2,
+      "max_depth": 3,
+      "skipped": 0,
+      "fingerprint": "eb93bf97dcb23483"
+    },
     "adr": {
       "title": "Adr",
       "corpus": "docs/adr",
@@ -337,11 +376,11 @@
       "tree": "context/nav/brain.json",
       "browse": "docs/browse/brain.md",
       "registered": false,
-      "pages": 184,
+      "pages": 187,
       "sections": 2,
       "max_depth": 2,
       "skipped": 0,
-      "fingerprint": "c144f732c4ce6f4d"
+      "fingerprint": "f66e82e273c76697"
     },
     "results": {
       "title": "Results",
