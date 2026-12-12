@@ -1,5 +1,5 @@
 """
-The documentation framework checks (bamr87/bamr87 specs/DOCS.md, area DOC).
+The documentation framework checks (bamr87/bamr87 docs/specs/DOCS.md, area DOC).
 
 Each check here is one UPS-DOC row read the same way the hub's conformance
 checker reads it, so the fleet review and a repository's own CI agree. The
