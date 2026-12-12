@@ -57,7 +57,7 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **FR4 · Synthesize**: render facts into per-project cards with a frontmatter contract; optionally AI-enrich the essence paragraph.
 - **FR5 · Assemble**: build the consolidated apex README; inject the fleet table into the root README `AUTO:projects` span; mirror the fleet overview to the published site home (`docs/index.md`).
 - **FR6 · Index**: build a term index + manifest so queries need no rescan; navigation section titles are indexed alongside cards and facts.
-- **FR7 · Serve**: answer queries via CLI (`query/card/facts/nav/apex/status/projects`) and via MCP (`list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, `get_note`, `get_neighbours`, `get_hot`, `vault_lint` + `context://` resources).
+- **FR7 · Serve**: answer queries via CLI (`query/card/facts/nav/apex/status/projects/features`) and via MCP (`list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, `get_note`, `get_neighbours`, `get_hot`, `vault_lint`, `find_features` + `context://` resources).
 - **FR8 · Evolve**: scheduled CI re-crawls, rebuilds, schema-lints, and commits; hooks allow agents to extend every build.
 - **FR9 · Read a document** (shipped, README-010, #59): an MCP `get_doc` tool returns one indexed corpus page by path, confined to `docs/` and capped in size, so a client can follow a `search_context`/`get_nav` pointer without leaving MCP.
 - **FR10 · Provenance** (shipped, README-011, #60): every MCP answer carries its source (engine or upstream repo), commit, path, enrichment mode and a trust marker, with upstream text fenced as untrusted data.
@@ -132,18 +132,19 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-018](features/features.yml) | Vault reads for agents | shipped | [`mcp/server.py`](mcp/server.py) · [`mcp/README.md`](mcp/README.md) | FR7 |
 | [README-019](features/features.yml) | Vault workspace | shipped | route `/brain/workspace/` · [`MKDOCS.md`](MKDOCS.md) | FR15 |
 | [README-020](features/features.yml) | Atlas and project emblems | shipped | route `/brain/atlas/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
+| [README-021](features/features.yml) | Fleet feature catalog (find_features) | shipped | [`scripts/context_engine/features.py`](scripts/context_engine/features.py) · [`scripts/README.md`](scripts/README.md) | FR1, FR7 |
 
 **Requirement → feature trace**
 
 | Requirement | Features |
 | --- | --- |
-| FR1 | README-001, README-014 |
+| FR1 | README-001, README-014, README-021 |
 | FR2 | README-002 |
 | FR3 | README-003, README-009 |
 | FR4 | README-004 |
 | FR5 | README-005, README-009 |
 | FR6 | README-006 |
-| FR7 | README-007, README-018 |
+| FR7 | README-007, README-018, README-021 |
 | FR8 | README-008 |
 | FR9 | README-010 |
 | FR10 | README-011 |
