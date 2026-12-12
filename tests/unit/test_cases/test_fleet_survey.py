@@ -361,7 +361,7 @@ class TestTrackedSurfaces(unittest.TestCase):
 
 
 class TestDocsFramework(unittest.TestCase):
-    """The UPS-DOC rows (bamr87/bamr87 specs/DOCS.md) as the survey reads them."""
+    """The UPS-DOC rows (bamr87/bamr87 docs/specs/DOCS.md) as the survey reads them."""
 
     AGENTS = ("# demo\n\n> The demo.\n\n## What this repo is\n\nx\n\n## Stack & commands\n\nx\n\n"
               "## Layout\n\nx\n\n## Conventions\n\nx\n\n## Fleet context\n\nx\n\n"

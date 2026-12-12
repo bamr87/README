@@ -476,7 +476,8 @@ def _resource_catalog() -> List[Dict]:
                 "description": f"Published section/page hierarchy for {name}",
                 "mimeType": "application/json"})
     except ContextMissing:
-        pass
+        # No build yet: only the static resources above exist.
+        return resources
     return resources
 
 

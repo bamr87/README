@@ -46,7 +46,9 @@ def _split_frontmatter(text: str) -> Tuple[Dict, str]:
                 if isinstance(fm, dict):
                     return fm, text[3 + match.end():]
             except yaml.YAMLError:
-                pass
+                # Malformed front matter reads as none; the validate stage
+                # (scripts/check_frontmatter.py) reports it as invalid YAML.
+                return {}, text
     return {}, text
 
 

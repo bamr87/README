@@ -31,6 +31,21 @@ def test_fix_whitespace_and_normalize_tags_and_h1(tmp_path: Path):
     assert '# Sample' in text
 
 
+def test_a_page_a_fixer_cannot_read_is_named_not_swallowed(tmp_path: Path):
+    """One undecodable page is skipped and reported; the sweep still finishes."""
+    docs_dir = tmp_path / "docs"
+    docs_dir.mkdir()
+    (docs_dir / "bad.md").write_bytes(b"\xff\xfe not utf-8\n")
+    good = docs_dir / "good.md"
+    good.write_text("# Good\ntext   \n")
+    for script in FIXERS:
+        code, out, err = run(script, tmp_path)
+        assert code == 0, f"{script}: {err or out}"
+        assert "skipped docs/bad.md" in err, f"{script} did not name the page it skipped: {err!r}"
+        assert "1 file(s) skipped on error" in err
+    assert good.read_text() == "# Good\ntext\n"
+
+
 def test_the_fixers_leave_the_repository_docs_alone(tmp_path: Path):
     """The test above must never reach the checked-in docs tree again."""
     probe = REPO / "docs" / "index.md"
