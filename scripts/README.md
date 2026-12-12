@@ -113,6 +113,7 @@ scripts/
 │   ├── ai.py               # Provider-agnostic enrichment (Anthropic/xAI/mock)
 │   ├── hooks.py            # hooks.d/<stage>/ lifecycle runner (allowlisted env)
 │   ├── redact.py           # Secret screen: credential shapes -> [REDACTED:<kind>]
+│   ├── features.py         # Fleet feature catalog: every features/features.yml -> context/vault/features.json
 │   ├── hidden.py           # Ingest screen: drops hidden carriers from crawled pages
 │   ├── screen.py           # Injection screen on facts and AI output (quarantine)
 │   ├── builder.py + cli.py # Orchestration + command-line interface
@@ -219,6 +220,7 @@ These scripts are specifically designed for MkDocs compatibility and should be u
 - Stages every project first, then weaves links across the whole corpus, then writes only what changed and deletes what upstream dropped
 - Runs git without prompts or stdin, with `--branch=` and `--` before the URL and a 300-second cap per call; the registry only accepts `https://github.com/<owner>/<repo>` URLs and plain branch names, and a project name must be a plain directory name
 - Never lets an unreachable repository pass silently: every other project is still written, the unreachable one keeps its last pages (re-normalized, marked frozen in the hot note), and the run lists every failure and exits 1, so `aggregate-docs.yaml` stops before its commit
+- Reads each project's feature index from the same checkout (`features.py`: `features/features.yml`, `docs/features/features.yml` or `_data/features.yml`, git-tracked only) and folds it into `context/vault/features.json` (`fleet-features/v1`: per project its file, commit and features with id, title, description, status, surface, PRD trace, tags, link and docs; every string through the secret screen, no timestamps). A frozen project keeps its last rows. `python3 -m scripts.context_engine features <terms> [--status S] [--project P]` and the MCP tool `find_features` answer "which fleet repositories already do this"; the hub's weekly feature review (bamr87/bamr87 `docs/FEATURE-REVIEW.md`) is what judges these indexes
 
 **Usage**:
 

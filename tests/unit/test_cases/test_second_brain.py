@@ -553,7 +553,8 @@ class TestCollectCrawl(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(err):
             try:
                 collect(registry, docs_dir=self.docs, cache_dir=self.root / "cache" / "collect",
-                        manifest_path=self.root / "m.json", log_path=self.root / "l.jsonl")
+                        manifest_path=self.root / "m.json", log_path=self.root / "l.jsonl",
+                        features_path=self.root / "features.json")
             except RuntimeError as exc:
                 return exc, err.getvalue()
         return None, err.getvalue()
@@ -638,7 +639,8 @@ class TestSecretScreen(unittest.TestCase):
             try:
                 collect(self.registry, docs_dir=self.root / "docs",
                         cache_dir=self.root / "cache" / "collect",
-                        manifest_path=self.root / "m.json", log_path=self.root / "l.jsonl")
+                        manifest_path=self.root / "m.json", log_path=self.root / "l.jsonl",
+                        features_path=self.root / "features.json")
             except RuntimeError as exc:
                 return exc, out.getvalue()
         return None, out.getvalue()

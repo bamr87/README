@@ -250,3 +250,16 @@ features:
     scenarios:
       - verify/scenarios/second-brain.yml
     evidence: []
+  - id: README-021
+    title: "Fleet feature catalog (find_features)"
+    description: "The crawl also reads every project's feature index (features/features.yml) from the checkout it collects, screens it for credentials and writes context/vault/features.json; `features <terms>` on the CLI and the MCP tool `find_features` answer which fleet repositories already do something, with each feature's status, PRD trace and provenance, its text fenced as untrusted. The hub's weekly feature review judges the same indexes."
+    implemented: true
+    status: shipped
+    prd: ["FR1", "FR7"]
+    surface: cli
+    link: scripts/context_engine/features.py
+    docs: scripts/README.md
+    tags: [collect, mcp, query, features]
+    tests:
+      - tests/unit/test_cases/test_features_catalog.py
+    evidence: []

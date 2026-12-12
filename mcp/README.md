@@ -35,6 +35,7 @@ Any other MCP client can launch it the same way (command `python3`, args `mcp/se
 | `get_neighbours` | `target`, `depth?` | Notes within `depth` links of a note, in either direction |
 | `get_hot` | — | The hot cache: recent changes, most linked pages, cross-repository concepts |
 | `vault_lint` | — | Unresolved link targets and orphan notes |
+| `find_features` | `query`, `status?`, `project?`, `limit?` | Which fleet repositories already do something: every project's feature index (`context/vault/features.json`, written by the crawl) searched by id, title, tags and description, best first; each row carries its status, PRD trace, link and provenance, its title and description fenced |
 
 ## Resources
 

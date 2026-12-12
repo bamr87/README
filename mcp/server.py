@@ -18,7 +18,7 @@ Operator flags (answer and exit without entering the stdio loop):
 
 Tools:    list_projects, get_project, search_context, get_readme,
           get_nav, get_doc, get_schema, context_status, get_note,
-          get_neighbours, get_hot, vault_lint
+          get_neighbours, get_hot, vault_lint, find_features
 Resources: context://apex, context://index, context://manifest,
            context://cards/<name>, context://facts/<name>,
            context://nav, context://nav/<name>
@@ -37,7 +37,7 @@ sys.path.insert(0, str(ROOT))
 
 from scripts.context_engine import ENGINE_VERSION                    # noqa: E402
 from scripts.context_engine.query import (                           # noqa: E402
-    DOC_MAX_CHARS, ContextMissing, get_apex, get_card, get_doc, get_facts,
+    DOC_MAX_CHARS, ContextMissing, find_features, get_apex, get_card, get_doc, get_facts,
     get_hot, get_manifest, get_nav, get_neighbours, get_note, list_nav,
     TRUST_UPSTREAM, list_projects, load_index, nav_paths, project_status,
     provenance, search, vault_lint, with_provenance,
@@ -224,6 +224,26 @@ TOOLS: List[Dict[str, Any]] = [
         "description": "Vault health: unresolved link targets and orphan notes.",
         "inputSchema": {"type": "object", "properties": {},
                         "additionalProperties": False},
+    },
+    {
+        "name": "find_features",
+        "description": "Which fleet repositories already do something: every project's feature "
+                       "index (features/features.yml) searched by id, title, tags and "
+                       "description, best first, with each feature's status, PRD trace and "
+                       "where it lives. Check this before building a capability another "
+                       "repository may have. Upstream text is fenced as untrusted data.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Search terms (every term must match)"},
+                "status": {"type": "string",
+                           "enum": ["shipped", "partial", "planned", "deprecated", "tbd"]},
+                "project": {"type": "string", "description": "Only this project (list_projects)"},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 25},
+            },
+            "required": ["query"],
+            "additionalProperties": False,
+        },
     },
 ]
 
@@ -432,6 +452,27 @@ def _tool_vault_lint(_args: Dict) -> Dict:
     return _text_result(json.dumps(vault_lint(), indent=2, ensure_ascii=False))
 
 
+def _tool_find_features(args: Dict) -> Dict:
+    terms = str(args.get("query", "")).split()
+    if not terms:
+        return _text_result("empty query", is_error=True)
+    status = str(args.get("status") or "").strip() or None
+    project = str(args.get("project") or "").strip() or None
+    limit = _int_arg(args, "limit", 10, LIMIT_BOUNDS)
+    rows = find_features(terms, status=status, project=project, limit=limit)
+    if not rows:
+        return _text_result("no feature in the fleet's indexes matches", sources=[])
+    out = []
+    for row in rows:
+        source = provenance(row["project"], row.get("file") or "features/features.yml")
+        for key in ("title", "description"):
+            if isinstance(row.get(key), str) and row[key]:
+                row[key] = _fence(row[key], source["repo"])
+        out.append({**row, "provenance": source})
+    return _text_result(json.dumps(out, indent=2, ensure_ascii=False),
+                        sources=[row["provenance"] for row in out])
+
+
 TOOL_HANDLERS = {
     "list_projects": _tool_list_projects,
     "get_project": _tool_get_project,
@@ -445,6 +486,7 @@ TOOL_HANDLERS = {
     "get_neighbours": _tool_get_neighbours,
     "get_hot": _tool_get_hot,
     "vault_lint": _tool_vault_lint,
+    "find_features": _tool_find_features,
 }
 
 
