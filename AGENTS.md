@@ -24,6 +24,7 @@ python3 -m scripts.context_engine query <terms>     # also: card / facts / apex 
 python3 -m scripts.context_engine survey [repo]     # fleet survey of default branches -> fleet_health + docs_review
 python3 -m scripts.context_engine survey --workspace ~/github   # review local checkouts -> docs_review only
 python3 -m scripts.context_engine survey --local PATH           # one working tree, nothing written
+python3 -m scripts.context_engine eval               # retrieval, faithfulness and the agent-trace rubric
 python tests/test_runner.py --type quick            # unit suite (the CI gate)
 python3 scripts/schema_lint.py check .              # SCHEMA drift gate
 python3 -m scripts.context_engine navcheck          # nav surfaces match the corpus (fix: rebuild)
@@ -48,9 +49,10 @@ See [`SCHEMA.md`](SCHEMA.md) and each directory's own `SCHEMA.md`. The pipeline,
 | Survey | `_data/fleet.yml` or local checkouts | `context/sources/`, `context/reports/{fleet_health,docs_review}.*` | `survey.py`, `gather/`, `analyze/` |
 | Graph | `docs/` | `context/vault/graph.json` | `vault.py` |
 | Serve | `context/` | CLI and MCP answers | `cli.py`, `mcp/server.py` |
+| Evaluate | `evals/questions.yml` + the pyramid | retrieval, faithfulness and agent attribution (stdout) | `evaluate.py` |
 | Publish | `docs/` + the graph + `context/nav/` | the site: wikilinks, backlinks, the graph explorer, the Atlas, canvas, workspace | `brain_site/hook.py`, `brain_site/views.py` |
 
-Engine modules (`scripts/context_engine/`): `registry` (registry, collection, navigation and brain rules) → `collect` (the ETL) → `vault` (what a note and a link are; the one link resolver) → `extractor` (facts) → `brain` (generated notes) → `navigator` (one nav tree for `context/nav/`, `nav.yml`, `docs/browse/`) → `synthesizer` (cards) → `assembler` (apex, AUTO span, site index, context SCHEMA) → `indexer` → `query` (the one read path for CLI and MCP) → `builder`/`cli`. `ai.py` is the provider-agnostic enrichment layer, and `screen.py` the injection screen on what goes into it and comes out of it; `redact.py` (secrets) and `hidden.py` (hidden carriers) screen every page at collect. `analyze/` holds the survey checks; `analyze/framework.py` is the UPS-DOC rows and `analyze/review.py` the docs review. `scripts/harmonize/` is a legacy, optional Grok-only reorganizer outside the pipeline.
+Engine modules (`scripts/context_engine/`): `registry` (registry, collection, navigation and brain rules) → `collect` (the ETL) → `vault` (what a note and a link are; the one link resolver) → `extractor` (facts) → `brain` (generated notes) → `navigator` (one nav tree for `context/nav/`, `nav.yml`, `docs/browse/`) → `synthesizer` (cards) → `assembler` (apex, AUTO span, site index, context SCHEMA) → `indexer` → `query` (the one read path for CLI and MCP) → `builder`/`cli`. `ai.py` is the provider-agnostic enrichment layer, and `screen.py` the injection screen on what goes into it and comes out of it; `redact.py` (secrets) and `hidden.py` (hidden carriers) screen every page at collect. `analyze/` holds the survey checks; `analyze/framework.py` is the UPS-DOC rows and `analyze/review.py` the docs review. `evaluate.py` is the eval gate: retrieval against `evals/questions.yml`, faithfulness of each card to its facts, and attribution of an agent trace. `scripts/harmonize/` is a legacy, optional Grok-only reorganizer outside the pipeline.
 
 ## Conventions
 

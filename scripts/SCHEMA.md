@@ -19,7 +19,7 @@ coverage: full
 | `check_tracked_surfaces.py` | file | Integrity gate: every path a generated surface names is a git-tracked file, and no corpus path is gitignored | required |
 | `clean_frontmatter.py` | file | Frontmatter normalizer | |
 | `cleanup_docs.py` | file | Corpus cleanup utility | |
-| `context_engine/` | dir | Stages 1-2 and 5-7: the context engine package (collect, then extract→brain→navigate→synthesize→assemble→index→graph), plus the fleet survey (gather→analyze→report) | required terminal |
+| `context_engine/` | dir | Stages 1-2 and 5-7: the context engine package (collect, then extract→brain→navigate→synthesize→assemble→index→graph), plus the fleet survey (gather→analyze→report) and the eval gate (`evaluate.py`) | required terminal |
 | `fix_frontmatter_icons.py` | file | Navigation gate: maps upstream `icon:` frontmatter onto bundled Material icons | required |
 | `fix_h1.py` | file | H1 heading fixer | |
 | `fix_mkdocs_links.py` | file | MkDocs link converter/validator | |
