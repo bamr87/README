@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 2190
+pages: 2191
 repo: bamr87/lifehacker.dev
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Lifehacker
 > [!info] site: `bamr87/lifehacker.dev`
 > Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code.
 
-**2190** pages collected from commit `8be6154b47ac` (2026-12-06).
+**2191** pages collected from commit `b8201f814745` (2026-12-13).
 
 ## Most connected pages
 

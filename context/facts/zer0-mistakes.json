@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 561,
-    "fingerprint": "771ec4714e8815e5",
+    "fingerprint": "d920cfa835359c76",
     "path": "docs/zer0-mistakes",
     "present": true,
-    "total_bytes": 4088165
+    "total_bytes": 4092723
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -165,7 +165,7 @@
       "accessibility",
       "installation"
     ],
-    "total_words": 494731
+    "total_words": 495366
   },
   "schema_version": "1.0",
   "signals": {

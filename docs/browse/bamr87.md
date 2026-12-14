@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Fleet Hub - content map
 
-Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sidebar: **311 pages** across **45 sections** (max depth 4).
+Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sidebar: **329 pages** across **47 sections** (max depth 5).
 
 - [👋 Hi, I'm Amr Abdel-Motaleb](../bamr87/README.md)
 - [bamr87 (AGENTS)](../bamr87/AGENTS.md)
@@ -19,13 +19,9 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
 - [Index — the bamr87 hub as the fleet's central repository](../bamr87/CATALOG.md)
 - [PRD — bamr87 (dash)](../bamr87/PRD.md)
 - [SCHEMA — bamr87 dash](../bamr87/SCHEMA.md)
-- **[changelog.d/ — pending changelog entries](../bamr87/changelog.d/README.md)** <small>(2)</small>
-  - [changelog.d/ — pending changelog entries](../bamr87/changelog.d/README.md)
-  - [SCHEMA — changelog.d](../bamr87/changelog.d/SCHEMA.md)
-- **[compose/ — the hub's half of the fleet dev stack](../bamr87/compose/README.md)** <small>(3)</small>
+- **[compose/ — the hub's half of the fleet dev stack](../bamr87/compose/README.md)** <small>(2)</small>
   - [compose/ — the hub's half of the fleet dev stack](../bamr87/compose/README.md)
   - [SCHEMA — compose](../bamr87/compose/SCHEMA.md)
-  - [SCHEMA — compose/initdb](../bamr87/compose/initdb/SCHEMA.md)
 - **Data** <small>(8)</small>
   - [SCHEMA — data](../bamr87/_data/SCHEMA.md)
   - [SCHEMA — data/voices](../bamr87/_data/voices/SCHEMA.md)
@@ -38,17 +34,12 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **[data/sprints/ — the live expedite-sprint records](../bamr87/_data/sprints/README.md)** <small>(2)</small>
     - [data/sprints/ — the live expedite-sprint records](../bamr87/_data/sprints/README.md)
     - [SCHEMA — data/sprints](../bamr87/_data/sprints/SCHEMA.md)
-- **[diagrams/](../bamr87/diagrams/README.md)** <small>(4)</small>
-  - [diagrams/](../bamr87/diagrams/README.md)
-  - [SCHEMA — diagrams](../bamr87/diagrams/SCHEMA.md)
-  - **[diagrams/pipeline-map/](../bamr87/diagrams/pipeline-map/README.md)** <small>(2)</small>
-    - [diagrams/pipeline-map/](../bamr87/diagrams/pipeline-map/README.md)
-    - [SCHEMA — diagrams/pipeline-map](../bamr87/diagrams/pipeline-map/SCHEMA.md)
-- **[Documentation](../bamr87/docs/README.md)** <small>(196)</small>
+- **[Documentation](../bamr87/docs/README.md)** <small>(242)</small>
   - [bamr87 documentation](../bamr87/docs/README.md)
   - [About section — the repository site map](../bamr87/docs/ABOUT-SECTION.md)
   - [Agent Verification — proving features work the way a user experiences…](../bamr87/docs/VERIFICATION.md)
   - [AI Integration — surfaces, auth, and the loops](../bamr87/docs/AI-INTEGRATION.md)
+  - [AI models — switching a provider without regression](../bamr87/docs/AI-MODELS.md)
   - [Architecture](../bamr87/docs/ARCHITECTURE.md)
   - [Architecture Research Harness — R&D loop for fleet architecture](../bamr87/docs/ARCH-RESEARCH-HARNESS.md)
   - [Backlog fan-out](../bamr87/docs/BACKLOG-FANOUT.md)
@@ -64,6 +55,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [Decision index](../bamr87/docs/DECISION-INDEX.md)
   - [DEPENDENCIES — the always-latest policy](../bamr87/docs/DEPENDENCIES.md)
   - [Development Guide](../bamr87/docs/DEVELOPMENT.md)
+  - [DNS — bamr87.com, and moving it from Squarespace to Azure DNS](../bamr87/docs/DNS.md)
   - [DOCKER — one standard for every Dockerfile and compose file in the fleet](../bamr87/docs/DOCKER.md)
   - [Docs System — one content contract, one front door, specialist backends](../bamr87/docs/DOCS-SYSTEM.md)
   - [Engagement estimation & cost tracking](../bamr87/docs/ESTIMATION.md)
@@ -77,9 +69,11 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [Fleet work-tracking framework — GitHub Projects (v2)](../bamr87/docs/PROJECTS-FRAMEWORK.md)
   - [FLEET-COMPOSE — launching and debugging any submodule from the hub](../bamr87/docs/FLEET-COMPOSE.md)
   - [Forge as the Docker host](../bamr87/docs/FORGE-HOST.md)
+  - [Game Evolution](../bamr87/docs/GAME-EVOLUTION.md)
   - [Harness Engineering — the six-layer architecture, mapped onto this…](../bamr87/docs/HARNESS.md)
   - [Harness Operations — centrally managing the fleet's AI harnesses and…](../bamr87/docs/HARNESS-OPS.md)
   - [Harness refinement — the Harness² method on the hub's own loops](../bamr87/docs/HARNESS-REFINEMENT.md)
+  - [Hosting — the platform on Google Cloud, entered through the main site](../bamr87/docs/HOSTING.md)
   - [Issue Pipeline](../bamr87/docs/ISSUE-PIPELINE.md)
   - [JEV — the agent logic engine](../bamr87/docs/JEV.md)
   - [Kilo Code in the hub — local models do the work, Opus orchestrates…](../bamr87/docs/KILO.md)
@@ -89,15 +83,18 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [MCP servers inventory — consolidation checklist](../bamr87/docs/mcp-servers-inventory.md)
   - [Observability — the three local planes and the one front door](../bamr87/docs/OBSERVABILITY.md)
   - [On-premise compute](../bamr87/docs/ONPREM-COMPUTE.md)
+  - [Orchestration — every loop in one record, and the console as the one…](../bamr87/docs/ORCHESTRATION.md)
   - [Outcome learning](../bamr87/docs/LEARNING.md)
   - [Platform — local first, placed across nodes, portable to any cluster](../bamr87/docs/PLATFORM.md)
   - [PR queue](../bamr87/docs/PR-QUEUE.md)
+  - [QA Lead: prior art and the build-vs-adopt decision](../bamr87/docs/qa-lead-prior-art.md)
   - [Quest Log showcase](../bamr87/docs/SHOWCASE.md)
   - [Release & Versioning Methodology](../bamr87/docs/RELEASES.md)
   - [Repo Evolution](../bamr87/docs/EVOLUTION.md)
   - [Repo Scout](../bamr87/docs/SCOUT.md)
   - [SCHEMA — docs](../bamr87/docs/SCHEMA.md)
   - [SCHEMA-FRAMEWORK — Pyramid Schema across the fleet](../bamr87/docs/SCHEMA-FRAMEWORK.md)
+  - [SDLC](../bamr87/docs/SDLC.md)
   - [Security posture](../bamr87/docs/SECURITY-POSTURE.md)
   - [Settings — one framework for configuration, runtime settings…](../bamr87/docs/SETTINGS.md)
   - [SMOKE — the monorepo's live smoke test](../bamr87/docs/SMOKE.md)
@@ -108,6 +105,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [The Daily Fleet Loop](../bamr87/docs/DAILY-ANALYSIS.md)
   - [The Dash Architecture](../bamr87/docs/DASH.md)
   - [The fleet graph](../bamr87/docs/FLEET-GRAPH.md)
+  - [The local coding model](../bamr87/docs/LOCAL-MODEL.md)
   - [The PM review](../bamr87/docs/PM.md)
   - [The public site is the console](../bamr87/docs/CONSOLE-PAGES.md)
   - [The spec-driven loop (AO-SDLC), run from the hub](../bamr87/docs/SPEC-DRIVEN.md)
@@ -148,7 +146,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
       - [Routing](../bamr87/docs/agentic-patterns/patterns/02-routing.md)
       - [SCHEMA — docs/agentic-patterns/patterns](../bamr87/docs/agentic-patterns/patterns/SCHEMA.md)
       - [Tool Use (Function Calling)](../bamr87/docs/agentic-patterns/patterns/05-tool-use.md)
-  - **[Amendments — bamr87](../bamr87/docs/amendments/README.md)** <small>(46)</small>
+  - **[Amendments — bamr87](../bamr87/docs/amendments/README.md)** <small>(51)</small>
     - [Amendments — bamr87](../bamr87/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../bamr87/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Assign sequential ids at merge, not in a pull request](../bamr87/docs/amendments/0002-conflict-free-numbering.md)
@@ -191,12 +189,17 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [0039 — Every fleet repo ships VS Code tooling and aligned Claude Code…](../bamr87/docs/amendments/0039-vscode-and-claude-commands.md)
     - [0040 — The console PR queue's merge and close stay disabled (completes…](../bamr87/docs/amendments/0040-pr-queue-actions-stay-disabled.md)
     - [0041 — The fleet's standard UI/UX toolkit for new and reworked…](../bamr87/docs/amendments/0041-standard-ui-ux-toolkit.md)
+    - [0042 — Value enters JEV as advisory input: time value, value vectors…](../bamr87/docs/amendments/0042-jevv-value-layer.md)
+    - [0043 — Only constitution and amendment changes wait for the maintainer](../bamr87/docs/amendments/0043-merge-gate-constitution-only.md)
+    - [0044 — A local executor: a runner on an enrolled node may execute a…](../bamr87/docs/amendments/0044-local-executor.md)
+    - [0045 — Terraform is the infrastructure-as-code foundation for every…](../bamr87/docs/amendments/0045-terraform-iac-foundation.md)
+    - [0046 — The hub's standard, feature index, changelog fragments…](../bamr87/docs/amendments/0046-root-cleanup.md)
     - [NNNN — Title of the amendment](../bamr87/docs/amendments/0000-template.md)
     - [SCHEMA — docs/amendments](../bamr87/docs/amendments/SCHEMA.md)
     - **[docs/amendments/proposed/ — unnumbered amendment records](../bamr87/docs/amendments/proposed/README.md)** <small>(2)</small>
       - [docs/amendments/proposed/ — unnumbered amendment records](../bamr87/docs/amendments/proposed/README.md)
       - [SCHEMA — docs/amendments/proposed](../bamr87/docs/amendments/proposed/SCHEMA.md)
-  - **[Architecture Decision Records](../bamr87/docs/adr/README.md)** <small>(23)</small>
+  - **[Architecture Decision Records](../bamr87/docs/adr/README.md)** <small>(30)</small>
     - [Architecture Decision Records](../bamr87/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../bamr87/docs/adr/0001-record-architecture-decisions.md)
     - [ADR 0002 — Agent step specs and the local loop runner](../bamr87/docs/adr/0002-agent-step-specs-and-local-runner.md)
@@ -216,13 +219,39 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [ADR 0016 — The hub structure contract: declared layers and limits, a…](../bamr87/docs/adr/0016-hub-structure-contract.md)
     - [ADR 0017 — ADR 0008 withdrawn: typed decisions go back to direction…](../bamr87/docs/adr/0017-withdraw-typed-decision-gates.md)
     - [ADR 0018 — Clouds are fleet targets: providers declared once…](../bamr87/docs/adr/0018-clouds-as-fleet-targets.md)
+    - [ADR 0019 — AI providers are switchable without regression: a class…](../bamr87/docs/adr/0019-ai-providers-switchable-without-regression.md)
+    - [ADR 0020 — The platform is hosted on Google Cloud and entered through…](../bamr87/docs/adr/0020-platform-on-google-cloud.md)
     - [ADR 0021 — One settings framework: every setting declared once as a…](../bamr87/docs/adr/0021-one-settings-framework.md)
-    - [ADR 0023 — The edge-only Mac: the Mac runs no containers, x870e holds…](../bamr87/docs/adr/0023-edge-only-mac.md)
+    - [ADR 0022 — A home-grown coding model on the x870e node: the fleet owns…](../bamr87/docs/adr/0022-home-grown-local-coding-model.md)
+    - [ADR 0023 — The edge-only Mac: the Mac runs no standing containers…](../bamr87/docs/adr/0023-edge-only-mac.md)
+    - [ADR 0024 — LangChain in the harness: one contract-bound adapter for the…](../bamr87/docs/adr/0024-langchain-in-the-harness.md)
+    - [ADR 0025 — One orchestration plane: every loop in one record, one write…](../bamr87/docs/adr/0025-one-orchestration-plane.md)
+    - [ADR 0026 — One fleet launcher: one port map, the core as the only hub…](../bamr87/docs/adr/0026-one-fleet-launcher.md)
+    - [ADR 0027 — FreeHand on the local model: every agent run moves to the…](../bamr87/docs/adr/0027-freehand-in-the-harness.md)
     - [ADR NNNN — Title in sentence case](../bamr87/docs/adr/0000-template.md)
     - [SCHEMA — docs/adr](../bamr87/docs/adr/SCHEMA.md)
-  - **Assets** <small>(2)</small>
+  - **Assets** <small>(4)</small>
     - [SCHEMA — docs/assets](../bamr87/docs/assets/SCHEMA.md)
-    - [SCHEMA — docs/assets/guides](../bamr87/docs/assets/guides/SCHEMA.md)
+    - **Guides** <small>(3)</small>
+      - [SCHEMA — docs/assets/guides](../bamr87/docs/assets/guides/SCHEMA.md)
+      - **[SDLC guide screenshots](../bamr87/docs/assets/guides/SDLC/README.md)** <small>(2)</small>
+        - [SDLC guide screenshots](../bamr87/docs/assets/guides/SDLC/README.md)
+        - [SCHEMA — SDLC](../bamr87/docs/assets/guides/SDLC/SCHEMA.md)
+  - **[docs/changelog.d/ — pending changelog entries](../bamr87/docs/changelog.d/README.md)** <small>(2)</small>
+    - [docs/changelog.d/ — pending changelog entries](../bamr87/docs/changelog.d/README.md)
+    - [SCHEMA — changelog.d](../bamr87/docs/changelog.d/SCHEMA.md)
+  - **[docs/diagrams/](../bamr87/docs/diagrams/README.md)** <small>(4)</small>
+    - [docs/diagrams/](../bamr87/docs/diagrams/README.md)
+    - [SCHEMA — diagrams](../bamr87/docs/diagrams/SCHEMA.md)
+    - **[docs/diagrams/pipeline-map/](../bamr87/docs/diagrams/pipeline-map/README.md)** <small>(2)</small>
+      - [docs/diagrams/pipeline-map/](../bamr87/docs/diagrams/pipeline-map/README.md)
+      - [SCHEMA — docs/diagrams/pipeline-map](../bamr87/docs/diagrams/pipeline-map/SCHEMA.md)
+  - **[docs/features/](../bamr87/docs/features/README.md)** <small>(4)</small>
+    - [docs/features/](../bamr87/docs/features/README.md)
+    - [SCHEMA — features](../bamr87/docs/features/SCHEMA.md)
+    - **[docs/features/features.d/ — pending feature entries](../bamr87/docs/features/features.d/README.md)** <small>(2)</small>
+      - [docs/features/features.d/ — pending feature entries](../bamr87/docs/features/features.d/README.md)
+      - [SCHEMA — docs/features/features.d](../bamr87/docs/features/features.d/SCHEMA.md)
   - **PRD** <small>(18)</small>
     - [Decisions — Fleet activity replay, P0: contracts frozen](../bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-DECISIONS.md)
     - [Plan — Fleet activity replay: implementation plan and epic](../bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-PLAN.md)
@@ -249,22 +278,22 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [Critical review: MeMo: Memory as a Model (arXiv:2605.15156v2)](../bamr87/docs/research/2026-11-23-memo-paper-review.md)
     - [SCHEMA — docs/research](../bamr87/docs/research/SCHEMA.md)
     - [vs-sonic-pi outside research (deep-dive cycle 1, day 12)](../bamr87/docs/research/2026-11-10-vs-sonic-pi-deep-dive.md)
-- **[evals](../bamr87/evals/README.md)** <small>(8)</small>
-  - [evals](../bamr87/evals/README.md)
-  - [SCHEMA — console-assist](../bamr87/evals/console-assist/SCHEMA.md)
-  - [SCHEMA — evals](../bamr87/evals/SCHEMA.md)
-  - [SCHEMA — jev-classify](../bamr87/evals/jev-classify/SCHEMA.md)
-  - [SCHEMA — jev-merge-judge](../bamr87/evals/jev-merge-judge/SCHEMA.md)
-  - [SCHEMA — jev-tier1-local](../bamr87/evals/jev-tier1-local/SCHEMA.md)
-  - [SCHEMA — pr-ai-analysis](../bamr87/evals/pr-ai-analysis/SCHEMA.md)
-  - [SCHEMA — t1-intake](../bamr87/evals/t1-intake/SCHEMA.md)
-- **[features/](../bamr87/features/README.md)** <small>(4)</small>
-  - [features/](../bamr87/features/README.md)
-  - [SCHEMA — features](../bamr87/features/SCHEMA.md)
-  - **[features/features.d/ — pending feature entries](../bamr87/features/features.d/README.md)** <small>(2)</small>
-    - [features/features.d/ — pending feature entries](../bamr87/features/features.d/README.md)
-    - [SCHEMA — features/features.d](../bamr87/features/features.d/SCHEMA.md)
-- **[Infrastructure](../bamr87/infra/README.md)** <small>(9)</small>
+  - **[Universal Project Standard (UPS)](../bamr87/docs/specs/README.md)** <small>(14)</small>
+    - [Universal Project Standard (UPS)](../bamr87/docs/specs/README.md)
+    - [Conformance: declaring, auditing, adopting](../bamr87/docs/specs/CONFORMANCE.md)
+    - [SCHEMA — specs](../bamr87/docs/specs/SCHEMA.md)
+    - [Stack profiles and the applicability matrix](../bamr87/docs/specs/STACKS.md)
+    - [UPS-AGENT — Agent context](../bamr87/docs/specs/AGENT-CONTEXT.md)
+    - [UPS-AST — The fleet assistant](../bamr87/docs/specs/ASSIST.md)
+    - [UPS-BE — HTTP API conventions and the client contract](../bamr87/docs/specs/BACKEND.md)
+    - [UPS-DOC — Documentation](../bamr87/docs/specs/DOCS.md)
+    - [UPS-FB — The universal feedback component](../bamr87/docs/specs/FEEDBACK.md)
+    - [UPS-FE — Frontend: design system, core components, UX standards](../bamr87/docs/specs/FRONTEND.md)
+    - [UPS-OPS — Configuration, observability, security, data](../bamr87/docs/specs/OPERATIONS.md)
+    - [UPS-QA — Quality gates](../bamr87/docs/specs/QUALITY.md)
+    - [UPS-REPO — Repository layout and required files](../bamr87/docs/specs/REPOSITORY.md)
+    - [UPS-WORK — Planning & delivery](../bamr87/docs/specs/WORK.md)
+- **[Infrastructure](../bamr87/infra/README.md)** <small>(14)</small>
   - [infra — the fleet's infrastructure as code](../bamr87/infra/README.md)
   - [SCHEMA — infra](../bamr87/infra/SCHEMA.md)
   - [SCHEMA — infra/node](../bamr87/infra/node/SCHEMA.md)
@@ -274,6 +303,12 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - **[infra/azure/portal — the bash-365 portal on Azure Static Web Apps](../bamr87/infra/azure/portal/README.md)** <small>(2)</small>
       - [infra/azure/portal — the bash-365 portal on Azure Static Web Apps](../bamr87/infra/azure/portal/README.md)
       - [SCHEMA — infra/azure/portal](../bamr87/infra/azure/portal/SCHEMA.md)
+  - **[infra/gcp — the platform on Google Cloud](../bamr87/infra/gcp/README.md)** <small>(5)</small>
+    - [infra/gcp — the platform on Google Cloud](../bamr87/infra/gcp/README.md)
+    - [SCHEMA — infra/gcp](../bamr87/infra/gcp/SCHEMA.md)
+    - [SCHEMA — infra/gcp/dev](../bamr87/infra/gcp/dev/SCHEMA.md)
+    - [SCHEMA — infra/gcp/foundation](../bamr87/infra/gcp/foundation/SCHEMA.md)
+    - [SCHEMA — infra/gcp/node](../bamr87/infra/gcp/node/SCHEMA.md)
   - **[infra/ollama — the local-model server](../bamr87/infra/ollama/README.md)** <small>(2)</small>
     - [infra/ollama — the local-model server](../bamr87/infra/ollama/README.md)
     - [SCHEMA — infra/ollama](../bamr87/infra/ollama/SCHEMA.md)
@@ -295,10 +330,9 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
 - **[schemas](../bamr87/schemas/README.md)** <small>(2)</small>
   - [schemas](../bamr87/schemas/README.md)
   - [SCHEMA — schemas](../bamr87/schemas/SCHEMA.md)
-- **[tools/](../bamr87/tools/README.md)** <small>(40)</small>
+- **[tools/](../bamr87/tools/README.md)** <small>(42)</small>
   - [tools/](../bamr87/tools/README.md)
   - [SCHEMA — fleet](../bamr87/tools/fleet/SCHEMA.md)
-  - [SCHEMA — observability](../bamr87/tools/observability/SCHEMA.md)
   - [SCHEMA — tools](../bamr87/tools/SCHEMA.md)
   - **[Harness Console](../bamr87/tools/console/README.md)** <small>(14)</small>
     - [Harness Console](../bamr87/tools/console/README.md)
@@ -319,9 +353,13 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
       - [tools/console/ux — the UX harness](../bamr87/tools/console/ux/README.md)
       - [SCHEMA — tools/console/ux](../bamr87/tools/console/ux/SCHEMA.md)
       - [SCHEMA — tools/console/ux/evals](../bamr87/tools/console/ux/evals/SCHEMA.md)
-  - **[tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)** <small>(2)</small>
+  - **Observability** <small>(2)</small>
+    - [Prometheus](../bamr87/tools/observability/prometheus/scrape.d/README.md)
+    - [SCHEMA — observability](../bamr87/tools/observability/SCHEMA.md)
+  - **[tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)** <small>(3)</small>
     - [tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)
     - [SCHEMA — tools/fleetcore](../bamr87/tools/fleetcore/SCHEMA.md)
+    - [SCHEMA — tools/fleetcore/settings](../bamr87/tools/fleetcore/settings/SCHEMA.md)
   - **[tools/jev/ — JEV](../bamr87/tools/jev/README.md)** <small>(12)</small>
     - [tools/jev/ — JEV](../bamr87/tools/jev/README.md)
     - [SCHEMA — tools/jev](../bamr87/tools/jev/SCHEMA.md)
@@ -349,21 +387,3 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
       - [Saturday: direction for the week](../bamr87/tools/weekly/briefs/grok-prepare.md)
       - [SCHEMA — tools/weekly/briefs](../bamr87/tools/weekly/briefs/SCHEMA.md)
       - [Sunday: the plan sign-off](../bamr87/tools/weekly/briefs/grok-plan.md)
-- **[Universal Project Standard (UPS)](../bamr87/specs/README.md)** <small>(14)</small>
-  - [Universal Project Standard (UPS)](../bamr87/specs/README.md)
-  - [Conformance: declaring, auditing, adopting](../bamr87/specs/CONFORMANCE.md)
-  - [SCHEMA — specs](../bamr87/specs/SCHEMA.md)
-  - [Stack profiles and the applicability matrix](../bamr87/specs/STACKS.md)
-  - [UPS-AGENT — Agent context](../bamr87/specs/AGENT-CONTEXT.md)
-  - [UPS-AST — The fleet assistant](../bamr87/specs/ASSIST.md)
-  - [UPS-BE — HTTP API conventions and the client contract](../bamr87/specs/BACKEND.md)
-  - [UPS-DOC — Documentation](../bamr87/specs/DOCS.md)
-  - [UPS-FB — The universal feedback component](../bamr87/specs/FEEDBACK.md)
-  - [UPS-FE — Frontend: design system, core components, UX standards](../bamr87/specs/FRONTEND.md)
-  - [UPS-OPS — Configuration, observability, security, data](../bamr87/specs/OPERATIONS.md)
-  - [UPS-QA — Quality gates](../bamr87/specs/QUALITY.md)
-  - [UPS-REPO — Repository layout and required files](../bamr87/specs/REPOSITORY.md)
-  - [UPS-WORK — Planning & delivery](../bamr87/specs/WORK.md)
-- **[verify](../bamr87/verify/README.md)** <small>(2)</small>
-  - [verify](../bamr87/verify/README.md)
-  - [SCHEMA — verify](../bamr87/verify/SCHEMA.md)

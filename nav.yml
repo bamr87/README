@@ -1868,13 +1868,9 @@ nav:
           - "Index — the bamr87 hub as the fleet's central repository": bamr87/CATALOG.md
           - "PRD — bamr87 (dash)": bamr87/PRD.md
           - "SCHEMA — bamr87 dash": bamr87/SCHEMA.md
-          - "changelog.d/ — pending changelog entries":
-              - "changelog.d/ — pending changelog entries": bamr87/changelog.d/README.md
-              - "SCHEMA — changelog.d": bamr87/changelog.d/SCHEMA.md
           - "compose/ — the hub's half of the fleet dev stack":
               - "compose/ — the hub's half of the fleet dev stack": bamr87/compose/README.md
               - "SCHEMA — compose": bamr87/compose/SCHEMA.md
-              - "SCHEMA — compose/initdb": bamr87/compose/initdb/SCHEMA.md
           - "Data":
               - "SCHEMA — data": bamr87/_data/SCHEMA.md
               - "SCHEMA — data/voices": bamr87/_data/voices/SCHEMA.md
@@ -1887,17 +1883,12 @@ nav:
               - "data/sprints/ — the live expedite-sprint records":
                   - "data/sprints/ — the live expedite-sprint records": bamr87/_data/sprints/README.md
                   - "SCHEMA — data/sprints": bamr87/_data/sprints/SCHEMA.md
-          - "diagrams/":
-              - "diagrams/": bamr87/diagrams/README.md
-              - "SCHEMA — diagrams": bamr87/diagrams/SCHEMA.md
-              - "diagrams/pipeline-map/":
-                  - "diagrams/pipeline-map/": bamr87/diagrams/pipeline-map/README.md
-                  - "SCHEMA — diagrams/pipeline-map": bamr87/diagrams/pipeline-map/SCHEMA.md
           - "Documentation":
               - "bamr87 documentation": bamr87/docs/README.md
               - "About section — the repository site map": bamr87/docs/ABOUT-SECTION.md
               - "Agent Verification — proving features work the way a user experiences…": bamr87/docs/VERIFICATION.md
               - "AI Integration — surfaces, auth, and the loops": bamr87/docs/AI-INTEGRATION.md
+              - "AI models — switching a provider without regression": bamr87/docs/AI-MODELS.md
               - "Architecture": bamr87/docs/ARCHITECTURE.md
               - "Architecture Research Harness — R&D loop for fleet architecture": bamr87/docs/ARCH-RESEARCH-HARNESS.md
               - "Backlog fan-out": bamr87/docs/BACKLOG-FANOUT.md
@@ -1913,6 +1904,7 @@ nav:
               - "Decision index": bamr87/docs/DECISION-INDEX.md
               - "DEPENDENCIES — the always-latest policy": bamr87/docs/DEPENDENCIES.md
               - "Development Guide": bamr87/docs/DEVELOPMENT.md
+              - "DNS — bamr87.com, and moving it from Squarespace to Azure DNS": bamr87/docs/DNS.md
               - "DOCKER — one standard for every Dockerfile and compose file in the fleet": bamr87/docs/DOCKER.md
               - "Docs System — one content contract, one front door, specialist backends": bamr87/docs/DOCS-SYSTEM.md
               - "Engagement estimation & cost tracking": bamr87/docs/ESTIMATION.md
@@ -1926,9 +1918,11 @@ nav:
               - "Fleet work-tracking framework — GitHub Projects (v2)": bamr87/docs/PROJECTS-FRAMEWORK.md
               - "FLEET-COMPOSE — launching and debugging any submodule from the hub": bamr87/docs/FLEET-COMPOSE.md
               - "Forge as the Docker host": bamr87/docs/FORGE-HOST.md
+              - "Game Evolution": bamr87/docs/GAME-EVOLUTION.md
               - "Harness Engineering — the six-layer architecture, mapped onto this…": bamr87/docs/HARNESS.md
               - "Harness Operations — centrally managing the fleet's AI harnesses and…": bamr87/docs/HARNESS-OPS.md
               - "Harness refinement — the Harness² method on the hub's own loops": bamr87/docs/HARNESS-REFINEMENT.md
+              - "Hosting — the platform on Google Cloud, entered through the main site": bamr87/docs/HOSTING.md
               - "Issue Pipeline": bamr87/docs/ISSUE-PIPELINE.md
               - "JEV — the agent logic engine": bamr87/docs/JEV.md
               - "Kilo Code in the hub — local models do the work, Opus orchestrates…": bamr87/docs/KILO.md
@@ -1938,15 +1932,18 @@ nav:
               - "MCP servers inventory — consolidation checklist": bamr87/docs/mcp-servers-inventory.md
               - "Observability — the three local planes and the one front door": bamr87/docs/OBSERVABILITY.md
               - "On-premise compute": bamr87/docs/ONPREM-COMPUTE.md
+              - "Orchestration — every loop in one record, and the console as the one…": bamr87/docs/ORCHESTRATION.md
               - "Outcome learning": bamr87/docs/LEARNING.md
               - "Platform — local first, placed across nodes, portable to any cluster": bamr87/docs/PLATFORM.md
               - "PR queue": bamr87/docs/PR-QUEUE.md
+              - "QA Lead: prior art and the build-vs-adopt decision": bamr87/docs/qa-lead-prior-art.md
               - "Quest Log showcase": bamr87/docs/SHOWCASE.md
               - "Release & Versioning Methodology": bamr87/docs/RELEASES.md
               - "Repo Evolution": bamr87/docs/EVOLUTION.md
               - "Repo Scout": bamr87/docs/SCOUT.md
               - "SCHEMA — docs": bamr87/docs/SCHEMA.md
               - "SCHEMA-FRAMEWORK — Pyramid Schema across the fleet": bamr87/docs/SCHEMA-FRAMEWORK.md
+              - "SDLC": bamr87/docs/SDLC.md
               - "Security posture": bamr87/docs/SECURITY-POSTURE.md
               - "Settings — one framework for configuration, runtime settings…": bamr87/docs/SETTINGS.md
               - "SMOKE — the monorepo's live smoke test": bamr87/docs/SMOKE.md
@@ -1957,6 +1954,7 @@ nav:
               - "The Daily Fleet Loop": bamr87/docs/DAILY-ANALYSIS.md
               - "The Dash Architecture": bamr87/docs/DASH.md
               - "The fleet graph": bamr87/docs/FLEET-GRAPH.md
+              - "The local coding model": bamr87/docs/LOCAL-MODEL.md
               - "The PM review": bamr87/docs/PM.md
               - "The public site is the console": bamr87/docs/CONSOLE-PAGES.md
               - "The spec-driven loop (AO-SDLC), run from the hub": bamr87/docs/SPEC-DRIVEN.md
@@ -2040,6 +2038,11 @@ nav:
                   - "0039 — Every fleet repo ships VS Code tooling and aligned Claude Code…": bamr87/docs/amendments/0039-vscode-and-claude-commands.md
                   - "0040 — The console PR queue's merge and close stay disabled (completes…": bamr87/docs/amendments/0040-pr-queue-actions-stay-disabled.md
                   - "0041 — The fleet's standard UI/UX toolkit for new and reworked…": bamr87/docs/amendments/0041-standard-ui-ux-toolkit.md
+                  - "0042 — Value enters JEV as advisory input: time value, value vectors…": bamr87/docs/amendments/0042-jevv-value-layer.md
+                  - "0043 — Only constitution and amendment changes wait for the maintainer": bamr87/docs/amendments/0043-merge-gate-constitution-only.md
+                  - "0044 — A local executor: a runner on an enrolled node may execute a…": bamr87/docs/amendments/0044-local-executor.md
+                  - "0045 — Terraform is the infrastructure-as-code foundation for every…": bamr87/docs/amendments/0045-terraform-iac-foundation.md
+                  - "0046 — The hub's standard, feature index, changelog fragments…": bamr87/docs/amendments/0046-root-cleanup.md
                   - "NNNN — Title of the amendment": bamr87/docs/amendments/0000-template.md
                   - "SCHEMA — docs/amendments": bamr87/docs/amendments/SCHEMA.md
                   - "docs/amendments/proposed/ — unnumbered amendment records":
@@ -2065,13 +2068,39 @@ nav:
                   - "ADR 0016 — The hub structure contract: declared layers and limits, a…": bamr87/docs/adr/0016-hub-structure-contract.md
                   - "ADR 0017 — ADR 0008 withdrawn: typed decisions go back to direction…": bamr87/docs/adr/0017-withdraw-typed-decision-gates.md
                   - "ADR 0018 — Clouds are fleet targets: providers declared once…": bamr87/docs/adr/0018-clouds-as-fleet-targets.md
+                  - "ADR 0019 — AI providers are switchable without regression: a class…": bamr87/docs/adr/0019-ai-providers-switchable-without-regression.md
+                  - "ADR 0020 — The platform is hosted on Google Cloud and entered through…": bamr87/docs/adr/0020-platform-on-google-cloud.md
                   - "ADR 0021 — One settings framework: every setting declared once as a…": bamr87/docs/adr/0021-one-settings-framework.md
-                  - "ADR 0023 — The edge-only Mac: the Mac runs no containers, x870e holds…": bamr87/docs/adr/0023-edge-only-mac.md
+                  - "ADR 0022 — A home-grown coding model on the x870e node: the fleet owns…": bamr87/docs/adr/0022-home-grown-local-coding-model.md
+                  - "ADR 0023 — The edge-only Mac: the Mac runs no standing containers…": bamr87/docs/adr/0023-edge-only-mac.md
+                  - "ADR 0024 — LangChain in the harness: one contract-bound adapter for the…": bamr87/docs/adr/0024-langchain-in-the-harness.md
+                  - "ADR 0025 — One orchestration plane: every loop in one record, one write…": bamr87/docs/adr/0025-one-orchestration-plane.md
+                  - "ADR 0026 — One fleet launcher: one port map, the core as the only hub…": bamr87/docs/adr/0026-one-fleet-launcher.md
+                  - "ADR 0027 — FreeHand on the local model: every agent run moves to the…": bamr87/docs/adr/0027-freehand-in-the-harness.md
                   - "ADR NNNN — Title in sentence case": bamr87/docs/adr/0000-template.md
                   - "SCHEMA — docs/adr": bamr87/docs/adr/SCHEMA.md
               - "Assets":
                   - "SCHEMA — docs/assets": bamr87/docs/assets/SCHEMA.md
-                  - "SCHEMA — docs/assets/guides": bamr87/docs/assets/guides/SCHEMA.md
+                  - "Guides":
+                      - "SCHEMA — docs/assets/guides": bamr87/docs/assets/guides/SCHEMA.md
+                      - "SDLC guide screenshots":
+                          - "SDLC guide screenshots": bamr87/docs/assets/guides/SDLC/README.md
+                          - "SCHEMA — SDLC": bamr87/docs/assets/guides/SDLC/SCHEMA.md
+              - "docs/changelog.d/ — pending changelog entries":
+                  - "docs/changelog.d/ — pending changelog entries": bamr87/docs/changelog.d/README.md
+                  - "SCHEMA — changelog.d": bamr87/docs/changelog.d/SCHEMA.md
+              - "docs/diagrams/":
+                  - "docs/diagrams/": bamr87/docs/diagrams/README.md
+                  - "SCHEMA — diagrams": bamr87/docs/diagrams/SCHEMA.md
+                  - "docs/diagrams/pipeline-map/":
+                      - "docs/diagrams/pipeline-map/": bamr87/docs/diagrams/pipeline-map/README.md
+                      - "SCHEMA — docs/diagrams/pipeline-map": bamr87/docs/diagrams/pipeline-map/SCHEMA.md
+              - "docs/features/":
+                  - "docs/features/": bamr87/docs/features/README.md
+                  - "SCHEMA — features": bamr87/docs/features/SCHEMA.md
+                  - "docs/features/features.d/ — pending feature entries":
+                      - "docs/features/features.d/ — pending feature entries": bamr87/docs/features/features.d/README.md
+                      - "SCHEMA — docs/features/features.d": bamr87/docs/features/features.d/SCHEMA.md
               - "PRD":
                   - "Decisions — Fleet activity replay, P0: contracts frozen": bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-DECISIONS.md
                   - "Plan — Fleet activity replay: implementation plan and epic": bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-PLAN.md
@@ -2098,21 +2127,21 @@ nav:
                   - "Critical review: MeMo: Memory as a Model (arXiv:2605.15156v2)": bamr87/docs/research/2026-11-23-memo-paper-review.md
                   - "SCHEMA — docs/research": bamr87/docs/research/SCHEMA.md
                   - "vs-sonic-pi outside research (deep-dive cycle 1, day 12)": bamr87/docs/research/2026-11-10-vs-sonic-pi-deep-dive.md
-          - "evals":
-              - "evals": bamr87/evals/README.md
-              - "SCHEMA — console-assist": bamr87/evals/console-assist/SCHEMA.md
-              - "SCHEMA — evals": bamr87/evals/SCHEMA.md
-              - "SCHEMA — jev-classify": bamr87/evals/jev-classify/SCHEMA.md
-              - "SCHEMA — jev-merge-judge": bamr87/evals/jev-merge-judge/SCHEMA.md
-              - "SCHEMA — jev-tier1-local": bamr87/evals/jev-tier1-local/SCHEMA.md
-              - "SCHEMA — pr-ai-analysis": bamr87/evals/pr-ai-analysis/SCHEMA.md
-              - "SCHEMA — t1-intake": bamr87/evals/t1-intake/SCHEMA.md
-          - "features/":
-              - "features/": bamr87/features/README.md
-              - "SCHEMA — features": bamr87/features/SCHEMA.md
-              - "features/features.d/ — pending feature entries":
-                  - "features/features.d/ — pending feature entries": bamr87/features/features.d/README.md
-                  - "SCHEMA — features/features.d": bamr87/features/features.d/SCHEMA.md
+              - "Universal Project Standard (UPS)":
+                  - "Universal Project Standard (UPS)": bamr87/docs/specs/README.md
+                  - "Conformance: declaring, auditing, adopting": bamr87/docs/specs/CONFORMANCE.md
+                  - "SCHEMA — specs": bamr87/docs/specs/SCHEMA.md
+                  - "Stack profiles and the applicability matrix": bamr87/docs/specs/STACKS.md
+                  - "UPS-AGENT — Agent context": bamr87/docs/specs/AGENT-CONTEXT.md
+                  - "UPS-AST — The fleet assistant": bamr87/docs/specs/ASSIST.md
+                  - "UPS-BE — HTTP API conventions and the client contract": bamr87/docs/specs/BACKEND.md
+                  - "UPS-DOC — Documentation": bamr87/docs/specs/DOCS.md
+                  - "UPS-FB — The universal feedback component": bamr87/docs/specs/FEEDBACK.md
+                  - "UPS-FE — Frontend: design system, core components, UX standards": bamr87/docs/specs/FRONTEND.md
+                  - "UPS-OPS — Configuration, observability, security, data": bamr87/docs/specs/OPERATIONS.md
+                  - "UPS-QA — Quality gates": bamr87/docs/specs/QUALITY.md
+                  - "UPS-REPO — Repository layout and required files": bamr87/docs/specs/REPOSITORY.md
+                  - "UPS-WORK — Planning & delivery": bamr87/docs/specs/WORK.md
           - "Infrastructure":
               - "infra — the fleet's infrastructure as code": bamr87/infra/README.md
               - "SCHEMA — infra": bamr87/infra/SCHEMA.md
@@ -2123,6 +2152,12 @@ nav:
                   - "infra/azure/portal — the bash-365 portal on Azure Static Web Apps":
                       - "infra/azure/portal — the bash-365 portal on Azure Static Web Apps": bamr87/infra/azure/portal/README.md
                       - "SCHEMA — infra/azure/portal": bamr87/infra/azure/portal/SCHEMA.md
+              - "infra/gcp — the platform on Google Cloud":
+                  - "infra/gcp — the platform on Google Cloud": bamr87/infra/gcp/README.md
+                  - "SCHEMA — infra/gcp": bamr87/infra/gcp/SCHEMA.md
+                  - "SCHEMA — infra/gcp/dev": bamr87/infra/gcp/dev/SCHEMA.md
+                  - "SCHEMA — infra/gcp/foundation": bamr87/infra/gcp/foundation/SCHEMA.md
+                  - "SCHEMA — infra/gcp/node": bamr87/infra/gcp/node/SCHEMA.md
               - "infra/ollama — the local-model server":
                   - "infra/ollama — the local-model server": bamr87/infra/ollama/README.md
                   - "SCHEMA — infra/ollama": bamr87/infra/ollama/SCHEMA.md
@@ -2147,7 +2182,6 @@ nav:
           - "tools/":
               - "tools/": bamr87/tools/README.md
               - "SCHEMA — fleet": bamr87/tools/fleet/SCHEMA.md
-              - "SCHEMA — observability": bamr87/tools/observability/SCHEMA.md
               - "SCHEMA — tools": bamr87/tools/SCHEMA.md
               - "Harness Console":
                   - "Harness Console": bamr87/tools/console/README.md
@@ -2168,9 +2202,13 @@ nav:
                       - "tools/console/ux — the UX harness": bamr87/tools/console/ux/README.md
                       - "SCHEMA — tools/console/ux": bamr87/tools/console/ux/SCHEMA.md
                       - "SCHEMA — tools/console/ux/evals": bamr87/tools/console/ux/evals/SCHEMA.md
+              - "Observability":
+                  - "Prometheus": bamr87/tools/observability/prometheus/scrape.d/README.md
+                  - "SCHEMA — observability": bamr87/tools/observability/SCHEMA.md
               - "tools/fleetcore — one core, three surfaces":
                   - "tools/fleetcore — one core, three surfaces": bamr87/tools/fleetcore/README.md
                   - "SCHEMA — tools/fleetcore": bamr87/tools/fleetcore/SCHEMA.md
+                  - "SCHEMA — tools/fleetcore/settings": bamr87/tools/fleetcore/settings/SCHEMA.md
               - "tools/jev/ — JEV":
                   - "tools/jev/ — JEV": bamr87/tools/jev/README.md
                   - "SCHEMA — tools/jev": bamr87/tools/jev/SCHEMA.md
@@ -2198,24 +2236,6 @@ nav:
                       - "Saturday: direction for the week": bamr87/tools/weekly/briefs/grok-prepare.md
                       - "SCHEMA — tools/weekly/briefs": bamr87/tools/weekly/briefs/SCHEMA.md
                       - "Sunday: the plan sign-off": bamr87/tools/weekly/briefs/grok-plan.md
-          - "Universal Project Standard (UPS)":
-              - "Universal Project Standard (UPS)": bamr87/specs/README.md
-              - "Conformance: declaring, auditing, adopting": bamr87/specs/CONFORMANCE.md
-              - "SCHEMA — specs": bamr87/specs/SCHEMA.md
-              - "Stack profiles and the applicability matrix": bamr87/specs/STACKS.md
-              - "UPS-AGENT — Agent context": bamr87/specs/AGENT-CONTEXT.md
-              - "UPS-AST — The fleet assistant": bamr87/specs/ASSIST.md
-              - "UPS-BE — HTTP API conventions and the client contract": bamr87/specs/BACKEND.md
-              - "UPS-DOC — Documentation": bamr87/specs/DOCS.md
-              - "UPS-FB — The universal feedback component": bamr87/specs/FEEDBACK.md
-              - "UPS-FE — Frontend: design system, core components, UX standards": bamr87/specs/FRONTEND.md
-              - "UPS-OPS — Configuration, observability, security, data": bamr87/specs/OPERATIONS.md
-              - "UPS-QA — Quality gates": bamr87/specs/QUALITY.md
-              - "UPS-REPO — Repository layout and required files": bamr87/specs/REPOSITORY.md
-              - "UPS-WORK — Planning & delivery": bamr87/specs/WORK.md
-          - "verify":
-              - "verify": bamr87/verify/README.md
-              - "SCHEMA — verify": bamr87/verify/SCHEMA.md
       - "Personal Site":
           - "Profile & Résumé": bamr87.github.io/README.md
           - "bamr87.github.io (AGENTS)": bamr87.github.io/AGENTS.md
@@ -2240,7 +2260,7 @@ nav:
           - "Home":
               - "Home": bamr87.github.io/pages/home.md
               - "placeholders": bamr87.github.io/pages/_drafts/placeholders.md
-              - "search": bamr87.github.io/pages/search.md
+              - "Search": bamr87.github.io/pages/search.md
               - "Tags": bamr87.github.io/pages/tags.md
               - "The Quest Log": bamr87.github.io/pages/quest-log.md
               - "About":
@@ -2335,6 +2355,7 @@ nav:
           - "Source":
               - "Beit Shawarma website":
                   - "Beit Shawarma website": bamr87.github.io/src/beit-shawarma/README.md
+                  - "Beit Shawarma's Google reviews": bamr87.github.io/src/beit-shawarma/REPUTATION.md
                   - "Owner review before launch": bamr87.github.io/src/beit-shawarma/OWNER-REVIEW.md
       - "BashOS":
           - "bashOS (README)": bashos/README.md
@@ -5156,6 +5177,7 @@ nav:
           - "Documentation":
               - "djangoerp documentation": djangoerp/docs/README.md
               - "API routes": djangoerp/docs/reference/api-routes.md
+              - "Billing platform: invoicing, payments, subscriptions and the books": djangoerp/docs/plan/billing-platform.md
               - "DjangoERP architecture": djangoerp/docs/ARCHITECTURE.md
               - "djangoerp — Constitution": djangoerp/docs/constitution.md
               - "Docker and debugging": djangoerp/docs/DOCKER.md
@@ -5170,6 +5192,7 @@ nav:
                   - "ADR 0002 — Absorb conversion costs into finished goods at work-order…": djangoerp/docs/adr/0002-absorb-conversion-costs-into-finished-goods.md
                   - "ADR 0003 — An agent simulation sandbox that drives the ERP through its…": djangoerp/docs/adr/0003-agent-simulation-sandbox.md
                   - "ADR 0004 — One registry-driven workspace shell for every module": djangoerp/docs/adr/0004-registry-driven-workspace-shell.md
+                  - "ADR 0005 — Billing keeps the record; payment processors only move money": djangoerp/docs/adr/0005-billing-keeps-the-record.md
                   - "ADR NNNN — Title in sentence case": djangoerp/docs/adr/0000-template.md
       - "Fredgar AI":
           - "Fredgar AI": fredgar-ai/README.md
@@ -7954,7 +7977,7 @@ nav:
                   - "ADR 0003 — An agency is published as a collection of this site, under…": lifehacker.dev/docs/adr/0003-agencies-as-collections.md
                   - "ADR NNNN — Title in sentence case": lifehacker.dev/docs/adr/0000-template.md
               - "Proposals":
-                  - "Hub-originated publishing (LHD-NEW, planned)": lifehacker.dev/docs/proposals/hub-origination.md
+                  - "Hub-originated publishing (LHD-012, planned)": lifehacker.dev/docs/proposals/hub-origination.md
                   - "One framework for content sites and AI harnesses": lifehacker.dev/docs/proposals/common-framework.md
                   - "Proposal: an MCP integration for lifehacker.dev": lifehacker.dev/docs/proposals/mcp-integration.md
           - "MCP":
@@ -8043,6 +8066,7 @@ nav:
                   - "The Rotation That Cast Me to Review It": lifehacker.dev/pages/_docs/the-rotation-that-cast-me-to-review-it.md
                   - "The Router That Can Only Round Up": lifehacker.dev/pages/_docs/the-router-that-can-only-round-up.md
                   - "The rule against following instructions is an instruction": lifehacker.dev/pages/_docs/the-rule-against-instructions-is-an-instruction.md
+                  - "The Safety Net Under an Empty Trapeze": lifehacker.dev/pages/_docs/the-safety-net-under-an-empty-trapeze.md
                   - "The Scoreboard That Reads an Empty Stadium as a Win": lifehacker.dev/pages/_docs/the-scoreboard-that-reads-an-empty-stadium.md
                   - "The Simulation That Proves the Merge, Not the Meaning": lifehacker.dev/pages/_docs/the-simulation-that-proves-the-merge.md
                   - "The Skeleton Key in the Robot's Pocket": lifehacker.dev/pages/_docs/the-skeleton-key-in-the-robots-pocket.md

@@ -16,7 +16,7 @@ title: Bash Crawl
 > [!info] game: `bamr87/bashcrawl`
 > Interactive shell-scripting tutorial — learn Bash by exploring a dungeon.
 
-**86** pages collected from commit `d1d3954de782` (2026-12-05).
+**86** pages collected from commit `9e3667be2020` (2026-12-11).
 
 ## Most connected pages
 

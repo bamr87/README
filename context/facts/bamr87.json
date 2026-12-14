@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 311,
-    "fingerprint": "838fd85b68c56d75",
+    "file_count": 329,
+    "fingerprint": "da2770c845f487da",
     "path": "docs/bamr87",
     "present": true,
-    "total_bytes": 3772346
+    "total_bytes": 4298253
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -35,25 +35,18 @@
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.md",
-    "fingerprint": "66240fb22a32bc7e",
+    "fingerprint": "77535381aaac7175",
     "index": "bamr87/README.md",
-    "max_depth": 4,
-    "pages": 311,
+    "max_depth": 5,
+    "pages": 329,
     "present": true,
-    "sections": 45,
+    "sections": 47,
     "skipped": 0,
     "title": "Fleet Hub",
     "top_sections": [
       {
-        "index": "bamr87/changelog.d/README.md",
-        "pages": 2,
-        "path": "changelog.d",
-        "title": "changelog.d/ \u2014 pending changelog entries",
-        "type": "section"
-      },
-      {
         "index": "bamr87/compose/README.md",
-        "pages": 3,
+        "pages": 2,
         "path": "compose",
         "title": "compose/ \u2014 the hub's half of the fleet dev stack",
         "type": "section"
@@ -66,36 +59,15 @@
         "type": "section"
       },
       {
-        "index": "bamr87/diagrams/README.md",
-        "pages": 4,
-        "path": "diagrams",
-        "title": "diagrams/",
-        "type": "section"
-      },
-      {
         "index": "bamr87/docs/README.md",
-        "pages": 196,
+        "pages": 242,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
       },
       {
-        "index": "bamr87/evals/README.md",
-        "pages": 8,
-        "path": "evals",
-        "title": "evals",
-        "type": "section"
-      },
-      {
-        "index": "bamr87/features/README.md",
-        "pages": 4,
-        "path": "features",
-        "title": "features/",
-        "type": "section"
-      },
-      {
         "index": "bamr87/infra/README.md",
-        "pages": 9,
+        "pages": 14,
         "path": "infra",
         "title": "Infrastructure",
         "type": "section"
@@ -123,7 +95,7 @@
       },
       {
         "index": "bamr87/tools/README.md",
-        "pages": 40,
+        "pages": 42,
         "path": "tools",
         "title": "tools/",
         "type": "section"
@@ -144,7 +116,7 @@
   },
   "rollups": {
     "categories": {
-      "bamr87": 311
+      "bamr87": 329
     },
     "code_languages": [
       "bash",
@@ -152,11 +124,11 @@
       "yaml",
       "plaintext",
       "json",
-      "markdown",
       "console",
+      "markdown",
       "python"
     ],
-    "indexed_documents": 311,
+    "indexed_documents": 329,
     "top_tags": [
       "claude-code",
       "governance",
@@ -174,7 +146,7 @@
       "github-actions",
       "code-review"
     ],
-    "total_words": 580104
+    "total_words": 666796
   },
   "schema_version": "1.0",
   "signals": {
@@ -198,19 +170,15 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 196,
+        "doc_count": 242,
         "name": "docs"
       },
       {
-        "doc_count": 40,
+        "doc_count": 42,
         "name": "tools"
       },
       {
         "doc_count": 14,
-        "name": "specs"
-      },
-      {
-        "doc_count": 9,
         "name": "infra"
       },
       {
@@ -222,20 +190,16 @@
         "name": "_data"
       },
       {
-        "doc_count": 8,
-        "name": "evals"
-      },
-      {
-        "doc_count": 4,
-        "name": "diagrams"
-      },
-      {
-        "doc_count": 4,
-        "name": "features"
-      },
-      {
-        "doc_count": 3,
+        "doc_count": 2,
         "name": "compose"
+      },
+      {
+        "doc_count": 2,
+        "name": "projects"
+      },
+      {
+        "doc_count": 2,
+        "name": "schemas"
       }
     ]
   }

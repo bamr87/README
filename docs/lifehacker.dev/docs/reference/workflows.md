@@ -16,7 +16,7 @@ How the workflows fit together (the tiers, the one required check, the autonomy 
 | --- | --- | --- | --- | --- |
 | [`agent-review.yml`](../../dot-github/workflows/agent-review.yml) | agent-review | manual · cron `10 14 1 * *` | `AGENT_REVIEW_ENABLED` | the routine that reviews + evaluates the agents & skills |
 | [`auto-fix.yml`](../../dot-github/workflows/auto-fix.yml) | auto-fix | after `pipeline` | `AUTO_FIX_ENABLED` | try to fix a failing CONTENT PR, escalate to a human if stuck |
-| [`auto-merge.yml`](../../dot-github/workflows/auto-merge.yml) | auto-merge | after `pipeline` · cron `13 6 * * *` · manual | `AUTO_MERGE_ENABLED` | merge green BOT PRs automatically (gated, narrowly scoped) |
+| [`auto-merge.yml`](../../dot-github/workflows/auto-merge.yml) | auto-merge | after `pipeline`, `site-quality` · cron `13 6 * * *` · manual | `AUTO_MERGE_ENABLED` | merge green BOT PRs automatically (gated, narrowly scoped) |
 | [`auto-update.yml`](../../dot-github/workflows/auto-update.yml) | auto-update | after `pipeline` · cron `43 6 * * *` · manual | `AUTO_UPDATE_ENABLED` | keep open content PRs mergeable with main (conflict killer) |
 | [`ci.yml`](../../dot-github/workflows/ci.yml) | CI | `pull_request` · `push` | — | Adopted from bamr87/bamr87 via standardize-fanout.yml. |
 | [`conformance.yml`](../../dot-github/workflows/conformance.yml) | Conformance | `pull_request` · `push` | — | Adopted from bamr87/bamr87 via standardize-fanout (artifact `conformance`). |

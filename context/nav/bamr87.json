@@ -5,18 +5,18 @@
   "title": "Fleet Hub",
   "corpus": "docs/bamr87",
   "counts": {
-    "pages": 311,
-    "sections": 45,
-    "max_depth": 4,
+    "pages": 329,
+    "sections": 47,
+    "max_depth": 5,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "66240fb22a32bc7e",
+  "fingerprint": "77535381aaac7175",
   "tree": {
     "type": "section",
     "title": "Fleet Hub",
     "index": "bamr87/README.md",
-    "pages": 311,
+    "pages": 329,
     "children": [
       {
         "type": "page",
@@ -69,32 +69,10 @@
       },
       {
         "type": "section",
-        "title": "changelog.d/ \u2014 pending changelog entries",
-        "rel": "changelog.d",
-        "index": "bamr87/changelog.d/README.md",
-        "pages": 2,
-        "children": [
-          {
-            "type": "page",
-            "title": "changelog.d/ \u2014 pending changelog entries",
-            "path": "bamr87/changelog.d/README.md",
-            "rel": "changelog.d/README.md",
-            "is_index": true
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 changelog.d",
-            "path": "bamr87/changelog.d/SCHEMA.md",
-            "rel": "changelog.d/SCHEMA.md"
-          }
-        ]
-      },
-      {
-        "type": "section",
         "title": "compose/ \u2014 the hub's half of the fleet dev stack",
         "rel": "compose",
         "index": "bamr87/compose/README.md",
-        "pages": 3,
+        "pages": 2,
         "children": [
           {
             "type": "page",
@@ -108,13 +86,6 @@
             "title": "SCHEMA \u2014 compose",
             "path": "bamr87/compose/SCHEMA.md",
             "rel": "compose/SCHEMA.md"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 compose/initdb",
-            "path": "bamr87/compose/initdb/SCHEMA.md",
-            "rel": "compose/initdb/SCHEMA.md",
-            "folder": "compose/initdb"
           }
         ]
       },
@@ -207,54 +178,10 @@
       },
       {
         "type": "section",
-        "title": "diagrams/",
-        "rel": "diagrams",
-        "index": "bamr87/diagrams/README.md",
-        "pages": 4,
-        "children": [
-          {
-            "type": "page",
-            "title": "diagrams/",
-            "path": "bamr87/diagrams/README.md",
-            "rel": "diagrams/README.md",
-            "is_index": true
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 diagrams",
-            "path": "bamr87/diagrams/SCHEMA.md",
-            "rel": "diagrams/SCHEMA.md"
-          },
-          {
-            "type": "section",
-            "title": "diagrams/pipeline-map/",
-            "rel": "diagrams/pipeline-map",
-            "index": "bamr87/diagrams/pipeline-map/README.md",
-            "pages": 2,
-            "children": [
-              {
-                "type": "page",
-                "title": "diagrams/pipeline-map/",
-                "path": "bamr87/diagrams/pipeline-map/README.md",
-                "rel": "diagrams/pipeline-map/README.md",
-                "is_index": true
-              },
-              {
-                "type": "page",
-                "title": "SCHEMA \u2014 diagrams/pipeline-map",
-                "path": "bamr87/diagrams/pipeline-map/SCHEMA.md",
-                "rel": "diagrams/pipeline-map/SCHEMA.md"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "section",
         "title": "Documentation",
         "rel": "docs",
         "index": "bamr87/docs/README.md",
-        "pages": 196,
+        "pages": 242,
         "children": [
           {
             "type": "page",
@@ -280,6 +207,12 @@
             "title": "AI Integration \u2014 surfaces, auth, and the loops",
             "path": "bamr87/docs/AI-INTEGRATION.md",
             "rel": "docs/AI-INTEGRATION.md"
+          },
+          {
+            "type": "page",
+            "title": "AI models \u2014 switching a provider without regression",
+            "path": "bamr87/docs/AI-MODELS.md",
+            "rel": "docs/AI-MODELS.md"
           },
           {
             "type": "page",
@@ -373,6 +306,12 @@
           },
           {
             "type": "page",
+            "title": "DNS \u2014 bamr87.com, and moving it from Squarespace to Azure DNS",
+            "path": "bamr87/docs/DNS.md",
+            "rel": "docs/DNS.md"
+          },
+          {
+            "type": "page",
             "title": "DOCKER \u2014 one standard for every Dockerfile and compose file in the fleet",
             "path": "bamr87/docs/DOCKER.md",
             "rel": "docs/DOCKER.md"
@@ -451,6 +390,12 @@
           },
           {
             "type": "page",
+            "title": "Game Evolution",
+            "path": "bamr87/docs/GAME-EVOLUTION.md",
+            "rel": "docs/GAME-EVOLUTION.md"
+          },
+          {
+            "type": "page",
             "title": "Harness Engineering \u2014 the six-layer architecture, mapped onto this\u2026",
             "path": "bamr87/docs/HARNESS.md",
             "rel": "docs/HARNESS.md"
@@ -466,6 +411,12 @@
             "title": "Harness refinement \u2014 the Harness\u00b2 method on the hub's own loops",
             "path": "bamr87/docs/HARNESS-REFINEMENT.md",
             "rel": "docs/HARNESS-REFINEMENT.md"
+          },
+          {
+            "type": "page",
+            "title": "Hosting \u2014 the platform on Google Cloud, entered through the main site",
+            "path": "bamr87/docs/HOSTING.md",
+            "rel": "docs/HOSTING.md"
           },
           {
             "type": "page",
@@ -523,6 +474,12 @@
           },
           {
             "type": "page",
+            "title": "Orchestration \u2014 every loop in one record, and the console as the one\u2026",
+            "path": "bamr87/docs/ORCHESTRATION.md",
+            "rel": "docs/ORCHESTRATION.md"
+          },
+          {
+            "type": "page",
             "title": "Outcome learning",
             "path": "bamr87/docs/LEARNING.md",
             "rel": "docs/LEARNING.md"
@@ -538,6 +495,12 @@
             "title": "PR queue",
             "path": "bamr87/docs/PR-QUEUE.md",
             "rel": "docs/PR-QUEUE.md"
+          },
+          {
+            "type": "page",
+            "title": "QA Lead: prior art and the build-vs-adopt decision",
+            "path": "bamr87/docs/qa-lead-prior-art.md",
+            "rel": "docs/qa-lead-prior-art.md"
           },
           {
             "type": "page",
@@ -574,6 +537,12 @@
             "title": "SCHEMA-FRAMEWORK \u2014 Pyramid Schema across the fleet",
             "path": "bamr87/docs/SCHEMA-FRAMEWORK.md",
             "rel": "docs/SCHEMA-FRAMEWORK.md"
+          },
+          {
+            "type": "page",
+            "title": "SDLC",
+            "path": "bamr87/docs/SDLC.md",
+            "rel": "docs/SDLC.md"
           },
           {
             "type": "page",
@@ -634,6 +603,12 @@
             "title": "The fleet graph",
             "path": "bamr87/docs/FLEET-GRAPH.md",
             "rel": "docs/FLEET-GRAPH.md"
+          },
+          {
+            "type": "page",
+            "title": "The local coding model",
+            "path": "bamr87/docs/LOCAL-MODEL.md",
+            "rel": "docs/LOCAL-MODEL.md"
           },
           {
             "type": "page",
@@ -886,7 +861,7 @@
             "title": "Amendments \u2014 bamr87",
             "rel": "docs/amendments",
             "index": "bamr87/docs/amendments/README.md",
-            "pages": 46,
+            "pages": 51,
             "children": [
               {
                 "type": "page",
@@ -1143,6 +1118,36 @@
               },
               {
                 "type": "page",
+                "title": "0042 \u2014 Value enters JEV as advisory input: time value, value vectors\u2026",
+                "path": "bamr87/docs/amendments/0042-jevv-value-layer.md",
+                "rel": "docs/amendments/0042-jevv-value-layer.md"
+              },
+              {
+                "type": "page",
+                "title": "0043 \u2014 Only constitution and amendment changes wait for the maintainer",
+                "path": "bamr87/docs/amendments/0043-merge-gate-constitution-only.md",
+                "rel": "docs/amendments/0043-merge-gate-constitution-only.md"
+              },
+              {
+                "type": "page",
+                "title": "0044 \u2014 A local executor: a runner on an enrolled node may execute a\u2026",
+                "path": "bamr87/docs/amendments/0044-local-executor.md",
+                "rel": "docs/amendments/0044-local-executor.md"
+              },
+              {
+                "type": "page",
+                "title": "0045 \u2014 Terraform is the infrastructure-as-code foundation for every\u2026",
+                "path": "bamr87/docs/amendments/0045-terraform-iac-foundation.md",
+                "rel": "docs/amendments/0045-terraform-iac-foundation.md"
+              },
+              {
+                "type": "page",
+                "title": "0046 \u2014 The hub's standard, feature index, changelog fragments\u2026",
+                "path": "bamr87/docs/amendments/0046-root-cleanup.md",
+                "rel": "docs/amendments/0046-root-cleanup.md"
+              },
+              {
+                "type": "page",
                 "title": "NNNN \u2014 Title of the amendment",
                 "path": "bamr87/docs/amendments/0000-template.md",
                 "rel": "docs/amendments/0000-template.md"
@@ -1182,7 +1187,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "bamr87/docs/adr/README.md",
-            "pages": 23,
+            "pages": 30,
             "children": [
               {
                 "type": "page",
@@ -1301,15 +1306,57 @@
               },
               {
                 "type": "page",
+                "title": "ADR 0019 \u2014 AI providers are switchable without regression: a class\u2026",
+                "path": "bamr87/docs/adr/0019-ai-providers-switchable-without-regression.md",
+                "rel": "docs/adr/0019-ai-providers-switchable-without-regression.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0020 \u2014 The platform is hosted on Google Cloud and entered through\u2026",
+                "path": "bamr87/docs/adr/0020-platform-on-google-cloud.md",
+                "rel": "docs/adr/0020-platform-on-google-cloud.md"
+              },
+              {
+                "type": "page",
                 "title": "ADR 0021 \u2014 One settings framework: every setting declared once as a\u2026",
                 "path": "bamr87/docs/adr/0021-one-settings-framework.md",
                 "rel": "docs/adr/0021-one-settings-framework.md"
               },
               {
                 "type": "page",
-                "title": "ADR 0023 \u2014 The edge-only Mac: the Mac runs no containers, x870e holds\u2026",
+                "title": "ADR 0022 \u2014 A home-grown coding model on the x870e node: the fleet owns\u2026",
+                "path": "bamr87/docs/adr/0022-home-grown-local-coding-model.md",
+                "rel": "docs/adr/0022-home-grown-local-coding-model.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0023 \u2014 The edge-only Mac: the Mac runs no standing containers\u2026",
                 "path": "bamr87/docs/adr/0023-edge-only-mac.md",
                 "rel": "docs/adr/0023-edge-only-mac.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0024 \u2014 LangChain in the harness: one contract-bound adapter for the\u2026",
+                "path": "bamr87/docs/adr/0024-langchain-in-the-harness.md",
+                "rel": "docs/adr/0024-langchain-in-the-harness.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0025 \u2014 One orchestration plane: every loop in one record, one write\u2026",
+                "path": "bamr87/docs/adr/0025-one-orchestration-plane.md",
+                "rel": "docs/adr/0025-one-orchestration-plane.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0026 \u2014 One fleet launcher: one port map, the core as the only hub\u2026",
+                "path": "bamr87/docs/adr/0026-one-fleet-launcher.md",
+                "rel": "docs/adr/0026-one-fleet-launcher.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0027 \u2014 FreeHand on the local model: every agent run moves to the\u2026",
+                "path": "bamr87/docs/adr/0027-freehand-in-the-harness.md",
+                "rel": "docs/adr/0027-freehand-in-the-harness.md"
               },
               {
                 "type": "page",
@@ -1329,7 +1376,7 @@
             "type": "section",
             "title": "Assets",
             "rel": "docs/assets",
-            "pages": 2,
+            "pages": 4,
             "children": [
               {
                 "type": "page",
@@ -1338,11 +1385,150 @@
                 "rel": "docs/assets/SCHEMA.md"
               },
               {
+                "type": "section",
+                "title": "Guides",
+                "rel": "docs/assets/guides",
+                "pages": 3,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "SCHEMA \u2014 docs/assets/guides",
+                    "path": "bamr87/docs/assets/guides/SCHEMA.md",
+                    "rel": "docs/assets/guides/SCHEMA.md"
+                  },
+                  {
+                    "type": "section",
+                    "title": "SDLC guide screenshots",
+                    "rel": "docs/assets/guides/SDLC",
+                    "index": "bamr87/docs/assets/guides/SDLC/README.md",
+                    "pages": 2,
+                    "children": [
+                      {
+                        "type": "page",
+                        "title": "SDLC guide screenshots",
+                        "path": "bamr87/docs/assets/guides/SDLC/README.md",
+                        "rel": "docs/assets/guides/SDLC/README.md",
+                        "is_index": true
+                      },
+                      {
+                        "type": "page",
+                        "title": "SCHEMA \u2014 SDLC",
+                        "path": "bamr87/docs/assets/guides/SDLC/SCHEMA.md",
+                        "rel": "docs/assets/guides/SDLC/SCHEMA.md"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "docs/changelog.d/ \u2014 pending changelog entries",
+            "rel": "docs/changelog.d",
+            "index": "bamr87/docs/changelog.d/README.md",
+            "pages": 2,
+            "children": [
+              {
                 "type": "page",
-                "title": "SCHEMA \u2014 docs/assets/guides",
-                "path": "bamr87/docs/assets/guides/SCHEMA.md",
-                "rel": "docs/assets/guides/SCHEMA.md",
-                "folder": "docs/assets/guides"
+                "title": "docs/changelog.d/ \u2014 pending changelog entries",
+                "path": "bamr87/docs/changelog.d/README.md",
+                "rel": "docs/changelog.d/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 changelog.d",
+                "path": "bamr87/docs/changelog.d/SCHEMA.md",
+                "rel": "docs/changelog.d/SCHEMA.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "docs/diagrams/",
+            "rel": "docs/diagrams",
+            "index": "bamr87/docs/diagrams/README.md",
+            "pages": 4,
+            "children": [
+              {
+                "type": "page",
+                "title": "docs/diagrams/",
+                "path": "bamr87/docs/diagrams/README.md",
+                "rel": "docs/diagrams/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 diagrams",
+                "path": "bamr87/docs/diagrams/SCHEMA.md",
+                "rel": "docs/diagrams/SCHEMA.md"
+              },
+              {
+                "type": "section",
+                "title": "docs/diagrams/pipeline-map/",
+                "rel": "docs/diagrams/pipeline-map",
+                "index": "bamr87/docs/diagrams/pipeline-map/README.md",
+                "pages": 2,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "docs/diagrams/pipeline-map/",
+                    "path": "bamr87/docs/diagrams/pipeline-map/README.md",
+                    "rel": "docs/diagrams/pipeline-map/README.md",
+                    "is_index": true
+                  },
+                  {
+                    "type": "page",
+                    "title": "SCHEMA \u2014 docs/diagrams/pipeline-map",
+                    "path": "bamr87/docs/diagrams/pipeline-map/SCHEMA.md",
+                    "rel": "docs/diagrams/pipeline-map/SCHEMA.md"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "docs/features/",
+            "rel": "docs/features",
+            "index": "bamr87/docs/features/README.md",
+            "pages": 4,
+            "children": [
+              {
+                "type": "page",
+                "title": "docs/features/",
+                "path": "bamr87/docs/features/README.md",
+                "rel": "docs/features/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 features",
+                "path": "bamr87/docs/features/SCHEMA.md",
+                "rel": "docs/features/SCHEMA.md"
+              },
+              {
+                "type": "section",
+                "title": "docs/features/features.d/ \u2014 pending feature entries",
+                "rel": "docs/features/features.d",
+                "index": "bamr87/docs/features/features.d/README.md",
+                "pages": 2,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "docs/features/features.d/ \u2014 pending feature entries",
+                    "path": "bamr87/docs/features/features.d/README.md",
+                    "rel": "docs/features/features.d/README.md",
+                    "is_index": true
+                  },
+                  {
+                    "type": "page",
+                    "title": "SCHEMA \u2014 docs/features/features.d",
+                    "path": "bamr87/docs/features/features.d/SCHEMA.md",
+                    "rel": "docs/features/features.d/SCHEMA.md"
+                  }
+                ]
               }
             ]
           },
@@ -1507,112 +1693,98 @@
                 "rel": "docs/research/2026-11-10-vs-sonic-pi-deep-dive.md"
               }
             ]
-          }
-        ]
-      },
-      {
-        "type": "section",
-        "title": "evals",
-        "rel": "evals",
-        "index": "bamr87/evals/README.md",
-        "pages": 8,
-        "children": [
-          {
-            "type": "page",
-            "title": "evals",
-            "path": "bamr87/evals/README.md",
-            "rel": "evals/README.md",
-            "is_index": true
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 console-assist",
-            "path": "bamr87/evals/console-assist/SCHEMA.md",
-            "rel": "evals/console-assist/SCHEMA.md",
-            "folder": "evals/console-assist"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 evals",
-            "path": "bamr87/evals/SCHEMA.md",
-            "rel": "evals/SCHEMA.md"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 jev-classify",
-            "path": "bamr87/evals/jev-classify/SCHEMA.md",
-            "rel": "evals/jev-classify/SCHEMA.md",
-            "folder": "evals/jev-classify"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 jev-merge-judge",
-            "path": "bamr87/evals/jev-merge-judge/SCHEMA.md",
-            "rel": "evals/jev-merge-judge/SCHEMA.md",
-            "folder": "evals/jev-merge-judge"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 jev-tier1-local",
-            "path": "bamr87/evals/jev-tier1-local/SCHEMA.md",
-            "rel": "evals/jev-tier1-local/SCHEMA.md",
-            "folder": "evals/jev-tier1-local"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 pr-ai-analysis",
-            "path": "bamr87/evals/pr-ai-analysis/SCHEMA.md",
-            "rel": "evals/pr-ai-analysis/SCHEMA.md",
-            "folder": "evals/pr-ai-analysis"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 t1-intake",
-            "path": "bamr87/evals/t1-intake/SCHEMA.md",
-            "rel": "evals/t1-intake/SCHEMA.md",
-            "folder": "evals/t1-intake"
-          }
-        ]
-      },
-      {
-        "type": "section",
-        "title": "features/",
-        "rel": "features",
-        "index": "bamr87/features/README.md",
-        "pages": 4,
-        "children": [
-          {
-            "type": "page",
-            "title": "features/",
-            "path": "bamr87/features/README.md",
-            "rel": "features/README.md",
-            "is_index": true
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 features",
-            "path": "bamr87/features/SCHEMA.md",
-            "rel": "features/SCHEMA.md"
           },
           {
             "type": "section",
-            "title": "features/features.d/ \u2014 pending feature entries",
-            "rel": "features/features.d",
-            "index": "bamr87/features/features.d/README.md",
-            "pages": 2,
+            "title": "Universal Project Standard (UPS)",
+            "rel": "docs/specs",
+            "index": "bamr87/docs/specs/README.md",
+            "pages": 14,
             "children": [
               {
                 "type": "page",
-                "title": "features/features.d/ \u2014 pending feature entries",
-                "path": "bamr87/features/features.d/README.md",
-                "rel": "features/features.d/README.md",
+                "title": "Universal Project Standard (UPS)",
+                "path": "bamr87/docs/specs/README.md",
+                "rel": "docs/specs/README.md",
                 "is_index": true
               },
               {
                 "type": "page",
-                "title": "SCHEMA \u2014 features/features.d",
-                "path": "bamr87/features/features.d/SCHEMA.md",
-                "rel": "features/features.d/SCHEMA.md"
+                "title": "Conformance: declaring, auditing, adopting",
+                "path": "bamr87/docs/specs/CONFORMANCE.md",
+                "rel": "docs/specs/CONFORMANCE.md"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 specs",
+                "path": "bamr87/docs/specs/SCHEMA.md",
+                "rel": "docs/specs/SCHEMA.md"
+              },
+              {
+                "type": "page",
+                "title": "Stack profiles and the applicability matrix",
+                "path": "bamr87/docs/specs/STACKS.md",
+                "rel": "docs/specs/STACKS.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-AGENT \u2014 Agent context",
+                "path": "bamr87/docs/specs/AGENT-CONTEXT.md",
+                "rel": "docs/specs/AGENT-CONTEXT.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-AST \u2014 The fleet assistant",
+                "path": "bamr87/docs/specs/ASSIST.md",
+                "rel": "docs/specs/ASSIST.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-BE \u2014 HTTP API conventions and the client contract",
+                "path": "bamr87/docs/specs/BACKEND.md",
+                "rel": "docs/specs/BACKEND.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-DOC \u2014 Documentation",
+                "path": "bamr87/docs/specs/DOCS.md",
+                "rel": "docs/specs/DOCS.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-FB \u2014 The universal feedback component",
+                "path": "bamr87/docs/specs/FEEDBACK.md",
+                "rel": "docs/specs/FEEDBACK.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-FE \u2014 Frontend: design system, core components, UX standards",
+                "path": "bamr87/docs/specs/FRONTEND.md",
+                "rel": "docs/specs/FRONTEND.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-OPS \u2014 Configuration, observability, security, data",
+                "path": "bamr87/docs/specs/OPERATIONS.md",
+                "rel": "docs/specs/OPERATIONS.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-QA \u2014 Quality gates",
+                "path": "bamr87/docs/specs/QUALITY.md",
+                "rel": "docs/specs/QUALITY.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-REPO \u2014 Repository layout and required files",
+                "path": "bamr87/docs/specs/REPOSITORY.md",
+                "rel": "docs/specs/REPOSITORY.md"
+              },
+              {
+                "type": "page",
+                "title": "UPS-WORK \u2014 Planning & delivery",
+                "path": "bamr87/docs/specs/WORK.md",
+                "rel": "docs/specs/WORK.md"
               }
             ]
           }
@@ -1623,7 +1795,7 @@
         "title": "Infrastructure",
         "rel": "infra",
         "index": "bamr87/infra/README.md",
-        "pages": 9,
+        "pages": 14,
         "children": [
           {
             "type": "page",
@@ -1686,6 +1858,49 @@
                     "rel": "infra/azure/portal/SCHEMA.md"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "infra/gcp \u2014 the platform on Google Cloud",
+            "rel": "infra/gcp",
+            "index": "bamr87/infra/gcp/README.md",
+            "pages": 5,
+            "children": [
+              {
+                "type": "page",
+                "title": "infra/gcp \u2014 the platform on Google Cloud",
+                "path": "bamr87/infra/gcp/README.md",
+                "rel": "infra/gcp/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 infra/gcp",
+                "path": "bamr87/infra/gcp/SCHEMA.md",
+                "rel": "infra/gcp/SCHEMA.md"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 infra/gcp/dev",
+                "path": "bamr87/infra/gcp/dev/SCHEMA.md",
+                "rel": "infra/gcp/dev/SCHEMA.md",
+                "folder": "infra/gcp/dev"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 infra/gcp/foundation",
+                "path": "bamr87/infra/gcp/foundation/SCHEMA.md",
+                "rel": "infra/gcp/foundation/SCHEMA.md",
+                "folder": "infra/gcp/foundation"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 infra/gcp/node",
+                "path": "bamr87/infra/gcp/node/SCHEMA.md",
+                "rel": "infra/gcp/node/SCHEMA.md",
+                "folder": "infra/gcp/node"
               }
             ]
           },
@@ -1846,7 +2061,7 @@
         "title": "tools/",
         "rel": "tools",
         "index": "bamr87/tools/README.md",
-        "pages": 40,
+        "pages": 42,
         "children": [
           {
             "type": "page",
@@ -1861,13 +2076,6 @@
             "path": "bamr87/tools/fleet/SCHEMA.md",
             "rel": "tools/fleet/SCHEMA.md",
             "folder": "tools/fleet"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 observability",
-            "path": "bamr87/tools/observability/SCHEMA.md",
-            "rel": "tools/observability/SCHEMA.md",
-            "folder": "tools/observability"
           },
           {
             "type": "page",
@@ -2012,10 +2220,31 @@
           },
           {
             "type": "section",
+            "title": "Observability",
+            "rel": "tools/observability",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "Prometheus",
+                "path": "bamr87/tools/observability/prometheus/scrape.d/README.md",
+                "rel": "tools/observability/prometheus/scrape.d/README.md",
+                "folder": "tools/observability/prometheus"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 observability",
+                "path": "bamr87/tools/observability/SCHEMA.md",
+                "rel": "tools/observability/SCHEMA.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
             "title": "tools/fleetcore \u2014 one core, three surfaces",
             "rel": "tools/fleetcore",
             "index": "bamr87/tools/fleetcore/README.md",
-            "pages": 2,
+            "pages": 3,
             "children": [
               {
                 "type": "page",
@@ -2029,6 +2258,13 @@
                 "title": "SCHEMA \u2014 tools/fleetcore",
                 "path": "bamr87/tools/fleetcore/SCHEMA.md",
                 "rel": "tools/fleetcore/SCHEMA.md"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/fleetcore/settings",
+                "path": "bamr87/tools/fleetcore/settings/SCHEMA.md",
+                "rel": "tools/fleetcore/settings/SCHEMA.md",
+                "folder": "tools/fleetcore/settings"
               }
             ]
           },
@@ -2223,122 +2459,6 @@
                 ]
               }
             ]
-          }
-        ]
-      },
-      {
-        "type": "section",
-        "title": "Universal Project Standard (UPS)",
-        "rel": "specs",
-        "index": "bamr87/specs/README.md",
-        "pages": 14,
-        "children": [
-          {
-            "type": "page",
-            "title": "Universal Project Standard (UPS)",
-            "path": "bamr87/specs/README.md",
-            "rel": "specs/README.md",
-            "is_index": true
-          },
-          {
-            "type": "page",
-            "title": "Conformance: declaring, auditing, adopting",
-            "path": "bamr87/specs/CONFORMANCE.md",
-            "rel": "specs/CONFORMANCE.md"
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 specs",
-            "path": "bamr87/specs/SCHEMA.md",
-            "rel": "specs/SCHEMA.md"
-          },
-          {
-            "type": "page",
-            "title": "Stack profiles and the applicability matrix",
-            "path": "bamr87/specs/STACKS.md",
-            "rel": "specs/STACKS.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-AGENT \u2014 Agent context",
-            "path": "bamr87/specs/AGENT-CONTEXT.md",
-            "rel": "specs/AGENT-CONTEXT.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-AST \u2014 The fleet assistant",
-            "path": "bamr87/specs/ASSIST.md",
-            "rel": "specs/ASSIST.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-BE \u2014 HTTP API conventions and the client contract",
-            "path": "bamr87/specs/BACKEND.md",
-            "rel": "specs/BACKEND.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-DOC \u2014 Documentation",
-            "path": "bamr87/specs/DOCS.md",
-            "rel": "specs/DOCS.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-FB \u2014 The universal feedback component",
-            "path": "bamr87/specs/FEEDBACK.md",
-            "rel": "specs/FEEDBACK.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-FE \u2014 Frontend: design system, core components, UX standards",
-            "path": "bamr87/specs/FRONTEND.md",
-            "rel": "specs/FRONTEND.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-OPS \u2014 Configuration, observability, security, data",
-            "path": "bamr87/specs/OPERATIONS.md",
-            "rel": "specs/OPERATIONS.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-QA \u2014 Quality gates",
-            "path": "bamr87/specs/QUALITY.md",
-            "rel": "specs/QUALITY.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-REPO \u2014 Repository layout and required files",
-            "path": "bamr87/specs/REPOSITORY.md",
-            "rel": "specs/REPOSITORY.md"
-          },
-          {
-            "type": "page",
-            "title": "UPS-WORK \u2014 Planning & delivery",
-            "path": "bamr87/specs/WORK.md",
-            "rel": "specs/WORK.md"
-          }
-        ]
-      },
-      {
-        "type": "section",
-        "title": "verify",
-        "rel": "verify",
-        "index": "bamr87/verify/README.md",
-        "pages": 2,
-        "children": [
-          {
-            "type": "page",
-            "title": "verify",
-            "path": "bamr87/verify/README.md",
-            "rel": "verify/README.md",
-            "is_index": true
-          },
-          {
-            "type": "page",
-            "title": "SCHEMA \u2014 verify",
-            "path": "bamr87/verify/SCHEMA.md",
-            "rel": "verify/SCHEMA.md"
           }
         ]
       }

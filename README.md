@@ -45,17 +45,17 @@ Every governed directory carries a `SCHEMA.md` (structure table + rules), mirror
 | [bashcrawl](context/cards/bashcrawl.md) | game | active | 86 | 16 | Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. |
 | [scripts](context/cards/scripts.md) | tooling | active | 25 | 5 | Automation scripts for forking, linting, stashing, and project management across the fleet. |
 | [OverTheWire-website](context/cards/OverTheWire-website.md) | site | active | 232 | 17 | OverTheWire wargame guides and security-challenge documentation (external reference corpus). |
-| [bamr87](context/cards/bamr87.md) | hub | active | 311 | 45 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
-| [bamr87.github.io](context/cards/bamr87.github.io.md) | site | active | 98 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
+| [bamr87](context/cards/bamr87.md) | hub | active | 329 | 47 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
+| [bamr87.github.io](context/cards/bamr87.github.io.md) | site | active | 99 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
 | [bashos](context/cards/bashos.md) | tooling | active | 2689 | 78 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
 | [cv-pro](context/cards/cv-pro.md) | app | active | 33 | 6 | CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the R… |
-| [djangoerp](context/cards/djangoerp.md) | app | active | 23 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
+| [djangoerp](context/cards/djangoerp.md) | app | active | 25 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
 | [fredgar-ai](context/cards/fredgar-ai.md) | app | active | 40 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
 | [githubai](context/cards/githubai.md) | tooling | active | 56 | 10 | Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut re… |
 | [gitorio](context/cards/gitorio.md) | app | active | 145 | 37 | Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude … |
 | [godotgo](context/cards/godotgo.md) | game | active | 35 | 7 | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the s… |
 | [law-ai](context/cards/law-ai.md) | app | active | 309 | 75 | Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first vi… |
-| [lifehacker.dev](context/cards/lifehacker.dev.md) | site | active | 2190 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
+| [lifehacker.dev](context/cards/lifehacker.dev.md) | site | active | 2191 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
 | [ocrmd](context/cards/ocrmd.md) | tooling | active | 31 | 4 | Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-te… |
 | [outbox](context/cards/outbox.md) | tooling | active | 23 | 4 | Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay… |
 | [rewind-arcade](context/cards/rewind-arcade.md) | game | active | 81 | 12 | Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. |

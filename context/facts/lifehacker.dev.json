@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 2190,
-    "fingerprint": "28557d0804941938",
+    "file_count": 2191,
+    "fingerprint": "9368259990f2cfaf",
     "path": "docs/lifehacker.dev",
     "present": true,
-    "total_bytes": 22328960
+    "total_bytes": 22349923
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,10 +36,10 @@
   ],
   "navigation": {
     "browse": "docs/browse/lifehacker.dev.md",
-    "fingerprint": "8f9d07640dda39df",
+    "fingerprint": "0932fdcea92186cb",
     "index": "lifehacker.dev/index.md",
     "max_depth": 6,
-    "pages": 2186,
+    "pages": 2187,
     "present": true,
     "sections": 231,
     "skipped": 4,
@@ -68,7 +68,7 @@
       },
       {
         "index": null,
-        "pages": 328,
+        "pages": 329,
         "path": "pages",
         "title": "Pages",
         "type": "section"
@@ -96,7 +96,7 @@
   },
   "rollups": {
     "categories": {
-      "lifehacker.dev": 2190
+      "lifehacker.dev": 2191
     },
     "code_languages": [
       "console",
@@ -108,7 +108,7 @@
       "json",
       "python"
     ],
-    "indexed_documents": 2190,
+    "indexed_documents": 2191,
     "top_tags": [
       "cybersecurity",
       "security",
@@ -126,7 +126,7 @@
       "europe",
       "literature"
     ],
-    "total_words": 3060752
+    "total_words": 3063928
   },
   "schema_version": "1.0",
   "signals": {
@@ -154,7 +154,7 @@
         "name": "agencies"
       },
       {
-        "doc_count": 328,
+        "doc_count": 329,
         "name": "pages"
       },
       {

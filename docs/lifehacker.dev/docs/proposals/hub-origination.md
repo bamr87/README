@@ -2,9 +2,9 @@
 source_file: docs/proposals/hub-origination.md
 source_repo: bamr87/lifehacker.dev
 source_url: https://github.com/bamr87/lifehacker.dev/blob/main/docs/proposals/hub-origination.md
-title: Hub-originated publishing (LHD-NEW, planned)
+title: Hub-originated publishing (LHD-012, planned)
 ---
-# Hub-originated publishing (LHD-NEW, planned)
+# Hub-originated publishing (LHD-012, planned)
 
 > Proposal: originate lifehacker.dev articles from reviewed entries in the hub's writing section instead of this repo's own backlog; autonomous publishing is held until that intake is built.
 
