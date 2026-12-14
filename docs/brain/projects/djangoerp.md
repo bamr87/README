@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 23
+pages: 25
 repo: bamr87/djangoerp
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Django ERP
 > [!info] app: `bamr87/djangoerp`
 > Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning.
 
-**23** pages collected from commit `47a4a958b5c0` (2026-11-27).
+**25** pages collected from commit `ab8e3c7c1568` (2026-12-07).
 
 ## Most connected pages
 
@@ -24,11 +24,11 @@ title: Django ERP
 - [[djangoerp/AGENTS|djangoerp]]
 - [[djangoerp/PRD|PRD — djangoerp]]
 - [[djangoerp/docs/ARCHITECTURE|DjangoERP architecture]]
+- [[djangoerp/docs/adr/README|Architecture Decision Records]]
 - [[djangoerp/docs/constitution|djangoerp — Constitution]]
 - [[djangoerp/docs/README|djangoerp documentation]]
-- [[djangoerp/docs/adr/README|Architecture Decision Records]]
 - [[djangoerp/docs/amendments/README|Amendments — djangoerp]]
+- [[djangoerp/docs/plan/billing-platform|Billing platform: invoicing, payments, subscriptions and the books]]
 - [[djangoerp/simulation/README|simulation — the agent simulation sandbox]]
 - [[djangoerp/docs/adr/0003-agent-simulation-sandbox|ADR 0003 — An agent simulation sandbox that drives the ERP through its services]]
 - [[djangoerp/docs/adr/0004-registry-driven-workspace-shell|ADR 0004 — One registry-driven workspace shell for every module]]
-- [[djangoerp/workspace/README|workspace — the common app shell]]

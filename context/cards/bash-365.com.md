@@ -7,18 +7,18 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 2cbdee30451ea6fb
+source_fingerprint: f0c9dd26f389e35a
 tags:
   - ai
   - automation
+  - azure
   - cloud
   - consulting
-  - controls
   - entity-resolution
   - erp
   - governance
-  - guardrails
   - jekyll
+  - manufacturing
   - master-data
   - migration
 ---
@@ -33,7 +33,7 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bash-365.com` - 119 docs |
+| Corpus | `docs/bash-365.com` - 129 docs |
 | External | no |
 
 ## Signals
@@ -43,18 +43,18 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~154,721 words across 119 indexed documents
-- code samples in: bash, yaml, plaintext, mermaid, python, text, liquid, js
+- ~170,643 words across 129 indexed documents
+- code samples in: bash, yaml, mermaid, plaintext, python, text, sql, liquid
 
 ## Navigation
 
-118 published pages in 18 sections (max depth 4) — [browse the full map](../../docs/browse/bash-365.com.md) · [tree as JSON](../nav/bash-365.com.json)
+128 published pages in 18 sections (max depth 4) — [browse the full map](../../docs/browse/bash-365.com.md) · [tree as JSON](../nav/bash-365.com.json)
 
 - **Data** (4 pages)
-- **Documentation** (20 pages)
-- **Dot Claude** (10 pages)
+- **Documentation** (22 pages)
+- **Dot Claude** (11 pages)
 - **GitHub** (7 pages)
-- **Pages** (58 pages)
+- **Pages** (65 pages)
 - **Prompt Orchestrator** (2 pages)
 - **Scripts** (2 pages)
 

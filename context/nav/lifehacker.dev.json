@@ -5,7 +5,7 @@
   "title": "Lifehacker",
   "corpus": "docs/lifehacker.dev",
   "counts": {
-    "pages": 2186,
+    "pages": 2187,
     "sections": 231,
     "max_depth": 6,
     "skipped": 4
@@ -16,12 +16,12 @@
     "agencies/irony-works/README.md",
     "agencies/wargames/README.md"
   ],
-  "fingerprint": "8f9d07640dda39df",
+  "fingerprint": "0932fdcea92186cb",
   "tree": {
     "type": "section",
     "title": "Lifehacker",
     "index": "lifehacker.dev/index.md",
-    "pages": 2186,
+    "pages": 2187,
     "children": [
       {
         "type": "page",
@@ -13014,7 +13014,7 @@
             "children": [
               {
                 "type": "page",
-                "title": "Hub-originated publishing (LHD-NEW, planned)",
+                "title": "Hub-originated publishing (LHD-012, planned)",
                 "path": "lifehacker.dev/docs/proposals/hub-origination.md",
                 "rel": "docs/proposals/hub-origination.md"
               },
@@ -13068,7 +13068,7 @@
         "type": "section",
         "title": "Pages",
         "rel": "pages",
-        "pages": 328,
+        "pages": 329,
         "children": [
           {
             "type": "page",
@@ -13141,7 +13141,7 @@
             "title": "Docs",
             "rel": "pages/_docs",
             "index": "lifehacker.dev/pages/_docs/index.md",
-            "pages": 83,
+            "pages": 84,
             "children": [
               {
                 "type": "page",
@@ -13557,6 +13557,12 @@
                 "title": "The rule against following instructions is an instruction",
                 "path": "lifehacker.dev/pages/_docs/the-rule-against-instructions-is-an-instruction.md",
                 "rel": "pages/_docs/the-rule-against-instructions-is-an-instruction.md"
+              },
+              {
+                "type": "page",
+                "title": "The Safety Net Under an Empty Trapeze",
+                "path": "lifehacker.dev/pages/_docs/the-safety-net-under-an-empty-trapeze.md",
+                "rel": "pages/_docs/the-safety-net-under-an-empty-trapeze.md"
               },
               {
                 "type": "page",

@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 027746f3faa8f49a
+source_fingerprint: e54418fe93edcf7d
 tags:
 ---
 
@@ -31,7 +31,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~25,392 words across 35 indexed documents
+- ~28,223 words across 35 indexed documents
 - code samples in: bash, gdscript, plaintext, text, json, python
 
 ## Navigation
@@ -49,7 +49,7 @@ tags:
 - [`CHANGELOG.md`](../../docs/godotgo/CHANGELOG.md)
 - [`SECURITY.md`](../../docs/godotgo/SECURITY.md)
 - [`docs/reference/framework-api.md`](../../docs/godotgo/docs/reference/framework-api.md)
-- [`docs/ai-development.md`](../../docs/godotgo/docs/ai-development.md)
+- [`docs/framework.md`](../../docs/godotgo/docs/framework.md)
 - [`docs/verification.md`](../../docs/godotgo/docs/verification.md)
 
 ## Query this context

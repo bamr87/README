@@ -13,7 +13,8 @@ coverage: listed
 
 - Structural facts live in the registry (`_data/projects.yml`); generated
   surfaces (`context/`, the README `AUTO:projects` span, `repos.txt`,
-  `docs/index.md`, build output) are regenerated, never hand-edited.
+  `.kilocodeignore`, `docs/index.md`, build output) are regenerated, never
+  hand-edited.
 - The context pyramid distills upward: `docs/` corpus (L3) → `context/facts/`
   (L2) → `context/cards/` (L1) → `context/README.md` apex (L0). Rebuild with
   `python3 -m scripts.context_engine build`.
@@ -53,6 +54,7 @@ coverage: listed
 | `tools/` | dir | Vendored hub kit: `unwrap-prose.py` (the one-paragraph-per-line prose gate run by CI and at ingest) and `docs_index.py` (the docs index generator the survey's framework checks reuse) | required terminal |
 | `verify/` | dir | Hub verify kit: `verify.yml` (how to serve the site), `runner.mjs`, `scenarios/*.yml` | terminal |
 | `.editorconfig` | file | Editor defaults (standardization baseline) | |
+| `.kilocodeignore` | file | What a code index skips: the corpus copies of fleet repositories (indexed from their own checkouts) and the surfaces derived from them, regenerated from _data/projects.yml by `sync` | generated |
 | `.env.example` | file | Environment template: AI provider keys, Wiki.js settings | |
 | `.gitignore` | file | Ignore rules for temp/, site/, .cache/, venvs | |
 | `.mcp.json` | file | MCP server registration for Claude Code and other clients | required |
@@ -92,7 +94,7 @@ coverage: listed
 ## Forbidden
 
 - No hand edits to generated surfaces: `context/`, `docs/`, `repos.txt`,
-  `nav.yml`, `site/`, or the README `AUTO:projects` span — fix the registry,
+  `.kilocodeignore`, `nav.yml`, `site/`, or the README `AUTO:projects` span — fix the registry,
   the source repo, or the engine instead.
 - No `nav:` key in `mkdocs.yml` — it would shadow the generated one and the
   sidebar would silently stop tracking the corpus.

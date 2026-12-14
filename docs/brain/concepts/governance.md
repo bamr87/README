@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 17
+pages: 18
 projects: 7
 tags:
 - brain/concept
@@ -16,7 +16,7 @@ title: Governance
 # Governance
 
 > [!abstract] Summary
-> 17 pages across 7 projects (Zer0 Mistakes, BASH Consulting, Lifehacker, Fleet Hub) cover this subject.
+> 18 pages across 7 projects (Zer0 Mistakes, BASH Consulting, Lifehacker, Fleet Hub) cover this subject.
 
 ## Across the fleet
 
@@ -28,10 +28,11 @@ title: Governance
 - [[zer0-mistakes/docs/amendments/0000-template|Amendment Record Template]]
 - [[zer0-mistakes/docs/amendments/proposed/agent-merge-review-gate|Proposed: Agent merge of mergeable PRs, and a review gate]]
 
-### [[brain/projects/bash-365.com|BASH Consulting]] (3)
+### [[brain/projects/bash-365.com|BASH Consulting]] (4)
 
 - [[bash-365.com/pages/_toolkit/claude-context-framework|Building a native Claude context framework]]
 - [[bash-365.com/pages/_toolkit/ai-native-practice|Running an AI-native consulting practice]]
+- [[bash-365.com/pages/_toolkit/cloud-charter|The cloud charter: governance before workloads]]
 - [[bash-365.com/pages/_toolkit/adopting-ai|Adopting AI in your business without losing control]]
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (3)

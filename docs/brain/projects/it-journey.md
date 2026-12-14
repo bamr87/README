@@ -16,7 +16,7 @@ title: IT Journey
 > [!info] site: `bamr87/it-journey`
 > Educational IT platform with quests, blog posts, and technical documentation.
 
-**561** pages collected from commit `4b518cbd83e4` (2026-12-06).
+**561** pages collected from commit `80da6d589391` (2026-12-13).
 
 ## Most connected pages
 

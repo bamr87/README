@@ -29,8 +29,8 @@ from scripts.context_engine.ai import (  # noqa: E402
     SYSTEM_PROMPT, MockProvider, get_provider, wrap_facts,
 )
 from scripts.context_engine.registry import (  # noqa: E402
-    NavDefaults, NavSpec, Registry, RegistryError, load_registry,
-    sync_repos_txt,
+    DERIVED_CORPUS_PATHS, NavDefaults, NavSpec, Registry, RegistryError, load_registry,
+    render_kilocodeignore, sync_kilocodeignore, sync_repos_txt,
 )
 from scripts.context_engine.synthesizer import build_card  # noqa: E402
 
@@ -206,6 +206,38 @@ class TestRegistry(ContextEngineFixture):
         self.assertIn("# skipped (aggregate: false)", content)
         self.assertNotIn("\nhttps://github.com/owner/beta", content)  # archived
         self.assertFalse(sync_repos_txt(self.registry, out))  # unchanged
+
+    def test_kilocodeignore_skips_fleet_copies_and_keeps_external_ones(self):
+        path = self.tmp / "projects.yml"
+        path.write_text(REGISTRY_YAML + """
+  - name: ext
+    repo: other/ext
+    url: https://github.com/other/ext
+    external: true
+""", encoding="utf-8")
+        out = self.tmp / ".kilocodeignore"
+        self.assertTrue(sync_kilocodeignore(load_registry(path), out))
+        lines = out.read_text(encoding="utf-8").splitlines()
+        self.assertIn("/docs/alpha/", lines)          # a fleet repo's corpus copy
+        self.assertNotIn("/docs/beta/", lines)        # archived: not collected
+        self.assertNotIn("/docs/gamma/", lines)       # aggregate: false: no copy
+        self.assertNotIn("/docs/ext/", lines)         # external: the only copy in the fleet
+        for derived in DERIVED_CORPUS_PATHS:
+            self.assertIn(f"/{derived}", lines)
+        # Anchored to this repository's root: Kilo scopes a nested file to its
+        # directory, so the hub reads these as projects/README/docs/alpha/ ...
+        patterns = [line for line in lines if line and not line.startswith("#")]
+        self.assertTrue(all(p.startswith("/") for p in patterns), patterns)
+        # ... and nothing this repository writes itself is skipped.
+        for own in ("/docs/brain/", "/context/cards/", "/context/reports/", "/context/README.md"):
+            self.assertNotIn(own, lines)
+        self.assertFalse(sync_kilocodeignore(load_registry(path), out))  # unchanged
+
+    def test_committed_kilocodeignore_matches_the_registry(self):
+        from scripts.context_engine.config import KILOCODEIGNORE_PATH
+        self.assertEqual(KILOCODEIGNORE_PATH.read_text(encoding="utf-8"),
+                         render_kilocodeignore(load_registry()),
+                         "stale .kilocodeignore: run `python3 -m scripts.context_engine sync`")
 
 
 class TestExtractor(ContextEngineFixture):
@@ -761,6 +793,7 @@ class TestInjectionScreen(ContextEngineFixture):
                 builder,
                 load_registry=lambda: self.alpha_only,
                 sync_repos_txt=lambda registry: False,
+                sync_kilocodeignore=lambda registry: False,
                 load_docs_index=lambda: None,
                 extract_facts=lambda project, docs_index=None: extractor.extract_facts(
                     project, docs_dir=self.docs_dir, docs_index=docs_index),

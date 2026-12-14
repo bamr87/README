@@ -16,7 +16,7 @@ title: Zer0 Mistakes
 > [!info] theme: `bamr87/zer0-mistakes`
 > Jekyll theme and software architecture patterns for GitHub Pages.
 
-**561** pages collected from commit `213b9b2609fb` (2026-12-06).
+**561** pages collected from commit `745e6a2d71e2` (2026-12-07).
 
 ## Most connected pages
 

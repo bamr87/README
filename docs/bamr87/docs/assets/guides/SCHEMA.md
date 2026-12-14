@@ -21,6 +21,7 @@ title: SCHEMA — docs/assets/guides
 | `*/*.jpg` | pattern | Screenshots for a guide | |
 | `*/*.webp` | pattern | Screenshots for a guide | |
 | `*/README.md` | pattern | Optional caption index for a guide's evidence set | |
+| `SDLC/` | dir | Screenshots for the SDLC manual (docs/SDLC.md): GitHub and Harness Console pages | |
 
 ## Placement
 

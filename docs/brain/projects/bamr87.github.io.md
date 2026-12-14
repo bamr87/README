@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 98
+pages: 99
 repo: bamr87/bamr87.github.io
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Personal Site
 > [!info] site: `bamr87/bamr87.github.io`
 > Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages.
 
-**98** pages collected from commit `3652151dbd0a` (2026-12-07).
+**99** pages collected from commit `5c9d3d29ec98` (2026-12-14).
 
 ## Most connected pages
 
@@ -28,10 +28,10 @@ title: Personal Site
 - [[bamr87.github.io/docs/README|bamr87.github.io documentation]]
 - [[bamr87.github.io/README|Profile & Résumé]]
 - [[bamr87.github.io/pages/_about/contribute/contributors/index|Contributors]]
+- [[bamr87.github.io/src/beit-shawarma/README|Beit Shawarma website]]
 - [[bamr87.github.io/CLAUDE|bamr87.github.io]]
 - [[bamr87.github.io/docs/adr/README|Architecture Decision Records]]
 - [[bamr87.github.io/docs/amendments/0001-ratify-constitution|0001 — Ratify the constitution]]
-- [[bamr87.github.io/docs/amendments/0002-mission-statement|0002 — Missions]]
 
 ## Concepts
 

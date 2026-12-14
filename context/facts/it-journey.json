@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 561,
-    "fingerprint": "bf95451aeaf5dba2",
+    "fingerprint": "cbb8dc4c28d33593",
     "path": "docs/it-journey",
     "present": true,
-    "total_bytes": 8346822
+    "total_bytes": 8351014
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -123,7 +123,7 @@
       "automation",
       "game-developer"
     ],
-    "total_words": 1041272
+    "total_words": 1041939
   },
   "schema_version": "1.0",
   "signals": {

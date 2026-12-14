@@ -16,7 +16,7 @@ title: GodotGo
 > [!info] game: `bamr87/godotgo`
 > Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same.
 
-**35** pages collected from commit `032ac0429dae` (2026-12-05).
+**35** pages collected from commit `58987cbe46ef` (2026-12-11).
 
 ## Most connected pages
 

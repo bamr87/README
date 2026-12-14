@@ -16,7 +16,7 @@ title: Fredgar AI
 > [!info] app: `bamr87/fredgar-ai`
 > Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries.
 
-**40** pages collected from commit `7a566261c949` (2026-12-05).
+**40** pages collected from commit `107ef1ea2a9f` (2026-12-13).
 
 ## Most connected pages
 

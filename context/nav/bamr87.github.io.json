@@ -5,18 +5,18 @@
   "title": "Personal Site",
   "corpus": "docs/bamr87.github.io",
   "counts": {
-    "pages": 98,
+    "pages": 99,
     "sections": 21,
     "max_depth": 5,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "382d9591c1fd03b1",
+  "fingerprint": "069129c6bbd9b180",
   "tree": {
     "type": "section",
     "title": "Personal Site",
     "index": "bamr87.github.io/README.md",
-    "pages": 98,
+    "pages": 99,
     "children": [
       {
         "type": "page",
@@ -177,7 +177,7 @@
           },
           {
             "type": "page",
-            "title": "search",
+            "title": "Search",
             "path": "bamr87.github.io/pages/search.md",
             "rel": "pages/search.md"
           },
@@ -782,14 +782,14 @@
         "type": "section",
         "title": "Source",
         "rel": "src",
-        "pages": 2,
+        "pages": 3,
         "children": [
           {
             "type": "section",
             "title": "Beit Shawarma website",
             "rel": "src/beit-shawarma",
             "index": "bamr87.github.io/src/beit-shawarma/README.md",
-            "pages": 2,
+            "pages": 3,
             "children": [
               {
                 "type": "page",
@@ -797,6 +797,12 @@
                 "path": "bamr87.github.io/src/beit-shawarma/README.md",
                 "rel": "src/beit-shawarma/README.md",
                 "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Beit Shawarma's Google reviews",
+                "path": "bamr87.github.io/src/beit-shawarma/REPUTATION.md",
+                "rel": "src/beit-shawarma/REPUTATION.md"
               },
               {
                 "type": "page",

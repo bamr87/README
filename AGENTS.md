@@ -18,7 +18,7 @@ Python 3 (stdlib + PyYAML, requests, nltk, pytest); MkDocs Material for the site
 pip install -r requirements.txt                     # pip install -r requirements-docs.txt for the site
 python3 -m scripts.context_engine collect           # clone, select, normalize, weave links, write docs/ (--workspace DIR reads checkouts)
 python3 -m scripts.context_engine build             # rebuild the pyramid (--ai auto|off|anthropic|xai|mock)
-python3 -m scripts.context_engine sync              # registry -> repos.txt
+python3 -m scripts.context_engine sync              # registry -> repos.txt, .kilocodeignore
 python3 -m scripts.context_engine hot               # second brain: also note / neighbours / lint / save
 python3 -m scripts.context_engine query <terms>     # also: card / facts / apex / status / projects / fleet / nav
 python3 -m scripts.context_engine survey [repo]     # fleet survey of default branches -> fleet_health + docs_review
@@ -57,7 +57,7 @@ Engine modules (`scripts/context_engine/`): `registry` (registry, collection, na
 - **Backlog of record:** GitHub Issues with the fleet labels. **Definition of Done:** `.github/pull_request_template.md`. **Decisions:** `docs/adr/`.
 - **Commits:** Conventional Commits. **Branches:** `feature/`, `fix/`, `docs/`, `refactor/`, `test/`, `chore/` off `main`. `CHANGELOG.md` is release-please's.
 - **Registry first.** `_data/projects.yml` is the only hand-edited definition of what is aggregated. It owns what counts as official documentation (`collect:`), the navigation contract (grouping, labels, depth, exclusions) and the rules for generated notes (`brain:`). `_data/fleet.yml` is the separate, hand-maintained inventory the survey reads. Never edit `repos.txt`.
-- **Generated surfaces are never hand-edited:** `context/**`, `docs/**` (the corpus, `docs/brain/`, `docs/index.md`, `docs/browse/`), `repos.txt`, `nav.yml`, and the README `AUTO:projects` span. Fix the registry, the upstream repo or the engine, then rebuild. Never add a `nav:` key to `mkdocs.yml` (it would shadow the inherited one).
+- **Generated surfaces are never hand-edited:** `context/**`, `docs/**` (the corpus, `docs/brain/`, `docs/index.md`, `docs/browse/`), `repos.txt`, `.kilocodeignore`, `nav.yml`, and the README `AUTO:projects` span. Fix the registry, the upstream repo or the engine, then rebuild. Never add a `nav:` key to `mkdocs.yml` (it would shadow the inherited one).
 - **Builds succeed with no key** (heuristic mode) and are diff-stable: outputs carry corpus fingerprints, not timestamps. Keep it that way.
 - **The corpus layout is the navigation contract.** `collect.py` keeps each upstream's directory structure under `docs/{repo}/`; don't flatten it. Its one rename is a dot-prefixed segment (`.github` → `dot-github`), because neither GitHub Pages nor Obsidian shows those.
 - **`docs/` is an Obsidian vault, and `vault.py` is the only link resolver.** The crawl, the notes, the query layer and `brain_site/hook.py` all use it, so they cannot disagree. Write durable cross-repository knowledge in `notes/`, the one hand-written source in the vault. Published ≠ navigable: `navigation.publish_hidden`/`navigate_hidden` and `nav.yml` `not_in_nav` declare the gap.

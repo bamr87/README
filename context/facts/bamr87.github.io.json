@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 98,
-    "fingerprint": "8e5f749ac0ec427c",
+    "file_count": 99,
+    "fingerprint": "8a9a957b812450c9",
     "path": "docs/bamr87.github.io",
     "present": true,
-    "total_bytes": 1083340
+    "total_bytes": 1040502
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,10 +36,10 @@
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.github.io.md",
-    "fingerprint": "382d9591c1fd03b1",
+    "fingerprint": "069129c6bbd9b180",
     "index": "bamr87.github.io/README.md",
     "max_depth": 5,
-    "pages": 98,
+    "pages": 99,
     "present": true,
     "sections": 21,
     "skipped": 0,
@@ -61,7 +61,7 @@
       },
       {
         "index": null,
-        "pages": 2,
+        "pages": 3,
         "path": "src",
         "title": "Source",
         "type": "section"
@@ -82,7 +82,7 @@
   },
   "rollups": {
     "categories": {
-      "bamr87.github.io": 98
+      "bamr87.github.io": 99
     },
     "code_languages": [
       "plaintext",
@@ -94,7 +94,7 @@
       "shell",
       "yaml"
     ],
-    "indexed_documents": 98,
+    "indexed_documents": 99,
     "top_tags": [
       "jekyll",
       "notes",
@@ -112,7 +112,7 @@
       "about",
       "principles"
     ],
-    "total_words": 149283
+    "total_words": 143760
   },
   "schema_version": "1.0",
   "signals": {
@@ -141,7 +141,7 @@
         "name": "docs"
       },
       {
-        "doc_count": 2,
+        "doc_count": 3,
         "name": "src"
       },
       {

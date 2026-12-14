@@ -30,17 +30,17 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 | [bashcrawl](cards/bashcrawl.md) | game | active | 86 | 16 | Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. |
 | [scripts](cards/scripts.md) | tooling | active | 25 | 5 | Automation scripts for forking, linting, stashing, and project management across the fleet. |
 | [OverTheWire-website](cards/OverTheWire-website.md) | site | active | 232 | 17 | OverTheWire wargame guides and security-challenge documentation (external reference corpus). |
-| [bamr87](cards/bamr87.md) | hub | active | 311 | 45 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
-| [bamr87.github.io](cards/bamr87.github.io.md) | site | active | 98 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
+| [bamr87](cards/bamr87.md) | hub | active | 329 | 47 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
+| [bamr87.github.io](cards/bamr87.github.io.md) | site | active | 99 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
 | [bashos](cards/bashos.md) | tooling | active | 2689 | 78 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
 | [cv-pro](cards/cv-pro.md) | app | active | 33 | 6 | CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the R… |
-| [djangoerp](cards/djangoerp.md) | app | active | 23 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
+| [djangoerp](cards/djangoerp.md) | app | active | 25 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
 | [fredgar-ai](cards/fredgar-ai.md) | app | active | 40 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
 | [githubai](cards/githubai.md) | tooling | active | 56 | 10 | Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut re… |
 | [gitorio](cards/gitorio.md) | app | active | 145 | 37 | Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude … |
 | [godotgo](cards/godotgo.md) | game | active | 35 | 7 | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the s… |
 | [law-ai](cards/law-ai.md) | app | active | 309 | 75 | Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first vi… |
-| [lifehacker.dev](cards/lifehacker.dev.md) | site | active | 2190 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
+| [lifehacker.dev](cards/lifehacker.dev.md) | site | active | 2191 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
 | [ocrmd](cards/ocrmd.md) | tooling | active | 31 | 4 | Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-te… |
 | [outbox](cards/outbox.md) | tooling | active | 23 | 4 | Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay… |
 | [rewind-arcade](cards/rewind-arcade.md) | game | active | 81 | 12 | Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. |
@@ -48,7 +48,7 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 | [vs-sonic-pi](cards/vs-sonic-pi.md) | tooling | active | 118 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
 | [zer0-CMS](cards/zer0-CMS.md) | app | active | 747 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
-| [bash-365.com](cards/bash-365.com.md) | site | active | 119 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
+| [bash-365.com](cards/bash-365.com.md) | site | active | 129 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
 | [bash-365-apex](cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
 | [csv-vscoode](cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |
 
@@ -108,8 +108,8 @@ Amr's profile README and fleet control-plane monorepo: ~40 project submodules, s
 
 - Repository: [bamr87/bamr87](https://github.com/bamr87/bamr87)
 - Card: [context/cards/bamr87.md](cards/bamr87.md) · Facts: [context/facts/bamr87.json](facts/bamr87.json)
-- Corpus: [`docs/bamr87/`](../docs/bamr87/) (311 documents)
-- Navigation: [tree](nav/bamr87.json) · [content map](../docs/browse/bamr87.md) — 311 pages in 45 sections
+- Corpus: [`docs/bamr87/`](../docs/bamr87/) (329 documents)
+- Navigation: [tree](nav/bamr87.json) · [content map](../docs/browse/bamr87.md) — 329 pages in 47 sections
 
 ### Profile & Résumé
 
@@ -117,8 +117,8 @@ Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built
 
 - Repository: [bamr87/bamr87.github.io](https://github.com/bamr87/bamr87.github.io)
 - Card: [context/cards/bamr87.github.io.md](cards/bamr87.github.io.md) · Facts: [context/facts/bamr87.github.io.json](facts/bamr87.github.io.json)
-- Corpus: [`docs/bamr87.github.io/`](../docs/bamr87.github.io/) (98 documents)
-- Navigation: [tree](nav/bamr87.github.io.json) · [content map](../docs/browse/bamr87.github.io.md) — 98 pages in 21 sections
+- Corpus: [`docs/bamr87.github.io/`](../docs/bamr87.github.io/) (99 documents)
+- Navigation: [tree](nav/bamr87.github.io.json) · [content map](../docs/browse/bamr87.github.io.md) — 99 pages in 21 sections
 
 ### bashOS
 
@@ -144,8 +144,8 @@ Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, 
 
 - Repository: [bamr87/djangoerp](https://github.com/bamr87/djangoerp)
 - Card: [context/cards/djangoerp.md](cards/djangoerp.md) · Facts: [context/facts/djangoerp.json](facts/djangoerp.json)
-- Corpus: [`docs/djangoerp/`](../docs/djangoerp/) (23 documents)
-- Navigation: [tree](nav/djangoerp.json) · [content map](../docs/browse/djangoerp.md) — 23 pages in 3 sections
+- Corpus: [`docs/djangoerp/`](../docs/djangoerp/) (25 documents)
+- Navigation: [tree](nav/djangoerp.json) · [content map](../docs/browse/djangoerp.md) — 25 pages in 3 sections
 
 ### Fredgar AI
 
@@ -198,8 +198,8 @@ Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mi
 
 - Repository: [bamr87/lifehacker.dev](https://github.com/bamr87/lifehacker.dev)
 - Card: [context/cards/lifehacker.dev.md](cards/lifehacker.dev.md) · Facts: [context/facts/lifehacker.dev.json](facts/lifehacker.dev.json)
-- Corpus: [`docs/lifehacker.dev/`](../docs/lifehacker.dev/) (2190 documents)
-- Navigation: [tree](nav/lifehacker.dev.json) · [content map](../docs/browse/lifehacker.dev.md) — 2186 pages in 231 sections
+- Corpus: [`docs/lifehacker.dev/`](../docs/lifehacker.dev/) (2191 documents)
+- Navigation: [tree](nav/lifehacker.dev.json) · [content map](../docs/browse/lifehacker.dev.md) — 2187 pages in 231 sections
 
 ### ocrmd
 
@@ -270,8 +270,8 @@ BASH Consulting's website and the bash-365 org brain: services, toolkit guides a
 
 - Repository: [bash-365/bash-365.com](https://github.com/bash-365/bash-365.com)
 - Card: [context/cards/bash-365.com.md](cards/bash-365.com.md) · Facts: [context/facts/bash-365.com.json](facts/bash-365.com.json)
-- Corpus: [`docs/bash-365.com/`](../docs/bash-365.com/) (119 documents)
-- Navigation: [tree](nav/bash-365.com.json) · [content map](../docs/browse/bash-365.com.md) — 118 pages in 18 sections
+- Corpus: [`docs/bash-365.com/`](../docs/bash-365.com/) (129 documents)
+- Navigation: [tree](nav/bash-365.com.json) · [content map](../docs/browse/bash-365.com.md) — 128 pages in 18 sections
 - Topics: jekyll, consulting, small-business, erp, governance
 
 ### bash-365-apex

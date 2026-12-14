@@ -47,13 +47,13 @@ OverTheWire wargame guides and security-challenge documentation (external refere
 
 ### [👋 Hi, I'm Amr Abdel-Motaleb](bamr87/README.md)
 
-Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(311 documents, 45 sections)*
+Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(329 documents, 47 sections)*
 
 [Content map](browse/bamr87.md)
 
 ### [Profile & Résumé](bamr87.github.io/README.md)
 
-Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. *(98 documents, 21 sections)*
+Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. *(99 documents, 21 sections)*
 
 [Content map](browse/bamr87.github.io.md)
 
@@ -71,7 +71,7 @@ CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract
 
 ### [DjangoERP](djangoerp/README.md)
 
-Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. *(23 documents, 3 sections)*
+Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. *(25 documents, 3 sections)*
 
 [Content map](browse/djangoerp.md)
 
@@ -107,7 +107,7 @@ Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j kn
 
 ### [lifehacker.dev](lifehacker.dev/index.md)
 
-Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2190 documents, 231 sections)*
+Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2191 documents, 231 sections)*
 
 [Content map](browse/lifehacker.dev.md)
 
@@ -155,7 +155,7 @@ Label Studio: offline VS Code extension to read, preview, create, merge and depl
 
 ### [bash-365.com](bash-365.com/index.md)
 
-BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension. *(119 documents, 18 sections)*
+BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension. *(129 documents, 18 sections)*
 
 [Content map](browse/bash-365.com.md)
 

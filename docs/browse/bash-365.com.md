@@ -9,7 +9,7 @@ nav_exclude: true
 
 # BASH Consulting - content map
 
-Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears in the sidebar: **118 pages** across **18 sections** (max depth 4).
+Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears in the sidebar: **128 pages** across **18 sections** (max depth 4).
 
 - [Enterprise-grade IT for Denver small businesses](../bash-365.com/index.md)
 - [AGENTS.md — AI Agent Guide for bash-365.com](../bash-365.com/AGENTS.md)
@@ -32,11 +32,12 @@ Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears i
   - **[data/loop/ — the content loop's data](../bash-365.com/_data/loop/README.md)** <small>(2)</small>
     - [data/loop/ — the content loop's data](../bash-365.com/_data/loop/README.md)
     - [data/loop/runs/ — the loop's ledger, one file per run](../bash-365.com/_data/loop/runs/README.md)
-- **[Documentation](../bash-365.com/docs/README.md)** <small>(20)</small>
+- **[Documentation](../bash-365.com/docs/README.md)** <small>(22)</small>
   - [bash-365.com documentation](../bash-365.com/docs/README.md)
   - [Automation: scheduled workflows and the AI chat proxy](../bash-365.com/docs/automation.md)
   - [bash-365.com — Constitution](../bash-365.com/docs/constitution.md)
   - [Domains and email: the M365 tenant runbook](../bash-365.com/docs/domains-and-email.md)
+  - [Google reviews: BASH's Business Profile through zer0-CMS](../bash-365.com/docs/google-reviews.md)
   - [LinkedIn Community Management API — application answers](../bash-365.com/docs/linkedin-api-application.md)
   - [Preacher findings — week of 2026-09-05](../bash-365.com/docs/preacher-findings.md)
   - [Preview image pipeline](../bash-365.com/docs/preview-images.md)
@@ -44,6 +45,7 @@ Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears i
   - [The content loop — the practice's work, turned into content on a cadence](../bash-365.com/docs/content-loop.md)
   - [The org brain](../bash-365.com/docs/brain.md)
   - [The preacher — practicing what we preach, automatically](../bash-365.com/docs/the-preacher.md)
+  - [The sign-in page](../bash-365.com/docs/sign-in.md)
   - **[Amendments — bash-365.com](../bash-365.com/docs/amendments/README.md)** <small>(5)</small>
     - [Amendments — bash-365.com](../bash-365.com/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../bash-365.com/docs/amendments/0001-ratify-constitution.md)
@@ -55,11 +57,12 @@ Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears i
     - [ADR 0001 — Record architecture decisions](../bash-365.com/docs/adr/0001-record-architecture-decisions.md)
     - [ADR 0002 — The org brain lives in the site repository, read in place](../bash-365.com/docs/adr/0002-org-brain-in-the-site-repository.md)
     - [ADR NNNN — Title in sentence case](../bash-365.com/docs/adr/0000-template.md)
-- **Dot Claude** <small>(10)</small>
-  - **Skills** <small>(10)</small>
+- **Dot Claude** <small>(11)</small>
+  - **Skills** <small>(11)</small>
     - [Brand](../bash-365.com/dot-claude/skills/brand/SKILL.md)
     - [Content Editorial](../bash-365.com/dot-claude/skills/content-editorial/SKILL.md)
     - [Content Loop](../bash-365.com/dot-claude/skills/content-loop/SKILL.md)
+    - [Google Review Reply](../bash-365.com/dot-claude/skills/google-review-reply/SKILL.md)
     - [Linkedin Share](../bash-365.com/dot-claude/skills/linkedin-share/SKILL.md)
     - [Org Brain](../bash-365.com/dot-claude/skills/org-brain/SKILL.md)
     - [Org Contribute](../bash-365.com/dot-claude/skills/org-contribute/SKILL.md)
@@ -76,11 +79,12 @@ Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears i
     - [Prompt & Instruction Authoring](../bash-365.com/dot-github/instructions/prompts.instructions.md)
     - [Service Page Instructions](../bash-365.com/dot-github/instructions/services.instructions.md)
     - [The BASH brand](../bash-365.com/dot-github/instructions/brand.instructions.md)
-- **Pages** <small>(58)</small>
+- **Pages** <small>(65)</small>
   - [A Legal Form Is a Registration Fact](../bash-365.com/pages/2026-09-10-legal-form-is-a-registration-fact.md)
   - [Calibrate, Don't Guess: Running an Enrichment Framework at Full Scale](../bash-365.com/pages/2026-09-10-calibrate-dont-guess.md)
   - [Providers Propose, Resolution Disposes: Building an Enrichment Framework](../bash-365.com/pages/2026-09-10-enrichment-framework-providers-propose.md)
   - [Search](../bash-365.com/pages/search.md)
+  - [Sign in](../bash-365.com/pages/sign-in.md)
   - [There Is No Company Database. There Is a Spine and Some Satellites.](../bash-365.com/pages/2026-09-10-open-company-data-master-list.md)
   - **About** <small>(9)</small>
     - [Amr Abdel-Motaleb](../bash-365.com/pages/_about/organization/amr.md)
@@ -102,7 +106,7 @@ Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears i
     - [Getting shop-floor data into the ERP without paper](../bash-365.com/pages/_case-studies/shop-floor-data-syteline.md)
     - [One reporting layer over every general ledger](../bash-365.com/pages/_case-studies/gl-data-warehouse-reporting.md)
     - [QuickBooks cleanup and inventory tracking for a distributor](../bash-365.com/pages/_case-studies/quickbooks-distributor-cleanup.md)
-  - **[Services](../bash-365.com/pages/_services/index.md)** <small>(9)</small>
+  - **[Services](../bash-365.com/pages/_services/index.md)** <small>(10)</small>
     - [Services](../bash-365.com/pages/_services/index.md)
     - [AI solutions and intelligent automation](../bash-365.com/pages/_services/ai.md)
     - [Cloud architecture](../bash-365.com/pages/_services/cloud.md)
@@ -111,23 +115,29 @@ Every published page in [`docs/bash-365.com/`](../bash-365.com/) as it appears i
     - [Finance tech](../bash-365.com/pages/_services/fintech.md)
     - [IT strategy](../bash-365.com/pages/_services/strat.md)
     - [Managed IT services](../bash-365.com/pages/_services/managed-it.md)
+    - [Reviews and reputation](../bash-365.com/pages/_services/reputation.md)
     - [Software development](../bash-365.com/pages/_services/dev.md)
-  - **Toolkit** <small>(28)</small>
+  - **Toolkit** <small>(33)</small>
     - [The BASH engagement method](../bash-365.com/pages/_toolkit/engagement-method.md)
+    - [The cloud charter: governance before workloads](../bash-365.com/pages/_toolkit/cloud-charter.md)
     - [The small-business IT foundation](../bash-365.com/pages/_toolkit/it-foundations.md)
     - [The deterministic-first doctrine](../bash-365.com/pages/_toolkit/deterministic-first.md)
     - [Running an AI-native consulting practice](../bash-365.com/pages/_toolkit/ai-native-practice.md)
     - [Adopting AI in your business without losing control](../bash-365.com/pages/_toolkit/adopting-ai.md)
     - [Production AI: RAG, agents, guardrails, and evals](../bash-365.com/pages/_toolkit/production-ai.md)
     - [The preview image pipeline](../bash-365.com/pages/_toolkit/preview-image-pipeline.md)
+    - [Where the general ledger should live](../bash-365.com/pages/_toolkit/where-the-ledger-lives.md)
     - [Building a native Claude context framework](../bash-365.com/pages/_toolkit/claude-context-framework.md)
     - [Easy but hard: qualifying as a BASH partner](../bash-365.com/pages/_toolkit/qualification.md)
     - [Cloud landing zones and infrastructure as code](../bash-365.com/pages/_toolkit/cloud-landing-zones.md)
     - [Moving to the cloud: a small-business playbook](../bash-365.com/pages/_toolkit/cloud-migration.md)
+    - [Pricing downtime: what resilience is worth](../bash-365.com/pages/_toolkit/pricing-downtime.md)
     - [Google Workspace to Microsoft 365 migration](../bash-365.com/pages/_toolkit/google-workspace-to-microsoft-365.md)
     - [ERP implementation architecture](../bash-365.com/pages/_toolkit/erp-architecture.md)
+    - [From plant floor to cloud ERP: a hybrid design](../bash-365.com/pages/_toolkit/plant-floor-to-cloud-erp.md)
     - [Outgrowing QuickBooks: is it time for ERP?](../bash-365.com/pages/_toolkit/outgrowing-quickbooks.md)
     - [Closing your books faster with automation](../bash-365.com/pages/_toolkit/faster-close.md)
+    - [How to review a cloud architecture proposal](../bash-365.com/pages/_toolkit/reviewing-a-cloud-proposal.md)
     - [Record-to-report automation and controls](../bash-365.com/pages/_toolkit/record-to-report.md)
     - [From spreadsheets to dashboards](../bash-365.com/pages/_toolkit/spreadsheets-to-dashboards.md)
     - [The modern data stack, end to end](../bash-365.com/pages/_toolkit/modern-data-stack.md)

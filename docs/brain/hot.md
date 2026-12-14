@@ -15,39 +15,42 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
-- 2026-12-03 [[brain/projects/zpl-viewer|ZPL Viewer]]: +13 ~12 -0
-    - [[zpl-viewer/CONTRIBUTING|Contributing]]
-    - [[zpl-viewer/docs/RELEASING|Releasing]]
-    - [[zpl-viewer/docs/adr/0002-esbuild-vitest-toolchain|ADR 0002 — Build, lint and test with esbuild, ESLint flat config and Vitest]]
-- 2026-12-05 [[brain/projects/zer0-CMS|Zer0 CMS]]: +5 ~8 -0
-    - [[zer0-CMS/content/ops/gcp/README|`ops/gcp/` — where a Google credential would be mounted, and never kept]]
-    - [[zer0-CMS/content/reputation/README|`reputation/` — a site's Google Business Profile, its reviews and the replies to them]]
-    - [[zer0-CMS/docs/adr/0014-reputation|ADR 0014 — Reputation: a site's Google Business Profile, its reviews, and replies a person approves]]
-- 2026-12-01 [[brain/projects/rewind-arcade|Rewind Arcade]]: +0 ~1 -0
-    - [[rewind-arcade/emulate/docs/steamos|SteamOS]]
-- 2026-12-06 [[brain/projects/lifehacker.dev|Lifehacker]]: +7 ~1 -0
-    - [[lifehacker.dev/pages/_docs/oauth-first-until-it-quietly-isnt|OAuth First, Until It Quietly Isn't]]
-    - [[lifehacker.dev/pages/_docs/the-fallback-that-mails-your-key-on-a-postcard|The Fallback That Mails Your Key on a Postcard]]
-    - [[lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye|The Index That Reads YAML by Eye]]
-- 2026-12-05 [[brain/projects/law-ai|Law AI]]: +0 ~1 -0
-    - [[law-ai/docs/ui-ux|Law AI UI / UX]]
-- 2026-12-05 [[brain/projects/godotgo|GodotGo]]: +0 ~2 -0
-    - [[godotgo/docs/framework|The GodotGo framework]]
-    - [[godotgo/docs/reference/framework-api|Framework API reference]]
-- 2026-12-05 [[brain/projects/fredgar-ai|Fredgar AI]]: +2 ~5 -0
-    - [[fredgar-ai/docs/adr/0002-absorb-edgar-pipeline|ADR 0002 — Absorb bamr87/edgar-pipeline as the edgar-pipeline/ subproject]]
-    - [[fredgar-ai/edgar-pipeline/README|EDGAR pipeline]]
-    - [[fredgar-ai/AGENTS|fredgar-ai]]
-- 2026-12-03 [[brain/projects/bashos|BashOS]]: +1 ~10 -0
-    - [[bashos/docs/plans/amrchy-foundation|Plan: Amrchy as bashOS's foundation]]
-    - [[bashos/README|bashOS]]
-    - [[bashos/chui/README|chui]]
-- 2026-12-07 [[brain/projects/bamr87.github.io|Personal Site]]: +0 ~1 -0
-    - [[bamr87.github.io/pages/_about/features/index|Features Index (Consolidated)]]
-- 2026-12-07 [[brain/projects/bamr87|Fleet Hub]]: +14 ~44 -0
-    - [[bamr87/docs/KILO|Kilo Code in the hub — local models do the work, Opus orchestrates, Sonnet validates]]
-    - [[bamr87/docs/SETTINGS|Settings — one framework for configuration, runtime settings, integrations and preferences]]
-    - [[bamr87/docs/adr/0021-one-settings-framework|ADR 0021 — One settings framework: every setting declared once as a typed model, and the console's Settings built from it]]
+- 2026-12-14 [[brain/projects/bash-365.com|BASH Consulting]]: +10 ~8 -0
+    - [[bash-365.com/docs/google-reviews|Google reviews: BASH's Business Profile through zer0-CMS]]
+    - [[bash-365.com/docs/sign-in|The sign-in page]]
+    - [[bash-365.com/dot-claude/skills/google-review-reply/SKILL|Google review replies]]
+- 2026-12-07 [[brain/projects/zer0-CMS|Zer0 CMS]]: +0 ~4 -0
+    - [[zer0-CMS/AGENTS|zer0-CMS]]
+    - [[zer0-CMS/CHANGELOG|Changelog]]
+    - [[zer0-CMS/content/README|`content/` — the platform]]
+- 2026-12-07 [[brain/projects/rewind-arcade|Rewind Arcade]]: +0 ~2 -0
+    - [[rewind-arcade/CHANGELOG|Changelog]]
+    - [[rewind-arcade/PRD|PRD — Rewind Arcade]]
+- 2026-12-13 [[brain/projects/lifehacker.dev|Lifehacker]]: +1 ~10 -0
+    - [[lifehacker.dev/pages/_docs/the-safety-net-under-an-empty-trapeze|The Safety Net Under an Empty Trapeze]]
+    - [[lifehacker.dev/AGENTS|lifehacker.dev]]
+    - [[lifehacker.dev/CHANGELOG|Changelog]]
+- 2026-12-11 [[brain/projects/law-ai|Law AI]]: +0 ~3 -0
+    - [[law-ai/AGENTS|Law AI — Agent Coding Instructions]]
+    - [[law-ai/CHANGELOG|Changelog]]
+    - [[law-ai/docs/ui-ux-review|The UI/UX review loop]]
+- 2026-12-11 [[brain/projects/godotgo|GodotGo]]: +0 ~10 -0
+    - [[godotgo/AGENTS|godotgo]]
+    - [[godotgo/CHANGELOG|Changelog]]
+    - [[godotgo/PRD|PRD — GodotGo]]
+- 2026-12-11 [[brain/projects/gitorio|Gitorio]]: +0 ~1 -0
+    - [[gitorio/CHANGELOG|Changelog]]
+- 2026-12-09 [[brain/projects/githubai|GitHub AI]]: +0 ~2 -0
+    - [[githubai/CHANGELOG|Changelog]]
+    - [[githubai/docs/workflows|Workflow reference]]
+- 2026-12-07 [[brain/projects/djangoerp|Django ERP]]: +2 ~3 -0
+    - [[djangoerp/docs/adr/0005-billing-keeps-the-record|ADR 0005 — Billing keeps the record; payment processors only move money]]
+    - [[djangoerp/docs/plan/billing-platform|Billing platform: invoicing, payments, subscriptions and the books]]
+    - [[djangoerp/CHANGELOG|Changelog]]
+- 2026-12-09 [[brain/projects/cv-pro|CV Pro]]: +0 ~11 -0
+    - [[cv-pro/AGENTS|cv-pro]]
+    - [[cv-pro/CHANGELOG|Changelog]]
+    - [[cv-pro/README|cv-pro — the CV machine and its builder, in one repository]]
 
 ## Most linked pages
 
@@ -63,9 +66,9 @@ Read this first. It holds what moved lately and what everything else connects th
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/people/park-chung-hee|Park Chung-hee]] (49 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/culture-society/hallyu|Hallyu (Korean Wave)]] (45 links in)
 - [[lifehacker.dev/agencies/ai-world-view/china/culture-society/confucianism|Confucianism]] (40 links in)
+- [[bash-365.com/contact|Contact Us]] (39 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/geography/seoul|Seoul]] (39 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/government-politics/government-structure|Government Structure of South Korea]] (39 links in)
-- [[lifehacker.dev/agencies/ai-world-view/south-korea/history/democratization|Democratization of South Korea (1987–1993)]] (39 links in)
 
 ## Cross-repository concepts
 

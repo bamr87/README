@@ -24,7 +24,7 @@ from typing import Any, Dict, List, Optional
 
 import yaml
 
-from .config import REGISTRY_PATH, REPOS_TXT_PATH
+from .config import KILOCODEIGNORE_PATH, REGISTRY_PATH, REPOS_TXT_PATH
 
 
 class RegistryError(ValueError):
@@ -388,11 +388,59 @@ def render_repos_txt(registry: Registry) -> str:
     return "\n".join(lines) + "\n"
 
 
-def sync_repos_txt(registry: Registry, path: Path = REPOS_TXT_PATH) -> bool:
-    """Regenerate repos.txt; returns True when the file changed."""
-    content = render_repos_txt(registry)
+def _write_if_changed(path: Path, content: str) -> bool:
     old = path.read_text(encoding="utf-8") if path.is_file() else None
     if old == content:
         return False
     path.write_text(content, encoding="utf-8")
     return True
+
+
+def sync_repos_txt(registry: Registry, path: Path = REPOS_TXT_PATH) -> bool:
+    """Regenerate repos.txt; returns True when the file changed."""
+    return _write_if_changed(path, render_repos_txt(registry))
+
+
+#: Machine-readable surfaces derived from the corpus: indexes, manifests,
+#: navigation trees and per-repository facts. They restate the copies in
+#: machine form, so a code index that skips the copies skips these too.
+DERIVED_CORPUS_PATHS = (
+    "context/facts/", "context/index/", "context/nav/", "context/sources/", "context/vault/",
+    "docs/browse/", "docs/docs_index.json", "docs/results/", "nav.yml",
+)
+
+
+def render_kilocodeignore(registry: Registry) -> str:
+    """Render the generated .kilocodeignore: what a code index should skip.
+
+    `docs/{project}/` is a verbatim copy of a fleet repository. The hub
+    (bamr87/bamr87) checks every fleet repository out as a submodule and
+    indexes the whole tree, so the copies doubled every hit there (93-97% of a
+    copy's lines match its source; a fifth of the hub's index was copies).
+    Kilo Code reads a .kilocodeignore in any directory and anchors its
+    patterns to that directory, so this file works both inside the hub and in
+    a standalone checkout of this repository. An external project's copy is
+    the only one in the fleet and stays indexed, as does what this repository
+    writes itself: the cards, the reports, the apex and docs/brain/.
+    """
+    lines = [
+        "# .kilocodeignore - GENERATED from _data/projects.yml.",
+        "# Do not hand-edit: update the registry, then run",
+        "#   python3 -m scripts.context_engine sync",
+        "# The code index skips the corpus copies of fleet repositories (each is indexed",
+        "# from its own checkout) and the machine-readable surfaces derived from them.",
+        "# External projects stay indexed: their copy is the only one in the fleet.",
+        "",
+        "# Corpus copies of fleet repositories",
+    ]
+    for project in registry.active():
+        if project.aggregate and not project.external:
+            lines.append(f"/docs/{project.name}/")
+    lines += ["", "# Derived from the corpus"]
+    lines += [f"/{path}" for path in DERIVED_CORPUS_PATHS]
+    return "\n".join(lines) + "\n"
+
+
+def sync_kilocodeignore(registry: Registry, path: Path = KILOCODEIGNORE_PATH) -> bool:
+    """Regenerate .kilocodeignore; returns True when the file changed."""
+    return _write_if_changed(path, render_kilocodeignore(registry))

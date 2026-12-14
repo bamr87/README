@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**233** unresolved link targets, **3186** orphan pages, **500** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**233** unresolved link targets, **3186** orphan pages, **499** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -90,11 +90,11 @@ title: Vault health
 | law-ai | 98 |
 | vs-sonic-pi | 90 |
 | it-journey | 85 |
-| bamr87 | 83 |
+| bamr87 | 81 |
 | bamr87.github.io | 70 |
 | gitorio | 55 |
-| bash-365.com | 42 |
-| bashcrawl | 40 |
+| bash-365.com | 45 |
+| bashcrawl | 39 |
 | SCHEMA | 22 |
 | githubai | 12 |
 | cv-pro | 10 |
@@ -174,6 +174,6 @@ title: Vault health
 | Design system | 4 |
 | Development | 4 |
 | Economy | 4 |
-| features/ | 4 |
 | Geography | 4 |
 | Government & Politics | 4 |
+| GUI | 4 |

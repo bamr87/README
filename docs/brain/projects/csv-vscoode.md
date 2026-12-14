@@ -16,7 +16,7 @@ title: CSV Grid Editor
 > [!info] tooling: `bash-365/csv-vscoode`
 > CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines.
 
-**21** pages collected from commit `6978098dffd7` (2026-11-27).
+**21** pages collected from commit `bf0658761799` (2026-12-11).
 
 ## Most connected pages
 

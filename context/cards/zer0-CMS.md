@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 1ad66b37a9e2b17f
+source_fingerprint: 58b555267d6094ce
 tags:
   - accessibility
   - ai
@@ -44,7 +44,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~625,240 words across 747 indexed documents
+- ~625,603 words across 747 indexed documents
 - code samples in: bash, yaml, python, html, plaintext, javascript, text, liquid
 
 ## Navigation

@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 9ceb8add610a34e3
+source_fingerprint: 1c3bc5d501757696
 tags:
 ---
 
@@ -21,7 +21,7 @@ tags:
 | Kind | app |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/djangoerp` - 23 docs |
+| Corpus | `docs/djangoerp` - 25 docs |
 | External | no |
 
 ## Signals
@@ -29,14 +29,14 @@ tags:
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
 - keeps a changelog
-- ~21,882 words across 23 indexed documents
+- ~26,134 words across 25 indexed documents
 - code samples in: bash, mermaid, plaintext
 
 ## Navigation
 
-23 published pages in 3 sections (max depth 3) — [browse the full map](../../docs/browse/djangoerp.md) · [tree as JSON](../nav/djangoerp.json)
+25 published pages in 3 sections (max depth 3) — [browse the full map](../../docs/browse/djangoerp.md) · [tree as JSON](../nav/djangoerp.json)
 
-- **Documentation** (15 pages)
+- **Documentation** (17 pages)
 
 ## Key documents
 
@@ -45,9 +45,9 @@ tags:
 - [`AGENTS.md`](../../docs/djangoerp/AGENTS.md)
 - [`CHANGELOG.md`](../../docs/djangoerp/CHANGELOG.md)
 - [`docs/reference/api-routes.md`](../../docs/djangoerp/docs/reference/api-routes.md)
+- [`docs/plan/billing-platform.md`](../../docs/djangoerp/docs/plan/billing-platform.md)
 - [`docs/ARCHITECTURE.md`](../../docs/djangoerp/docs/ARCHITECTURE.md)
 - [`simulation/README.md`](../../docs/djangoerp/simulation/README.md)
-- [`PRD.md`](../../docs/djangoerp/PRD.md)
 
 ## Query this context
 

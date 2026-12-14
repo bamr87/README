@@ -16,7 +16,7 @@ title: BashOS
 > [!info] tooling: `bamr87/bashos`
 > Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine.
 
-**2689** pages collected from commit `53fa60e5151e` (2026-12-03).
+**2689** pages collected from commit `3abd38c71431` (2026-12-11).
 
 ## Most connected pages
 

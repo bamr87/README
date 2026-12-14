@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 5
+pages: 7
 projects: 3
 tags:
 - brain/concept
@@ -17,19 +17,21 @@ title: Azure
 # Azure
 
 > [!abstract] Summary
-> 5 pages across 3 projects (IT Journey, BASH Consulting, Lifehacker) cover this subject.
+> 7 pages across 3 projects (BASH Consulting, IT Journey, Lifehacker) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (3)
+
+- [[bash-365.com/pages/_toolkit/cloud-charter|The cloud charter: governance before workloads]]
+- [[bash-365.com/pages/_toolkit/where-the-ledger-lives|Where the general ledger should live]]
+- [[bash-365.com/pages/_services/cloud|Cloud architecture]]
 
 ### [[brain/projects/it-journey|IT Journey]] (3)
 
 - [[it-journey/pages/_quests/0000/hello-cloud|Hello Cloud: First Steps into the Sky Realm]]
 - [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
 - [[it-journey/pages/_quests/0001/barodybroject-stack-analysis|Technology Stack Analysis: Barodybroject]]
-
-### [[brain/projects/bash-365.com|BASH Consulting]] (1)
-
-- [[bash-365.com/pages/_services/cloud|Cloud architecture]]
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (1)
 

@@ -15,6 +15,23 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 
 | Date | Project | Commit | Added | Changed | Removed |
 |---|---|---|---:|---:|---:|
+| 2026-12-14 | [[brain/projects/bash-365.com\|BASH Consulting]] | `2b8a14b0bf6f` | 10 | 8 | 0 |
+| 2026-12-07 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `af06b2f75c61` | 0 | 4 | 0 |
+| 2026-12-07 | [[brain/projects/rewind-arcade\|Rewind Arcade]] | `99a3dffbd73f` | 0 | 2 | 0 |
+| 2026-12-13 | [[brain/projects/lifehacker.dev\|Lifehacker]] | `b8201f814745` | 1 | 10 | 0 |
+| 2026-12-11 | [[brain/projects/law-ai\|Law AI]] | `b02a47893cd7` | 0 | 3 | 0 |
+| 2026-12-11 | [[brain/projects/godotgo\|GodotGo]] | `58987cbe46ef` | 0 | 10 | 0 |
+| 2026-12-11 | [[brain/projects/gitorio\|Gitorio]] | `1627caaaff0e` | 0 | 1 | 0 |
+| 2026-12-09 | [[brain/projects/githubai\|GitHub AI]] | `bb31bb277616` | 0 | 2 | 0 |
+| 2026-12-07 | [[brain/projects/djangoerp\|Django ERP]] | `ab8e3c7c1568` | 2 | 3 | 0 |
+| 2026-12-09 | [[brain/projects/cv-pro\|CV Pro]] | `5317931c184d` | 0 | 11 | 0 |
+| 2026-12-11 | [[brain/projects/bashos\|BashOS]] | `3abd38c71431` | 0 | 2 | 0 |
+| 2026-12-14 | [[brain/projects/bamr87.github.io\|Personal Site]] | `5c9d3d29ec98` | 1 | 7 | 0 |
+| 2026-12-14 | [[brain/projects/bamr87\|Fleet Hub]] | `ae88c539ec40` | 53 | 92 | 35 |
+| 2026-12-13 | [[brain/projects/it-journey\|IT Journey]] | `80da6d589391` | 0 | 14 | 0 |
+| 2026-12-07 | [[brain/projects/zer0-mistakes\|Zer0 Mistakes]] | `745e6a2d71e2` | 0 | 5 | 0 |
+| 2026-12-11 | [[brain/projects/bashcrawl\|Bash Crawl]] | `9e3667be2020` | 0 | 1 | 0 |
+| 2026-12-07 | [[brain/projects/scripts\|Scripts]] | `504c99c81d0c` | 0 | 5 | 0 |
 | 2026-12-03 | [[brain/projects/zpl-viewer\|ZPL Viewer]] | `96d13a96b6e2` | 13 | 12 | 0 |
 | 2026-12-05 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `7060d58944d4` | 5 | 8 | 0 |
 | 2026-12-01 | [[brain/projects/rewind-arcade\|Rewind Arcade]] | `3901666a66f7` | 0 | 1 | 0 |

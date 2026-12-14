@@ -14,7 +14,7 @@ keywords:
 - ERP consulting
 - accounting information systems
 - QuickBooks to ERP migration
-lastmod: 2026-11-04 12:00:00+00:00
+lastmod: 2026-12-14 05:03:16+00:00
 layout: default
 permalink: /about/
 preview: /assets/images/office.jpg
@@ -74,7 +74,7 @@ With more than a decade in finance and accounting information systems, we bridge
 
 ## Meet the founder
 
-BASH Consulting was founded by **Amr Abdel-Motaleb**, our Solutions Architect. Amr started the practice to share the business and systems practices he used inside large manufacturers with the smaller businesses that rarely get access to them.
+BASH Consulting was founded by **Amr Abdel-Motaleb**, our principal architect. Amr started the practice to share the business and systems practices he used inside large manufacturers with the smaller businesses that rarely get access to them.
 
 <div class="text-center my-4">
   <img src="/assets/images/Amr-Headshot_v2.jpg" class="img-fluid rounded-3 shadow-sm" alt="Headshot of Amr Abdel-Motaleb, founder of BASH Consulting" loading="lazy" style="max-width: 320px;">

@@ -3,13 +3,13 @@ avatar: /assets/images/Amr-Headshot_v2.jpg
 description: The finance-plus-IT background behind BASH Consulting — ERP, financial
   systems, and data work across 15 years of enterprise projects
 email: null
-excerpt: Solutions architect with a finance and IT background — ERP, financial systems,
+excerpt: Principal architect with a finance and IT background — ERP, financial systems,
   and data work for manufacturers and growing businesses.
 github: bamr87
 github-profile: https://bamr87.github.io/
 github_user: bamr87
 hide_intro: true
-lastmod: 2026-07-07 12:00:00+00:00
+lastmod: 2026-12-14 05:03:16+00:00
 linkedin: amrabdel
 location: Denver, CO
 name: Amr Abdel-Motaleb
@@ -34,7 +34,7 @@ website: https://it-journey.dev
     </div>
     <div class="col-12 col-sm">
       <h1>Amr Abdel-Motaleb</h1>
-      <div class="amr-role">Founder and solutions architect, BASH Consulting</div>
+      <div class="amr-role">Founder and principal architect, BASH Consulting</div>
       <div class="amr-meta"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Denver, Colorado &nbsp;&middot;&nbsp; MS in Information Systems &nbsp;&middot;&nbsp; BS in Finance</div>
       <p class="amr-lead">Fifteen years bringing enterprise-grade financial systems, data, and cloud work to the businesses that were priced out of it &mdash; and teaching the people inside them to run it themselves.</p>
       <div class="amr-social">
@@ -180,7 +180,7 @@ Based in Denver, working with businesses across the United States. The quickest 
       <span class="amr-tl-co">BASH Consulting LLC</span>
       <span class="amr-tl-dates">January 2020 – Present</span>
     </div>
-    <div class="amr-tl-role">Solutions Architect – IT/Finance &middot; Denver, CO</div>
+    <div class="amr-tl-role">Founder and Principal Architect – IT/Finance &middot; Denver, CO</div>
     <div class="amr-tl-meta">Financial technology consulting &middot; North America</div>
     <ul class="amr-tl-list">
       <li>Technical and functional consulting in enterprise software (QAD, Infor LN, Infor CloudSuite, Hyperion Financial Management)</li>

@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.0](https://github.com/bamr87/README/compare/v0.6.0...v0.7.0) (2026-12-08)
+
+
+### Added
+
+* **engine:** generate .kilocodeignore so code indexes skip the corpus copies ([2353727](https://github.com/bamr87/README/commit/23537279c42fa22841bc4dc68066fb8b3bcaef7b))
+* **engine:** generate .kilocodeignore so code indexes skip the corpus copies ([5fdc047](https://github.com/bamr87/README/commit/5fdc04704610ddb6c4243918a9db827d0ab9da41))
+
 ## [0.6.0](https://github.com/bamr87/README/compare/v0.5.0...v0.6.0) (2026-11-23)
 
 

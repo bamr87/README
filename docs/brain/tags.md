@@ -11,7 +11,7 @@ title: Tags
 
 # Tags
 
-**2125** tags. A linked tag has a concept note.
+**2136** tags. A linked tag has a concept note.
 
 | Tag | Pages |
 |---|---:|
@@ -76,13 +76,14 @@ title: Tags
 | `continental army` | 19 |
 | `financial crisis` | 19 |
 | `literature` | 19 |
+| [[brain/concepts/manufacturing\|manufacturing]] | 19 |
 | [[brain/concepts/search\|search]] | 19 |
 | `system-engineer` | 19 |
 | `theme` | 19 |
 | `1100` | 18 |
 | `data-engineering` | 18 |
+| [[brain/concepts/governance\|governance]] | 18 |
 | `installation` | 18 |
-| [[brain/concepts/manufacturing\|manufacturing]] | 18 |
 | `security-specialist` | 18 |
 | [[brain/concepts/technology\|technology]] | 18 |
 | `0101` | 17 |
@@ -91,7 +92,6 @@ title: Tags
 | `data-scientist` | 17 |
 | `economy` | 17 |
 | [[brain/concepts/github\|github]] | 17 |
-| [[brain/concepts/governance\|governance]] | 17 |
 | `natural disaster` | 17 |
 | `olympics` | 17 |
 | [[brain/concepts/privacy\|privacy]] | 17 |
@@ -116,6 +116,7 @@ title: Tags
 | [[brain/concepts/claude\|claude]] | 14 |
 | `conflict` | 14 |
 | `enlightenment` | 14 |
+| `small-business` | 14 |
 | `systems` | 14 |
 | [[brain/concepts/web\|web]] | 14 |
 | `1000` | 13 |
@@ -188,6 +189,7 @@ title: Tags
 | `africa` | 9 |
 | [[brain/concepts/ai-assisted-development\|ai-assisted-development]] | 9 |
 | `big tech` | 9 |
+| `cloud` | 9 |
 | [[brain/concepts/dashboard\|dashboard]] | 9 |
 | `entity` | 9 |
 | [[brain/concepts/fintech\|fintech]] | 9 |
@@ -199,7 +201,6 @@ title: Tags
 | `naval warfare` | 9 |
 | [[brain/concepts/productivity\|productivity]] | 9 |
 | `responsive` | 9 |
-| `small-business` | 9 |
 | [[brain/concepts/agents\|agents]] | 8 |
 | `ai-agents` | 8 |
 | `apple` | 8 |
@@ -241,6 +242,7 @@ title: Tags
 | `asia` | 7 |
 | [[brain/concepts/authoring\|authoring]] | 7 |
 | `aviation` | 7 |
+| [[brain/concepts/azure\|azure]] | 7 |
 | `backend` | 7 |
 | [[brain/concepts/business\|business]] | 7 |
 | [[brain/concepts/cheatsheet\|cheatsheet]] | 7 |
@@ -288,7 +290,6 @@ title: Tags
 | `assets` | 6 |
 | `box office` | 6 |
 | `bundler` | 6 |
-| `cloud` | 6 |
 | `community` | 6 |
 | `content` | 6 |
 | `cultural phenomenon` | 6 |
@@ -339,7 +340,6 @@ title: Tags
 | `athletes` | 5 |
 | `authoritarianism` | 5 |
 | [[brain/concepts/aws\|aws]] | 5 |
-| [[brain/concepts/azure\|azure]] | 5 |
 | `ceremonies` | 5 |
 | [[brain/concepts/ci-cd\|ci/cd]] | 5 |
 | `crisis` | 5 |
@@ -351,6 +351,7 @@ title: Tags
 | `economics` | 5 |
 | `engineering` | 5 |
 | `entertainment` | 5 |
+| `erp` | 5 |
 | `frontier tech` | 5 |
 | [[brain/concepts/frontmatter\|frontmatter]] | 5 |
 | [[brain/concepts/google\|google]] | 5 |
@@ -393,6 +394,7 @@ title: Tags
 | `wall street` | 5 |
 | `war` | 5 |
 | `war financing` | 5 |
+| `white-paper` | 5 |
 | `windows` | 5 |
 | `zsh` | 5 |
 | `adaptation` | 4 |
@@ -446,6 +448,7 @@ title: Tags
 | `graph` | 4 |
 | `grok` | 4 |
 | `highlighting` | 4 |
+| `integration` | 4 |
 | `invention` | 4 |
 | `leadership transition` | 4 |
 | `learning-path` | 4 |
@@ -577,7 +580,6 @@ title: Tags
 | `energy` | 3 |
 | `enlightenment thought` | 3 |
 | `entrepreneurship` | 3 |
-| `erp` | 3 |
 | `es6` | 3 |
 | `etl` | 3 |
 | `evaluation` | 3 |
@@ -615,7 +617,6 @@ title: Tags
 | `india` | 3 |
 | `indigenous nations` | 3 |
 | `inference` | 3 |
-| `integration` | 3 |
 | `investment` | 3 |
 | `it-journey` | 3 |
 | `journalism` | 3 |
@@ -722,6 +723,7 @@ title: Tags
 | `1777` | 2 |
 | `4g` | 2 |
 | `adventurer` | 2 |
+| `ai solutions` | 2 |
 | `ai-images` | 2 |
 | `american` | 2 |
 | `american independence` | 2 |
@@ -745,6 +747,7 @@ title: Tags
 | `branding` | 2 |
 | `british economy` | 2 |
 | `british establishment` | 2 |
+| `business-continuity` | 2 |
 | `business-intelligence` | 2 |
 | `calibration` | 2 |
 | `campaign trail` | 2 |
@@ -777,6 +780,7 @@ title: Tags
 | `contribution` | 2 |
 | `contributors` | 2 |
 | `cookbook` | 2 |
+| `cost-management` | 2 |
 | `court patronage` | 2 |
 | `cricket` | 2 |
 | `crime` | 2 |
@@ -798,6 +802,7 @@ title: Tags
 | `digital distribution` | 2 |
 | `disaster` | 2 |
 | `disaster response` | 2 |
+| `disaster-recovery` | 2 |
 | `edr` | 2 |
 | `electricity` | 2 |
 | `empirical method` | 2 |
@@ -1014,7 +1019,6 @@ title: Tags
 | `agriculture` | 1 |
 | `agriculture green-revolution nobel-peace-prize food-security` | 1 |
 | `ai automation` | 1 |
-| `ai solutions` | 1 |
 | `ai-analysis` | 1 |
 | `ai-architecture` | 1 |
 | `ai-automation` | 1 |
@@ -1047,6 +1051,7 @@ title: Tags
 | `application` | 1 |
 | `appointments` | 1 |
 | `arab-spring` | 1 |
+| `architecture-review` | 1 |
 | `archive` | 1 |
 | `argumentative` | 1 |
 | `arithmetic` | 1 |
@@ -1116,7 +1121,6 @@ title: Tags
 | `budgeting` | 1 |
 | `bunker hill` | 1 |
 | `business intelligence` | 1 |
-| `business-continuity` | 1 |
 | `caching` | 1 |
 | `calendar` | 1 |
 | `california` | 1 |
@@ -1250,6 +1254,7 @@ title: Tags
 | `curriculum` | 1 |
 | `custom domain` | 1 |
 | `custom-properties` | 1 |
+| `customer communication` | 1 |
 | `cutover` | 1 |
 | `cyber-insurance` | 1 |
 | `cyclone` | 1 |
@@ -1266,6 +1271,7 @@ title: Tags
 | `data-privacy` | 1 |
 | `data-quality` | 1 |
 | `data-warehouse` | 1 |
+| `database` | 1 |
 | `databases` | 1 |
 | `dbt` | 1 |
 | `ddd` | 1 |
@@ -1308,7 +1314,6 @@ title: Tags
 | `diplomatic treaties` | 1 |
 | `directors` | 1 |
 | `disaster recovery` | 1 |
-| `disaster-recovery` | 1 |
 | `discrepancy` | 1 |
 | `disease` | 1 |
 | `disease outbreak` | 1 |
@@ -1455,6 +1460,7 @@ title: Tags
 | `gardening` | 1 |
 | `gas chemistry` | 1 |
 | `gases` | 1 |
+| `general-ledger` | 1 |
 | `geopolitical subterfuge` | 1 |
 | `george washington` | 1 |
 | `german-literature` | 1 |
@@ -1469,6 +1475,7 @@ title: Tags
 | `global-development` | 1 |
 | `global-recession` | 1 |
 | `google analytics` | 1 |
+| `google business profile` | 1 |
 | `google-workspace` | 1 |
 | `government intervention` | 1 |
 | `gpt` | 1 |
@@ -1514,6 +1521,7 @@ title: Tags
 | `human spaceflight` | 1 |
 | `human-spaceflight` | 1 |
 | `humanitarian-crisis` | 1 |
+| `hybrid-cloud` | 1 |
 | `hypotheticals` | 1 |
 | `i18n` | 1 |
 | `iaas` | 1 |
@@ -1883,6 +1891,7 @@ title: Tags
 | `reno` | 1 |
 | `repo-structure` | 1 |
 | `reproduction` | 1 |
+| `reputation management` | 1 |
 | `rescue-system` | 1 |
 | `resistance` | 1 |
 | `resources` | 1 |
@@ -1912,6 +1921,7 @@ title: Tags
 | `royal-academy` | 1 |
 | `royal-society` | 1 |
 | `rsync` | 1 |
+| `rto-rpo` | 1 |
 | `rubric` | 1 |
 | `rule` | 1 |
 | `runbook` | 1 |
@@ -2076,6 +2086,7 @@ title: Tags
 | `variance-test` | 1 |
 | `variolation` | 1 |
 | `vendor selection` | 1 |
+| `vendor-management` | 1 |
 | `venture capital` | 1 |
 | `vermont statehood` | 1 |
 | `versailles` | 1 |
