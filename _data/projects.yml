@@ -451,3 +451,46 @@ projects:
       title: ZPL Viewer
       tab: Fleet
       order: 117
+
+  # The bash-365 organization: BASH Consulting's repositories. bash-365.com is
+  # also the org brain (its brain/ and context/ are generated from the same
+  # sources this crawl reads, so they stay out of the corpus; notes/ is
+  # hand-written and comes in).
+  - name: bash-365.com
+    # The brand and editorial rules every BASH page follows live in dot-
+    # directories, so they are claimed back. Posts are articles, not
+    # documentation (as for lifehacker.dev).
+    collect:
+      include: [".github/instructions/**", ".claude/skills/**"]
+      exclude: ["pages/_posts/**", "brain/**", "context/**"]
+    repo: bash-365/bash-365.com
+    url: https://github.com/bash-365/bash-365.com
+    kind: site
+    description: "BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension."
+    topics: [jekyll, consulting, small-business, erp, governance]
+    nav:
+      title: BASH Consulting
+      tab: BASH Consulting
+      order: 200
+
+  - name: bash-365-apex
+    repo: bash-365/bash-365-apex
+    url: https://github.com/bash-365/bash-365-apex
+    kind: site
+    description: "Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 365 DNS host has no ALIAS records."
+    topics: [github-pages, dns]
+    nav:
+      title: Apex redirect
+      tab: BASH Consulting
+      order: 201
+
+  - name: csv-vscoode
+    repo: bash-365/csv-vscoode
+    url: https://github.com/bash-365/csv-vscoode
+    kind: tooling
+    description: "CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines."
+    topics: [vscode, csv, typescript]
+    nav:
+      title: CSV Grid Editor
+      tab: BASH Consulting
+      order: 202

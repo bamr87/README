@@ -5,18 +5,18 @@
   "title": "Brain",
   "corpus": "docs/brain",
   "counts": {
-    "pages": 184,
+    "pages": 187,
     "sections": 2,
     "max_depth": 2,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "c144f732c4ce6f4d",
+  "fingerprint": "f66e82e273c76697",
   "tree": {
     "type": "section",
     "title": "Brain",
     "index": "brain/index.md",
-    "pages": 184,
+    "pages": 187,
     "children": [
       {
         "type": "page",
@@ -100,9 +100,9 @@
           },
           {
             "type": "page",
-            "title": "Agentic AI",
-            "path": "brain/concepts/agentic-ai.md",
-            "rel": "concepts/agentic-ai.md"
+            "title": "Accessibility",
+            "path": "brain/concepts/accessibility.md",
+            "rel": "concepts/accessibility.md"
           },
           {
             "type": "page",
@@ -115,6 +115,12 @@
             "title": "AI",
             "path": "brain/concepts/ai.md",
             "rel": "concepts/ai.md"
+          },
+          {
+            "type": "page",
+            "title": "AI Assisted Development",
+            "path": "brain/concepts/ai-assisted-development.md",
+            "rel": "concepts/ai-assisted-development.md"
           },
           {
             "type": "page",
@@ -193,6 +199,18 @@
             "title": "Automation",
             "path": "brain/concepts/automation.md",
             "rel": "concepts/automation.md"
+          },
+          {
+            "type": "page",
+            "title": "AWS",
+            "path": "brain/concepts/aws.md",
+            "rel": "concepts/aws.md"
+          },
+          {
+            "type": "page",
+            "title": "Azure",
+            "path": "brain/concepts/azure.md",
+            "rel": "concepts/azure.md"
           },
           {
             "type": "page",
@@ -322,12 +340,6 @@
           },
           {
             "type": "page",
-            "title": "CTF",
-            "path": "brain/concepts/ctf.md",
-            "rel": "concepts/ctf.md"
-          },
-          {
-            "type": "page",
             "title": "Customization",
             "path": "brain/concepts/customization.md",
             "rel": "concepts/customization.md"
@@ -337,6 +349,12 @@
             "title": "Dashboard",
             "path": "brain/concepts/dashboard.md",
             "rel": "concepts/dashboard.md"
+          },
+          {
+            "type": "page",
+            "title": "Data",
+            "path": "brain/concepts/data.md",
+            "rel": "concepts/data.md"
           },
           {
             "type": "page",
@@ -373,6 +391,12 @@
             "title": "Devops",
             "path": "brain/concepts/devops.md",
             "rel": "concepts/devops.md"
+          },
+          {
+            "type": "page",
+            "title": "Discovery",
+            "path": "brain/concepts/discovery.md",
+            "rel": "concepts/discovery.md"
           },
           {
             "type": "page",
@@ -526,12 +550,6 @@
           },
           {
             "type": "page",
-            "title": "Latex",
-            "path": "brain/concepts/latex.md",
-            "rel": "concepts/latex.md"
-          },
-          {
-            "type": "page",
             "title": "Level 0001 - Web Fundamentals",
             "path": "brain/concepts/level-0001-web-fundamentals.md",
             "rel": "concepts/level-0001-web-fundamentals.md"
@@ -664,6 +682,12 @@
           },
           {
             "type": "page",
+            "title": "Metrics",
+            "path": "brain/concepts/metrics.md",
+            "rel": "concepts/metrics.md"
+          },
+          {
+            "type": "page",
             "title": "MLOps Engineering: CI/CD Pipelines for Machine Learning Production",
             "path": "brain/concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production.md",
             "rel": "concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production.md"
@@ -715,6 +739,12 @@
             "title": "Open Source",
             "path": "brain/concepts/open-source.md",
             "rel": "concepts/open-source.md"
+          },
+          {
+            "type": "page",
+            "title": "Operations",
+            "path": "brain/concepts/operations.md",
+            "rel": "concepts/operations.md"
           },
           {
             "type": "page",
@@ -784,21 +814,9 @@
           },
           {
             "type": "page",
-            "title": "Responsive Design",
-            "path": "brain/concepts/responsive-design.md",
-            "rel": "concepts/responsive-design.md"
-          },
-          {
-            "type": "page",
             "title": "Ruby",
             "path": "brain/concepts/ruby.md",
             "rel": "concepts/ruby.md"
-          },
-          {
-            "type": "page",
-            "title": "Satire",
-            "path": "brain/concepts/satire.md",
-            "rel": "concepts/satire.md"
           },
           {
             "type": "page",
@@ -934,15 +952,9 @@
           },
           {
             "type": "page",
-            "title": "UI",
-            "path": "brain/concepts/ui.md",
-            "rel": "concepts/ui.md"
-          },
-          {
-            "type": "page",
-            "title": "Venture Capital",
-            "path": "brain/concepts/venture-capital.md",
-            "rel": "concepts/venture-capital.md"
+            "title": "Validation",
+            "path": "brain/concepts/validation.md",
+            "rel": "concepts/validation.md"
           },
           {
             "type": "page",
@@ -955,12 +967,6 @@
             "title": "Visualization",
             "path": "brain/concepts/visualization.md",
             "rel": "concepts/visualization.md"
-          },
-          {
-            "type": "page",
-            "title": "Wargames",
-            "path": "brain/concepts/wargames.md",
-            "rel": "concepts/wargames.md"
           },
           {
             "type": "page",
@@ -985,12 +991,6 @@
             "title": "Yaml",
             "path": "brain/concepts/yaml.md",
             "rel": "concepts/yaml.md"
-          },
-          {
-            "type": "page",
-            "title": "ZSH",
-            "path": "brain/concepts/zsh.md",
-            "rel": "concepts/zsh.md"
           }
         ]
       },
@@ -998,8 +998,20 @@
         "type": "section",
         "title": "Projects",
         "rel": "projects",
-        "pages": 23,
+        "pages": 26,
         "children": [
+          {
+            "type": "page",
+            "title": "Apex redirect",
+            "path": "brain/projects/bash-365-apex.md",
+            "rel": "projects/bash-365-apex.md"
+          },
+          {
+            "type": "page",
+            "title": "BASH Consulting",
+            "path": "brain/projects/bash-365.com.md",
+            "rel": "projects/bash-365.com.md"
+          },
           {
             "type": "page",
             "title": "Bash Crawl",
@@ -1011,6 +1023,12 @@
             "title": "BashOS",
             "path": "brain/projects/bashos.md",
             "rel": "projects/bashos.md"
+          },
+          {
+            "type": "page",
+            "title": "CSV Grid Editor",
+            "path": "brain/projects/csv-vscoode.md",
+            "rel": "projects/csv-vscoode.md"
           },
           {
             "type": "page",

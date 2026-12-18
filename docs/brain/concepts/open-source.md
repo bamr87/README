@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 15
-projects: 6
+pages: 16
+projects: 7
 tags:
 - brain/concept
 title: Open Source
@@ -16,7 +16,7 @@ title: Open Source
 # Open Source
 
 > [!abstract] Summary
-> 15 pages across 6 projects (IT Journey, Zer0 Mistakes, Personal Site, BashOS) cover this subject.
+> 16 pages across 7 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -41,6 +41,10 @@ title: Open Source
 
 - [[bamr87.github.io/pages/_about/about|About]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/qualification|Easy but hard: qualifying as a BASH partner]]
+
 ### [[brain/projects/bashos|BashOS]] (1)
 
 - [[bashos/docs/ARCHITECTURE|bashOS: a reference architecture for the agent appliance]]
@@ -58,6 +62,5 @@ title: Open Source
 - [[brain/concepts/about|About]] (4 shared pages)
 - [[brain/concepts/ethics|Ethics]] (3 shared pages)
 - [[brain/concepts/fintech|Fintech]] (3 shared pages)
-- [[brain/concepts/satire|Satire]] (3 shared pages)
 - [[brain/concepts/architecture|Architecture]] (2 shared pages)
 - [[brain/concepts/collaboration|Collaboration]] (2 shared pages)

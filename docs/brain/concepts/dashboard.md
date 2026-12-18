@@ -41,6 +41,6 @@ title: Dashboard
 ## Related concepts
 
 - [[brain/concepts/configuration|Configuration]] (3 shared pages)
+- [[brain/concepts/metrics|Metrics]] (3 shared pages)
 - [[brain/concepts/statistics|Statistics]] (3 shared pages)
-- [[brain/concepts/ui|UI]] (3 shared pages)
 - [[brain/concepts/visualization|Visualization]] (3 shared pages)

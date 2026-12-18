@@ -45,5 +45,6 @@ title: Research
 ## Related concepts
 
 - [[brain/concepts/climate|Climate]] (3 shared pages)
+- [[brain/concepts/data|Data]] (3 shared pages)
 - [[brain/concepts/statistics|Statistics]] (3 shared pages)
 - [[brain/concepts/physics|Physics]] (2 shared pages)

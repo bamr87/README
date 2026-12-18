@@ -38,4 +38,5 @@ title: Frontmatter
 
 - [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/ci-cd|CI CD]] (3 shared pages)
+- [[brain/concepts/validation|Validation]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (2 shared pages)

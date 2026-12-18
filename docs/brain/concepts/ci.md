@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 6
-projects: 3
+pages: 7
+projects: 4
 tags:
 - brain/concept
 title: CI
@@ -16,7 +16,7 @@ title: CI
 # CI
 
 > [!abstract] Summary
-> 6 pages across 3 projects (Zer0 Mistakes, IT Journey, Zer0 CMS) cover this subject.
+> 7 pages across 4 projects (Zer0 Mistakes, IT Journey, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -31,6 +31,10 @@ title: CI
 - [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]]
 - [[it-journey/docs/prose-oneline-universal|Making one-paragraph-per-line universal across repos]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/ai-native-practice|Running an AI-native consulting practice]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/deployment/build-overlay|Safe-Mode Build Overlay (Building Outside GitHub Pages)]]
@@ -39,3 +43,4 @@ title: CI
 
 - [[brain/concepts/deployment|Deployment]] (3 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (3 shared pages)
+- [[brain/concepts/automation|Automation]] (2 shared pages)

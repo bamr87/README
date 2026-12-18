@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "engine_version": "1.0.0",
+  "project": "bash-365-apex",
+  "title": "Apex redirect",
+  "corpus": "docs/bash-365-apex",
+  "counts": {
+    "pages": 16,
+    "sections": 3,
+    "max_depth": 3,
+    "skipped": 0
+  },
+  "skipped": [],
+  "fingerprint": "ead5f17231981f4c",
+  "tree": {
+    "type": "section",
+    "title": "Apex redirect",
+    "index": "bash-365-apex/README.md",
+    "pages": 16,
+    "children": [
+      {
+        "type": "page",
+        "title": "bash-365-apex (README)",
+        "path": "bash-365-apex/README.md",
+        "rel": "README.md",
+        "is_index": true
+      },
+      {
+        "type": "page",
+        "title": "bash-365-apex (AGENTS)",
+        "path": "bash-365-apex/AGENTS.md",
+        "rel": "AGENTS.md"
+      },
+      {
+        "type": "page",
+        "title": "bash-365-apex (CLAUDE)",
+        "path": "bash-365-apex/CLAUDE.md",
+        "rel": "CLAUDE.md"
+      },
+      {
+        "type": "page",
+        "title": "Changelog",
+        "path": "bash-365-apex/CHANGELOG.md",
+        "rel": "CHANGELOG.md"
+      },
+      {
+        "type": "page",
+        "title": "Code of Conduct",
+        "path": "bash-365-apex/CODE_OF_CONDUCT.md",
+        "rel": "CODE_OF_CONDUCT.md"
+      },
+      {
+        "type": "page",
+        "title": "Contributing",
+        "path": "bash-365-apex/CONTRIBUTING.md",
+        "rel": "CONTRIBUTING.md"
+      },
+      {
+        "type": "page",
+        "title": "PRD \u2014 bash-365-apex",
+        "path": "bash-365-apex/PRD.md",
+        "rel": "PRD.md"
+      },
+      {
+        "type": "page",
+        "title": "Security Policy",
+        "path": "bash-365-apex/SECURITY.md",
+        "rel": "SECURITY.md"
+      },
+      {
+        "type": "section",
+        "title": "Documentation",
+        "rel": "docs",
+        "index": "bash-365-apex/docs/README.md",
+        "pages": 8,
+        "children": [
+          {
+            "type": "page",
+            "title": "bash-365-apex documentation",
+            "path": "bash-365-apex/docs/README.md",
+            "rel": "docs/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "bash-365-apex \u2014 Constitution",
+            "path": "bash-365-apex/docs/constitution.md",
+            "rel": "docs/constitution.md"
+          },
+          {
+            "type": "section",
+            "title": "Amendments \u2014 bash-365-apex",
+            "rel": "docs/amendments",
+            "index": "bash-365-apex/docs/amendments/README.md",
+            "pages": 3,
+            "children": [
+              {
+                "type": "page",
+                "title": "Amendments \u2014 bash-365-apex",
+                "path": "bash-365-apex/docs/amendments/README.md",
+                "rel": "docs/amendments/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "0001 \u2014 Ratify the constitution",
+                "path": "bash-365-apex/docs/amendments/0001-ratify-constitution.md",
+                "rel": "docs/amendments/0001-ratify-constitution.md"
+              },
+              {
+                "type": "page",
+                "title": "NNNN \u2014 Title of the amendment",
+                "path": "bash-365-apex/docs/amendments/0000-template.md",
+                "rel": "docs/amendments/0000-template.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Architecture Decision Records",
+            "rel": "docs/adr",
+            "index": "bash-365-apex/docs/adr/README.md",
+            "pages": 3,
+            "children": [
+              {
+                "type": "page",
+                "title": "Architecture Decision Records",
+                "path": "bash-365-apex/docs/adr/README.md",
+                "rel": "docs/adr/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "ADR 0001 \u2014 Record architecture decisions",
+                "path": "bash-365-apex/docs/adr/0001-record-architecture-decisions.md",
+                "rel": "docs/adr/0001-record-architecture-decisions.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR NNNN \u2014 Title in sentence case",
+                "path": "bash-365-apex/docs/adr/0000-template.md",
+                "rel": "docs/adr/0000-template.md"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

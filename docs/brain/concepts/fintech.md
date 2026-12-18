@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 7
-projects: 3
+pages: 9
+projects: 4
 tags:
 - brain/concept
 title: Fintech
@@ -16,7 +16,7 @@ title: Fintech
 # Fintech
 
 > [!abstract] Summary
-> 7 pages across 3 projects (Zer0 CMS, Zer0 Mistakes, Lifehacker) cover this subject.
+> 9 pages across 4 projects (Zer0 CMS, BASH Consulting, Zer0 Mistakes, Lifehacker) cover this subject.
 
 ## Across the fleet
 
@@ -26,6 +26,11 @@ title: Fintech
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/concepts/esg-investing|ESG Investing]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/2024-06-17-wizard-topples-capitalist-dominance-ingeniously|Wizard Topples Capitalist Dominance Ingeniously]]
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/entities/sec-edgar|SEC EDGAR]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (2)
+
+- [[bash-365.com/pages/_toolkit/record-to-report|Record-to-report automation and controls]]
+- [[bash-365.com/pages/_toolkit/faster-close|Closing your books faster with automation]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 
@@ -39,5 +44,4 @@ title: Fintech
 ## Related concepts
 
 - [[brain/concepts/ethics|Ethics]] (4 shared pages)
-- [[brain/concepts/satire|Satire]] (4 shared pages)
 - [[brain/concepts/open-source|Open Source]] (3 shared pages)

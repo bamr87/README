@@ -1,11 +1,12 @@
 ---
 aliases:
+- Monitoring
 - monitoring
 category: brain
 generated: true
 kind: concept
-pages: 6
-projects: 3
+pages: 7
+projects: 4
 tags:
 - brain/concept
 title: Monitoring
@@ -16,7 +17,7 @@ title: Monitoring
 # Monitoring
 
 > [!abstract] Summary
-> 6 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 7 pages across 4 projects (IT Journey, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -30,6 +31,10 @@ title: Monitoring
 
 - [[zer0-mistakes/fr/posts/development/2026-04-28-observability-for-small-apps|L'observabilité pour les petites applications : logs, métriques et traces sans drame]]
 - [[zer0-mistakes/pages/_posts/development/2026-04-28-observability-for-small-apps|Observability for Small Apps: Logs, Metrics, and Traces Without the Drama]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_services/managed-it|Managed IT services]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 

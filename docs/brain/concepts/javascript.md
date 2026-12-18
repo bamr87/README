@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 9
-projects: 3
+pages: 10
+projects: 4
 tags:
 - brain/concept
 title: Javascript
@@ -16,7 +16,7 @@ title: Javascript
 # Javascript
 
 > [!abstract] Summary
-> 9 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 10 pages across 4 projects (IT Journey, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -34,6 +34,10 @@ title: Javascript
 - [[zer0-mistakes/pages/_docs/features/navigation-architecture|ES6 Modular Navigation Architecture]]
 - [[zer0-mistakes/pages/_docs/customization/extension-points|Extension Points]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/constellation-engine|Constellation: any shape as interactive light]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/navigation-architecture|ES6 Modular Navigation Architecture]]
@@ -43,6 +47,5 @@ title: Javascript
 - [[brain/concepts/frontend|Frontend]] (3 shared pages)
 - [[brain/concepts/navigation|Navigation]] (3 shared pages)
 - [[brain/concepts/performance|Performance]] (3 shared pages)
-- [[brain/concepts/ui|UI]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (2 shared pages)
 - [[brain/concepts/liquid|Liquid]] (2 shared pages)

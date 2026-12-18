@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 16
-projects: 4
+pages: 17
+projects: 5
 tags:
 - brain/concept
 title: Github
@@ -17,7 +17,7 @@ title: Github
 # Github
 
 > [!abstract] Summary
-> 16 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, Gitorio) cover this subject.
+> 17 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -44,6 +44,10 @@ title: Github
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/ai-chat-assistant|AI Chat Assistant (Claude + GitHub)]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/copilot-integration|GitHub Copilot Integration]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/qualification|Easy but hard: qualifying as a BASH partner]]
 
 ### [[brain/projects/gitorio|Gitorio]] (1)
 

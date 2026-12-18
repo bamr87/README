@@ -37,11 +37,14 @@ title: Fredgar AI
 
 - [[brain/concepts/python|Python]] (2)
 - [[brain/concepts/mcp|MCP]] (1)
+- [[brain/concepts/metrics|Metrics]] (1)
+- [[brain/concepts/validation|Validation]] (1)
 
 ## Shares concepts with
 
+- [[brain/projects/bash-365.com|BASH Consulting]] (4)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (3)
 - [[brain/projects/it-journey|IT Journey]] (2)
 - [[brain/projects/bamr87.github.io|Personal Site]] (1)
 - [[brain/projects/bashos|BashOS]] (1)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (1)

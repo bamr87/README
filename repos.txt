@@ -26,3 +26,6 @@ https://github.com/bamr87/SCHEMA
 https://github.com/bamr87/vs-sonic-pi
 https://github.com/bamr87/zer0-CMS
 https://github.com/bamr87/zpl-viewer
+https://github.com/bash-365/bash-365.com
+https://github.com/bash-365/bash-365-apex
+https://github.com/bash-365/csv-vscoode

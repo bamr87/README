@@ -73,11 +73,11 @@ title: Navigation
 
 ## Related concepts
 
-- [[brain/concepts/ui|UI]] (12 shared pages)
+- [[brain/concepts/accessibility|Accessibility]] (13 shared pages)
 - [[brain/concepts/search|Search]] (7 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (6 shared pages)
 - [[brain/concepts/obsidian|Obsidian]] (4 shared pages)
 - [[brain/concepts/sitemap|Sitemap]] (4 shared pages)
 - [[brain/concepts/customization|Customization]] (3 shared pages)
+- [[brain/concepts/discovery|Discovery]] (3 shared pages)
 - [[brain/concepts/javascript|Javascript]] (3 shared pages)
-- [[brain/concepts/mobile|Mobile]] (3 shared pages)

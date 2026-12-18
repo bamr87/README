@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 10
-projects: 3
+pages: 11
+projects: 4
 tags:
 - brain/concept
 title: Finance
@@ -16,7 +16,7 @@ title: Finance
 # Finance
 
 > [!abstract] Summary
-> 10 pages across 3 projects (Lifehacker, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 11 pages across 4 projects (Lifehacker, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -35,6 +35,10 @@ title: Finance
 - [[zer0-mistakes/fr/posts/technology/2026-04-07-ai-adoption-map-function-by-function|La carte de l'adoption de l'IA : où l'IA va augmenter, remplacer et transformer chaque fonction de l'entreprise]]
 - [[zer0-mistakes/pages/_posts/technology/2026-04-07-ai-adoption-map-function-by-function|The AI Adoption Map: Where AI Will Augment, Replace, and Transform Every Business Function]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/outgrowing-quickbooks|Outgrowing QuickBooks: is it time for ERP?]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2026-04-07-ai-adoption-map-function-by-function|The AI Adoption Map: Where AI Will Augment, Replace, and Transform Every Business Function]]
@@ -43,4 +47,5 @@ title: Finance
 
 - [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/manufacturing|Manufacturing]] (3 shared pages)
+- [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/supply-chain|Supply Chain]] (3 shared pages)

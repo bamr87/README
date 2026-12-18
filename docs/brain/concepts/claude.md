@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 13
-projects: 3
+pages: 14
+projects: 4
 tags:
 - brain/concept
 title: Claude
@@ -16,7 +16,7 @@ title: Claude
 # Claude
 
 > [!abstract] Summary
-> 13 pages across 3 projects (Zer0 Mistakes, Lifehacker, Zer0 CMS) cover this subject.
+> 14 pages across 4 projects (Zer0 Mistakes, Lifehacker, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -38,13 +38,17 @@ title: Claude
 - [[lifehacker.dev/agencies/irony-works/2026-09-09-the-second-genus-teaching-a-vault-to-file-paradoxes|The Second Genus: Teaching a Vault to File Paradoxes]]
 - [[lifehacker.dev/agencies/irony-works/2026-09-14-the-parody-that-came-true-period-satire-with-an-anachronism-audit|The Parody That Came True: Period Satire With an Anachronism Audit]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/claude-context-framework|Building a native Claude context framework]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/ai-chat-assistant|AI Chat Assistant (Claude + GitHub)]]
 
 ## Related concepts
 
-- [[brain/concepts/ai|AI]] (8 shared pages)
+- [[brain/concepts/ai|AI]] (9 shared pages)
 - [[brain/concepts/docker|Docker]] (4 shared pages)
 - [[brain/concepts/github|Github]] (4 shared pages)
 - [[brain/concepts/setup|Setup]] (4 shared pages)

@@ -1,11 +1,12 @@
 ---
 aliases:
+- Manufacturing
 - manufacturing
 category: brain
 generated: true
 kind: concept
-pages: 16
-projects: 3
+pages: 19
+projects: 4
 tags:
 - brain/concept
 title: Manufacturing
@@ -16,7 +17,7 @@ title: Manufacturing
 # Manufacturing
 
 > [!abstract] Summary
-> 16 pages across 3 projects (Lifehacker, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 19 pages across 4 projects (Lifehacker, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -39,6 +40,12 @@ title: Manufacturing
 - [[zer0-mistakes/pages/_posts/technology/2026-04-07-ai-adoption-imperative-mid-market-manufacturers|The AI Adoption Imperative: Why Mid-Market Manufacturers Have 18 Months to Act]]
 - [[zer0-mistakes/pages/_posts/technology/2026-04-07-ai-adoption-map-function-by-function|The AI Adoption Map: Where AI Will Augment, Replace, and Transform Every Business Function]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (3)
+
+- [[bash-365.com/pages/_toolkit/plant-floor-to-cloud-erp|From plant floor to cloud ERP: a hybrid design]]
+- [[bash-365.com/pages/_toolkit/erp-architecture|ERP implementation architecture]]
+- [[bash-365.com/pages/_services/erp|ERP consulting]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2026-04-07-ai-adoption-from-awareness-to-action|From AI Awareness to Action: The Skills, Systems, and Partnership Model That Close the Gap]]
@@ -51,3 +58,4 @@ title: Manufacturing
 - [[brain/concepts/strategy|Strategy]] (6 shared pages)
 - [[brain/concepts/supply-chain|Supply Chain]] (4 shared pages)
 - [[brain/concepts/finance|Finance]] (3 shared pages)
+- [[brain/concepts/operations|Operations]] (3 shared pages)

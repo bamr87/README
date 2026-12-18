@@ -1,7 +1,7 @@
 # _data/fleet.yml - the fleet inventory.
 #
-# Every public repository under the bamr87 account, and what kind of thing
-# each one is. This is the input to the documentation survey
+# Every public repository under the bamr87 account, plus the bash-365
+# organization's (BASH Consulting), and what kind of thing each one is. This is the input to the documentation survey
 # (`python3 -m scripts.context_engine survey`), which clones each entry
 # shallowly, runs the checks in scripts/context_engine/analyze/, and writes
 # context/reports/fleet_health.{json,md}.
@@ -61,6 +61,16 @@ repos:
     url: https://github.com/bamr87/barodybroject
     kind: app
     note: "Full-stack web application"
+  - name: bash-365.com
+    repo: bash-365/bash-365.com
+    url: https://github.com/bash-365/bash-365.com
+    kind: site
+    note: "BASH Consulting's website and the bash-365 org brain (bash-365 organization)"
+  - name: bash-365-apex
+    repo: bash-365/bash-365-apex
+    url: https://github.com/bash-365/bash-365-apex
+    kind: site
+    note: "Apex-domain redirect for bash-365.com (bash-365 organization)"
   - name: bashcrawl
     repo: bamr87/bashcrawl
     url: https://github.com/bamr87/bashcrawl
@@ -76,10 +86,10 @@ repos:
     kind: tooling
     note: "macOS terminal environment"
   - name: csv-vscoode
-    repo: bamr87/csv-vscoode
-    url: https://github.com/bamr87/csv-vscoode
+    repo: bash-365/csv-vscoode
+    url: https://github.com/bash-365/csv-vscoode
     kind: tooling
-    note: "VS Code extension"
+    note: "CSV Grid Editor, a VS Code extension (moved to the bash-365 organization)"
   - name: cv-pro
     repo: bamr87/cv-pro
     url: https://github.com/bamr87/cv-pro

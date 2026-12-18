@@ -48,6 +48,8 @@ title: Statistics
 - [[brain/concepts/analytics|Analytics]] (4 shared pages)
 - [[brain/concepts/climate|Climate]] (3 shared pages)
 - [[brain/concepts/dashboard|Dashboard]] (3 shared pages)
+- [[brain/concepts/data|Data]] (3 shared pages)
 - [[brain/concepts/data-science|Data Science]] (3 shared pages)
+- [[brain/concepts/metrics|Metrics]] (3 shared pages)
 - [[brain/concepts/research|Research]] (3 shared pages)
 - [[brain/concepts/visualization|Visualization]] (3 shared pages)

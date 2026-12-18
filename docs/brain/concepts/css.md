@@ -50,5 +50,4 @@ title: CSS
 
 - [[brain/concepts/bootstrap|Bootstrap]] (12 shared pages)
 - [[brain/concepts/frontend|Frontend]] (4 shared pages)
-- [[brain/concepts/responsive-design|Responsive Design]] (4 shared pages)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (2 shared pages)

@@ -43,7 +43,6 @@ title: Productivity
 - [[brain/concepts/terminal|Terminal]] (5 shared pages)
 - [[brain/concepts/bash|Bash]] (4 shared pages)
 - [[brain/concepts/shortcuts|Shortcuts]] (4 shared pages)
-- [[brain/concepts/zsh|ZSH]] (4 shared pages)
 - [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/tools|Tools]] (3 shared pages)

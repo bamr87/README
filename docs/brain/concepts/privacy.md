@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 16
-projects: 4
+pages: 17
+projects: 5
 tags:
 - brain/concept
 title: Privacy
@@ -16,7 +16,7 @@ title: Privacy
 # Privacy
 
 > [!abstract] Summary
-> 16 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, Lifehacker, IT Journey) cover this subject.
+> 17 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, Lifehacker, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -43,6 +43,10 @@ title: Privacy
 
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-02-09-google-buzz-launch|Google Buzz Launch and the 2010 Social Networking Wars]]
 - [[lifehacker.dev/agencies/year-of-ai/2013/_posts/history-politics/2013-06-05-snowden-nsa-revelations|Edward Snowden's NSA Revelations]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/privacy|Privacy policy]]
 
 ### [[brain/projects/it-journey|IT Journey]] (1)
 

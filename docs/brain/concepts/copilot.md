@@ -49,4 +49,5 @@ title: Copilot
 - [[brain/concepts/agents|Agents]] (3 shared pages)
 - [[brain/concepts/github|Github]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
+- [[brain/concepts/ai-assisted-development|AI Assisted Development]] (2 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (2 shared pages)

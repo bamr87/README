@@ -15,6 +15,10 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
+- 2026-12-14 [[brain/projects/bash-365.com|BASH Consulting]]: +10 ~8 -0
+    - [[bash-365.com/docs/google-reviews|Google reviews: BASH's Business Profile through zer0-CMS]]
+    - [[bash-365.com/docs/sign-in|The sign-in page]]
+    - [[bash-365.com/dot-claude/skills/google-review-reply/SKILL|Google review replies]]
 - 2026-12-07 [[brain/projects/zer0-CMS|Zer0 CMS]]: +0 ~4 -0
     - [[zer0-CMS/AGENTS|zer0-CMS]]
     - [[zer0-CMS/CHANGELOG|Changelog]]
@@ -47,9 +51,6 @@ Read this first. It holds what moved lately and what everything else connects th
     - [[cv-pro/AGENTS|cv-pro]]
     - [[cv-pro/CHANGELOG|Changelog]]
     - [[cv-pro/README|cv-pro — the CV machine and its builder, in one repository]]
-- 2026-12-11 [[brain/projects/bashos|BashOS]]: +0 ~2 -0
-    - [[bashos/chui/README|chui]]
-    - [[bashos/chui/docs/REBUILD|Rebuild / deploy]]
 
 ## Most linked pages
 
@@ -65,24 +66,24 @@ Read this first. It holds what moved lately and what everything else connects th
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/people/park-chung-hee|Park Chung-hee]] (49 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/culture-society/hallyu|Hallyu (Korean Wave)]] (45 links in)
 - [[lifehacker.dev/agencies/ai-world-view/china/culture-society/confucianism|Confucianism]] (40 links in)
+- [[bash-365.com/contact|Contact Us]] (39 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/geography/seoul|Seoul]] (39 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/government-politics/government-structure|Government Structure of South Korea]] (39 links in)
-- [[lifehacker.dev/agencies/ai-world-view/south-korea/history/democratization|Democratization of South Korea (1987–1993)]] (39 links in)
 
 ## Cross-repository concepts
 
-- [[brain/concepts/security|Security]] (8 projects)
-- [[brain/concepts/jekyll|Jekyll]] (6 projects)
+- [[brain/concepts/security|Security]] (9 projects)
+- [[brain/concepts/jekyll|Jekyll]] (7 projects)
+- [[brain/concepts/governance|Governance]] (7 projects)
+- [[brain/concepts/open-source|Open Source]] (7 projects)
+- [[brain/concepts/ai|AI]] (6 projects)
+- [[brain/concepts/python|Python]] (6 projects)
 - [[brain/concepts/github-actions|Github Actions]] (6 projects)
-- [[brain/concepts/open-source|Open Source]] (6 projects)
-- [[brain/concepts/governance|Governance]] (6 projects)
-- [[brain/concepts/ai|AI]] (5 projects)
-- [[brain/concepts/python|Python]] (5 projects)
+- [[brain/concepts/architecture|Architecture]] (6 projects)
+- [[brain/concepts/automation|Automation]] (5 projects)
+- [[brain/concepts/bash|Bash]] (5 projects)
 - [[brain/concepts/search|Search]] (5 projects)
-- [[brain/concepts/architecture|Architecture]] (5 projects)
-- [[brain/concepts/linux|Linux]] (4 projects)
-- [[brain/concepts/automation|Automation]] (4 projects)
-- [[brain/concepts/navigation|Navigation]] (4 projects)
-- [[brain/concepts/github-pages|Github Pages]] (4 projects)
-- [[brain/concepts/bootstrap|Bootstrap]] (4 projects)
-- [[brain/concepts/setup|Setup]] (4 projects)
+- [[brain/concepts/github|Github]] (5 projects)
+- [[brain/concepts/privacy|Privacy]] (5 projects)
+- [[brain/concepts/observability|Observability]] (5 projects)
+- [[brain/concepts/infrastructure|Infrastructure]] (5 projects)

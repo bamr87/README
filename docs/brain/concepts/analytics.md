@@ -1,11 +1,12 @@
 ---
 aliases:
+- Analytics
 - analytics
 category: brain
 generated: true
 kind: concept
-pages: 21
-projects: 3
+pages: 22
+projects: 4
 tags:
 - brain/concept
 title: Analytics
@@ -16,7 +17,7 @@ title: Analytics
 # Analytics
 
 > [!abstract] Summary
-> 21 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 22 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, BASH Consulting) cover this subject.
 
 ## Across the fleet
 
@@ -49,6 +50,10 @@ title: Analytics
 
 - [[it-journey/pages/_quests/0001/analytics-integration|Analytics Integration: Privacy-Aware Web Measurement]]
 - [[it-journey/pages/stats|IT-Journey Statistics Portal]]
+
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_services/data|Data and BI]]
 
 ## Related concepts
 

@@ -39,7 +39,6 @@ title: Zer0 Mistakes
 - [[brain/concepts/docker|Docker]] (38)
 - [[brain/concepts/automation|Automation]] (37)
 - [[brain/concepts/navigation|Navigation]] (31)
-- [[brain/concepts/ui|UI]] (30)
 - [[brain/concepts/ai|AI]] (25)
 - [[brain/concepts/setup|Setup]] (25)
 - [[brain/concepts/development|Development]] (24)
@@ -47,6 +46,7 @@ title: Zer0 Mistakes
 - [[brain/concepts/bootstrap|Bootstrap]] (22)
 - [[brain/concepts/seo|SEO]] (22)
 - [[brain/concepts/deployment|Deployment]] (18)
+- [[brain/concepts/accessibility|Accessibility]] (17)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (16)
 - [[brain/concepts/obsidian|Obsidian]] (14)
 - [[brain/concepts/analytics|Analytics]] (13)
@@ -58,11 +58,11 @@ title: Zer0 Mistakes
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (112)
-- [[brain/projects/it-journey|IT Journey]] (90)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (33)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (111)
+- [[brain/projects/it-journey|IT Journey]] (89)
+- [[brain/projects/bash-365.com|BASH Consulting]] (33)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (32)
 - [[brain/projects/bamr87.github.io|Personal Site]] (20)
 - [[brain/projects/bamr87|Fleet Hub]] (6)
 - [[brain/projects/law-ai|Law AI]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)
-- [[brain/projects/bashos|BashOS]] (4)

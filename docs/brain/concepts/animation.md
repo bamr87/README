@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 6
-projects: 3
+pages: 7
+projects: 4
 tags:
 - brain/concept
 title: Animation
@@ -16,7 +16,7 @@ title: Animation
 # Animation
 
 > [!abstract] Summary
-> 6 pages across 3 projects (Lifehacker, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 7 pages across 4 projects (Lifehacker, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
@@ -31,10 +31,10 @@ title: Animation
 - [[zer0-mistakes/fr/docs/features/particles-background|Arrière-plan de particules]]
 - [[zer0-mistakes/pages/_docs/features/particles-background|Particles Background]]
 
+### [[brain/projects/bash-365.com|BASH Consulting]] (1)
+
+- [[bash-365.com/pages/_toolkit/constellation-engine|Constellation: any shape as interactive light]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/particles-background|Particles Background]]
-
-## Related concepts
-
-- [[brain/concepts/ui|UI]] (3 shared pages)

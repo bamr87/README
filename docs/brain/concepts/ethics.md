@@ -38,5 +38,4 @@ title: Ethics
 ## Related concepts
 
 - [[brain/concepts/fintech|Fintech]] (4 shared pages)
-- [[brain/concepts/satire|Satire]] (4 shared pages)
 - [[brain/concepts/open-source|Open Source]] (3 shared pages)

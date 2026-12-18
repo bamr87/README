@@ -45,7 +45,7 @@ title: Bootstrap Integration
 - [[brain/concepts/customization|Customization]] (4 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (4 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (4 shared pages)
+- [[brain/concepts/accessibility|Accessibility]] (2 shared pages)
 - [[brain/concepts/configuration|Configuration]] (2 shared pages)
 - [[brain/concepts/css|CSS]] (2 shared pages)
 - [[brain/concepts/docker|Docker]] (2 shared pages)
-- [[brain/concepts/features|Features]] (2 shared pages)

@@ -35,5 +35,4 @@ title: Level 1100 - Data & Templates
 
 ## Related concepts
 
-- [[brain/concepts/agentic-ai|Agentic AI]] (4 shared pages)
 - [[brain/concepts/the-agentic-codex-gh-600-study-hub|The Agentic Codex: GH-600 Study Hub]] (4 shared pages)

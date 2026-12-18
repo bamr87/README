@@ -43,6 +43,7 @@ title: Climate
 
 ## Related concepts
 
+- [[brain/concepts/data|Data]] (3 shared pages)
 - [[brain/concepts/data-visualization|Data Visualization]] (3 shared pages)
 - [[brain/concepts/research|Research]] (3 shared pages)
 - [[brain/concepts/statistics|Statistics]] (3 shared pages)

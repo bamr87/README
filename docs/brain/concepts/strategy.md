@@ -45,4 +45,5 @@ title: Strategy
 
 - [[brain/concepts/ai|AI]] (6 shared pages)
 - [[brain/concepts/manufacturing|Manufacturing]] (6 shared pages)
+- [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/planning|Planning]] (3 shared pages)
