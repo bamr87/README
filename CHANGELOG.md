@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.8.0](https://github.com/bamr87/README/compare/v0.7.0...v0.8.0) (2026-12-18)
+
+
+### Added
+
+* **context:** the fleet feature catalog — every repo's features/features.yml, queryable as find_features ([#104](https://github.com/bamr87/README/issues/104)) ([54fdf04](https://github.com/bamr87/README/commit/54fdf041a23e83b0a1e7e0113211b32ee3957ccc))
+* **engine:** context eval: retrieval, card faithfulness and agent-trace attribution ([#105](https://github.com/bamr87/README/issues/105)) ([7473a21](https://github.com/bamr87/README/commit/7473a213dbc059f0009e92f12b770e4ccd58cb41))
+* **registry:** bring the bash-365 organization into the fleet brain ([#100](https://github.com/bamr87/README/issues/100)) ([51fc60d](https://github.com/bamr87/README/commit/51fc60d832d84be47f4a0768c1d3c9f04650b645))
+
+
+### Fixed
+
+* repair the hub spec link, drop unused nltk, stop swallowing errors ([#103](https://github.com/bamr87/README/issues/103)) ([752ace5](https://github.com/bamr87/README/commit/752ace5311131a0f1bb29b3c9bed69f1c2387781))
+
 ## [0.7.0](https://github.com/bamr87/README/compare/v0.6.0...v0.7.0) (2026-12-08)
 
 
