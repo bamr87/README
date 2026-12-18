@@ -1,6 +1,8 @@
 ---
-author: Amr
+author: bamr87
 class: Wizard
+description: 'Amr Abdel-Motaleb''s profile and résumé: financial and ERP systems,
+  AI agents and automation, and the open-source projects behind them'
 lastmod: 2026-11-02 00:00:00+00:00
 layout: default
 permalink: /profile/

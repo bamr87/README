@@ -45,17 +45,17 @@ Every governed directory carries a `SCHEMA.md` (structure table + rules), mirror
 | [bashcrawl](context/cards/bashcrawl.md) | game | active | 86 | 16 | Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. |
 | [scripts](context/cards/scripts.md) | tooling | active | 25 | 5 | Automation scripts for forking, linting, stashing, and project management across the fleet. |
 | [OverTheWire-website](context/cards/OverTheWire-website.md) | site | active | 232 | 17 | OverTheWire wargame guides and security-challenge documentation (external reference corpus). |
-| [bamr87](context/cards/bamr87.md) | hub | active | 311 | 45 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
-| [bamr87.github.io](context/cards/bamr87.github.io.md) | site | active | 98 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
+| [bamr87](context/cards/bamr87.md) | hub | active | 329 | 47 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
+| [bamr87.github.io](context/cards/bamr87.github.io.md) | site | active | 99 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
 | [bashos](context/cards/bashos.md) | tooling | active | 2689 | 78 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
 | [cv-pro](context/cards/cv-pro.md) | app | active | 33 | 6 | CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the R… |
-| [djangoerp](context/cards/djangoerp.md) | app | active | 23 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
+| [djangoerp](context/cards/djangoerp.md) | app | active | 25 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
 | [fredgar-ai](context/cards/fredgar-ai.md) | app | active | 40 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
 | [githubai](context/cards/githubai.md) | tooling | active | 56 | 10 | Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut re… |
 | [gitorio](context/cards/gitorio.md) | app | active | 145 | 37 | Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude … |
 | [godotgo](context/cards/godotgo.md) | game | active | 35 | 7 | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the s… |
 | [law-ai](context/cards/law-ai.md) | app | active | 309 | 75 | Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first vi… |
-| [lifehacker.dev](context/cards/lifehacker.dev.md) | site | active | 2190 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
+| [lifehacker.dev](context/cards/lifehacker.dev.md) | site | active | 2191 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
 | [ocrmd](context/cards/ocrmd.md) | tooling | active | 31 | 4 | Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-te… |
 | [outbox](context/cards/outbox.md) | tooling | active | 23 | 4 | Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay… |
 | [rewind-arcade](context/cards/rewind-arcade.md) | game | active | 81 | 12 | Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. |
@@ -70,7 +70,7 @@ Full picture: [context/README.md](context/README.md) — the consolidated README
 ## Quick start
 
 ```bash
-pip install -r requirements.txt        # pyyaml, requests, nltk, pytest
+pip install -r requirements.txt        # pyyaml, requests, pytest
 pip install -r requirements-docs.txt   # optional: MkDocs site build
 
 # 1. Collect the corpus (clones every repo in the registry)
@@ -138,7 +138,7 @@ Agents get the same reads over MCP (`get_hot`, `get_note`, `get_neighbours`, `va
 
 ## The fleet documentation review
 
-The survey also consolidates the fleet's documentation for review. `python3 -m scripts.context_engine survey --workspace <dir>` reads every checkout under `<dir>` — each on whatever branch it is on, so a set of open documentation PRs can be reviewed together; a symlink to a folder inside another checkout (a monorepo package such as zer0-CMS's `packages/zer0-mistakes/`) is reviewed in place on that checkout's branch — and writes [`context/reports/docs_review.md`](context/reports/docs_review.md): every repository's documents with their one-line summaries and sizes, the words in the files every agent session loads, and each repository's standing against the hub's [documentation framework](https://github.com/bamr87/bamr87/blob/main/specs/DOCS.md) (UPS-DOC). The weekly `survey` writes the same review from the default branches beside `fleet_health`. `survey --local <path>` checks one working tree and writes nothing. Both `--local` and `--workspace` match a checkout to its `_data/fleet.yml` entry by its origin remote as well as by its directory name, so a clone in a directory of any name keeps its entry's kind and `link_exclude`; a monorepo package folder is matched by its directory name alone, because its origin is the containing repository's. For `--local`, `--name` picks the entry by name and `--kind` overrides the entry's kind. The checks reuse the hub's generator, vendored here as `tools/docs_index.py`, so the review and each repository's own `--check` agree.
+The survey also consolidates the fleet's documentation for review. `python3 -m scripts.context_engine survey --workspace <dir>` reads every checkout under `<dir>` — each on whatever branch it is on, so a set of open documentation PRs can be reviewed together; a symlink to a folder inside another checkout (a monorepo package such as zer0-CMS's `packages/zer0-mistakes/`) is reviewed in place on that checkout's branch — and writes [`context/reports/docs_review.md`](context/reports/docs_review.md): every repository's documents with their one-line summaries and sizes, the words in the files every agent session loads, and each repository's standing against the hub's [documentation framework](https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md) (UPS-DOC). The weekly `survey` writes the same review from the default branches beside `fleet_health`. `survey --local <path>` checks one working tree and writes nothing. Both `--local` and `--workspace` match a checkout to its `_data/fleet.yml` entry by its origin remote as well as by its directory name, so a clone in a directory of any name keeps its entry's kind and `link_exclude`; a monorepo package folder is matched by its directory name alone, because its origin is the containing repository's. For `--local`, `--name` picks the entry by name and `--kind` overrides the entry's kind. The checks reuse the hub's generator, vendored here as `tools/docs_index.py`, so the review and each repository's own `--check` agree.
 
 ## Growing the fleet
 

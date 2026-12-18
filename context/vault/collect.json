@@ -19,26 +19,26 @@
   },
   "bamr87": {
     "branch": "main",
-    "commit": "7aef570a5fe6e5643fba5e2971853a01a2f37037",
-    "commit_date": "2026-12-07",
-    "pages": 311,
+    "commit": "ae88c539ec40e3801a8251e1308221baf76d6285",
+    "commit_date": "2026-12-14",
+    "pages": 329,
     "repo": "bamr87/bamr87",
     "status": "live",
-    "tracked_markdown": 707
+    "tracked_markdown": 748
   },
   "bamr87.github.io": {
     "branch": "main",
-    "commit": "3652151dbd0a33fd4b9ba211c640c3df286d11f7",
-    "commit_date": "2026-12-07",
-    "pages": 98,
+    "commit": "5c9d3d29ec98eff12deab7879da3f0644590b26c",
+    "commit_date": "2026-12-14",
+    "pages": 99,
     "repo": "bamr87/bamr87.github.io",
     "status": "live",
-    "tracked_markdown": 165
+    "tracked_markdown": 166
   },
   "bashcrawl": {
     "branch": "main",
-    "commit": "d1d3954de7827bff9037161435a646613113f3f7",
-    "commit_date": "2026-12-05",
+    "commit": "9e3667be20204559ca70270076908e9b2cf95d31",
+    "commit_date": "2026-12-11",
     "pages": 86,
     "repo": "bamr87/bashcrawl",
     "status": "live",
@@ -46,8 +46,8 @@
   },
   "bashos": {
     "branch": "main",
-    "commit": "53fa60e5151ed36ef5377004048d9beb4bd6f8e0",
-    "commit_date": "2026-12-03",
+    "commit": "3abd38c71431c06e146ea24b079ec7204491bde7",
+    "commit_date": "2026-12-11",
     "pages": 2689,
     "repo": "bamr87/bashos",
     "status": "live",
@@ -55,8 +55,8 @@
   },
   "cv-pro": {
     "branch": "main",
-    "commit": "508d9f137e943f7468aa884c408c9ca0029b620e",
-    "commit_date": "2026-12-05",
+    "commit": "5317931c184d0f286ffa4c8219ea2a0ae734c6af",
+    "commit_date": "2026-12-09",
     "pages": 33,
     "repo": "bamr87/cv-pro",
     "status": "live",
@@ -64,17 +64,17 @@
   },
   "djangoerp": {
     "branch": "main",
-    "commit": "47a4a958b5c0a591fc0bbf90c21282c27eb6f299",
-    "commit_date": "2026-11-27",
-    "pages": 23,
+    "commit": "ab8e3c7c15684080f6d3bbc87715a3c712759d1f",
+    "commit_date": "2026-12-07",
+    "pages": 25,
     "repo": "bamr87/djangoerp",
     "status": "live",
-    "tracked_markdown": 28
+    "tracked_markdown": 30
   },
   "fredgar-ai": {
     "branch": "main",
-    "commit": "7a566261c94984877e33fb71f2d498ee78dbd0fd",
-    "commit_date": "2026-12-05",
+    "commit": "107ef1ea2a9feea16cbff15748271996710f91a9",
+    "commit_date": "2026-12-13",
     "pages": 40,
     "repo": "bamr87/fredgar-ai",
     "status": "live",
@@ -82,8 +82,8 @@
   },
   "githubai": {
     "branch": "main",
-    "commit": "24496750c799885989e2c5f89394a197280d06c7",
-    "commit_date": "2026-12-05",
+    "commit": "bb31bb2776167d078d50fab927bd244c158cb45c",
+    "commit_date": "2026-12-09",
     "pages": 56,
     "repo": "bamr87/githubai",
     "status": "live",
@@ -91,8 +91,8 @@
   },
   "gitorio": {
     "branch": "main",
-    "commit": "f1f79d2a2b9b5aa65b1c453711a95e53ea571db6",
-    "commit_date": "2026-11-27",
+    "commit": "1627caaaff0e668d5ee403f7a8b55166cb14a172",
+    "commit_date": "2026-12-11",
     "pages": 145,
     "repo": "bamr87/gitorio",
     "status": "live",
@@ -100,8 +100,8 @@
   },
   "godotgo": {
     "branch": "main",
-    "commit": "032ac0429dae7b847c6ca6240aef633dd263e38d",
-    "commit_date": "2026-12-05",
+    "commit": "58987cbe46ef27765fe9ed3d566d58b50b3a3e91",
+    "commit_date": "2026-12-11",
     "pages": 35,
     "repo": "bamr87/godotgo",
     "status": "live",
@@ -109,17 +109,17 @@
   },
   "it-journey": {
     "branch": "main",
-    "commit": "4b518cbd83e4d8773e9efe849ff213b99bd8f6b1",
-    "commit_date": "2026-12-06",
+    "commit": "80da6d589391c2321f2b52b3ddd319aad65038dc",
+    "commit_date": "2026-12-13",
     "pages": 561,
     "repo": "bamr87/it-journey",
     "status": "live",
-    "tracked_markdown": 1109
+    "tracked_markdown": 1117
   },
   "law-ai": {
     "branch": "main",
-    "commit": "28c8b03d1092de209f3ee26f13a15eb764aaa7e5",
-    "commit_date": "2026-12-05",
+    "commit": "b02a47893cd7dc0ad08a3f10f633dcf49540d728",
+    "commit_date": "2026-12-11",
     "pages": 309,
     "repo": "bamr87/law-ai",
     "status": "live",
@@ -127,12 +127,12 @@
   },
   "lifehacker.dev": {
     "branch": "main",
-    "commit": "8be6154b47ac2ea8381efd7e4a99fb7726486225",
-    "commit_date": "2026-12-06",
-    "pages": 2190,
+    "commit": "b8201f8147456e9acee9b2a6d5de34e149ea3e2c",
+    "commit_date": "2026-12-13",
+    "pages": 2191,
     "repo": "bamr87/lifehacker.dev",
     "status": "live",
-    "tracked_markdown": 3091
+    "tracked_markdown": 3123
   },
   "ocrmd": {
     "branch": "main",
@@ -154,8 +154,8 @@
   },
   "rewind-arcade": {
     "branch": "main",
-    "commit": "3901666a66f7d8dfbed0adea3ce81739fc63932b",
-    "commit_date": "2026-12-01",
+    "commit": "99a3dffbd73fd3c6466bfd7930dac370d24fe702",
+    "commit_date": "2026-12-07",
     "pages": 81,
     "repo": "bamr87/rewind-arcade",
     "status": "live",
@@ -163,8 +163,8 @@
   },
   "scripts": {
     "branch": "main",
-    "commit": "f835befd55c235f79497c1930a25448d912d2ceb",
-    "commit_date": "2026-11-22",
+    "commit": "504c99c81d0cca7b4a608d9cbdaed5cb04768d50",
+    "commit_date": "2026-12-07",
     "pages": 25,
     "repo": "bamr87/scripts",
     "status": "live",
@@ -181,8 +181,8 @@
   },
   "zer0-CMS": {
     "branch": "main",
-    "commit": "7060d58944d4f4a5c70315defbe324675c5a5b57",
-    "commit_date": "2026-12-05",
+    "commit": "af06b2f75c61394b6385a96c05011fc2749a0b2f",
+    "commit_date": "2026-12-07",
     "pages": 747,
     "repo": "bamr87/zer0-CMS",
     "status": "live",
@@ -190,17 +190,17 @@
   },
   "zer0-mistakes": {
     "branch": "main",
-    "commit": "213b9b2609fb08438bfda0cd97761c7462dfb5fd",
-    "commit_date": "2026-12-06",
+    "commit": "745e6a2d71e2812cbd84a15efd8c262d9aea61b0",
+    "commit_date": "2026-12-07",
     "pages": 561,
     "repo": "bamr87/zer0-mistakes",
     "status": "live",
-    "tracked_markdown": 728
+    "tracked_markdown": 730
   },
   "zpl-viewer": {
     "branch": "main",
-    "commit": "96d13a96b6e28d9513e55d4a6d7fa8c5bf2c2ce4",
-    "commit_date": "2026-12-03",
+    "commit": "e8b2d236036711231188e9559d570230dae98058",
+    "commit_date": "2026-12-06",
     "pages": 34,
     "repo": "bamr87/zpl-viewer",
     "status": "live",

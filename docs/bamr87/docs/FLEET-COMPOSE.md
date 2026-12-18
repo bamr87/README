@@ -9,22 +9,30 @@ title: FLEET-COMPOSE — launching and debugging any submodule from the hub
 > Launching and debugging any submodule from the hub with its real services, on a port nobody else claims, without a commit in the submodule.
 
 > One command brings up any project (or all of them) with its real database,
-> cache and queue, on a port nobody else claims, joined to one shared network —
-> without a commit in the submodule's own repo.
+> cache and queue, on a port nobody else claims, reaching the hub's shared
+> services over one narrow network — without a commit in the submodule's own repo.
 
 ```bash
 tools/dash dev list                     # every project and how it is hosted
-tools/dash dev up hub                   # devenv + console + phoenix + shared layer
+tools/dash up                           # the hub's core (devenv, console, db, redis) — `dash dev up hub` is the same
 tools/dash dev up law-ai                # one project, its whole stack
 tools/dash dev up law-ai --debug        # ...with the repo's own debugpy layer
 tools/dash dev up zer0-cms --profile imagegen   # ...plus a compose profile the project keeps opt-in
-tools/dash dev up --all                 # every checked-out project at once
+tools/dash dev up law-ai --wait 600     # ...waiting up to 600s for it to answer (default 300)
+tools/dash dev up law-ai --no-wait      # ...returning once the containers exist
+tools/dash dev up --all                 # the core and every checked-out project (capped; --force past it)
+tools/dash dev up --group ai            # a collection: _data/fleet.yml containers.groups (a member not checked out is skipped)
+tools/dash dev groups                   # the collections and their projects
 tools/dash dev ps --all                 # what is running, with URLs
 tools/dash dev ports                    # the allocation table
-tools/dash dev down --all
+tools/dash dev down --all               # every project, then the core
 ```
 
+`tools/dash up` and `tools/dash dev` are one launcher, `tools/fleet-dev.sh` ([CONTAINERS.md](CONTAINERS.md#one-launcher-2026-12-03)): `dash up <p>` is `dash dev up hub <p>`.
+
 In VS Code: the **0-fleet** launch group wraps all of the above, and **7-projects** has real `debugpy` attach configurations ([.vscode/README.md](../dot-vscode/README.md)).
+
+**`up` waits until the project answers.** `docker compose up -d` returns when the containers exist, not when they serve, so on 2026-12-03 `dash dev up it-journey` exited 0 and printed its URL while Jekyll was failing inside. Now `up` starts every named project first, then runs `tools/fleet_smoke.py wait` on each against one shared deadline, `--wait` seconds (default 300, or `FLEET_UP_WAIT`): every allocated service in `_data/ports.yml` that this start selected (not the `exclude:`d ones, not those a person starts inside devenv, not one behind a profile nobody activated, whose old stopped container is not this start failing, and, after `up law-ai -- backend`, only `backend` and what it depends on) must answer on its port, over HTTP for the web bands and TCP for the rest, with its healthcheck no longer `starting`. A container that exits and stays down fails within seconds with its last log lines, one that restarts again 30 seconds or more after its first restart fails the same way (however long it ran in between; Podman shows no `restarting` state, so the restart count is read too), and one still silent at the deadline fails with the `logs` command to read; any of these makes `up` exit 1. `--debug` skips the wait unless `--wait` is given, because a debug stack such as fredgar-ai's (`debugpy --wait-for-client`) serves only after the debugger attaches, which VS Code does after `up` returns. Before each `up`, the project's networks get outside DNS where rootless Podman needs it ([CONTAINERS.md](CONTAINERS.md#podman)).
 
 ---
 
@@ -60,7 +68,7 @@ postgres   x2  law-ai, aieo
 db         x2  djangoerp, fredgar-ai
 ```
 
-Merging would silently fuse law-ai's frontend with ai-seed's. So each submodule runs as **its own compose project** (`-p <name>`), and they interconnect over the external network `fleet-net`. That is the standard multi-repo pattern: per-project namespacing, `down` on one leaves the rest alone, containers auto-named `<project>-<service>-1`, and it scales past 40 repos. `tools/fleet-dev.sh` is the single command that drives them all — that is the "one structure", not one file.
+Merging would silently fuse law-ai's frontend with ai-seed's. So each submodule runs as **its own compose project** (`-p <name>`), and they reach the hub's shared services over the external network `fleet-net`, which carries only those services and the project services that use one ([CONTAINERS.md](CONTAINERS.md#two-networks-each-with-one-job) says why it must stay narrow). That is the standard multi-repo pattern: per-project namespacing, `down` on one leaves the rest alone, containers auto-named `<project>-<service>-1`, and it scales past 40 repos. `tools/fleet-dev.sh` is the single command that drives them all — that is the "one structure", not one file.
 
 ## How the hub overrides a repo it cannot commit to
 
@@ -93,10 +101,10 @@ The submodule's file is never modified and still runs standalone. Additive needs
 ```bash
 tools/fleet-compose.py show            # the table
 tools/fleet-compose.py check --audit   # gate + what is still hardcoded upstream
-tools/fleet-compose.py sync            # regenerate compose/fleet.env + overrides + compose/fleet.yml
+tools/fleet-compose.py sync            # regenerate compose/fleet.env + overrides
 ```
 
-`sync` writes `compose/fleet.env` (committed), `compose/overrides/*.yml`, `compose/overrides/hub.yml` (devenv's fleet-mode port map) and `compose/fleet.yml`. **Drift check (m)** fails the build if the allocation has a collision, is out of band, puts a devenv-hosted project off the workspace bands or anything else on them, has two bands that overlap, or the generated files have drifted from it.
+`sync` writes `compose/fleet.env` (committed; `fleet-dev.sh` passes it to each project as `--env-file`) and `compose/overrides/*.yml`. Until 2026-12-03 it also wrote `compose/fleet.yml` and `compose/overrides/hub.yml` for a second copy of the hub, `fleet-hub`; the hub is now the core itself. **Drift check (m)** fails the build if the allocation has a collision, is out of band, puts a devenv-hosted project off the workspace bands or anything else on them, has two bands that overlap, or the generated files have drifted from it.
 
 Variables are namespaced (`DJANGOERP_DB_PORT`, not `POSTGRES_PORT`) because the submodules' own names collide: djangoerp and barodybroject both read `POSTGRES_PORT`; zer0-cms and zer0-image-generator both read `PORT`.
 
@@ -108,11 +116,17 @@ A project's `profiles:` in the registry are the compose profiles `dash dev` acti
 
 | Service | Shared by default | Why |
 | --- | --- | --- |
-| **Phoenix** (`fleet-phoenix`) | **Yes** | A trace sink with no schema coupling, and the hub already designates one Phoenix as the local stack's trace store that `dash lake export` feeds. law-ai and bashos each ran a third copy on the same 6006/4317. Their own is profiled out and the shared one carries the network alias `phoenix`, so their `PHOENIX_COLLECTOR_ENDPOINT=http://phoenix:6006` keeps working untouched. The shared one is whichever hub is running: `fleet-hub` attaches its own, and when the core from `tools/dash up` is the one running (the usual case), `dash dev up <project>` attaches the core's Phoenix to `fleet-net` under the same two aliases. Until 2026-11-17 it did not, and a project started beside the core resolved no `phoenix` host and ran without traces. Recreating the core's Phoenix drops the attachment; the next `dash dev up` restores it. |
-| **Postgres** (`fleet-db`) | No — `--profile shared-db` | One server, one database per app is correct for plain-Postgres consumers, but it changes the behaviour of a working stack, and two consumers cannot join at all: aieo runs `timescale/timescaledb`, and law-ai pins its major version with a documented dump/restore step. Those keep their own, on a deconflicted port. |
-| **Redis** (`fleet-redis`) | No — `--profile shared-db` | Safe in principle (a logical DB index per app); default-off until each consumer is moved deliberately. |
+| **Phoenix** (`fleet-phoenix`) | **Yes** | A trace sink with no schema coupling, and the hub already designates one Phoenix as the local stack's trace store that `dash lake export` feeds. law-ai and bashos each ran a third copy on the same 6006/4317. Their own is profiled out and the shared one carries the network alias `phoenix`, so their `PHOENIX_COLLECTOR_ENDPOINT=http://phoenix:6006` keeps working untouched. It is the core's: every `up` attaches it to `fleet-net` under `phoenix` and `fleet-phoenix`. Until 2026-11-17 nothing attached it, and a project started beside the core resolved no `phoenix` host and ran without traces. Recreating the core's Phoenix drops the attachment; the next `up` restores it. |
+| **Postgres** (`fleet-db`) | No — a project opts in by pointing its connection at `fleet-db` | The core's own `db`, attached to `fleet-net` as `fleet-db` (never as `db`, which keeps meaning a project's own) and holding a database per `database: true` project. One server, one database per app is correct for plain-Postgres consumers, but it changes the behaviour of a working stack, and two consumers cannot join at all: aieo runs `timescale/timescaledb`, and law-ai pins its major version with a documented dump/restore step. Those keep their own, on a deconflicted port. Until 2026-12-03 this was a second server behind a `shared-db` profile of `fleet-hub`, on 5439. |
+| **Redis** (`fleet-redis`) | No — opt in by pointing at `fleet-redis` | The core's own `redis`, attached like `fleet-db`. Safe in principle (a logical DB index per app); default-off until each consumer is moved deliberately. |
 
 Profiling a service out forces two edits the generator makes automatically: any `depends_on` pointing at it must drop that edge (Compose rejects the whole project otherwise), and a missing `env_file` must become `required: false`.
+
+## On the Mac edge
+
+The Mac is an edge ([ADR 0023](adr/0023-edge-only-mac.md)): it runs none of the fleet's standing services. The core that `tools/dash up` starts (devenv, Postgres, Redis, the planes) runs on x870e, and the console runs natively. `dash dev` needs none of it, because every compose-hosted project brings its own database, cache and queue. So `tools/dash dev up <project…>` or `--group <name>` starts the stack in the Mac's Docker Desktop on its allocated ports, and those never collide with the link's forwards (5432, 6379, 9200 and the rest are x870e's). On 2026-12-02 gitorio answered 4 s after `up`; zer0-CMS and gitorio together (10 containers) answered within 21 s and used 3.3 GB of the VM. Neither the console nor the link was disturbed.
+
+`tools/dash dev down` stops a stack. Once nothing runs, Docker Desktop's Resource Saver shuts its VM down (on 2026-12-02, six minutes after the last container stopped, from 1.4 GB to nothing), so the engine costs memory only while a repo is up. The container lists and the Nodes page do not wake it: when `docker` points at Docker Desktop, `fleetcore.host` asks `docker desktop status` first and runs neither `docker ps` nor `docker info` against an engine that is asleep. Two other callers still ask the engine and can start the VM: the console's check of which operations can run (`docker ps` behind `/api/ops`, at most once a minute) and the weekly routine (`docker ps`, `docker info`). A stack too heavy to sit beside the console (law-ai brings Neo4j and an Ollama of its own) is what x870e is for.
 
 ## Debugging
 
@@ -138,6 +152,7 @@ barodybroject deliberately has **no** attach target: its `web-prod` runs no debu
 `container_name`** (converge via `fanout.yml` (kit `docker`)). The hub override neutralizes that inside the fleet stack, but two repos run *standalone* still collide. `tools/fleet-compose.py check --audit` lists them; UPS-REPO-34/35 are the requirements, and a fan-out (same machinery as `fanout.yml` (kit `standardize`)) is the fix. Every override file shrinks to nothing as its repo adopts the parameterized form upstream.
 - **`projects/README` duplicates the hub's Wiki.js stack**, including the
 `bamr87-wiki` container name and ports 3000/5050. It is excluded from the fleet stack rather than deconflicted, because the hub's copy supersedes it.
+- **No shared Phoenix on the Mac edge.** law-ai's and bashos's own Phoenix is profiled out in favour of the shared one, and on the edge the shared one is x870e's, which `fleet-net` cannot reach, so a stack launched on the Mac runs without traces. A relay on `fleet-net` to the link's 6006 and 4317 would close the gap.
 - **Base images / version drift is solved differently than first planned.** Instead of
 hub-published GHCR base images (a runtime dependency on a private registry, for layer sharing only), versions come from one registry and a fan-out converges every repo — see [DOCKER.md](DOCKER.md).
 
@@ -145,5 +160,5 @@ hub-published GHCR base images (a runtime dependency on a private registry, for 
 
 - [`_data/ports.yml`](../_data/ports.yml) — the allocation
 - [`compose/SCHEMA.md`](../compose/SCHEMA.md) — what lives in `compose/`
-- [`specs/REPOSITORY.md`](../specs/REPOSITORY.md) — UPS-REPO-30/34/35/36
+- [`docs/specs/REPOSITORY.md`](specs/REPOSITORY.md) — UPS-REPO-30/34/35/36
 - [`SUBMODULES.md`](SUBMODULES.md) — committing inside a submodule

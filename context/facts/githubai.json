@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 56,
-    "fingerprint": "e399e2360c3f7e06",
+    "fingerprint": "b6428cee5afdeedc",
     "path": "docs/githubai",
     "present": true,
-    "total_bytes": 346552
+    "total_bytes": 347635
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -103,7 +103,7 @@
     ],
     "indexed_documents": 56,
     "top_tags": [],
-    "total_words": 47682
+    "total_words": 47839
   },
   "schema_version": "1.0",
   "signals": {

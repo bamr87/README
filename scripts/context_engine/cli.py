@@ -14,7 +14,7 @@ from .evaluate import render, run_eval
 from .navigator import check_nav
 from .query import (
     ContextMissing, get_apex, get_card, get_facts, get_hot, get_manifest, get_nav,
-    get_neighbours, get_note, list_nav, list_projects, search, vault_lint, with_provenance,
+    find_features, get_neighbours, get_note, list_nav, list_projects, search, vault_lint, with_provenance,
 )
 from .registry import RegistryError, load_registry, sync_kilocodeignore, sync_repos_txt
 from .survey import (FleetError, load_fleet, summarize, summarize_review, survey,
@@ -125,6 +125,19 @@ def _cmd_query(args: argparse.Namespace) -> int:
             print(f"      {result['summary'][:120]}")
         for doc in result.get("key_docs", [])[:3]:
             print(f"      -> {doc}")
+    return 0
+
+
+def _cmd_features(args: argparse.Namespace) -> int:
+    rows = find_features(args.terms, status=args.status, project=args.project, limit=args.limit)
+    if args.json:
+        print(json.dumps(rows, indent=2, ensure_ascii=False))
+        return 0
+    if not rows:
+        print("no feature in the fleet's indexes matches (the crawl writes context/vault/features.json)")
+        return 1
+    for row in rows:
+        print(f"{row['score']:>3}  {row['project']:<22} {row['id']:<14} {row['status']:<10} {row['title'][:80]}")
     return 0
 
 
@@ -335,6 +348,15 @@ def build_parser() -> argparse.ArgumentParser:
     query.add_argument("--limit", type=int, default=10)
     query.add_argument("--json", action="store_true")
     query.set_defaults(func=_cmd_query)
+
+    feats = sub.add_parser("features", help="which fleet repositories already do something "
+                                            "(every project's feature index)")
+    feats.add_argument("terms", nargs="+")
+    feats.add_argument("--status", choices=["shipped", "partial", "planned", "deprecated", "tbd"])
+    feats.add_argument("--project")
+    feats.add_argument("--limit", type=int, default=10)
+    feats.add_argument("--json", action="store_true")
+    feats.set_defaults(func=_cmd_features)
 
     card = sub.add_parser("card", help="print a project card")
     card.add_argument("name")

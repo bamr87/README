@@ -2,16 +2,17 @@
 author: bamr87
 categories:
 - search
-description: Search index for the site
+description: Search every page, post, doc and note on the site by title, description,
+  category or tag, with the full site index
 draft: draft
-lastmod: 2023-03-11 01:12:55.441000+00:00
+lastmod: 2026-12-03 00:00:00+00:00
 layout: index
 permalink: /search/
 slug: search
 source_file: pages/search.md
 source_repo: bamr87/bamr87.github.io
 source_url: https://github.com/bamr87/bamr87.github.io/blob/main/pages/search.md
-title: search
+title: Search
 ---
 
 ## Search Index and Sitemap

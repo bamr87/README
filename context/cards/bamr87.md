@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 838fd85b68c56d75
+source_fingerprint: da2770c845f487da
 tags:
   - claude-code
   - code-review
@@ -33,7 +33,7 @@ tags:
 | Kind | hub |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bamr87` - 311 docs |
+| Corpus | `docs/bamr87` - 329 docs |
 | External | no |
 
 ## Signals
@@ -43,25 +43,21 @@ tags:
 - has AGENTS.md operating manual
 - has a contribution guide
 - keeps a changelog
-- ~580,104 words across 311 indexed documents
-- code samples in: bash, text, yaml, plaintext, json, markdown, console, python
+- ~666,796 words across 329 indexed documents
+- code samples in: bash, text, yaml, plaintext, json, console, markdown, python
 
 ## Navigation
 
-311 published pages in 45 sections (max depth 4) — [browse the full map](../../docs/browse/bamr87.md) · [tree as JSON](../nav/bamr87.json)
+329 published pages in 47 sections (max depth 5) — [browse the full map](../../docs/browse/bamr87.md) · [tree as JSON](../nav/bamr87.json)
 
-- **changelog.d/ — pending changelog entries** (2 pages)
-- **compose/ — the hub's half of the fleet dev stack** (3 pages)
+- **compose/ — the hub's half of the fleet dev stack** (2 pages)
 - **Data** (8 pages)
-- **diagrams/** (4 pages)
-- **Documentation** (196 pages)
-- **evals** (8 pages)
-- **features/** (4 pages)
-- **Infrastructure** (9 pages)
+- **Documentation** (242 pages)
+- **Infrastructure** (14 pages)
 - **Pages** (9 pages)
 - **projects/ — submodule container** (2 pages)
 - **schemas** (2 pages)
-- **tools/** (40 pages)
+- **tools/** (42 pages)
 
 ## Key documents
 

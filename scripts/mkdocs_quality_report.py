@@ -100,7 +100,8 @@ class MkDocsQualityAnalyzer:
                 frontmatter = yaml.safe_load(fm_content)
                 return frontmatter, body_content
         except yaml.YAMLError:
-            pass
+            # Unparseable front matter reads as missing; analyze_file reports it.
+            return None, content
         
         return None, content
     

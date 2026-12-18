@@ -16,7 +16,7 @@ title: Gitorio
 > [!info] app: `bamr87/gitorio`
 > Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude Code.
 
-**145** pages collected from commit `f1f79d2a2b9b` (2026-11-27).
+**145** pages collected from commit `1627caaaff0e` (2026-12-11).
 
 ## Most connected pages
 

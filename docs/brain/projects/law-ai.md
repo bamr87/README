@@ -16,7 +16,7 @@ title: Law AI
 > [!info] app: `bamr87/law-ai`
 > Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first via Ollama.
 
-**309** pages collected from commit `28c8b03d1092` (2026-12-05).
+**309** pages collected from commit `b02a47893cd7` (2026-12-11).
 
 ## Most connected pages
 

@@ -1220,8 +1220,8 @@ class TestMCPServer(unittest.TestCase):
         self.assertEqual(names, {"list_projects", "get_project", "search_context",
                                  "get_readme", "get_nav", "get_doc", "get_schema",
                                  "context_status", "get_note", "get_neighbours",
-                                 "get_hot", "vault_lint"})
-        self.assertEqual(len(response["result"]["tools"]), 12)
+                                 "get_hot", "vault_lint", "find_features"})
+        self.assertEqual(len(response["result"]["tools"]), 13)
 
     def test_unknown_method_is_json_rpc_error(self):
         response = self._call("prompts/list")

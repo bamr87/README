@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 145,
-    "fingerprint": "2fb7acda686a3372",
+    "fingerprint": "5083d4d8a88be4b1",
     "path": "docs/gitorio",
     "present": true,
-    "total_bytes": 1066711
+    "total_bytes": 1067632
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -131,7 +131,7 @@
       "release-engineering",
       "prompt-injection"
     ],
-    "total_words": 154059
+    "total_words": 154171
   },
   "schema_version": "1.0",
   "signals": {

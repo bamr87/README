@@ -34,6 +34,7 @@ BROWSE_DIR = DOCS_DIR / "browse"            # human content maps, one per corpus
 VAULT_DIR = CONTEXT_DIR / "vault"           # the graph, change log, AI synthesis cache
 GRAPH_PATH = VAULT_DIR / "graph.json"       # every note, edge and unresolved link
 COLLECT_MANIFEST_PATH = VAULT_DIR / "collect.json"   # what each crawl took from where
+FEATURES_PATH = VAULT_DIR / "features.json"   # every project's feature index, as the crawl found it
 CHANGE_LOG_PATH = VAULT_DIR / "log.jsonl"   # append-only: one line per corpus change
 SYNTHESIS_PATH = VAULT_DIR / "synthesis.json"        # cached AI summaries of concepts
 BRAIN_DIR = DOCS_DIR / "brain"              # generated second-brain notes

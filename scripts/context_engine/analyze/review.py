@@ -5,7 +5,7 @@ The fleet documentation review: every repository's documents in one place.
 repository it lists every document its docs index names (path, words, the
 document's own summary line), the size of the files every agent session
 loads, and where the repository stands against each documentation framework
-row (bamr87/bamr87 specs/DOCS.md). It is the consolidated surface a reviewer
+row (bamr87/bamr87 docs/specs/DOCS.md). It is the consolidated surface a reviewer
 uses to see the whole fleet's documentation without opening forty repos.
 
 Like fleet_health it carries no timestamp: an unchanged fleet re-renders
@@ -27,7 +27,7 @@ FRAMEWORK_ROWS = (
     ("DOC-08", "UPS-DOC-08", "AGENTS.md / README.md within budget"),
     ("DOC-01", "UPS-DOC-01", "no paragraph said twice"),
 )
-SPEC_URL = "https://github.com/bamr87/bamr87/blob/main/specs/DOCS.md"
+SPEC_URL = "https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md"
 
 
 def _plain(summary: str) -> str:

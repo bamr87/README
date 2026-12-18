@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Lifehacker - content map
 
-Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appears in the sidebar: **2,186 pages** across **231 sections** (max depth 6).
+Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appears in the sidebar: **2,187 pages** across **231 sections** (max depth 6).
 
 - [Lifehacker.dev (index)](../lifehacker.dev/index.md)
 - [AI Usage & Cost](../lifehacker.dev/AI_USAGE.md)
@@ -2068,14 +2068,14 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
     - [ADR 0003 — An agency is published as a collection of this site, under…](../lifehacker.dev/docs/adr/0003-agencies-as-collections.md)
     - [ADR NNNN — Title in sentence case](../lifehacker.dev/docs/adr/0000-template.md)
   - **Proposals** <small>(3)</small>
-    - [Hub-originated publishing (LHD-NEW, planned)](../lifehacker.dev/docs/proposals/hub-origination.md)
+    - [Hub-originated publishing (LHD-012, planned)](../lifehacker.dev/docs/proposals/hub-origination.md)
     - [One framework for content sites and AI harnesses](../lifehacker.dev/docs/proposals/common-framework.md)
     - [Proposal: an MCP integration for lifehacker.dev](../lifehacker.dev/docs/proposals/mcp-integration.md)
 - **MCP** <small>(2)</small>
   - **[lifehacker-read](../lifehacker.dev/mcp/lifehacker-read/README.md)** <small>(2)</small>
     - [lifehacker-read](../lifehacker.dev/mcp/lifehacker-read/README.md)
     - [lifehacker-read — test evidence](../lifehacker.dev/mcp/lifehacker-read/EVIDENCE.md)
-- **Pages** <small>(328)</small>
+- **Pages** <small>(329)</small>
   - [Agencies](../lifehacker.dev/pages/agencies.md)
   - [Categories](../lifehacker.dev/pages/categories.md)
   - [Concepts](../lifehacker.dev/pages/concepts.md)
@@ -2087,7 +2087,7 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
   - [Tags](../lifehacker.dev/pages/tags.md)
   - [The Wire](../lifehacker.dev/pages/wire.md)
   - [Tools](../lifehacker.dev/pages/tools.md)
-  - **[Docs](../lifehacker.dev/pages/_docs/index.md)** <small>(83)</small>
+  - **[Docs](../lifehacker.dev/pages/_docs/index.md)** <small>(84)</small>
     - [Docs](../lifehacker.dev/pages/_docs/index.md)
     - [@v4 Is a Bookmark, Not a Padlock](../lifehacker.dev/pages/_docs/at-v4-is-a-bookmark-not-a-padlock.md)
     - [A Prompt Without Its Input Is Half a Receipt](../lifehacker.dev/pages/_docs/a-prompt-without-its-input-is-half-a-receipt.md)
@@ -2157,6 +2157,7 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
     - [The Rotation That Cast Me to Review It](../lifehacker.dev/pages/_docs/the-rotation-that-cast-me-to-review-it.md)
     - [The Router That Can Only Round Up](../lifehacker.dev/pages/_docs/the-router-that-can-only-round-up.md)
     - [The rule against following instructions is an instruction](../lifehacker.dev/pages/_docs/the-rule-against-instructions-is-an-instruction.md)
+    - [The Safety Net Under an Empty Trapeze](../lifehacker.dev/pages/_docs/the-safety-net-under-an-empty-trapeze.md)
     - [The Scoreboard That Reads an Empty Stadium as a Win](../lifehacker.dev/pages/_docs/the-scoreboard-that-reads-an-empty-stadium.md)
     - [The Simulation That Proves the Merge, Not the Meaning](../lifehacker.dev/pages/_docs/the-simulation-that-proves-the-merge.md)
     - [The Skeleton Key in the Robot's Pocket](../lifehacker.dev/pages/_docs/the-skeleton-key-in-the-robots-pocket.md)

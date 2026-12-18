@@ -16,7 +16,7 @@ title: ZPL Viewer
 > [!info] tooling: `bamr87/zpl-viewer`
 > Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels.
 
-**34** pages collected from commit `96d13a96b6e2` (2026-12-03).
+**34** pages collected from commit `e8b2d2360367` (2026-12-06).
 
 ## Most connected pages
 
