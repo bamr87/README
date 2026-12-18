@@ -11,10 +11,11 @@ from pathlib import Path
 from typing import Dict, FrozenSet, List, Optional, Tuple
 
 from .config import (
-    APEX_PATH, BRAIN_DIR, CARDS_DIR, CONTEXT_INDEX_PATH, DOCS_DIR,
+    APEX_PATH, BRAIN_DIR, CARDS_DIR, CONTEXT_INDEX_PATH, DOCS_DIR, FEATURES_PATH,
     DOCS_INDEX_PATH, FACTS_DIR, GRAPH_PATH, MANIFEST_PATH, NAV_DIR,
     NAV_FLEET_PATH, ROOT, SECRET_SCREEN_PATH, SOURCES_DIR,
 )
+from . import features as _features
 from .vault import Resolver, notes_from_graph
 
 # get_doc returns at most this many characters of a page body by default.
@@ -408,3 +409,10 @@ def vault_lint(graph: Optional[Dict] = None) -> Dict:
                        for t, p in unresolved[:50]],
         "orphans": len(orphans), "orphan_sample": orphans[:50],
     }
+
+
+def find_features(terms: List[str], status: Optional[str] = None, project: Optional[str] = None,
+                  limit: int = 10) -> List[Dict]:
+    """Features across the fleet whose id, title, tags or description carry every term, best first, from the
+    catalog the crawl writes (context/vault/features.json); [] before the first crawl that read one."""
+    return _features.search(_features.load(FEATURES_PATH), terms, status=status, project=project, limit=limit)
