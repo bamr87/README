@@ -54,7 +54,7 @@ Most fleet repos are also vendored into the hub ([bamr87/bamr87](https://github.
 
 ## Standards
 
-The fleet standard (UPS) lives in [bamr87/bamr87 `specs/`](https://github.com/bamr87/bamr87/tree/main/specs). A deliberate deviation is recorded in the repo's `AGENTS.md` under `## Standard deviations`, with a one-line reason.
+The fleet standard (UPS) lives in [bamr87/bamr87 `docs/specs/`](https://github.com/bamr87/bamr87/tree/main/docs/specs). A deliberate deviation from a `SHOULD` row is recorded in the repo's `AGENTS.md` under `## Standard deviations`, with a one-line reason, and mirrored in `.github/sdlc.yml` `deviations:`. A `MUST` row cannot be waived ([CONFORMANCE.md](https://github.com/bamr87/bamr87/blob/main/docs/specs/CONFORMANCE.md)).
 
 ## Code of conduct
 
