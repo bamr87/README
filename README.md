@@ -87,6 +87,7 @@ python3 -m scripts.context_engine query jekyll theme
 python3 -m scripts.context_engine card bashcrawl
 python3 -m scripts.context_engine nav bashcrawl --depth 2
 python3 -m scripts.context_engine status
+python3 -m scripts.context_engine eval
 ```
 
 AI clients query the same pyramid through MCP — the server is registered in [`.mcp.json`](.mcp.json), so Claude Code picks it up automatically in this repo. Tools: `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, and the vault reads `get_note`, `get_neighbours`, `get_hot`, `vault_lint`. See [mcp/README.md](mcp/README.md).

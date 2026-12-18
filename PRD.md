@@ -66,6 +66,7 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **FR13 · Second brain**: each build regenerates notes in `docs/brain/`: concepts from shared tags and unanswered links, project notes, a hot cache, a change log and vault health, with AI summaries cached so a keyless build reproduces them. `notes/` holds hand and agent-written notes.
 - **FR14 · Obsidian on the site**: the published site shows wikilinks, callouts, backlinks, a global and a local graph, hover previews, a quick switcher, a canvas and a table of every note.
 - **FR15 · Workspace**: the published site opens the vault in one window at `/brain/workspace/`: a file explorer, tabs and split panes, a search over titles, tags, paths and summaries, backlinks, outgoing links, an outline, a local graph and a command palette, on a desktop and on a phone. It reads the graph and the pages the site already publishes, so it renders no Markdown and resolves no link itself, and it writes nothing but its layout, in the reader's own browser.
+- **FR16 · Evaluate**: score the committed pyramid with no API key. Retrieval reports whether each gold question in `evals/questions.yml` places its expected page in the top hits. Faithfulness reports whether every card states only numbers, paths and identity its fact sheet carries. An agent trace is attributed from the pages the tools returned (`retrieval_hit`, `agent_ignored`, `retrieval_miss`, `no_retrieval`), and a keyless completer that cites exactly those pages guards the rubric. A provider completion is reported and stays outside the gate unless asked.
 
 ## 5. Non-functional requirements
 
@@ -133,6 +134,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-019](features/features.yml) | Vault workspace | shipped | route `/brain/workspace/` · [`MKDOCS.md`](MKDOCS.md) | FR15 |
 | [README-020](features/features.yml) | Atlas and project emblems | shipped | route `/brain/atlas/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
 | [README-021](features/features.yml) | Fleet feature catalog (find_features) | shipped | [`scripts/context_engine/features.py`](scripts/context_engine/features.py) · [`scripts/README.md`](scripts/README.md) | FR1, FR7 |
+| [README-022](features/features.yml) | Context eval | shipped | [`scripts/context_engine/evaluate.py`](scripts/context_engine/evaluate.py) · [`evals/README.md`](evals/README.md) | FR16 |
 
 **Requirement → feature trace**
 
@@ -154,6 +156,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR13 | README-016 |
 | FR14 | README-017, README-020 |
 | FR15 | README-019 |
+| FR16 | README-022 |
 <!-- features:end -->
 
 ## 7. Success criteria

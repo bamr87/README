@@ -1,0 +1,47 @@
+schema: evals/v1
+# A question stays here only when a person has confirmed that expected_paths
+# is a page that answers it. recall_at is the cutoff; min_recall is the gate.
+gate:
+  recall_at: 5
+  min_recall: 1.0
+questions:
+  - id: djangoerp-ledger
+    project: djangoerp
+    question: double-entry accounting
+    expected_paths:
+      - docs/djangoerp/README.md
+  - id: bashcrawl-dungeon
+    project: bashcrawl
+    question: dungeon bash
+    expected_paths:
+      - docs/bashcrawl/README.md
+  - id: bashos-kernel
+    project: bashos
+    question: LangGraph terminal
+    expected_paths:
+      - docs/bashos/README.md
+  - id: ocrmd-phone
+    project: ocrmd
+    question: phone app OCR
+    expected_paths:
+      - docs/ocrmd/README.md
+  - id: law-ai-graph
+    project: law-ai
+    question: Neo4j legal
+    expected_paths:
+      - docs/law-ai/README.md
+  - id: githubai-sdlc
+    project: githubai
+    question: SDLC framework
+    expected_paths:
+      - docs/githubai/README.md
+  - id: zpl-viewer-labels
+    project: zpl-viewer
+    question: ZPL thermal
+    expected_paths:
+      - docs/zpl-viewer/README.md
+  - id: schema-protocol
+    project: SCHEMA
+    question: pyramid schema
+    expected_paths:
+      - docs/SCHEMA/README.md

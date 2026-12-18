@@ -263,3 +263,17 @@ features:
     tests:
       - tests/unit/test_cases/test_features_catalog.py
     evidence: []
+  - id: README-022
+    title: "Context eval"
+    description: "Score the committed pyramid with no API key: retrieval against the gold questions, faithfulness of each card to its facts, and attribution of an agent trace from the pages the tools returned."
+    implemented: true
+    status: shipped
+    prd: ["FR16"]
+    surface: cli
+    link: scripts/context_engine/evaluate.py
+    docs: evals/README.md
+    tags: [eval, retrieval]
+    tests:
+      - tests/unit/test_cases/test_evaluate.py
+    scenarios: []
+    evidence: []

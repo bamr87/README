@@ -10,6 +10,7 @@ from . import ENGINE_VERSION, screen
 from .brain import save_note
 from .builder import build_all
 from .collect import collect
+from .evaluate import render, run_eval
 from .navigator import check_nav
 from .query import (
     ContextMissing, get_apex, get_card, get_facts, get_hot, get_manifest, get_nav,
@@ -256,6 +257,20 @@ def _cmd_status(_args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_eval(args: argparse.Namespace) -> int:
+    report = run_eval(
+        questions_path=args.questions,
+        trace_paths=args.trace,
+        agent=args.agent,
+        strict_agent=args.strict_agent,
+    )
+    if args.json:
+        print(json.dumps(report, indent=2, sort_keys=True))
+    else:
+        print(render(report), end="")
+    return 0 if report["passed"] else 1
+
+
 def _cmd_projects(args: argparse.Namespace) -> int:
     projects = list_projects()
     if args.json:
@@ -392,6 +407,22 @@ def build_parser() -> argparse.ArgumentParser:
     projects = sub.add_parser("projects", help="list fleet projects")
     projects.add_argument("--json", action="store_true")
     projects.set_defaults(func=_cmd_projects)
+
+    eval_cmd = sub.add_parser(
+        "eval", help="score retrieval, card faithfulness and an agent trace")
+    eval_cmd.add_argument("--questions", type=Path, default=None,
+                          help="gold questions (default: evals/questions.yml)")
+    eval_cmd.add_argument("--trace", type=Path, action="append",
+                          help="a recorded agent session to attribute; repeatable")
+    eval_cmd.add_argument("--agent", default="cite-context",
+                          choices=["cite-context", "off", "mock", "anthropic", "xai"],
+                          help="completer for the paired arm (default: cite-context, "
+                               "a keyless self-check of the rubric)")
+    eval_cmd.add_argument("--strict-agent", action="store_true",
+                          help="fail the gate when a provider arm does not beat "
+                               "the empty arm")
+    eval_cmd.add_argument("--json", action="store_true")
+    eval_cmd.set_defaults(func=_cmd_eval)
 
     return parser
 

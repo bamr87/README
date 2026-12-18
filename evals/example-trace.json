@@ -1,0 +1,13 @@
+[
+  {
+    "id": "djangoerp-ledger",
+    "arm": "with_context",
+    "tool_calls": [
+      {
+        "tool": "search_context",
+        "key_docs": ["docs/djangoerp/README.md"]
+      }
+    ],
+    "answer": "Double-entry accounting is described in docs/djangoerp/README.md."
+  }
+]

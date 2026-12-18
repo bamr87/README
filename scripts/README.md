@@ -148,6 +148,7 @@ scripts/
 | 9. Harmonization (optional) | `docs/` | Reorganized docs | `harmonize_docs.py` |
 | 10. Fleet survey | `_data/fleet.yml` | `context/sources/`, `context/reports/fleet_health.{json,md}`, `docs_review.{json,md}` | `context_engine/{gather,analyze}`, `context_engine/survey.py` |
 | 10b. Docs review | local checkouts (`survey --workspace DIR`) | `context/reports/docs_review.{json,md}` | `context_engine/analyze/{framework,review}.py`, `../tools/docs_index.py` |
+| 11. Evaluate | `evals/questions.yml` + the pyramid | retrieval, faithfulness and agent-attribution report (stdout, exit code) | `context_engine/evaluate.py` |
 
 ---
 
@@ -582,7 +583,10 @@ python3 -m scripts.context_engine nav it-journey --depth 3   # print a nav tree
 python3 -m scripts.context_engine apex             # print the consolidated README
 python3 -m scripts.context_engine status           # freshness manifest
 python3 -m scripts.context_engine projects         # fleet roster
+python3 -m scripts.context_engine eval             # retrieval, faithfulness, agent rubric
 ```
+
+**Eval** (`evaluate.py`): scores the committed pyramid without an API key. Retrieval checks `evals/questions.yml` against the term index. Faithfulness checks every card against its fact sheet. The `cite-context` arm checks that the attribution rubric still separates a grounded answer from an empty one. `--trace FILE` attributes a recorded agent session. `--agent mock|anthropic|xai` runs a completion and reports it without failing the gate unless `--strict-agent` is set. See `../evals/README.md`.
 
 **AI enrichment** (`ai.py`): provider-agnostic — `--ai auto` (default) uses Anthropic when a credential is present (`ANTHROPIC_API_KEY`, or **Claude Code OAuth** via `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` / `ANTHROPIC_AUTH_TOKEN`, sent as Bearer auth), else xAI when `XAI_API_KEY`/`GROK_API_KEY` is set, else pure heuristics; `--ai mock` exercises the AI path deterministically for tests. Enrichment failures fall back to heuristic text — a build never fails because of an API. Every provider failure surfaces as `AIError`: 429/500/502/503/504/529 are retried up to 3 attempts, a `Retry-After` header (delay-seconds or HTTP-date) is honoured but clamped to 1–30 s, and malformed responses are wrapped rather than raised. Each build has an AI budget: `CONTEXT_AI_MAX_CALLS` caps the number of provider calls (unset means unlimited) and `CONTEXT_AI_DEADLINE_S` (default `600`) stops new requests that many seconds after the first one, keeping the weekly `aggregate-docs.yaml` inside its 30-minute timeout; once either is spent, the remaining cards and the apex use heuristic text, and the build summary (`ai_skipped`) and log name the cards that fell back.
 

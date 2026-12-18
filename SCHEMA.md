@@ -45,6 +45,7 @@ coverage: listed
 | `context/` | dir | The context pyramid: facts, cards, apex, query index (rebuilt by the engine) | generated |
 | `docs/` | dir | The Obsidian vault: L3 corpus collected from fleet repos, plus the generated notes in `docs/brain/`; also holds the hub's vendored page-bridge payload, `assets/js/fleet-assist.js` | generated |
 | `features/` | dir | Hub verify kit: `features.yml`, the feature index graded by the hub | terminal |
+| `evals/` | dir | Gold questions and the sample agent trace for the context eval gate | required |
 | `hooks.d/` | dir | Lifecycle hooks the engine runs at each build stage | required |
 | `notes/` | dir | Hand and agent-written notes, copied into the vault at `docs/brain/notes/` | required |
 | `mcp/` | dir | MCP server exposing the pyramid to AI clients | required |

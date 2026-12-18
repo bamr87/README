@@ -554,7 +554,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 | PR | Change | Exit criterion |
 |---|---|---|
 | 3.1 | Facts v2 fields; cards v2 sections (Start here, Runs on, Health, Recent changes); apex health table; `changes.json` from the previous manifest | Rebuild over an unchanged corpus is still an empty diff |
-| 3.2 | AI cache (`context/ai/<project>.<prompt-version>.<fingerprint>.json`), claim verifier (every path or number in AI prose must exist in the facts, else heuristic fallback), per-build budget `CONTEXT_AI_MAX_CALLS`, `tests/evals/` with golden facts and the mock provider | Second keyed build over an unchanged corpus makes 0 API calls |
+| 3.2 | AI cache (`context/ai/<project>.<prompt-version>.<fingerprint>.json`), claim verifier (every path or number in AI prose must exist in the facts, else heuristic fallback), per-build budget `CONTEXT_AI_MAX_CALLS`, `tests/evals/` with golden facts and the mock provider | Second keyed build over an unchanged corpus makes 0 API calls. **Shipped (partial):** `python3 -m scripts.context_engine eval` scores retrieval against `evals/questions.yml`, faithfulness of each card to its facts, and attribution of an agent trace. The cache and the build-time claim fallback are still open |
 | 3.3 | Topic syntheses and the digest; G7 stale pages | `context/topics/*.md`, `context/digest/latest.md` |
 | 3.4 | Archive `harmonize/` and the other out-of-pipeline scripts (Decision 6); update `scripts/SCHEMA.md` and `scripts/README.md` | Every row in `scripts/SCHEMA.md` maps to a stage |
 
