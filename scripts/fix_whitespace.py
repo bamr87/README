@@ -17,15 +17,19 @@ def fix_file(p: Path):
 def main():
     root = Path('docs')
     total = 0
+    skipped = 0
     fixed = 0
     for p in root.rglob('*.md'):
         total += 1
         try:
             if fix_file(p):
                 fixed += 1
-        except Exception:
-            pass
+        except Exception as exc:  # one unreadable page must not stop the sweep
+            skipped += 1
+            print(f"fix_whitespace: skipped {p}: {exc}", file=sys.stderr)
     print(f"Whitespace fixer: processed {total} files, fixed {fixed} files")
+    if skipped:
+        print(f"fix_whitespace: {skipped} file(s) skipped on error (listed above)", file=sys.stderr)
     return 0
 
 

@@ -32,4 +32,6 @@ release:
   type: simple            # release-please release-type: simple | node | python | ruby (decision D5)
 
 # Waived requirements, each also listed in AGENTS.md § Standard deviations.
-deviations: []            # - { id: UPS-WORK-07, reason: "…", until: "2027-01-01" }   # quote the date
+deviations:
+  - id: UPS-DOC-04
+    reason: "docs/ is the generated MkDocs corpus, so the operator docs (PLAN.md, MKDOCS.md, WIKIJS-QUICKSTART.md) stay at the root"

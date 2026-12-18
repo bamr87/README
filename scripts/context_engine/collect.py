@@ -37,8 +37,9 @@ from typing import Dict, List, Optional, Tuple
 import yaml
 
 from .config import (
-    CACHE_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, DOCS_DIR, ROOT,
+    CACHE_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, FEATURES_PATH, DOCS_DIR, ROOT,
 )
+from .features import read_index, update_catalog
 from .hidden import strip_hidden, strip_hidden_values
 from .navigator import GlobSet
 from .redact import redact
@@ -326,8 +327,8 @@ def collect_project(project: Project, registry: Registry,
     """Extract and transform one project; nothing is written to the corpus."""
     source = fetch(project, cache_dir=cache_dir, workspace=workspace)
     prefix = registry.collect.hidden_prefix
-    tracked = [line for line in _git(source.root, "ls-files", "-z").split("\0")
-               if line.lower().endswith(".md")]
+    every = [line for line in _git(source.root, "ls-files", "-z").split("\0") if line]
+    tracked = [line for line in every if line.lower().endswith(".md")]
     pages: Dict[str, str] = {}
     hits: List[Dict] = []
     for rel in select(tracked, registry.collect, project.collect):
@@ -337,7 +338,11 @@ def collect_project(project: Project, registry: Registry,
         text = _screen(path.read_text(encoding="utf-8", errors="replace"), project, rel, hits)
         pages[corpus_path(rel, prefix)] = transform(text, rel, project, source, prefix)
     staged = _stage(pages, cache_dir.parent / "collect-stage" / project.name)
-    return {"source": source, "pages": staged, "tracked": len(tracked), "secrets": hits}
+    index_file, rows, index_error = read_index(source.root, every)
+    found = {"file": index_file, "commit": source.commit[:12], "features": rows}
+    if index_error:
+        found["error"] = index_error
+    return {"source": source, "pages": staged, "tracked": len(tracked), "secrets": hits, "features": found}
 
 
 def _record(entries: Dict[str, Dict], log_lines: List[Dict],
@@ -369,7 +374,8 @@ def collect(registry: Registry, names: Optional[List[str]] = None,
             docs_dir: Path = DOCS_DIR, cache_dir: Path = CACHE_DIR,
             workspace: Optional[Path] = None,
             manifest_path: Path = COLLECT_MANIFEST_PATH,
-            log_path: Path = CHANGE_LOG_PATH) -> Dict[str, Dict]:
+            log_path: Path = CHANGE_LOG_PATH,
+            features_path: Path = FEATURES_PATH) -> Dict[str, Dict]:
     """Collect every aggregated project (or `names`).
 
     Every project is staged before any is written, because weaving a link
@@ -434,6 +440,10 @@ def collect(registry: Registry, names: Optional[List[str]] = None,
               f"Markdown files (+{len(changes['added'])} "
               f"~{len(changes['changed'])} -{len(changes['removed'])})")
     _record(entries, log_lines, manifest_path, log_path)
+    # The feature catalog: a frozen project keeps its last rows (it has no "features" here).
+    found = {name: result["features"] for name, result in results.items() if result.get("features")}
+    update_catalog(features_path, found,
+                   keep=None if names else [p.name for p in registry.active() if p.aggregate])
     secrets = [hit for result in results.values() for hit in result.get("secrets", [])]
     write_secret_screen(secrets, sum(len(r["pages"]) for r in results.values()),
                         docs_dir / SECRET_SCREEN_NAME)
