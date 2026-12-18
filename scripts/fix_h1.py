@@ -47,15 +47,19 @@ def process_file(p: Path):
 def main():
     root = Path('docs')
     total = 0
+    skipped = 0
     updated = 0
     for p in root.rglob('*.md'):
         total += 1
         try:
             if process_file(p):
                 updated += 1
-        except Exception:
-            pass
+        except Exception as exc:  # one unreadable page must not stop the sweep
+            skipped += 1
+            print(f"fix_h1: skipped {p}: {exc}", file=sys.stderr)
     print(f"Added H1 to {updated}/{total} files")
+    if skipped:
+        print(f"fix_h1: {skipped} file(s) skipped on error (listed above)", file=sys.stderr)
     return 0
 
 

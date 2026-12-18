@@ -147,8 +147,8 @@ class MkDocsLinkFixer:
                 return f"{relative_link}{anchor}"
             
             except ValueError:
-                # Can't make relative path
-                pass
+                # Can't make a relative path: keep the original link.
+                return link
         
         # Return original if can't convert
         return link

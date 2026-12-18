@@ -6,13 +6,13 @@
 
 ## What this repo is
 
-`bamr87/README` (branch `main`) is the fleet's documentation engine. It collects the official documentation of the projects in `_data/projects.yml` into `docs/`, which is an Obsidian vault; generates a second brain over it in `docs/brain/` (concepts, project notes, hot cache, log, health); distills it upward (facts → cards → the apex README); builds a query index and a link graph; and serves them to AI clients over MCP. Its survey reads every repository in `_data/fleet.yml` and writes two reports: `fleet_health` (scores) and `docs_review` (every repository's documents in one place, checked against the hub's documentation framework, [specs/DOCS.md](https://github.com/bamr87/bamr87/blob/main/specs/DOCS.md)). A scheduled workflow reruns the pipeline, so the context follows the fleet.
+`bamr87/README` (branch `main`) is the fleet's documentation engine. It collects the official documentation of the projects in `_data/projects.yml` into `docs/`, which is an Obsidian vault; generates a second brain over it in `docs/brain/` (concepts, project notes, hot cache, log, health); distills it upward (facts → cards → the apex README); builds a query index and a link graph; and serves them to AI clients over MCP. Its survey reads every repository in `_data/fleet.yml` and writes two reports: `fleet_health` (scores) and `docs_review` (every repository's documents in one place, checked against the hub's documentation framework, [docs/specs/DOCS.md](https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md)). A scheduled workflow reruns the pipeline, so the context follows the fleet.
 
 A change is done when `python tests/test_runner.py --type quick`, `python3 scripts/schema_lint.py check .`, `python3 -m scripts.context_engine navcheck` and `python3 scripts/check_tracked_surfaces.py` all pass, and the nearest `README.md` says what changed.
 
 ## Stack & commands
 
-Python 3 (stdlib + PyYAML, requests, nltk, pytest); MkDocs Material for the site; a stdlib MCP server.
+Python 3 (stdlib + PyYAML, requests, pytest); MkDocs Material for the site; a stdlib MCP server.
 
 ```bash
 pip install -r requirements.txt                     # pip install -r requirements-docs.txt for the site

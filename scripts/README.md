@@ -394,6 +394,8 @@ python3 scripts/normalize_tags.py
 Normalized tags in 5/45 files
 ```
 
+`fix_h1.py`, `fix_whitespace.py` and `normalize_tags.py` skip a page they cannot read or parse, name it on stderr with the error, and count the skips at the end. They still exit 0, so one bad upstream page never stops `run_doc_checks.sh --apply`.
+
 ---
 
 #### `generate_docs_report.py`
@@ -1000,7 +1002,7 @@ python3 scripts/generate_docs_report.py
 
 ### Python Packages
 
-`requirements.txt` lists them (`pyyaml`, `requests`, `nltk`, `pytest`); `requirements-docs.txt` adds the MkDocs site build.
+`requirements.txt` lists them (`pyyaml`, `requests`, `pytest`); `requirements-docs.txt` adds the MkDocs site build.
 
 ### System Requirements
 
