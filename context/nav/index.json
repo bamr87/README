@@ -31,7 +31,7 @@
   ],
   "counts": {
     "projects": 26,
-    "pages": 8843
+    "pages": 8844
   },
   "projects": {
     "it-journey": {
@@ -352,11 +352,11 @@
       "tree": "context/nav/adr.json",
       "browse": "docs/browse/adr.md",
       "registered": false,
-      "pages": 6,
+      "pages": 7,
       "sections": 0,
       "max_depth": 1,
       "skipped": 0,
-      "fingerprint": "046d2f2d7e4e3849"
+      "fingerprint": "5c47334b90bcdc11"
     },
     "amendments": {
       "title": "Amendments",

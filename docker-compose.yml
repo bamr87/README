@@ -1,10 +1,126 @@
+# README context engine — run the engine, its MCP server and the site from this
+# checkout in containers (INFRA.md § Containers, OPERATIONS.md § 2).
+#
+#   docker compose build engine site                   # the engine and site images (a bare build skips profiled services)
+#   docker compose run --rm engine status              # any engine command: collect, build, query, survey, eval …
+#   docker compose run --rm engine build --ai off      # a keyless, deterministic rebuild of context/
+#   docker compose run --rm -T mcp                     # the read-only MCP server on stdio, for an MCP client
+#   docker compose --profile standalone up -d site     # the site at http://127.0.0.1:8002/README/ (README_SITE_PORT)
+#   docker compose --profile wikijs up -d              # legacy Wiki.js + Postgres (PLAN.md Decision 3: to retire)
+#
+# Every service sits behind a profile, so a bare `docker compose up` starts nothing.
+# Inside the hub, its core already serves this site (`mkdocs`, :8001) and Wiki.js on
+# the x870e node, so the copies here are for a clone outside the hub (UPS-REPO-36).
+# `docker compose run <service>` starts a profiled service without naming its profile.
+#
+# The checkout is bind-mounted at /work: a container runs the branch you are on and
+# writes into your working tree, as the same commands on the host would. Ports bind
+# 127.0.0.1 only. Every service carries the fleet labels and log rotation (UPS-OPS-17).
+
+x-fleet-logging: &fleet-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+x-fleet-labels: &fleet-labels
+  com.bamr87.fleet.repo: bamr87/README
+  com.bamr87.fleet.project: README
+  com.bamr87.fleet.log_format: text
+
+x-env-file: &env-file
+  - path: .env
+    required: false
+
 services:
-  # Wiki.js - Modern wiki application
+  # One-shot engine commands: `docker compose run --rm engine <command> [args]`.
+  engine:
+    profiles: [tools]
+    build:
+      context: .
+      target: engine
+    image: readme-engine:local
+    labels:
+      <<: *fleet-labels
+      com.bamr87.fleet.stack: python
+    logging: *fleet-logging
+    env_file: *env-file
+    environment:
+      # Pass-through from the host shell when set there instead of in .env.
+      - ANTHROPIC_API_KEY
+      - CLAUDE_CODE_OAUTH_TOKEN
+      - XAI_API_KEY
+      - CONTEXT_AI_MODEL
+      - CONTEXT_AI_MAX_CALLS
+      - OPENAI_BASE_URL
+      - QDRANT_URL
+      - OTEL_EXPORTER_OTLP_ENDPOINT
+    # The engine writes context/, docs/ and .cache/ into the mounted tree. Root in the
+    # container is the host user under rootless Podman (the x870e node) and Docker
+    # Desktop; on rootful Docker on Linux set README_CONTAINER_USER="$(id -u):$(id -g)".
+    user: "${README_CONTAINER_USER:-0:0}"
+    volumes:
+      - .:/work
+    # Reach a model server the host forwards on its loopback (OPENAI_BASE_URL=
+    # http://host.docker.internal:11435/v1 on the Mac; OPERATIONS.md § 4).
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  # The read-only MCP server on stdio: `docker compose run --rm -T mcp`.
+  mcp:
+    profiles: [tools]
+    build:
+      context: .
+      target: engine
+    image: readme-engine:local
+    labels:
+      <<: *fleet-labels
+      com.bamr87.fleet.stack: python
+    logging: *fleet-logging
+    entrypoint: ["python3", "mcp/server.py"]
+    command: []
+    stdin_open: true
+    volumes:
+      - .:/work:ro
+
+  # The published site, served live: `docker compose --profile standalone up -d site`.
+  site:
+    profiles: [standalone]
+    build:
+      context: .
+      target: site
+    image: readme-site:local
+    labels:
+      <<: *fleet-labels
+      com.bamr87.fleet.stack: python
+    logging: *fleet-logging
+    env_file: *env-file
+    ports:
+      - "127.0.0.1:${README_SITE_PORT:-8002}:8000"
+    volumes:
+      - .:/work:ro
+    # A TCP probe, not HTTP: mkdocs serve holds every request while it rebuilds, and a
+    # rebuild of the whole corpus takes minutes (OPERATIONS.md § 2.3).
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import socket; socket.create_connection(('127.0.0.1', 8000), 5).close()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 600s
+    restart: unless-stopped
+
+  # Legacy: Wiki.js over the corpus. Nothing in the pipeline reads it (PLAN.md F9, Decision 3).
   wiki:
+    profiles: [wikijs]
     image: requarks/wiki:2
-    container_name: bamr87-wiki
+    labels:
+      <<: *fleet-labels
+      com.bamr87.fleet.stack: node
+    logging: *fleet-logging
     depends_on:
-      - db
+      db:
+        condition: service_healthy
+    env_file: *env-file
     environment:
       DB_TYPE: postgres
       DB_HOST: db
@@ -12,75 +128,66 @@ services:
       DB_USER: ${WIKI_DB_USER:-wikijs}
       DB_PASS: ${WIKI_DB_PASS:-wikijsrocks}
       DB_NAME: ${WIKI_DB_NAME:-wiki}
-      # Wiki.js configuration
       WIKI_ADMIN_EMAIL: ${WIKI_ADMIN_EMAIL:-admin@example.com}
       WIKI_SITE_URL: ${WIKI_SITE_URL:-http://localhost:3000}
       WIKI_UPGRADE_COMPANION: ${WIKI_UPGRADE_COMPANION:-0}
     ports:
-      - "${WIKI_PORT:-3000}:3000"
+      - "127.0.0.1:${WIKI_PORT:-3000}:3000"
     volumes:
       - wiki-data:/wiki/data
       - wiki-repo:/wiki/repo
-      # Mount local docs directory for content sync
       - ./docs:/wiki/content:ro
-    networks:
-      - wiki-network
-    restart: unless-stopped
     healthcheck:
       test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:3000/healthz"]
       interval: 30s
       timeout: 10s
       retries: 3
       start_period: 40s
+    restart: unless-stopped
 
-  # PostgreSQL Database
   db:
+    profiles: [wikijs]
+    # The fleet pin (_data/fleet.yml `images.postgres` in the hub).
     image: postgres:18-alpine
+    labels:
+      <<: *fleet-labels
+      com.bamr87.fleet.stack: postgres
+    logging: *fleet-logging
     environment:
       POSTGRES_DB: ${WIKI_DB_NAME:-wiki}
       POSTGRES_USER: ${WIKI_DB_USER:-wikijs}
       POSTGRES_PASSWORD: ${WIKI_DB_PASS:-wikijsrocks}
       POSTGRES_INITDB_ARGS: "--encoding=UTF8 --lc-collate=C --lc-ctype=C"
     volumes:
+      # Postgres 18 keeps its data under a versioned subdirectory of this path (UPS-REPO-39).
       - db-data:/var/lib/postgresql
-      # Optional: Custom PostgreSQL configuration
-      # - ./config/postgresql.conf:/etc/postgresql/postgresql.conf
-    networks:
-      - wiki-network
-    restart: unless-stopped
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${WIKI_DB_USER:-wikijs}"]
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U ${WIKI_DB_USER:-wikijs}"]
       interval: 10s
       timeout: 5s
       retries: 5
+    restart: unless-stopped
 
-  # Optional: pgAdmin for database management
+  # Optional database UI for the legacy stack.
   pgadmin:
+    profiles: [wikijs-admin]
     image: dpage/pgadmin4:latest
+    labels:
+      <<: *fleet-labels
+      com.bamr87.fleet.stack: python
+    logging: *fleet-logging
     environment:
       PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@example.com}
       PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin}
       PGADMIN_LISTEN_PORT: 80
     ports:
-      - "${PGADMIN_PORT:-5050}:80"
+      - "127.0.0.1:${PGADMIN_PORT:-5050}:80"
     volumes:
       - pgadmin-data:/var/lib/pgadmin
-    networks:
-      - wiki-network
     restart: unless-stopped
-    profiles:
-      - admin
 
 volumes:
   wiki-data:
-    driver: local
   wiki-repo:
-    driver: local
   db-data:
-    driver: local
   pgadmin-data:
-    driver: local
-
-networks:
-  wiki-network:
-    driver: bridge

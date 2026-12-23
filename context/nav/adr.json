@@ -5,18 +5,18 @@
   "title": "Adr",
   "corpus": "docs/adr",
   "counts": {
-    "pages": 6,
+    "pages": 7,
     "sections": 0,
     "max_depth": 1,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "046d2f2d7e4e3849",
+  "fingerprint": "5c47334b90bcdc11",
   "tree": {
     "type": "section",
     "title": "Adr",
     "index": "adr/README.md",
-    "pages": 6,
+    "pages": 7,
     "children": [
       {
         "type": "page",
@@ -48,6 +48,12 @@
         "title": "ADR 0004 \u2014 The site's graph is a WebGL explorer, and the Atlas draws\u2026",
         "path": "adr/0004-webgl-graph-explorer-and-atlas.md",
         "rel": "0004-webgl-graph-explorer-and-atlas.md"
+      },
+      {
+        "type": "page",
+        "title": "ADR 0005 \u2014 A local-model processing plane on the x870e node",
+        "path": "adr/0005-local-model-processing-plane.md",
+        "rel": "0005-local-model-processing-plane.md"
       },
       {
         "type": "page",
