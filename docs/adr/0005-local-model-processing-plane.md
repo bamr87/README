@@ -203,16 +203,15 @@ These change no behaviour, and each lands before the stage that needs it:
 
 P1 and P2 need nothing from XE beyond a running llama-server, and each is worth having alone.
 
-### Questions for the owner
+### Decisions taken
 
-1. **Where do vectors live?**
-   - (a) A README-owned collection in the hub's Qdrant on XE. This is recommended: it already runs, pinned and on loopback, and its collections are independent of Kilo's code index.
-   - (b) `sqlite-vec` inside `knowledge.db`, which is portable but adds a native extension.
-   - (c) Both.
-2. **How do processing results reach `main`?** A pull request from XE (recommended), or a self-hosted runner under hub § 30.5's fences.
-3. **Are derived pages committed under `docs/<project>/_derived/` and published**, or served only through the index and MCP? Recommendation: committed, because they are deterministic and reviewable.
-4. **May inferred text appear on the published site?** Recommendation: yes, in a labelled callout on the derived page, never inside an authored page.
-5. **Do PLAN.md's Decisions 3 (retire Wiki.js) and 6 (archive `harmonize/`) stand?** They are R7 and R8 here.
+The maintainer took the recommended answer to each open question on 2026-12-22, in the session that opened [#108](https://github.com/bamr87/README/pull/108). Merging ratifies them with the rest of this record.
+
+1. **Vectors** live in a README-owned collection, `readme-sections`, in the hub's Qdrant on XE. `sqlite-vec` is not adopted.
+2. **Processing results** reach `main` by a pull request from XE. A self-hosted runner is not set up.
+3. **Derived pages** are committed under `docs/<project>/_derived/` and published.
+4. **Inferred text** may appear on the published site, only in a labelled callout on a derived page and never inside an authored page.
+5. **PLAN.md Decisions 3 and 6 stand**: Wiki.js is retired (R8) and `scripts/harmonize/` archived (R7).
 
 ## Consequences
 
