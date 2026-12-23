@@ -20,3 +20,4 @@ Add an ADR in the same PR as the change it justifies.
 | 0002 | [Treat docs/ as an Obsidian vault with one link resolver](0002-docs-as-an-obsidian-vault.md) | accepted |
 | 0003 | [README is the fleet's knowledge plane, and the hub console reads it](0003-readme-as-the-fleet-knowledge-plane.md) | proposed |
 | 0004 | [The site's graph is a WebGL explorer, and the Atlas draws the navigation](0004-webgl-graph-explorer-and-atlas.md) | proposed |
+| 0005 | [A local-model processing plane on the x870e node](0005-local-model-processing-plane.md) | proposed |

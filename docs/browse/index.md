@@ -9,7 +9,7 @@ generated: true
 
 # Content map
 
-**8,843** published pages across **26** fleet corpora. The left sidebar mirrors this structure; each map below expands one corpus in full.
+**8,844** published pages across **26** fleet corpora. The left sidebar mirrors this structure; each map below expands one corpus in full.
 
 | Corpus | Pages | Sections | Top-level sections |
 |---|---:|---:|---|
@@ -44,7 +44,7 @@ generated: true
 
 Corpora published from `docs/` that no registry entry claims — they navigate under **Reference**.
 
-- **Adr** — 6 pages (`docs/adr/`)
+- **Adr** — 7 pages (`docs/adr/`)
 - **Amendments** — 4 pages (`docs/amendments/`)
 - **Brain** — 187 pages (`docs/brain/`)
 - **Results** — 1 page (`docs/results/`)

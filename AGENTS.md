@@ -81,7 +81,7 @@ Engine modules (`scripts/context_engine/`): `registry` (registry, collection, na
 - `aggregate-docs.yaml` (weekly + manual; kill switch for the cron: repository variable `AGGREGATE_DOCS_ENABLED=false`): sync → collect → corpus index → build (AI enrichment when keys exist) → schema lint → commit. `docs/` and `context/` churn on their own; treat them as build artifacts.
 - `docs-quality-check.yaml` (PRs, `quality/*`): schema lint, `navcheck`, `check_tracked_surfaces.py`, then doc lint and front matter checks.
 - `deploy-pages.yaml`: runs after each refresh and on pushes; builds MkDocs Material (not `--strict`; aggregated pages carry expected broken cross-references) and publishes `docs/` to Pages. `ci.yml` calls the hub's `standard-ci.yml`.
-- `docker-compose.yml` runs Wiki.js + Postgres (`scripts/wiki-manage.sh`, [`WIKIJS-QUICKSTART.md`](WIKIJS-QUICKSTART.md)); copy `.env.example` to `.env` first.
+- `docker-compose.yml` runs the engine (`docker compose run --rm engine <command>`), the stdio MCP server (`run --rm -T mcp`) and the site (`--profile standalone up -d site`, `127.0.0.1:8002/README/`) from the bind-mounted checkout, plus the legacy Wiki.js stack (`--profile wikijs`, `scripts/wiki-manage.sh`). Every service sits behind a profile, so a bare `up` starts nothing. Where each part runs, its ports, stores and the x870e model plane are in [`INFRA.md`](INFRA.md); procedures in [`OPERATIONS.md`](OPERATIONS.md); the local-model processing plane is [ADR 0005](docs/adr/0005-local-model-processing-plane.md) (proposed).
 
 ## Fleet context
 
@@ -89,7 +89,7 @@ A submodule of [bamr87/bamr87](https://github.com/bamr87/bamr87): commit and pus
 
 ## Standard deviations
 
-- UPS-DOC-04: `docs/` is the generated MkDocs corpus, so this repository's own operator docs (`PLAN.md`, `MKDOCS.md`, `WIKIJS-QUICKSTART.md`) stay at the root. Its docs index covers the root and `docs/adr/` only.
+- UPS-DOC-04: `docs/` is the generated MkDocs corpus, so this repository's own operator docs (`PLAN.md`, `MKDOCS.md`, `INFRA.md`, `OPERATIONS.md`, `WIKIJS-QUICKSTART.md`) stay at the root. Its docs index covers the root and `docs/adr/` only.
 
 ## Governance
 

@@ -518,6 +518,8 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 
 > **Status, 2026-11-06.** Part of Phases 1 and 3 shipped through [ADR 0002](docs/adr/0002-docs-as-an-obsidian-vault.md): `engine collect` is the single gather-and-organize stage with page provenance, and `docs/brain/` generates cross-repository notes with cached AI summaries. Commit provenance lives in `context/vault/collect.json`, not in page front matter, so the corpus stays diff-stable.
 
+> **Status, 2026-12-22.** [ADR 0005](docs/adr/0005-local-model-processing-plane.md) (proposed) places the stages that need a model on the x870e node's local model servers: chunking, enrichment, embeddings and model-written distillation, with every output cached by content so the control plane still builds offline. It adds documentation derived and inferred from code, a provider for OpenAI-compatible local servers, and build-time dashboards. Its phases P1–P7 carry ADR 0003's K1, K4 and K7 and this plan's Phases 3.2, 3.4, 4.1–4.3; its P0 is [INFRA.md](INFRA.md), [OPERATIONS.md](OPERATIONS.md) and the container stack.
+
 ### Phase 0 — Stabilize (this week)
 
 | PR | Change | Exit criterion |

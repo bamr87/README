@@ -21,7 +21,9 @@
 | [`CODE_OF_CONDUCT.md`](../CODE_OF_CONDUCT.md) | The standards of behaviour for everyone taking part. |
 | [`SCHEMA.md`](../SCHEMA.md) | Consolidated-context submodule of the `bamr87/bamr87` monorepo: crawlers, distillers, and an MCP server that turn the fleet's repositories into a queryable, continuously regenerated README pyramid. |
 | [`PRD.md`](../PRD.md) | v2 repurposes this repository from a generic documentation aggregator (the v1 MVP, preserved in git history) into the **consolidated README of the bamr87/bamr87 monorepo**: a dedicated, continuously evolving context engine — MCP- and… |
+| [`INFRA.md`](../INFRA.md) | Where every part of README runs, what it talks to, which ports, stores, models and secrets it uses, and how it degrades when a part is missing. |
 | [`MKDOCS.md`](../MKDOCS.md) | How the published site at bamr87.github.io/README is built from the aggregated corpus: the config files, the generated navigation, and the build and deploy commands. |
+| [`OPERATIONS.md`](../OPERATIONS.md) | How to run README's engine, MCP server and site in containers, reach the x870e model plane, run processing there, and back up and recover its stores. |
 | [`PLAN.md`](../PLAN.md) | Redesign plan turning the README context engine into a documentation intelligence platform with drift checks, gap detection, a continuous alignment loop, and autonomous review and merge of necessary updates |
 | [`WIKIJS-QUICKSTART.md`](../WIKIJS-QUICKSTART.md) | Commands for the optional Wiki.js + Postgres stack in `docker-compose.yml`: start, stop, back up and restore it with `scripts/wiki-manage.sh`. |
 

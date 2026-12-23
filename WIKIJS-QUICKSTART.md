@@ -2,6 +2,8 @@
 
 > Commands for the optional Wiki.js + Postgres stack in `docker-compose.yml`: start, stop, back up and restore it with `scripts/wiki-manage.sh`.
 
+The stack is legacy: nothing in the pipeline reads it, and PLAN.md Decision 3 retires it. Its services sit behind the `wikijs` profile (pgAdmin behind `wikijs-admin`); `scripts/wiki-manage.sh` selects the profile itself, and a raw `docker compose` command needs `--profile wikijs`. Ports bind `127.0.0.1`. The rest of the containers are in [OPERATIONS.md](OPERATIONS.md).
+
 ## Quick Commands
 
 ```bash
@@ -138,10 +140,10 @@ python scripts/import-docs-to-wiki.py --api-key YOUR_KEY --execute --verbose
 
 ```bash
 # Check database health
-docker-compose exec db pg_isready -U wikijs
+docker compose --profile wikijs exec db pg_isready -h 127.0.0.1 -U wikijs
 
 # Restart database
-docker-compose restart db
+docker compose --profile wikijs restart db
 ```
 
 ### Port already in use
@@ -179,7 +181,7 @@ Then restart:
 ### Manual Database Backup
 
 ```bash
-docker-compose exec db pg_dump -U wikijs wiki > backup.sql
+docker compose --profile wikijs exec -T db pg_dump -U wikijs wiki > backup.sql
 ```
 
 ### Update to Latest Version
@@ -193,7 +195,7 @@ docker-compose exec db pg_dump -U wikijs wiki > backup.sql
 - `docker-compose.yml` - Container orchestration
 - `.env` - Environment variables
 - `docs/` - Content directory (mounted read-only)
-- `backups/` - Backup storage
+- `backups/` - Backup storage (gitignored: the config backup holds a copy of `.env`)
 
 ## Resources
 

@@ -68,3 +68,6 @@ Thumbs.db
 *.log
 
 .env
+
+# scripts/wiki-manage.sh backup output: database dumps and a copy of .env.
+/backups/

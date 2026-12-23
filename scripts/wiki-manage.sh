@@ -30,6 +30,8 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 BACKUP_DIR="${PROJECT_ROOT}/backups"
 COMPOSE_FILE="${PROJECT_ROOT}/docker-compose.yml"
+# The Wiki.js services sit behind the `wikijs` profile in docker-compose.yml (OPERATIONS.md § 2.5).
+export COMPOSE_PROFILES="${COMPOSE_PROFILES:-wikijs}"
 ENV_FILE="${PROJECT_ROOT}/.env"
 
 # Colors for output
@@ -175,7 +177,7 @@ backup_data() {
     # Backup Wiki.js data
     print_info "Backing up Wiki.js data..."
     docker-compose exec wiki tar -czf /tmp/wiki-data.tar.gz /wiki/data 2>/dev/null || true
-    docker cp bamr87-wiki:/tmp/wiki-data.tar.gz "${BACKUP_FILE}-data.tar.gz" 2>/dev/null || true
+    docker cp "$(docker-compose ps -q wiki):/tmp/wiki-data.tar.gz" "${BACKUP_FILE}-data.tar.gz" 2>/dev/null || true
     print_success "Data backup created: ${BACKUP_FILE}-data.tar.gz"
     
     # Backup configuration
@@ -226,7 +228,7 @@ restore_data() {
     DATA_BACKUP="${BACKUP_DIR}/wiki-backup-${timestamp}-data.tar.gz"
     if [ -f "$DATA_BACKUP" ]; then
         print_info "Restoring Wiki.js data..."
-        docker cp "$DATA_BACKUP" bamr87-wiki:/tmp/wiki-data.tar.gz
+        docker cp "$DATA_BACKUP" "$(docker-compose ps -q wiki):/tmp/wiki-data.tar.gz"
         docker-compose exec wiki tar -xzf /tmp/wiki-data.tar.gz -C /
         print_success "Data restored successfully!"
     fi
@@ -302,7 +304,7 @@ start_with_admin() {
     print_info "Starting Wiki.js with pgAdmin..."
     
     cd "$PROJECT_ROOT"
-    docker-compose --profile admin up -d
+    docker-compose --profile wikijs --profile wikijs-admin up -d
     
     WIKI_PORT=$(grep WIKI_PORT .env | cut -d '=' -f2 || echo 3000)
     PGADMIN_PORT=$(grep PGADMIN_PORT .env | cut -d '=' -f2 || echo 5050)
