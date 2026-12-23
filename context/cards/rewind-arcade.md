@@ -6,14 +6,15 @@ kind: game
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 9b7a5c1d9f092091
 tags:
 ---
 
 # Rewind Arcade
 
-> Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. Rewind Arcade's direction is to become the ultimate open home for all things retro gaming: data, tools, resources and transparency, with browser arcade play, ES-DE emulation and a physical game catalog on one set of system ids, for everyone (constitution §1).
+> Rewind Arcade is an active retro gaming workspace that unifies browser-based arcade play, ES-DE console emulation, and a physical game catalog under a single set of system identifiers. The project contains 81 documentation pages covering topics like cartridge indexing, emulation integration, and development guidelines, serving as a transparent hub for data, tools, and resources. Developers should open this repository to access its comprehensive documentation structure, which includes specific sections for the retro-pi emulator and the arcade play interface, all organized within the bamr87/rewind-arcade repository.
 
 | | |
 |---|---|

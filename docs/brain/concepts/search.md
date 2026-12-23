@@ -17,7 +17,7 @@ title: Search
 # Search
 
 > [!abstract] Summary
-> 19 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Lifehacker) cover this subject.
+> The concept of search within the fleet documentation primarily refers to client-side functionality implemented in the Zer0 Mistakes and Zer0 CMS themes, which utilizes a JSON index to provide a modal interface with keyboard shortcut activation for discovering site content. Beyond this specific implementation, the IT Journey project leverages a unified index to allow users to jump directly to guides or cheatsheets, while other pages discuss broader search engine optimization strategies involving XML sitemaps and structured data for external discovery. The documentation also touches on external search engines like Wolfram Alpha and Bing as historical context and outlines how structuring internal knowledge can prepare it for AI retrieval tools.
 
 ## Across the fleet
 

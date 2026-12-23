@@ -6,7 +6,8 @@ kind: theme
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: d920cfa835359c76
 tags:
   - accessibility
@@ -25,7 +26,7 @@ tags:
 
 # zer0-mistakes
 
-> Jekyll theme and software architecture patterns for GitHub Pages. zer0-mistakes's direction is to become the ultimate open home for all things Jekyll themes and GitHub Pages craft: data, tools, resources and transparency, with Docker-first setup, privacy-first features, and an AI-friendly theme for everyone (constitution §1).
+> zer0-mistakes is an active Jekyll theme and software architecture pattern repository designed for GitHub Pages that prioritizes Docker-first setup, privacy, and AI-friendly workflows. It contains 561 files organized into sections like documentation, examples, and a design system, offering a bare-minimum starter with zero install alongside advanced features for power users. Developers should open this project to access a comprehensive home for Jekyll craft that includes transparency, automation tools, and a full suite of resources for building accessible sites.
 
 | | |
 |---|---|

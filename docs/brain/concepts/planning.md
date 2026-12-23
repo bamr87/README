@@ -16,7 +16,7 @@ title: Planning
 # Planning
 
 > [!abstract] Summary
-> 10 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
+> Planning across the fleet encompasses both technical infrastructure preparation and strategic organizational foresight, involving projects like The War Chest, BASH Consulting, Zer0 Mistakes, and Zer0 CMS. Specific initiatives include using Python scripts to validate gaming PC and Raspberry Pi parts ledgers, constructing 12-month IT roadmaps that prioritize risk and value while avoiding vendor lock-in, and defining development trajectories for the zer0-mistakes Jekyll theme. The concept also extends to operational resilience through placeholder quest system mapping, weekly planning signals for lean teams to manage uncertainty, and community coordination strategies for local crisis response.
 
 ## Across the fleet
 

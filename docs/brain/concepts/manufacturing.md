@@ -17,7 +17,7 @@ title: Manufacturing
 # Manufacturing
 
 > [!abstract] Summary
-> 19 pages across 4 projects (Lifehacker, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
+> Manufacturing within the fleet documentation spans modern operational strategies and historical industrial evolution, covering contemporary ERP implementation architectures for SMBs and mid-market manufacturers alongside historical analyses of 1776 textile production and the pre-steam economy. The concept addresses current challenges such as hybrid cloud-on-premise designs, AI adoption gaps requiring specific skills and systems, and supply chain scrutiny exemplified by the Foxconn labor crisis, while also examining historical disruptions like the Rana Plaza collapse and wartime trade shifts. Projects involved include BASH Consulting, Lifehacker, and Zer0 CMS (including its Zer0 Mistakes variant), which collectively provide technical consulting, historical context, and strategic frameworks for navigating industrial transformation.
 
 ## Across the fleet
 

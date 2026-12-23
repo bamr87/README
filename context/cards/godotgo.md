@@ -6,14 +6,15 @@ kind: game
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: e54418fe93edcf7d
 tags:
 ---
 
 # GodotGo
 
-> Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. GodotGo's direction is to become the ultimate open home for all things Godot game-making: data, tools, resources and transparency, with one reusable framework, identical tooling for every game, and an agent-ready build-and-test loop for everyone (constitution §1).
+> GodotGo is an active Godot 4 game workspace that serves as an open home for game-making data, tools, and resources centered around one reusable framework and five sample games. It provides identical tooling for every project and an agent-ready build-and-test loop, containing documentation, verification guides, and security policies alongside the core framework and game assets. Developers should open this repository to access the framework API, explore the sample games, or utilize the standardized development environment designed for transparency and consistency.
 
 | | |
 |---|---|

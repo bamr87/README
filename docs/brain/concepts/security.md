@@ -17,7 +17,7 @@ title: Security
 # Security
 
 > [!abstract] Summary
-> 255 pages across 9 projects (Lifehacker, IT Journey, Zer0 Mistakes, BASH Consulting) cover this subject.
+> The fleet's security documentation spans practical hands-on training and strategic governance, featuring the Wargames project for learning OverTheWire challenges and multiple IT Journey pages that cover threat modeling, secure coding against the OWASP Top 10, API authentication, and ethical penetration testing. For small business contexts, BASH Consulting provides foundational guides on identity as a perimeter, zero trust architecture, and essential controls like backups and cloud migration, while Zer0 CMS and Zer0 Mistakes offer specific CodeQL scanning practices. The collection further emphasizes operational security through IT Journey resources on secrets management, kill switch implementation, and database protection, ensuring a comprehensive approach from initial concept to deployment and maintenance.
 
 ## Across the fleet
 

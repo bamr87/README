@@ -1,0 +1,164 @@
+{
+  "apex": {
+    "key": "f711616d64d9a1b7",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The bamr87 monorepo serves as the central control plane for a fleet of approximately 40 projects, establishing shared standards and CI pipelines that connect diverse tooling, applications, and sites. This ecosystem ranges from the SCHEMA protocol enabling AI agents to navigate repository structures to specialized tools like the CSV Grid Editor and the Factorio-style gitorio automation builder. The fleet also encompasses creative and educational initiatives, including the interactive bashcrawl shell tutorial, the godotgo game workspace, and the retro gaming environment in rewind-arcade, all unified under a common infrastructure that supports everything from legal intelligence prototypes to personal portfolio sites."
+  },
+  "card:OverTheWire-website": {
+    "key": "b13fac17f6653fb5",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The OverTheWire-website project hosts documentation for security wargames that help users learn and practice security concepts through fun-filled challenges. It contains 232 pages of guides covering various game modes like Bandit and Leviathan alongside informational resources on SSH infrastructure. Developers should open this repository to access the official guides and rules for participating in these community-driven security exercises."
+  },
+  "card:SCHEMA": {
+    "key": "ddc4a1e13e8587fe",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "SCHEMA is an active tooling project that defines a protocol and linter for repository structure, enabling AI agents to look up organization details instead of guessing them. It contains 37 documents organized into sections like documentation, examples, and protocol specifications, with key files including SCHEMA.md, AGENTS.md, and CLAUDE.md. Developers should open this project to understand the SCHEMA.md standard for transparent repo data and to access the associated tools and templates for implementing the protocol."
+  },
+  "card:bamr87": {
+    "key": "c2e5225c96afe37a",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "This project serves as the central hub and control plane for the bamr87 monorepo, housing Amr Abdel-Motaleb's professional profile alongside shared standards, CI configurations, and dashboards for approximately 40 project submodules. It contains 329 documentation pages organized into sections like tools, infrastructure, and data, providing a comprehensive entry point for governance, observability, and development workflows. Developers should open it to access the fleet's unified navigation, review the project catalog, or locate specific technical documentation and agent instructions."
+  },
+  "card:bamr87.github.io": {
+    "key": "1b57afb0801e9786",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "This project is Amr Abdel-Motaleb's personal profile and project portfolio site built with Jekyll on GitHub Pages, serving as an open home for his public résumé, data, and work. It contains 99 pages organized into documentation, home content, and source sections, offering transparency through an inspectable Jekyll portfolio and current résumé for collaborators and the general public. Developers or visitors would open it to explore his professional experience, technical skills, and specific projects related to enterprise systems."
+  },
+  "card:bash-365-apex": {
+    "key": "8fa18e6a360f8ac2",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The bash-365-apex project is a client-side redirect site that directs traffic from the bash-365.com apex domain to the www subdomain, hosted on GitHub Pages to work around Microsoft 365 DNS limitations. It contains 16 documentation pages and includes standard governance files like SECURITY.md and CONTRIBUTING.md alongside an AGENTS.md for automation guidance. Developers should open this repository to understand the DNS workaround implementation or to contribute to the site's maintenance and documentation."
+  },
+  "card:bash-365.com": {
+    "key": "8aa403cddfb318ce",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "This repository serves as the source for bash-365.com, the website and organizational brain for BASH Consulting, a Denver-based IT practice focused on small and medium businesses. It contains a Jekyll site with 129 files that document services, toolkit guides, case studies, and a governed AI content pipeline alongside the Prompt Orchestrator VS Code extension. Developers open this project to access the full suite of resources for small-business IT, including automation toolkits, security policies, and migration strategies."
+  },
+  "card:bashcrawl": {
+    "key": "8c4fecf57d0ca2b5",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "Bashcrawl is an interactive shell-scripting tutorial that invites users to learn Bash by exploring a fantasy dungeon within their terminal. The project contains 86 pages of documentation and courses, offering a browser-based trainer built from the same content to make terminal education accessible to everyone. Developers should open this repository to access its comprehensive learning materials, architecture details, and the tools required to run the game."
+  },
+  "card:bashos": {
+    "key": "dd0f599ec5c69487",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "bashOS is an active terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine, aiming to serve as an open home for terminal-based AI with an inspectable kernel and a GUI that sits beside the terminal. The project contains 2689 pages of documentation covering its architecture, Linux operating system implementation, and GUI components, making it a comprehensive resource for developers seeking to extend agentic AI workflows or understand its system design."
+  },
+  "card:csv-vscoode": {
+    "key": "2f1ed6a44a530769",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The CSV Grid Editor is a tooling project that provides a VS Code extension for opening and editing CSV, TSV, and other delimited files within a spreadsheet-style grid. It enables users to edit cells with real undo and save functionality, filter columns like Excel, query data with SQL, and convert repeated cleanup tasks into re-runnable pipelines. Developers should open this project to integrate advanced data manipulation capabilities directly into their code editor workflow."
+  },
+  "card:cv-pro": {
+    "key": "e2f243d418077208",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The cv-pro repository unifies the CV Builder Pro React application with the cv data contract and rendering engine into a single source of truth for professional CVs as code. It provides a comprehensive suite of documentation covering features, quick starts, and development workflows to support LaTeX typesetting, AI parsing, and multi-format exports. Developers should open this project to access the complete machine for building, maintaining, and publishing CVs with full transparency and open resources."
+  },
+  "card:djangoerp": {
+    "key": "2f82f15c0ac50586",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "DjangoERP is an active modular Django REST application designed to serve as an open home for enterprise resource planning, featuring a double-entry core and flows for order-to-cash, procure-to-pay, and make-to-stock operations. The project contains 25 files totaling 191964 bytes and includes documentation for its API, architecture, and development roadmap alongside simulation tools. Developers should open this repository to access its inspectable API, review the consolidation roadmap, or contribute to its evolving ecosystem of data and transparency tools."
+  },
+  "card:fredgar-ai": {
+    "key": "1d31d35364480179",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "Fredgar AI is an active Django and React application designed to serve as an open repository for financial data, tools, and resources, specifically focusing on queryable SEC EDGAR and FRED information alongside AI-assisted summaries. The project contains 40 files and provides API-first access to cited data and macro series, making it a central hub for transparency and analysis in the financial domain. Developers should open this repository to explore its comprehensive documentation, understand its architecture for entity resolution and web scraping, or contribute to its mission of financial data democratization."
+  },
+  "card:githubai": {
+    "key": "a6aedea7cf5f61ad",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "GitHubAI is the Claude Code SDLC framework that provides reusable GitHub Actions for triaging issues, implementing work, reviewing PRs, and cutting releases. It contains an installable Claude Code SDLC loop with reviewable workflows and maintainer-held authorization, alongside an autonomous AI orchestration framework called AI-Seed. Developers should open this project to access its documentation on app mode, migration from GitHubAI v0.x, and the standards governing its operation."
+  },
+  "card:gitorio": {
+    "key": "67bdc65295254a4d",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "Gitorio is an active Factorio-style factory builder for GitHub automation that compiles visual blueprints into auditable Actions workflows running Claude Code. The repository contains 145 pages of documentation organized into sections like specs, packages, and examples, providing a comprehensive guide to its spec-driven development approach and governance model. Developers should open this project to explore its visual blueprint system, inspect the source for transparency, or contribute to the open home for GitHub automation tools."
+  },
+  "card:godotgo": {
+    "key": "7a063e0678b13412",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "GodotGo is an active Godot 4 game workspace that serves as an open home for game-making data, tools, and resources centered around one reusable framework and five sample games. It provides identical tooling for every project and an agent-ready build-and-test loop, containing documentation, verification guides, and security policies alongside the core framework and game assets. Developers should open this repository to access the framework API, explore the sample games, or utilize the standardized development environment designed for transparency and consistency."
+  },
+  "card:it-journey": {
+    "key": "98b0dc5090c1032b",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The it-journey project is an active educational site built with Jekyll that serves as an open home for IT learning through gamified quests, practical tutorials, and AI-enhanced resources. It contains 561 pages organized into sections like repository tooling, data, and extensive documentation, covering topics from web fundamentals to agentic AI and game development. Developers should open this repository to access its structured learning paths, contribute to its constitution-driven mission, or explore its technical concepts library and development guidelines."
+  },
+  "card:law-ai": {
+    "key": "922d38def7dac126",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "Law AI is an open legal intelligence platform prototype built with Django, CrewAI agents, and a Neo4j knowledge graph that aims to serve as a transparent home for auditable case law, statutes, and legal study tools. The project contains 309 documentation pages covering its backend, specs, and LawMode.ai interface, offering API-first access and local-first capabilities via Ollama for developers interested in legal data and inference. You should open this repository to explore its spec-driven development approach, review its active status and security policies, or contribute to its vision of making legal resources queryable and accessible to everyone."
+  },
+  "card:lifehacker.dev": {
+    "key": "a4bb103df7e20e8e",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The lifehacker.dev project is an active Jekyll site that serves as an open home for practical technology, blending data, tools, and resources with satire in its framing while maintaining factual integrity. It contains 2191 files organized into sections like agencies, pages, and documentation, offering a human-gated publishing loop and field notes on topics ranging from cybersecurity and wargames to politics and space. Developers should open this repository to explore its hand-written configuration, understand the autopilot system, or contribute to the site's evolution under the zer0-mistakes theme."
+  },
+  "card:ocrmd": {
+    "key": "dbee49cb038e9ef7",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "ocrmd is an active tooling project that scans books and pages into cross-checked Markdown by diffing local OCR against a Claude vision read with full-text search. It contains 31 files organized into documentation, examples, and mobile directories, offering a local-first path for document digitization with disagreement flags and a searchable inventory. Developers should open this repository to access its comprehensive documentation, architecture details, and security policies for implementing transparent data digitization workflows."
+  },
+  "card:outbox": {
+    "key": "af0fd868ab119623",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "Outbox is an active tooling project that serves as an asynchronous competitive harness for three agents, featuring an immutable mailbox protocol, injected lag, confidence races, and a replay scorer. The repository contains 23 files organized into documentation, agents, and end-to-end testing directories, providing a reproducible offline environment for competitive agent messaging. Developers should open this project to access its comprehensive protocol definitions, agent specifications, and security policies for building transparent and replayable agent races."
+  },
+  "card:rewind-arcade": {
+    "key": "6915b8d829eec6ac",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "Rewind Arcade is an active retro gaming workspace that unifies browser-based arcade play, ES-DE console emulation, and a physical game catalog under a single set of system identifiers. The project contains 81 documentation pages covering topics like cartridge indexing, emulation integration, and development guidelines, serving as a transparent hub for data, tools, and resources. Developers should open this repository to access its comprehensive documentation structure, which includes specific sections for the retro-pi emulator and the arcade play interface, all organized within the bamr87/rewind-arcade repository."
+  },
+  "card:scripts": {
+    "key": "c7dead84fe30233a",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The scripts project serves as the ultimate open home for repository automation, providing standalone Bash utilities for scaffolding, GitHub management, and multi-repo maintenance. It contains 25 files organized into sections like ForkMe for advanced forking and StashMe for cloud stashing, alongside documentation and security policies. Developers should open this repository to access tools that streamline project workflows and ensure transparency across the fleet."
+  },
+  "card:vs-sonic-pi": {
+    "key": "b5e40666cf514cb0",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The vs-sonic-pi project is an active tooling repository that serves as the ultimate open home for Sonic Pi within the VS Code editor, providing IntelliSense, hover documentation, a built-in tutorial, and OSC control for the Sonic Pi server. It contains 118 indexed documents organized into sections like documentation and media, offering transparency and open teaching tools for live-coding music. Developers should open this project to access the extension's registry description, explore its comprehensive feature set, or contribute to its ongoing development via the provided contributing guidelines and changelog."
+  },
+  "card:zer0-CMS": {
+    "key": "06a9dac967d17717",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "zer0-CMS is a fork of Front Matter CMS reworked into a governed VS Code and Rails environment for managing markdown sites, featuring a human publish gate and agent-declared effects. The repository contains 747 files organized into sections like sites, apps, and packages, and serves as the ultimate open home for site operations including data, tools, and transparency. Developers should open this project to access its comprehensive documentation on configuration, the `.cms/` contract, and the optional AI agent capabilities."
+  },
+  "card:zer0-mistakes": {
+    "key": "673c186a135e1783",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "zer0-mistakes is an active Jekyll theme and software architecture pattern repository designed for GitHub Pages that prioritizes Docker-first setup, privacy, and AI-friendly workflows. It contains 561 files organized into sections like documentation, examples, and a design system, offering a bare-minimum starter with zero install alongside advanced features for power users. Developers should open this project to access a comprehensive home for Jekyll craft that includes transparency, automation tools, and a full suite of resources for building accessible sites."
+  },
+  "card:zpl-viewer": {
+    "key": "797a8dcf34964543",
+    "model": "qwen3.5-9b@3885219b6810",
+    "provider": "local",
+    "text": "The zpl-viewer project is an offline VS Code extension designed to read, preview, create, merge, and deploy ZPL II and EPL2 thermal labels as part of Label Studio's broader mission. It contains 34 files organized into documentation, source code, and tooling directories, providing developers with a dedicated environment for thermal label workflows. Someone would open this project to access its comprehensive documentation and tools for managing thermal label data without requiring an internet connection."
+  }
+}

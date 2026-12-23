@@ -16,7 +16,7 @@ title: Agents
 # Agents
 
 > [!abstract] Summary
-> 8 pages across 5 projects (Zer0 Mistakes, BASH Consulting, SCHEMA Protocol, IT Journey) cover this subject.
+> Across the fleet, agents are defined as governed AI entities that operate within structured frameworks to ensure repeatable outputs and stateless navigation. Projects like BASH Consulting and Zer0 Mistakes establish these agents through specific entry points such as AGENTS.md files and high-precedence rule sets like the zer0-mistakes Constitution, while the SCHEMA Protocol provides a lintable directory structure so agents can locate resources without guessing. The IT Journey project further supports this ecosystem by enforcing universal formatting rules via hooks and runners, ensuring that the context agents consume remains consistent and reliable.
 
 ## Across the fleet
 

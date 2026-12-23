@@ -6,7 +6,8 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: ce4d6f416dd5124f
 tags:
   - agents
@@ -18,7 +19,7 @@ tags:
 
 # Pyramid Schema (SCHEMA.md)
 
-> Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up repo structure instead of guessing it. Pyramid Schema's direction is to become the ultimate open home for all things repository structure: data, tools, resources and transparency, with a SCHEMA.md protocol and linter so agents look up structure instead of guessing, for everyone (constitution §1).
+> SCHEMA is an active tooling project that defines a protocol and linter for repository structure, enabling AI agents to look up organization details instead of guessing them. It contains 37 documents organized into sections like documentation, examples, and protocol specifications, with key files including SCHEMA.md, AGENTS.md, and CLAUDE.md. Developers should open this project to understand the SCHEMA.md standard for transparent repo data and to access the associated tools and templates for implementing the protocol.
 
 | | |
 |---|---|

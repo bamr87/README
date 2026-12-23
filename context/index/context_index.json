@@ -2,7 +2,7 @@
   "metadata": {
     "generator": "scripts/context_engine",
     "engine_version": "1.0.0",
-    "enrichment": "heuristic",
+    "enrichment": "ai:local",
     "project_count": 26,
     "corpus_index": "docs/docs_index.json",
     "nav_manifest": "context/nav/index.json"
@@ -1555,7 +1555,7 @@
     },
     "118": {
       "apex": 3,
-      "card:vs-sonic-pi": 7
+      "card:vs-sonic-pi": 8
     },
     "1203919": {
       "card:bash-365.com": 1
@@ -1569,7 +1569,7 @@
     },
     "129": {
       "apex": 2,
-      "card:bash-365.com": 5
+      "card:bash-365.com": 6
     },
     "134": {
       "card:djangoerp": 1
@@ -1595,7 +1595,7 @@
     },
     "145": {
       "apex": 3,
-      "card:gitorio": 7
+      "card:gitorio": 8
     },
     "14572": {
       "card:SCHEMA": 1
@@ -1656,7 +1656,7 @@
       "card:lifehacker.dev": 1
     },
     "191964": {
-      "card:djangoerp": 1
+      "card:djangoerp": 2
     },
     "192314": {
       "card:godotgo": 1
@@ -1732,7 +1732,7 @@
     },
     "2191": {
       "apex": 2,
-      "card:lifehacker.dev": 5
+      "card:lifehacker.dev": 6
     },
     "223": {
       "card:godotgo": 1
@@ -1749,7 +1749,7 @@
     },
     "232": {
       "apex": 3,
-      "card:OverTheWire-website": 7
+      "card:OverTheWire-website": 8
     },
     "242": {
       "card:bamr87": 3
@@ -1780,7 +1780,7 @@
     },
     "2689": {
       "apex": 3,
-      "card:bashos": 7
+      "card:bashos": 8
     },
     "27498": {
       "card:bash-365-apex": 1
@@ -1802,7 +1802,7 @@
     },
     "309": {
       "apex": 3,
-      "card:law-ai": 7
+      "card:law-ai": 8
     },
     "311944": {
       "card:ocrmd": 1
@@ -1815,7 +1815,7 @@
     },
     "329": {
       "apex": 3,
-      "card:bamr87": 7,
+      "card:bamr87": 8,
       "card:lifehacker.dev": 3
     },
     "33673a7eba1e17b6": {
@@ -1839,6 +1839,34 @@
     },
     "379": {
       "card:bashos": 1
+    },
+    "3885219b6810": {
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:csv-vscoode": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
     },
     "395": {
       "card:law-ai": 1
@@ -1915,8 +1943,8 @@
     },
     "561": {
       "apex": 5,
-      "card:it-journey": 7,
-      "card:zer0-mistakes": 5
+      "card:it-journey": 8,
+      "card:zer0-mistakes": 6
     },
     "5623397f6f6190dc": {
       "card:outbox": 2
@@ -1990,7 +2018,7 @@
     },
     "747": {
       "apex": 2,
-      "card:zer0-CMS": 5
+      "card:zer0-CMS": 6
     },
     "760": {
       "card:bamr87.github.io": 1
@@ -2064,7 +2092,7 @@
     },
     "abdel-motaleb": {
       "apex": 3,
-      "card:bamr87": 3,
+      "card:bamr87": 4,
       "card:bamr87.github.io": 2
     },
     "about": {
@@ -2085,19 +2113,42 @@
       "card:bash-365.com": 1
     },
     "above": {
-      "card:bashos": 2
+      "card:bashos": 1
     },
     "access": {
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
       "card:fredgar-ai": 2,
-      "card:law-ai": 2
+      "card:githubai": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 2,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
     },
     "accessibility": {
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 2
     },
+    "accessible": {
+      "card:bashcrawl": 1,
+      "card:law-ai": 1,
+      "card:zer0-mistakes": 1
+    },
     "accounting": {
       "apex": 2,
-      "card:djangoerp": 2
+      "card:djangoerp": 1
     },
     "acknowledgments": {
       "card:vs-sonic-pi": 1
@@ -2138,36 +2189,36 @@
     "actions": {
       "apex": 4,
       "card:githubai": 2,
-      "card:gitorio": 5,
+      "card:gitorio": 4,
       "nav:gitorio": 1
     },
     "active": {
       "apex": 26,
       "card:OverTheWire-website": 3,
-      "card:SCHEMA": 3,
+      "card:SCHEMA": 4,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
       "card:bash-365-apex": 3,
       "card:bash-365.com": 3,
       "card:bashcrawl": 3,
-      "card:bashos": 3,
+      "card:bashos": 4,
       "card:csv-vscoode": 3,
       "card:cv-pro": 3,
-      "card:djangoerp": 3,
-      "card:fredgar-ai": 3,
+      "card:djangoerp": 4,
+      "card:fredgar-ai": 4,
       "card:githubai": 3,
-      "card:gitorio": 3,
-      "card:godotgo": 3,
-      "card:it-journey": 3,
-      "card:law-ai": 3,
-      "card:lifehacker.dev": 3,
-      "card:ocrmd": 3,
-      "card:outbox": 3,
-      "card:rewind-arcade": 3,
+      "card:gitorio": 4,
+      "card:godotgo": 4,
+      "card:it-journey": 4,
+      "card:law-ai": 4,
+      "card:lifehacker.dev": 4,
+      "card:ocrmd": 4,
+      "card:outbox": 4,
+      "card:rewind-arcade": 4,
       "card:scripts": 3,
-      "card:vs-sonic-pi": 3,
+      "card:vs-sonic-pi": 4,
       "card:zer0-CMS": 3,
-      "card:zer0-mistakes": 3,
+      "card:zer0-mistakes": 4,
       "card:zpl-viewer": 3
     },
     "adapters": {
@@ -2183,9 +2234,10 @@
       "nav:gitorio": 1
     },
     "advanced": {
+      "card:csv-vscoode": 1,
       "card:it-journey": 1,
-      "card:scripts": 3,
-      "card:zer0-mistakes": 1,
+      "card:scripts": 4,
+      "card:zer0-mistakes": 2,
       "nav:it-journey": 1,
       "nav:scripts": 1
     },
@@ -2196,19 +2248,19 @@
       "nav:it-journey": 1
     },
     "again": {
-      "card:bash-365.com": 2
+      "card:bash-365.com": 1
     },
     "against": {
       "apex": 2,
       "card:ocrmd": 2
     },
     "agencies": {
-      "card:lifehacker.dev": 12,
+      "card:lifehacker.dev": 13,
       "nav:lifehacker.dev": 1
     },
     "agent": {
       "card:SCHEMA": 1,
-      "card:bamr87": 1,
+      "card:bamr87": 2,
       "card:bamr87.github.io": 1,
       "card:bash-365-apex": 1,
       "card:bash-365.com": 1,
@@ -2225,11 +2277,11 @@
       "card:law-ai": 5,
       "card:lifehacker.dev": 1,
       "card:ocrmd": 1,
-      "card:outbox": 3,
+      "card:outbox": 5,
       "card:rewind-arcade": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
-      "card:zer0-CMS": 2,
+      "card:zer0-CMS": 3,
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1,
       "nav:it-journey": 1,
@@ -2243,7 +2295,8 @@
     },
     "agentic": {
       "card:bamr87": 1,
-      "card:it-journey": 1,
+      "card:bashos": 1,
+      "card:it-journey": 2,
       "nav:bamr87": 1,
       "nav:it-journey": 1
     },
@@ -2252,11 +2305,11 @@
       "card:it-journey": 2
     },
     "agents": {
-      "apex": 6,
-      "card:SCHEMA": 6,
+      "apex": 7,
+      "card:SCHEMA": 5,
       "card:bashos": 2,
       "card:law-ai": 3,
-      "card:outbox": 8,
+      "card:outbox": 9,
       "card:zer0-CMS": 2,
       "nav:bashos": 2,
       "nav:law-ai": 1,
@@ -2264,10 +2317,10 @@
       "nav:zer0-CMS": 2
     },
     "agents.md": {
-      "card:SCHEMA": 5,
+      "card:SCHEMA": 6,
       "card:bamr87": 5,
       "card:bamr87.github.io": 5,
-      "card:bash-365-apex": 5,
+      "card:bash-365-apex": 6,
       "card:bash-365.com": 5,
       "card:bashcrawl": 5,
       "card:bashos": 5,
@@ -2299,7 +2352,7 @@
     "ai-assisted": {
       "apex": 2,
       "card:fredgar-ai": 2,
-      "card:githubai": 2,
+      "card:githubai": 1,
       "card:godotgo": 1
     },
     "ai-enhanced": {
@@ -2315,7 +2368,7 @@
       "card:bash-365.com": 1
     },
     "ai-seed": {
-      "card:githubai": 15,
+      "card:githubai": 16,
       "nav:githubai": 1
     },
     "ai-world-view.github.io": {
@@ -2333,6 +2386,12 @@
       "card:zer0-CMS": 4,
       "nav:zer0-CMS": 4
     },
+    "aiming": {
+      "card:bashos": 1
+    },
+    "aims": {
+      "card:law-ai": 1
+    },
     "ais": {
       "card:bashos": 1,
       "card:zer0-mistakes": 2,
@@ -2341,7 +2400,22 @@
     },
     "alias": {
       "apex": 1,
-      "card:bash-365-apex": 2
+      "card:bash-365-apex": 1
+    },
+    "alongside": {
+      "card:OverTheWire-website": 1,
+      "card:bamr87": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:godotgo": 1,
+      "card:scripts": 1,
+      "card:zer0-mistakes": 1
+    },
+    "also": {
+      "apex": 1
     },
     "amendment": {
       "card:bamr87": 1,
@@ -2408,8 +2482,9 @@
       "card:bashos": 10
     },
     "analysis": {
+      "card:fredgar-ai": 1,
       "card:law-ai": 1,
-      "card:zpl-viewer": 3,
+      "card:zpl-viewer": 2,
       "nav:law-ai": 1
     },
     "analytics": {
@@ -2428,7 +2503,8 @@
     },
     "api": {
       "card:bash-365.com": 1,
-      "card:djangoerp": 3,
+      "card:djangoerp": 4,
+      "card:godotgo": 1,
       "card:it-journey": 1,
       "card:law-ai": 2,
       "nav:it-journey": 1,
@@ -2444,10 +2520,10 @@
     "app": {
       "apex": 12,
       "card:bashos": 1,
-      "card:cv-pro": 19,
+      "card:cv-pro": 17,
       "card:djangoerp": 3,
-      "card:fredgar-ai": 5,
-      "card:githubai": 7,
+      "card:fredgar-ai": 4,
+      "card:githubai": 8,
       "card:gitorio": 4,
       "card:law-ai": 4,
       "card:zer0-CMS": 3,
@@ -2455,9 +2531,25 @@
       "nav:githubai": 1,
       "nav:law-ai": 1
     },
+    "application": {
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1
+    },
+    "applications": {
+      "apex": 1
+    },
+    "approach": {
+      "card:gitorio": 1,
+      "card:law-ai": 1
+    },
+    "approximately": {
+      "apex": 1,
+      "card:bamr87": 1
+    },
     "apps": {
       "card:bamr87": 1,
-      "card:zer0-CMS": 5,
+      "card:zer0-CMS": 6,
       "nav:bamr87": 1,
       "nav:zer0-CMS": 1
     },
@@ -2475,7 +2567,7 @@
       "nav:gitorio": 2
     },
     "architect": {
-      "card:bamr87": 2
+      "card:bamr87": 1
     },
     "architecture": {
       "apex": 2,
@@ -2483,19 +2575,19 @@
       "card:bamr87.github.io": 1,
       "card:bash-365-apex": 1,
       "card:bash-365.com": 1,
-      "card:bashcrawl": 1,
-      "card:bashos": 4,
+      "card:bashcrawl": 2,
+      "card:bashos": 5,
       "card:csv-vscoode": 1,
       "card:cv-pro": 1,
-      "card:djangoerp": 1,
-      "card:fredgar-ai": 1,
+      "card:djangoerp": 2,
+      "card:fredgar-ai": 2,
       "card:githubai": 1,
       "card:gitorio": 1,
       "card:godotgo": 1,
       "card:it-journey": 2,
       "card:law-ai": 1,
       "card:lifehacker.dev": 3,
-      "card:ocrmd": 1,
+      "card:ocrmd": 2,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
       "card:scripts": 1,
@@ -2544,6 +2636,10 @@
     "arena": {
       "card:outbox": 1
     },
+    "around": {
+      "card:bash-365-apex": 1,
+      "card:godotgo": 1
+    },
     "artificial": {
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
@@ -2554,10 +2650,13 @@
     },
     "assets": {
       "card:bamr87": 1,
-      "card:godotgo": 1,
+      "card:godotgo": 2,
       "card:zer0-CMS": 2,
       "nav:bamr87": 1,
       "nav:zer0-CMS": 2
+    },
+    "associated": {
+      "card:SCHEMA": 1
     },
     "assurance": {
       "card:it-journey": 1,
@@ -2569,14 +2668,17 @@
     "async": {
       "apex": 2,
       "card:law-ai": 1,
-      "card:outbox": 2,
+      "card:outbox": 1,
       "nav:law-ai": 1
+    },
+    "asynchronous": {
+      "card:outbox": 1
     },
     "attribution.md": {
       "card:zer0-CMS": 1
     },
     "auditable": {
-      "card:fredgar-ai": 2,
+      "card:fredgar-ai": 1,
       "card:gitorio": 2,
       "card:law-ai": 2
     },
@@ -2592,7 +2694,7 @@
     },
     "authoring": {
       "card:zer0-CMS": 1,
-      "card:zpl-viewer": 2,
+      "card:zpl-viewer": 1,
       "nav:zer0-CMS": 1
     },
     "authorization": {
@@ -2609,13 +2711,14 @@
       "nav:law-ai": 1
     },
     "automation": {
-      "apex": 5,
-      "card:bash-365.com": 2,
+      "apex": 6,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 3,
       "card:gitorio": 6,
       "card:it-journey": 3,
-      "card:scripts": 6,
+      "card:scripts": 5,
       "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 3,
+      "card:zer0-mistakes": 4,
       "nav:it-journey": 1,
       "nav:zer0-mistakes": 1
     },
@@ -2623,13 +2726,13 @@
       "card:bash-365.com": 3
     },
     "autonomous": {
-      "card:githubai": 3,
+      "card:githubai": 4,
       "card:law-ai": 1,
       "nav:githubai": 1,
       "nav:law-ai": 1
     },
     "autopilot": {
-      "card:lifehacker.dev": 1
+      "card:lifehacker.dev": 2
     },
     "azure": {
       "card:bamr87": 4,
@@ -2640,7 +2743,7 @@
       "card:githubai": 2
     },
     "backend": {
-      "card:law-ai": 7,
+      "card:law-ai": 8,
       "card:zer0-CMS": 1,
       "nav:law-ai": 2,
       "nav:zer0-CMS": 1
@@ -2669,9 +2772,9 @@
       "nav:zer0-mistakes": 1
     },
     "bamr87": {
-      "apex": 55,
+      "apex": 56,
       "card:SCHEMA": 5,
-      "card:bamr87": 35,
+      "card:bamr87": 36,
       "card:bamr87.github.io": 5,
       "card:bashcrawl": 5,
       "card:bashos": 5,
@@ -2686,7 +2789,7 @@
       "card:lifehacker.dev": 5,
       "card:ocrmd": 5,
       "card:outbox": 5,
-      "card:rewind-arcade": 5,
+      "card:rewind-arcade": 6,
       "card:scripts": 5,
       "card:vs-sonic-pi": 5,
       "card:zer0-CMS": 5,
@@ -2717,7 +2820,7 @@
       "card:bamr87": 2
     },
     "bandit": {
-      "card:OverTheWire-website": 4,
+      "card:OverTheWire-website": 5,
       "card:lifehacker.dev": 1,
       "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
@@ -2726,7 +2829,7 @@
       "card:zpl-viewer": 1
     },
     "bare-minimum": {
-      "card:zer0-mistakes": 1
+      "card:zer0-mistakes": 2
     },
     "base": {
       "apex": 1,
@@ -2746,7 +2849,7 @@
       "card:bamr87": 3,
       "card:bamr87.github.io": 5,
       "card:bash-365-apex": 4,
-      "card:bash-365.com": 8,
+      "card:bash-365.com": 7,
       "card:bashcrawl": 8,
       "card:bashos": 3,
       "card:csv-vscoode": 3,
@@ -2772,13 +2875,13 @@
       "apex": 8,
       "card:bamr87": 1,
       "card:bash-365-apex": 5,
-      "card:bash-365.com": 7,
+      "card:bash-365.com": 6,
       "card:csv-vscoode": 5,
       "nav:bamr87": 1
     },
     "bash-365-apex": {
       "apex": 6,
-      "card:bash-365-apex": 27,
+      "card:bash-365-apex": 28,
       "nav:bash-365-apex": 1
     },
     "bash-365-apex.json": {
@@ -2804,7 +2907,7 @@
       "card:bash-365.com": 2
     },
     "bashcrawl": {
-      "apex": 6,
+      "apex": 7,
       "card:bashcrawl": 31,
       "card:it-journey": 1,
       "nav:bashcrawl": 2,
@@ -2833,30 +2936,30 @@
     },
     "because": {
       "apex": 2,
-      "card:bash-365-apex": 2
+      "card:bash-365-apex": 1
     },
     "become": {
-      "card:SCHEMA": 2,
-      "card:bamr87.github.io": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
-      "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:SCHEMA": 1,
+      "card:bamr87.github.io": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
     },
     "begins": {
       "card:bashcrawl": 3,
@@ -2884,14 +2987,20 @@
       "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
+    "blending": {
+      "card:lifehacker.dev": 1
+    },
     "blog": {
       "apex": 2,
       "card:gitorio": 1,
-      "card:it-journey": 2
+      "card:it-journey": 1
+    },
+    "blueprint": {
+      "card:gitorio": 1
     },
     "blueprints": {
       "apex": 2,
-      "card:gitorio": 4
+      "card:gitorio": 3
     },
     "boards": {
       "card:zer0-CMS": 1,
@@ -2921,7 +3030,7 @@
       "nav:gitorio": 1
     },
     "bourne": {
-      "card:bash-365.com": 2
+      "card:bash-365.com": 1
     },
     "brain": {
       "apex": 2,
@@ -2968,6 +3077,9 @@
       "card:bamr87": 1,
       "nav:bamr87": 1
     },
+    "broader": {
+      "card:zpl-viewer": 1
+    },
     "browse": {
       "apex": 27,
       "card:OverTheWire-website": 4,
@@ -2999,8 +3111,12 @@
     },
     "browser": {
       "apex": 2,
-      "card:bashcrawl": 2,
-      "card:rewind-arcade": 4
+      "card:bashcrawl": 1,
+      "card:rewind-arcade": 2
+    },
+    "browser-based": {
+      "card:bashcrawl": 1,
+      "card:rewind-arcade": 1
     },
     "build": {
       "apex": 2,
@@ -3014,16 +3130,23 @@
       "card:godotgo": 2
     },
     "builder": {
-      "apex": 6,
-      "card:cv-pro": 10,
+      "apex": 7,
+      "card:cv-pro": 9,
       "card:gitorio": 2,
       "nav:cv-pro": 1
+    },
+    "building": {
+      "card:cv-pro": 1,
+      "card:outbox": 1,
+      "card:zer0-mistakes": 1
     },
     "built": {
       "apex": 2,
       "card:bamr87.github.io": 2,
       "card:bashcrawl": 2,
-      "card:csv-vscoode": 1
+      "card:csv-vscoode": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1
     },
     "built-in": {
       "apex": 2,
@@ -3038,6 +3161,9 @@
     "businesses": {
       "card:bash-365.com": 2
     },
+    "bytes": {
+      "card:djangoerp": 1
+    },
     "cache": {
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
@@ -3045,13 +3171,21 @@
     "calibration": {
       "card:fredgar-ai": 2
     },
+    "called": {
+      "card:githubai": 1
+    },
     "can": {
-      "card:OverTheWire-website": 2,
-      "card:csv-vscoode": 2
+      "card:OverTheWire-website": 1,
+      "card:csv-vscoode": 1
     },
     "canonical": {
       "card:lifehacker.dev": 2,
       "nav:lifehacker.dev": 2
+    },
+    "capabilities": {
+      "card:csv-vscoode": 1,
+      "card:law-ai": 1,
+      "card:zer0-CMS": 1
     },
     "card": {
       "apex": 29
@@ -3065,6 +3199,9 @@
       "card:githubai": 1,
       "card:outbox": 1,
       "card:zer0-CMS": 1
+    },
+    "cartridge": {
+      "card:rewind-arcade": 1
     },
     "cartridge-index": {
       "card:rewind-arcade": 3,
@@ -3082,7 +3219,8 @@
     },
     "catalog": {
       "apex": 2,
-      "card:rewind-arcade": 10,
+      "card:bamr87": 1,
+      "card:rewind-arcade": 9,
       "nav:rewind-arcade": 1
     },
     "catalog.md": {
@@ -3162,7 +3300,16 @@
       "card:bamr87": 1,
       "nav:bamr87": 1
     },
+    "centered": {
+      "card:godotgo": 1
+    },
+    "central": {
+      "apex": 1,
+      "card:bamr87": 1,
+      "card:fredgar-ai": 1
+    },
     "challenges": {
+      "card:OverTheWire-website": 1,
       "card:it-journey": 1,
       "card:lifehacker.dev": 1,
       "nav:it-journey": 1,
@@ -3190,7 +3337,7 @@
       "card:outbox": 1,
       "card:rewind-arcade": 1,
       "card:scripts": 1,
-      "card:vs-sonic-pi": 1,
+      "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1,
@@ -3249,7 +3396,7 @@
       "nav:bashos": 1
     },
     "citation": {
-      "card:law-ai": 2
+      "card:law-ai": 1
     },
     "citations": {
       "card:law-ai": 1,
@@ -3257,7 +3404,7 @@
     },
     "cited": {
       "card:fredgar-ai": 2,
-      "card:law-ai": 2
+      "card:law-ai": 1
     },
     "class": {
       "card:law-ai": 1,
@@ -3270,7 +3417,7 @@
       "card:githubai": 8,
       "card:gitorio": 2,
       "card:law-ai": 1,
-      "card:lifehacker.dev": 2,
+      "card:lifehacker.dev": 1,
       "card:ocrmd": 2,
       "nav:bash-365.com": 1,
       "nav:law-ai": 1
@@ -3280,7 +3427,7 @@
       "card:bamr87": 2
     },
     "claude.md": {
-      "card:SCHEMA": 5,
+      "card:SCHEMA": 6,
       "card:bamr87": 5,
       "card:bamr87.github.io": 5,
       "card:bash-365-apex": 5,
@@ -3334,7 +3481,7 @@
       "card:bamr87": 1,
       "card:bash-365.com": 2,
       "card:it-journey": 1,
-      "card:scripts": 3,
+      "card:scripts": 4,
       "nav:bamr87": 1,
       "nav:it-journey": 1,
       "nav:scripts": 1
@@ -3356,7 +3503,7 @@
       "card:bashcrawl": 1,
       "card:bashos": 2,
       "card:csv-vscoode": 5,
-      "card:cv-pro": 5,
+      "card:cv-pro": 4,
       "card:djangoerp": 1,
       "card:fredgar-ai": 1,
       "card:githubai": 9,
@@ -3364,15 +3511,15 @@
       "card:godotgo": 1,
       "card:it-journey": 1,
       "card:law-ai": 1,
-      "card:lifehacker.dev": 3,
+      "card:lifehacker.dev": 2,
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
       "card:scripts": 1,
-      "card:vs-sonic-pi": 8,
+      "card:vs-sonic-pi": 7,
       "card:zer0-CMS": 3,
       "card:zer0-mistakes": 1,
-      "card:zpl-viewer": 3
+      "card:zpl-viewer": 4
     },
     "code-review": {
       "card:bamr87": 2
@@ -3443,7 +3590,7 @@
     },
     "comedy": {
       "apex": 2,
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 1
     },
     "command": {
       "card:bamr87": 1,
@@ -3451,21 +3598,25 @@
     },
     "commands": {
       "apex": 2,
-      "card:bashos": 5,
+      "card:bashos": 4,
       "card:csv-vscoode": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 2,
       "nav:zer0-CMS": 2
     },
     "common": {
+      "apex": 1,
       "card:fredgar-ai": 1
     },
     "community": {
-      "card:OverTheWire-website": 2
+      "card:OverTheWire-website": 1
+    },
+    "community-driven": {
+      "card:OverTheWire-website": 1
     },
     "company": {
       "apex": 2,
-      "card:fredgar-ai": 2
+      "card:fredgar-ai": 1
     },
     "company-registry": {
       "card:fredgar-ai": 2
@@ -3476,13 +3627,20 @@
     },
     "compile": {
       "apex": 2,
-      "card:gitorio": 4
+      "card:gitorio": 2
     },
     "compiler": {
       "card:gitorio": 3,
       "nav:gitorio": 1
     },
+    "compiles": {
+      "card:gitorio": 1
+    },
+    "complete": {
+      "card:cv-pro": 1
+    },
     "components": {
+      "card:bashos": 1,
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
@@ -3499,6 +3657,21 @@
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
     },
+    "comprehensive": {
+      "card:bamr87": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:fredgar-ai": 1,
+      "card:gitorio": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
     "compromised": {
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
@@ -3512,6 +3685,7 @@
     },
     "concepts": {
       "card:OverTheWire-website": 2,
+      "card:it-journey": 1,
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
@@ -3526,15 +3700,25 @@
       "card:lifehacker.dev": 1
     },
     "configuration": {
+      "card:lifehacker.dev": 1,
       "card:ocrmd": 1,
-      "card:zer0-CMS": 2,
+      "card:zer0-CMS": 3,
       "nav:zer0-CMS": 1
     },
+    "configurations": {
+      "card:bamr87": 1
+    },
     "confirm-gated": {
-      "card:gitorio": 2
+      "card:gitorio": 1
     },
     "connect": {
-      "apex": 1
+      "apex": 2
+    },
+    "connection": {
+      "card:zpl-viewer": 1
+    },
+    "consistency": {
+      "card:godotgo": 1
     },
     "console": {
       "apex": 2,
@@ -3550,34 +3734,34 @@
       "card:bamr87.github.io": 1,
       "nav:bamr87.github.io": 1
     },
-    "consolidated-context": {
-      "apex": 1
-    },
     "consolidation": {
-      "card:djangoerp": 1
+      "card:djangoerp": 2
     },
     "constitution": {
-      "card:SCHEMA": 2,
-      "card:bamr87.github.io": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
-      "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:SCHEMA": 1,
+      "card:bamr87.github.io": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
+    "constitution-driven": {
+      "card:it-journey": 1
     },
     "constitution.md": {
       "card:SCHEMA": 3,
@@ -3589,7 +3773,7 @@
     "consulting": {
       "apex": 3,
       "card:bash-365-apex": 1,
-      "card:bash-365.com": 9
+      "card:bash-365.com": 7
     },
     "consumer": {
       "card:githubai": 3,
@@ -3605,8 +3789,37 @@
       "card:bamr87": 3,
       "nav:bamr87": 1
     },
+    "containing": {
+      "card:godotgo": 1
+    },
+    "contains": {
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
     "content": {
       "apex": 27,
+      "card:bamr87.github.io": 1,
       "card:bash-365.com": 3,
       "card:bashcrawl": 2,
       "card:law-ai": 2,
@@ -3685,7 +3898,7 @@
       "card:SCHEMA": 1,
       "card:cv-pro": 2,
       "card:law-ai": 1,
-      "card:zer0-CMS": 1,
+      "card:zer0-CMS": 2,
       "nav:law-ai": 1
     },
     "contrast": {
@@ -3694,7 +3907,14 @@
     },
     "contribute": {
       "card:bamr87.github.io": 1,
-      "card:it-journey": 1,
+      "card:bash-365-apex": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:gitorio": 1,
+      "card:it-journey": 2,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:vs-sonic-pi": 1,
       "nav:bamr87.github.io": 1,
       "nav:it-journey": 1
     },
@@ -3711,11 +3931,12 @@
       "card:lifehacker.dev": 1,
       "card:ocrmd": 1,
       "card:rewind-arcade": 1,
-      "card:scripts": 1
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1
     },
     "contributing.md": {
       "card:bamr87": 4,
-      "card:bash-365-apex": 4,
+      "card:bash-365-apex": 5,
       "card:bash-365.com": 4,
       "card:bashos": 4,
       "card:csv-vscoode": 4,
@@ -3752,14 +3973,18 @@
     },
     "control": {
       "apex": 2,
-      "card:vs-sonic-pi": 4
+      "card:bamr87": 1,
+      "card:vs-sonic-pi": 3
     },
     "control-plane": {
       "apex": 2,
-      "card:bamr87": 2
+      "card:bamr87": 1
     },
     "conventions": {
       "card:bash-365.com": 1
+    },
+    "convert": {
+      "card:csv-vscoode": 1
     },
     "copied": {
       "card:lifehacker.dev": 1
@@ -3767,6 +3992,7 @@
     "core": {
       "card:bamr87": 1,
       "card:djangoerp": 2,
+      "card:godotgo": 1,
       "card:law-ai": 1,
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 1,
@@ -3781,7 +4007,7 @@
     },
     "corpus": {
       "apex": 29,
-      "card:OverTheWire-website": 5,
+      "card:OverTheWire-website": 4,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -3818,12 +4044,20 @@
       "nav:lifehacker.dev": 4
     },
     "courses": {
-      "card:bashcrawl": 5,
+      "card:bashcrawl": 6,
       "nav:bashcrawl": 1
     },
     "courtlistener": {
       "card:law-ai": 1,
       "nav:law-ai": 1
+    },
+    "covering": {
+      "card:OverTheWire-website": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:rewind-arcade": 1
     },
     "cpp": {
       "card:vs-sonic-pi": 2
@@ -3844,20 +4078,23 @@
       "apex": 2,
       "card:zpl-viewer": 2
     },
+    "creative": {
+      "apex": 1
+    },
     "crewai": {
       "apex": 2,
       "card:law-ai": 2
     },
     "cross-checked": {
       "apex": 2,
-      "card:ocrmd": 4
+      "card:ocrmd": 3
     },
     "css": {
       "card:zer0-mistakes": 2
     },
     "csv": {
-      "apex": 6,
-      "card:csv-vscoode": 12
+      "apex": 7,
+      "card:csv-vscoode": 11
     },
     "csv-vscoode": {
       "apex": 5,
@@ -3896,11 +4133,14 @@
     },
     "cut": {
       "apex": 2,
-      "card:githubai": 2
+      "card:githubai": 1
+    },
+    "cutting": {
+      "card:githubai": 1
     },
     "cv-pro": {
       "apex": 6,
-      "card:cv-pro": 29,
+      "card:cv-pro": 30,
       "nav:cv-pro": 1
     },
     "cv-pro.json": {
@@ -3918,7 +4158,7 @@
       "card:cv-pro": 4
     },
     "cybersecurity": {
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 3
     },
     "cypher": {
       "card:law-ai": 2
@@ -3934,9 +4174,6 @@
     },
     "da2770c845f487da": {
       "card:bamr87": 2
-    },
-    "dash": {
-      "apex": 1
     },
     "dashb": {
       "apex": 1
@@ -3955,27 +4192,28 @@
     "data": {
       "apex": 4,
       "card:SCHEMA": 2,
-      "card:bamr87": 8,
+      "card:bamr87": 9,
       "card:bamr87.github.io": 3,
       "card:bash-365.com": 8,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 4,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:csv-vscoode": 2,
+      "card:cv-pro": 3,
       "card:djangoerp": 2,
       "card:fredgar-ai": 7,
-      "card:githubai": 2,
-      "card:gitorio": 2,
+      "card:githubai": 1,
+      "card:gitorio": 1,
       "card:godotgo": 2,
       "card:it-journey": 10,
       "card:law-ai": 3,
       "card:lifehacker.dev": 3,
       "card:ocrmd": 2,
-      "card:outbox": 2,
+      "card:outbox": 1,
       "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 7,
-      "card:zer0-mistakes": 8,
+      "card:zer0-mistakes": 7,
       "card:zpl-viewer": 3,
       "nav:bamr87": 4,
       "nav:bash-365.com": 3,
@@ -4045,6 +4283,9 @@
     "decisions.md": {
       "card:gitorio": 3
     },
+    "dedicated": {
+      "card:zpl-viewer": 1
+    },
     "default": {
       "card:SCHEMA": 1,
       "card:bamr87": 1,
@@ -4074,6 +4315,12 @@
       "nav:bashos": 1,
       "nav:law-ai": 2
     },
+    "defines": {
+      "card:SCHEMA": 1
+    },
+    "definitions": {
+      "card:outbox": 1
+    },
     "delimited": {
       "card:csv-vscoode": 2
     },
@@ -4082,11 +4329,14 @@
       "nav:law-ai": 1
     },
     "delivery": {
-      "card:githubai": 2
+      "card:githubai": 1
     },
     "demo": {
       "card:gitorio": 1,
       "nav:gitorio": 1
+    },
+    "democratization": {
+      "card:fredgar-ai": 1
     },
     "densify": {
       "card:law-ai": 1,
@@ -4099,7 +4349,7 @@
       "apex": 2,
       "card:bash-365.com": 1,
       "card:zer0-mistakes": 1,
-      "card:zpl-viewer": 4,
+      "card:zpl-viewer": 3,
       "nav:zer0-mistakes": 1
     },
     "deploy.md": {
@@ -4150,15 +4400,19 @@
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
     },
+    "description": {
+      "card:vs-sonic-pi": 1
+    },
     "descriptions": {
       "card:cv-pro": 1,
       "nav:cv-pro": 1
     },
     "design": {
       "card:bamr87": 1,
+      "card:bashos": 1,
       "card:law-ai": 1,
       "card:zer0-CMS": 3,
-      "card:zer0-mistakes": 3,
+      "card:zer0-mistakes": 4,
       "nav:bamr87": 1,
       "nav:law-ai": 1,
       "nav:zer0-CMS": 1,
@@ -4167,8 +4421,20 @@
     "design-system": {
       "card:zer0-mistakes": 3
     },
+    "designed": {
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:godotgo": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
     "desktop": {
       "card:bashos": 1
+    },
+    "details": {
+      "card:SCHEMA": 1,
+      "card:bashcrawl": 1,
+      "card:ocrmd": 1
     },
     "detected": {
       "card:OverTheWire-website": 1
@@ -4188,24 +4454,54 @@
       "nav:law-ai": 1
     },
     "developer": {
-      "card:bamr87": 2,
+      "card:bamr87": 1,
       "card:bashos": 1,
       "nav:bashos": 1
     },
-    "development": {
+    "developers": {
+      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
       "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:csv-vscoode": 1,
       "card:cv-pro": 1,
       "card:djangoerp": 1,
       "card:fredgar-ai": 1,
-      "card:gitorio": 4,
-      "card:godotgo": 2,
-      "card:it-journey": 7,
-      "card:law-ai": 3,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
       "card:lifehacker.dev": 1,
       "card:ocrmd": 1,
+      "card:outbox": 1,
       "card:rewind-arcade": 1,
       "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
+    "development": {
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bashcrawl": 1,
+      "card:cv-pro": 2,
+      "card:djangoerp": 2,
+      "card:fredgar-ai": 1,
+      "card:gitorio": 5,
+      "card:godotgo": 3,
+      "card:it-journey": 9,
+      "card:law-ai": 4,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:rewind-arcade": 2,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 6,
       "nav:gitorio": 1,
@@ -4235,7 +4531,10 @@
     },
     "diffed": {
       "apex": 2,
-      "card:ocrmd": 2
+      "card:ocrmd": 1
+    },
+    "diffing": {
+      "card:ocrmd": 1
     },
     "dig": {
       "card:it-journey": 1,
@@ -4245,7 +4544,7 @@
       "card:it-journey": 2
     },
     "digitization": {
-      "card:ocrmd": 2
+      "card:ocrmd": 3
     },
     "digs": {
       "card:it-journey": 1,
@@ -4255,27 +4554,35 @@
       "card:lifehacker.dev": 2
     },
     "direction": {
-      "card:SCHEMA": 2,
-      "card:bamr87.github.io": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
-      "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:SCHEMA": 1,
+      "card:bamr87.github.io": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
+    "directly": {
+      "card:csv-vscoode": 1
+    },
+    "directories": {
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:zpl-viewer": 1
     },
     "directory": {
       "card:it-journey": 1,
@@ -4284,6 +4591,9 @@
       "nav:it-journey": 1,
       "nav:zer0-CMS": 6,
       "nav:zer0-mistakes": 1
+    },
+    "directs": {
+      "card:bash-365-apex": 1
     },
     "disagreement": {
       "card:ocrmd": 2
@@ -4304,9 +4614,12 @@
     "distribution": {
       "card:SCHEMA": 1
     },
+    "diverse": {
+      "apex": 1
+    },
     "django": {
       "apex": 6,
-      "card:djangoerp": 5,
+      "card:djangoerp": 4,
       "card:fredgar-ai": 2,
       "card:law-ai": 3,
       "card:zer0-CMS": 1,
@@ -4315,7 +4628,7 @@
     },
     "djangoerp": {
       "apex": 6,
-      "card:djangoerp": 27,
+      "card:djangoerp": 28,
       "nav:djangoerp": 1
     },
     "djangoerp.json": {
@@ -4328,7 +4641,7 @@
     },
     "dns": {
       "apex": 2,
-      "card:bash-365-apex": 4
+      "card:bash-365-apex": 5
     },
     "doc": {
       "card:law-ai": 1,
@@ -4382,12 +4695,13 @@
       "nav:lifehacker.dev": 1
     },
     "document": {
+      "card:bash-365.com": 1,
       "card:ocrmd": 2
     },
     "documents": {
       "apex": 26,
       "card:OverTheWire-website": 2,
-      "card:SCHEMA": 2,
+      "card:SCHEMA": 3,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
       "card:bash-365-apex": 2,
@@ -4408,7 +4722,7 @@
       "card:outbox": 2,
       "card:rewind-arcade": 2,
       "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
+      "card:vs-sonic-pi": 3,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 2,
       "card:zpl-viewer": 2
@@ -4418,11 +4732,12 @@
       "nav:lifehacker.dev": 1
     },
     "does": {
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "domain": {
       "apex": 2,
       "card:bash-365-apex": 3,
+      "card:fredgar-ai": 1,
       "card:it-journey": 1,
       "nav:it-journey": 1
     },
@@ -4438,7 +4753,7 @@
     },
     "double-entry": {
       "apex": 2,
-      "card:djangoerp": 4
+      "card:djangoerp": 3
     },
     "drafting": {
       "card:zer0-CMS": 2,
@@ -4459,7 +4774,7 @@
     },
     "dungeon": {
       "apex": 2,
-      "card:bashcrawl": 4
+      "card:bashcrawl": 3
     },
     "e04d26c0a552784f": {
       "card:bashcrawl": 1
@@ -4496,9 +4811,13 @@
       "card:lifehacker.dev": 4,
       "nav:lifehacker.dev": 4
     },
+    "ecosystem": {
+      "apex": 1,
+      "card:djangoerp": 1
+    },
     "edgar": {
       "apex": 2,
-      "card:fredgar-ai": 4
+      "card:fredgar-ai": 3
     },
     "edgar-pipeline": {
       "card:fredgar-ai": 1
@@ -4506,19 +4825,22 @@
     "edit": {
       "card:csv-vscoode": 2
     },
+    "editing": {
+      "card:csv-vscoode": 1
+    },
     "editor": {
-      "apex": 3,
-      "card:csv-vscoode": 6,
+      "apex": 4,
+      "card:csv-vscoode": 7,
       "card:vs-sonic-pi": 2
     },
     "education": {
       "apex": 2,
       "card:bamr87.github.io": 1,
-      "card:bashcrawl": 2,
+      "card:bashcrawl": 3,
       "card:it-journey": 2
     },
     "educational": {
-      "apex": 2,
+      "apex": 3,
       "card:it-journey": 2
     },
     "effects": {
@@ -4538,9 +4860,25 @@
       "apex": 2,
       "card:rewind-arcade": 4
     },
+    "emulator": {
+      "card:rewind-arcade": 1
+    },
+    "enables": {
+      "card:csv-vscoode": 1
+    },
+    "enabling": {
+      "apex": 1,
+      "card:SCHEMA": 1
+    },
+    "encompasses": {
+      "apex": 1
+    },
     "end": {
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
+    },
+    "end-to-end": {
+      "card:outbox": 1
     },
     "enforce": {
       "card:law-ai": 1,
@@ -4556,6 +4894,7 @@
     "engine": {
       "apex": 1,
       "card:bashos": 3,
+      "card:cv-pro": 1,
       "card:law-ai": 1,
       "card:lifehacker.dev": 1,
       "card:zer0-CMS": 1,
@@ -4623,8 +4962,39 @@
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
     },
-    "enterprise": {
+    "enrichment_model": {
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
       "card:bamr87.github.io": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:csv-vscoode": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
+    "ensure": {
+      "card:scripts": 1
+    },
+    "enterprise": {
+      "card:bamr87.github.io": 2,
       "card:djangoerp": 2
     },
     "entities": {
@@ -4632,6 +5002,7 @@
       "nav:zer0-CMS": 1
     },
     "entity": {
+      "card:fredgar-ai": 1,
       "card:zer0-CMS": 2
     },
     "entity-resolution": {
@@ -4648,10 +5019,18 @@
       "nav:bamr87": 3,
       "nav:bamr87.github.io": 1
     },
+    "entry": {
+      "card:bamr87": 1
+    },
     "environment": {
+      "apex": 1,
       "card:bashos": 1,
       "card:fredgar-ai": 1,
       "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:outbox": 1,
+      "card:zer0-CMS": 1,
+      "card:zpl-viewer": 1,
       "nav:gitorio": 1
     },
     "epic": {
@@ -4660,17 +5039,20 @@
     },
     "epl2": {
       "apex": 2,
-      "card:zpl-viewer": 4
+      "card:zpl-viewer": 3
     },
     "erp": {
       "apex": 3,
-      "card:bamr87": 2,
+      "card:bamr87": 1,
       "card:bash-365.com": 3,
-      "card:djangoerp": 5
+      "card:djangoerp": 3
     },
     "es-de": {
       "apex": 2,
-      "card:rewind-arcade": 4
+      "card:rewind-arcade": 3
+    },
+    "establishing": {
+      "apex": 1
     },
     "europe": {
       "card:lifehacker.dev": 2
@@ -4684,33 +5066,42 @@
     },
     "every": {
       "apex": 2,
-      "card:godotgo": 4
+      "card:godotgo": 3
     },
     "everyone": {
-      "card:SCHEMA": 2,
+      "card:SCHEMA": 1,
       "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
       "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
+    "everything": {
+      "apex": 1
     },
     "evidence": {
       "card:gitorio": 1,
       "nav:gitorio": 1
+    },
+    "evolution": {
+      "card:lifehacker.dev": 1
+    },
+    "evolving": {
+      "card:djangoerp": 1
     },
     "example": {
       "card:SCHEMA": 5,
@@ -4723,10 +5114,11 @@
       "nav:zer0-mistakes": 1
     },
     "examples": {
-      "card:gitorio": 6,
-      "card:ocrmd": 1,
+      "card:SCHEMA": 1,
+      "card:gitorio": 7,
+      "card:ocrmd": 2,
       "card:zer0-CMS": 1,
-      "card:zer0-mistakes": 6,
+      "card:zer0-mistakes": 7,
       "nav:gitorio": 1,
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 1
@@ -4736,7 +5128,10 @@
     },
     "excel-style": {
       "apex": 2,
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
+    },
+    "exercises": {
+      "card:OverTheWire-website": 1
     },
     "expedite-sprint": {
       "card:bamr87": 1,
@@ -4744,18 +5139,32 @@
     },
     "experience": {
       "card:bamr87": 2,
-      "card:bamr87.github.io": 1,
+      "card:bamr87.github.io": 2,
       "nav:bamr87": 1
+    },
+    "explore": {
+      "card:bamr87.github.io": 1,
+      "card:fredgar-ai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:vs-sonic-pi": 1
     },
     "exploring": {
       "apex": 4,
       "card:bashcrawl": 2,
-      "card:fredgar-ai": 2
+      "card:fredgar-ai": 1
     },
     "export": {
-      "card:cv-pro": 2
+      "card:cv-pro": 1
+    },
+    "exports": {
+      "card:cv-pro": 1
     },
     "extend": {
+      "card:bashos": 1,
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
@@ -4771,9 +5180,12 @@
       "card:zpl-viewer": 2,
       "nav:law-ai": 1
     },
+    "extensive": {
+      "card:it-journey": 1
+    },
     "external": {
       "apex": 2,
-      "card:OverTheWire-website": 4,
+      "card:OverTheWire-website": 3,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -4808,7 +5220,7 @@
       "card:bash-365.com": 2
     },
     "factorio-style": {
-      "apex": 2,
+      "apex": 3,
       "card:gitorio": 2
     },
     "factory": {
@@ -4837,7 +5249,7 @@
       "card:godotgo": 1,
       "card:it-journey": 1,
       "card:law-ai": 1,
-      "card:lifehacker.dev": 3,
+      "card:lifehacker.dev": 2,
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
@@ -4846,6 +5258,9 @@
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
+    },
+    "factual": {
+      "card:lifehacker.dev": 1
     },
     "fail": {
       "card:it-journey": 2
@@ -4897,6 +5312,7 @@
       "card:bamr87": 1,
       "card:it-journey": 1,
       "card:law-ai": 1,
+      "card:vs-sonic-pi": 1,
       "card:zer0-mistakes": 1,
       "nav:bamr87": 1,
       "nav:it-journey": 1,
@@ -4914,7 +5330,7 @@
       "card:bashcrawl": 1,
       "card:bashos": 1,
       "card:csv-vscoode": 1,
-      "card:cv-pro": 1,
+      "card:cv-pro": 2,
       "card:djangoerp": 1,
       "card:fredgar-ai": 1,
       "card:githubai": 1,
@@ -4938,6 +5354,11 @@
     "features.d": {
       "card:bamr87": 1,
       "nav:bamr87": 1
+    },
+    "featuring": {
+      "card:djangoerp": 1,
+      "card:outbox": 1,
+      "card:zer0-CMS": 1
     },
     "federation": {
       "card:SCHEMA": 1
@@ -4996,10 +5417,10 @@
     },
     "filters": {
       "apex": 2,
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "financial": {
-      "card:fredgar-ai": 2
+      "card:fredgar-ai": 4
     },
     "find": {
       "card:zpl-viewer": 1
@@ -5067,7 +5488,7 @@
       "card:law-ai": 2
     },
     "fleet": {
-      "apex": 6,
+      "apex": 7,
       "card:bamr87": 8,
       "card:gitorio": 1,
       "card:scripts": 2,
@@ -5081,6 +5502,12 @@
     },
     "flows": {
       "card:djangoerp": 2
+    },
+    "focused": {
+      "card:bash-365.com": 1
+    },
+    "focusing": {
+      "card:fredgar-ai": 1
     },
     "fold": {
       "card:law-ai": 1,
@@ -5104,7 +5531,7 @@
       "nav:scripts": 1
     },
     "forkme": {
-      "card:scripts": 12,
+      "card:scripts": 13,
       "nav:scripts": 1
     },
     "forkme-examples.md": {
@@ -5114,7 +5541,7 @@
       "card:scripts": 3
     },
     "form": {
-      "card:OverTheWire-website": 2
+      "card:OverTheWire-website": 1
     },
     "formats": {
       "card:rewind-arcade": 1
@@ -5138,8 +5565,8 @@
     },
     "framework": {
       "apex": 5,
-      "card:githubai": 8,
-      "card:godotgo": 6,
+      "card:githubai": 9,
+      "card:godotgo": 7,
       "card:law-ai": 2,
       "card:lifehacker.dev": 4,
       "nav:githubai": 1,
@@ -5163,7 +5590,7 @@
     },
     "fred": {
       "apex": 2,
-      "card:fredgar-ai": 4
+      "card:fredgar-ai": 3
     },
     "fredgar": {
       "apex": 1,
@@ -5183,7 +5610,7 @@
       "card:fredgar-ai": 2
     },
     "free": {
-      "card:bashcrawl": 2
+      "card:bashcrawl": 1
     },
     "freshness": {
       "apex": 1
@@ -5209,11 +5636,11 @@
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
       "card:bash-365-apex": 1,
-      "card:bash-365.com": 1,
+      "card:bash-365.com": 2,
       "card:bashcrawl": 1,
       "card:bashos": 1,
       "card:csv-vscoode": 1,
-      "card:cv-pro": 1,
+      "card:cv-pro": 2,
       "card:djangoerp": 1,
       "card:fredgar-ai": 1,
       "card:githubai": 1,
@@ -5228,11 +5655,11 @@
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
-      "card:zer0-mistakes": 1,
+      "card:zer0-mistakes": 2,
       "card:zpl-viewer": 1
     },
     "full-stack": {
-      "card:bamr87": 2
+      "card:bamr87": 1
     },
     "full-te": {
       "apex": 1
@@ -5244,15 +5671,20 @@
     "fun-filled": {
       "card:OverTheWire-website": 2
     },
+    "functionality": {
+      "card:csv-vscoode": 1
+    },
     "fundamentals": {
-      "card:it-journey": 1,
+      "card:it-journey": 2,
       "nav:it-journey": 1
     },
     "game": {
-      "apex": 8,
-      "card:bashcrawl": 5,
+      "apex": 9,
+      "card:OverTheWire-website": 1,
+      "card:bashcrawl": 6,
       "card:godotgo": 7,
-      "card:rewind-arcade": 7
+      "card:it-journey": 1,
+      "card:rewind-arcade": 6
     },
     "game-developer": {
       "card:it-journey": 2
@@ -5262,8 +5694,8 @@
     },
     "games": {
       "apex": 2,
-      "card:OverTheWire-website": 2,
-      "card:godotgo": 8,
+      "card:OverTheWire-website": 1,
+      "card:godotgo": 9,
       "nav:godotgo": 1
     },
     "gamified": {
@@ -5273,8 +5705,8 @@
       "card:it-journey": 2
     },
     "gaming": {
-      "apex": 2,
-      "card:rewind-arcade": 4
+      "apex": 3,
+      "card:rewind-arcade": 3
     },
     "gate": {
       "card:zer0-CMS": 2
@@ -5282,9 +5714,6 @@
     "gated": {
       "card:gitorio": 1,
       "nav:gitorio": 1
-    },
-    "gates": {
-      "apex": 1
     },
     "gcp": {
       "card:bamr87": 1,
@@ -5405,7 +5834,7 @@
     },
     "gitfactory": {
       "apex": 1,
-      "card:gitorio": 8,
+      "card:gitorio": 7,
       "card:law-ai": 1,
       "nav:gitorio": 1,
       "nav:law-ai": 1
@@ -5420,7 +5849,7 @@
       "card:gitorio": 6,
       "card:scripts": 5,
       "card:vs-sonic-pi": 1,
-      "card:zer0-mistakes": 4,
+      "card:zer0-mistakes": 3,
       "nav:bash-365.com": 1,
       "nav:githubai": 1,
       "nav:scripts": 1
@@ -5472,7 +5901,7 @@
     },
     "githubai": {
       "apex": 6,
-      "card:githubai": 36,
+      "card:githubai": 37,
       "nav:githubai": 2
     },
     "githubai.json": {
@@ -5488,8 +5917,8 @@
       "nav:gitorio": 1
     },
     "gitorio": {
-      "apex": 5,
-      "card:gitorio": 28,
+      "apex": 6,
+      "card:gitorio": 29,
       "nav:gitorio": 1
     },
     "gitorio.json": {
@@ -5505,10 +5934,10 @@
     },
     "godot": {
       "apex": 2,
-      "card:godotgo": 4
+      "card:godotgo": 3
     },
     "godotgo": {
-      "apex": 6,
+      "apex": 7,
       "card:godotgo": 30,
       "nav:godotgo": 1
     },
@@ -5527,14 +5956,18 @@
     "governance": {
       "apex": 1,
       "card:OverTheWire-website": 1,
-      "card:bamr87": 2,
+      "card:bamr87": 3,
+      "card:bash-365-apex": 1,
       "card:bash-365.com": 3,
-      "card:gitorio": 2
+      "card:gitorio": 3
     },
     "governed": {
       "apex": 3,
       "card:bash-365.com": 2,
-      "card:zer0-CMS": 4
+      "card:zer0-CMS": 3
+    },
+    "governing": {
+      "card:githubai": 1
     },
     "government": {
       "card:lifehacker.dev": 4,
@@ -5547,7 +5980,7 @@
     "graph": {
       "apex": 2,
       "card:it-journey": 1,
-      "card:law-ai": 5,
+      "card:law-ai": 4,
       "nav:it-journey": 1,
       "nav:law-ai": 1
     },
@@ -5560,8 +5993,8 @@
       "nav:zer0-mistakes": 1
     },
     "grid": {
-      "apex": 5,
-      "card:csv-vscoode": 10
+      "apex": 6,
+      "card:csv-vscoode": 9
     },
     "grid-editor.md": {
       "card:csv-vscoode": 3
@@ -5580,16 +6013,16 @@
     },
     "guessing": {
       "apex": 1,
-      "card:SCHEMA": 4
+      "card:SCHEMA": 3
     },
     "gui": {
-      "card:bashos": 3
+      "card:bashos": 4
     },
     "guidance": {
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
-      "card:bash-365-apex": 1,
+      "card:bash-365-apex": 2,
       "card:bash-365.com": 1,
       "card:bashcrawl": 1,
       "card:bashos": 1,
@@ -5619,7 +6052,7 @@
       "card:bashos": 4,
       "card:csv-vscoode": 1,
       "card:fredgar-ai": 1,
-      "card:gitorio": 1,
+      "card:gitorio": 2,
       "card:godotgo": 1,
       "card:it-journey": 1,
       "card:lifehacker.dev": 1,
@@ -5632,11 +6065,17 @@
       "nav:bashos": 3,
       "nav:zer0-mistakes": 3
     },
+    "guidelines": {
+      "card:it-journey": 1,
+      "card:rewind-arcade": 1,
+      "card:vs-sonic-pi": 1
+    },
     "guides": {
       "apex": 4,
-      "card:OverTheWire-website": 2,
+      "card:OverTheWire-website": 3,
       "card:bamr87": 1,
       "card:bash-365.com": 2,
+      "card:godotgo": 1,
       "card:zer0-CMS": 3,
       "card:zer0-mistakes": 2,
       "nav:bamr87": 1,
@@ -5644,7 +6083,7 @@
       "nav:zer0-mistakes": 2
     },
     "hacks": {
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 1
     },
     "half": {
       "card:bamr87": 3,
@@ -5654,7 +6093,7 @@
       "apex": 1
     },
     "hand-written": {
-      "card:lifehacker.dev": 1
+      "card:lifehacker.dev": 2
     },
     "hands-on": {
       "card:it-journey": 2
@@ -5666,9 +6105,9 @@
     "harness": {
       "apex": 2,
       "card:bamr87": 4,
-      "card:gitorio": 4,
+      "card:gitorio": 3,
       "card:law-ai": 1,
-      "card:outbox": 4,
+      "card:outbox": 3,
       "nav:bamr87": 4,
       "nav:gitorio": 1,
       "nav:law-ai": 1
@@ -5883,42 +6322,17 @@
       "nav:bashcrawl": 1
     },
     "her0": {
-      "card:it-journey": 2
+      "card:it-journey": 1
     },
     "here": {
       "card:bashcrawl": 3,
       "nav:bashcrawl": 1
     },
     "hero": {
-      "card:bash-365.com": 2
+      "card:bash-365.com": 1
     },
-    "heuristic": {
-      "card:OverTheWire-website": 1,
-      "card:SCHEMA": 1,
-      "card:bamr87": 1,
-      "card:bamr87.github.io": 1,
-      "card:bash-365-apex": 1,
-      "card:bash-365.com": 1,
-      "card:bashcrawl": 1,
-      "card:bashos": 1,
-      "card:csv-vscoode": 1,
-      "card:cv-pro": 1,
-      "card:djangoerp": 1,
-      "card:fredgar-ai": 1,
-      "card:githubai": 1,
-      "card:gitorio": 1,
-      "card:godotgo": 1,
-      "card:it-journey": 1,
-      "card:law-ai": 1,
-      "card:lifehacker.dev": 1,
-      "card:ocrmd": 1,
-      "card:outbox": 1,
-      "card:rewind-arcade": 1,
-      "card:scripts": 1,
-      "card:vs-sonic-pi": 1,
-      "card:zer0-CMS": 1,
-      "card:zer0-mistakes": 1,
-      "card:zpl-viewer": 1
+    "his": {
+      "card:bamr87.github.io": 2
     },
     "historical": {
       "card:gitorio": 3,
@@ -5939,30 +6353,30 @@
       "nav:bamr87.github.io": 1
     },
     "holds": {
-      "card:bash-365.com": 2
+      "card:bash-365.com": 1
     },
     "home": {
-      "card:SCHEMA": 2,
-      "card:bamr87.github.io": 5,
-      "card:bashcrawl": 2,
+      "card:SCHEMA": 1,
+      "card:bamr87.github.io": 6,
+      "card:bashcrawl": 1,
       "card:bashos": 2,
-      "card:cv-pro": 2,
+      "card:cv-pro": 1,
       "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
       "card:gitorio": 2,
       "card:godotgo": 2,
       "card:it-journey": 5,
       "card:law-ai": 2,
       "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
       "card:scripts": 2,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 4,
       "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2,
+      "card:zpl-viewer": 1,
       "nav:bamr87.github.io": 1,
       "nav:it-journey": 1,
       "nav:zer0-CMS": 2
@@ -5973,7 +6387,16 @@
     },
     "host": {
       "apex": 1,
-      "card:bash-365-apex": 2
+      "card:bash-365-apex": 1
+    },
+    "hosted": {
+      "card:bash-365-apex": 1
+    },
+    "hosts": {
+      "card:OverTheWire-website": 1
+    },
+    "housing": {
+      "card:bamr87": 1
     },
     "hover": {
       "apex": 2,
@@ -6023,7 +6446,9 @@
     },
     "hub": {
       "apex": 2,
-      "card:bamr87": 7,
+      "card:bamr87": 8,
+      "card:fredgar-ai": 1,
+      "card:rewind-arcade": 1,
       "nav:bamr87": 1
     },
     "human": {
@@ -6038,6 +6463,9 @@
     },
     "identical": {
       "card:godotgo": 2
+    },
+    "identifiers": {
+      "card:rewind-arcade": 1
     },
     "identity": {
       "card:OverTheWire-website": 1,
@@ -6068,7 +6496,7 @@
       "card:zpl-viewer": 1
     },
     "ids": {
-      "card:rewind-arcade": 2
+      "card:rewind-arcade": 1
     },
     "image": {
       "card:bashos": 2,
@@ -6087,9 +6515,11 @@
     },
     "implement": {
       "apex": 2,
-      "card:githubai": 2
+      "card:githubai": 1
     },
     "implementation": {
+      "card:bash-365-apex": 1,
+      "card:bashos": 1,
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
@@ -6100,18 +6530,32 @@
       "card:it-journey": 1,
       "nav:it-journey": 1
     },
+    "implementing": {
+      "card:SCHEMA": 1,
+      "card:githubai": 1,
+      "card:ocrmd": 1
+    },
     "imported": {
       "card:gitorio": 1,
       "card:rewind-arcade": 1
     },
     "includes": {
       "card:OverTheWire-website": 5,
+      "card:bash-365-apex": 1,
+      "card:djangoerp": 1,
       "card:it-journey": 1,
+      "card:rewind-arcade": 1,
       "card:zer0-CMS": 1,
-      "card:zer0-mistakes": 6,
+      "card:zer0-mistakes": 7,
       "nav:OverTheWire-website": 1,
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 1
+    },
+    "including": {
+      "apex": 1,
+      "card:SCHEMA": 1,
+      "card:bash-365.com": 1,
+      "card:zer0-CMS": 1
     },
     "index": {
       "apex": 1,
@@ -6174,7 +6618,7 @@
       "card:outbox": 1,
       "card:rewind-arcade": 1,
       "card:scripts": 1,
-      "card:vs-sonic-pi": 1,
+      "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
@@ -6207,19 +6651,28 @@
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
     },
+    "indexing": {
+      "card:rewind-arcade": 1
+    },
     "inference": {
-      "card:law-ai": 2
+      "card:law-ai": 3
     },
     "information": {
       "card:OverTheWire-website": 8,
+      "card:fredgar-ai": 1,
       "nav:OverTheWire-website": 1
+    },
+    "informational": {
+      "card:OverTheWire-website": 1
     },
     "infra": {
       "card:bamr87": 7,
       "nav:bamr87": 4
     },
     "infrastructure": {
-      "card:bamr87": 3,
+      "apex": 1,
+      "card:OverTheWire-website": 1,
+      "card:bamr87": 4,
       "card:zer0-CMS": 1,
       "nav:bamr87": 1,
       "nav:zer0-CMS": 1
@@ -6241,6 +6694,9 @@
       "nav:it-journey": 1,
       "nav:law-ai": 1
     },
+    "initiatives": {
+      "apex": 1
+    },
     "injected": {
       "apex": 2,
       "card:outbox": 2
@@ -6250,16 +6706,19 @@
       "nav:it-journey": 1
     },
     "inside": {
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
+    },
+    "inspect": {
+      "card:gitorio": 1
     },
     "inspectable": {
       "card:bamr87.github.io": 2,
       "card:bashos": 2,
       "card:djangoerp": 2,
-      "card:gitorio": 2
+      "card:gitorio": 1
     },
     "install": {
-      "card:zer0-mistakes": 3,
+      "card:zer0-mistakes": 4,
       "card:zpl-viewer": 1,
       "nav:zer0-mistakes": 2
     },
@@ -6287,9 +6746,10 @@
     },
     "instead": {
       "apex": 2,
-      "card:SCHEMA": 4
+      "card:SCHEMA": 3
     },
     "instructions": {
+      "card:bamr87": 1,
       "card:bash-365.com": 1,
       "nav:bash-365.com": 1
     },
@@ -6297,9 +6757,13 @@
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
+    "integrate": {
+      "card:csv-vscoode": 1
+    },
     "integration": {
       "card:it-journey": 2,
       "card:law-ai": 2,
+      "card:rewind-arcade": 1,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1,
@@ -6308,8 +6772,11 @@
       "nav:zer0-CMS": 2,
       "nav:zer0-mistakes": 1
     },
+    "integrity": {
+      "card:lifehacker.dev": 1
+    },
     "intelligence": {
-      "apex": 2,
+      "apex": 3,
       "card:law-ai": 2,
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
@@ -6319,22 +6786,47 @@
       "card:vs-sonic-pi": 2
     },
     "interactive": {
-      "apex": 2,
+      "apex": 3,
       "card:bashcrawl": 2
+    },
+    "interested": {
+      "card:law-ai": 1
+    },
+    "interface": {
+      "card:law-ai": 1,
+      "card:rewind-arcade": 1
+    },
+    "internet": {
+      "card:zpl-viewer": 1
     },
     "into": {
       "apex": 4,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
       "card:bashos": 1,
-      "card:csv-vscoode": 2,
+      "card:csv-vscoode": 3,
+      "card:cv-pro": 1,
       "card:githubai": 3,
-      "card:ocrmd": 2,
-      "card:zer0-CMS": 2,
+      "card:gitorio": 2,
+      "card:it-journey": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 3,
+      "card:outbox": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 3,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1,
       "nav:githubai": 1
     },
     "inventory": {
       "apex": 2,
-      "card:djangoerp": 2,
+      "card:djangoerp": 1,
       "card:ocrmd": 2
+    },
+    "invites": {
+      "card:bashcrawl": 1
     },
     "irony": {
       "card:lifehacker.dev": 1,
@@ -6380,8 +6872,8 @@
       "apex": 9,
       "card:bamr87": 2,
       "card:bamr87.github.io": 7,
-      "card:bash-365.com": 3,
-      "card:it-journey": 2,
+      "card:bash-365.com": 4,
+      "card:it-journey": 3,
       "card:lifehacker.dev": 2,
       "card:zer0-CMS": 4,
       "card:zer0-mistakes": 11,
@@ -6448,7 +6940,7 @@
       "card:zpl-viewer": 2
     },
     "keep": {
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 1
     },
     "keeps": {
       "card:SCHEMA": 1,
@@ -6485,7 +6977,7 @@
     },
     "key": {
       "card:OverTheWire-website": 1,
-      "card:SCHEMA": 1,
+      "card:SCHEMA": 2,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
       "card:bash-365-apex": 1,
@@ -6582,8 +7074,8 @@
     "knowledge": {
       "apex": 4,
       "card:it-journey": 1,
-      "card:law-ai": 6,
-      "card:lifehacker.dev": 14,
+      "card:law-ai": 5,
+      "card:lifehacker.dev": 13,
       "nav:it-journey": 1,
       "nav:law-ai": 2,
       "nav:lifehacker.dev": 12
@@ -6616,7 +7108,7 @@
     "label": {
       "apex": 3,
       "card:gitorio": 1,
-      "card:zpl-viewer": 7,
+      "card:zpl-viewer": 8,
       "nav:gitorio": 1
     },
     "label-studio": {
@@ -6625,7 +7117,7 @@
     },
     "labels": {
       "apex": 1,
-      "card:zpl-viewer": 4
+      "card:zpl-viewer": 3
     },
     "lag": {
       "apex": 2,
@@ -6679,7 +7171,7 @@
       "nav:law-ai": 2
     },
     "lawmode.ai": {
-      "card:law-ai": 4,
+      "card:law-ai": 5,
       "nav:law-ai": 2
     },
     "layer": {
@@ -6708,8 +7200,8 @@
       "nav:it-journey": 1
     },
     "legal": {
-      "apex": 2,
-      "card:law-ai": 9,
+      "apex": 3,
+      "card:law-ai": 10,
       "nav:law-ai": 3
     },
     "legalbench": {
@@ -6718,7 +7210,7 @@
     },
     "let": {
       "apex": 2,
-      "card:SCHEMA": 2
+      "card:SCHEMA": 1
     },
     "level": {
       "card:it-journey": 16,
@@ -6728,7 +7220,7 @@
       "card:it-journey": 2
     },
     "leviathan": {
-      "card:OverTheWire-website": 4,
+      "card:OverTheWire-website": 5,
       "card:lifehacker.dev": 1,
       "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
@@ -6743,6 +7235,7 @@
     },
     "library": {
       "card:bamr87": 1,
+      "card:it-journey": 1,
       "card:law-ai": 1,
       "card:zer0-CMS": 4,
       "card:zer0-mistakes": 1,
@@ -6770,7 +7263,7 @@
     "lifehacker.dev": {
       "apex": 8,
       "card:gitorio": 1,
-      "card:lifehacker.dev": 32,
+      "card:lifehacker.dev": 31,
       "nav:gitorio": 1,
       "nav:lifehacker.dev": 1
     },
@@ -6781,6 +7274,25 @@
     "lifehacker.dev.md": {
       "apex": 4,
       "card:lifehacker.dev": 2
+    },
+    "like": {
+      "apex": 1,
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bash-365-apex": 1,
+      "card:csv-vscoode": 1,
+      "card:gitorio": 1,
+      "card:it-journey": 1,
+      "card:lifehacker.dev": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1
+    },
+    "limitations": {
+      "card:bash-365-apex": 1
     },
     "line": {
       "card:gitorio": 1,
@@ -6804,15 +7316,15 @@
     },
     "linter": {
       "apex": 2,
-      "card:SCHEMA": 4
+      "card:SCHEMA": 3
     },
     "linting": {
       "apex": 2,
-      "card:scripts": 2
+      "card:scripts": 1
     },
     "linux": {
       "card:bamr87.github.io": 2,
-      "card:bashos": 3,
+      "card:bashos": 4,
       "card:lifehacker.dev": 2
     },
     "liquid": {
@@ -6830,7 +7342,7 @@
     "live": {
       "apex": 2,
       "card:bamr87": 1,
-      "card:vs-sonic-pi": 2,
+      "card:vs-sonic-pi": 1,
       "nav:bamr87": 1
     },
     "live-coding": {
@@ -6841,8 +7353,32 @@
     },
     "local": {
       "apex": 2,
-      "card:law-ai": 1,
-      "card:ocrmd": 2,
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:csv-vscoode": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 2,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 3,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1,
       "nav:law-ai": 1
     },
     "local-first": {
@@ -6854,9 +7390,12 @@
       "card:bamr87": 1,
       "nav:bamr87": 1
     },
+    "locate": {
+      "card:bamr87": 1
+    },
     "look": {
       "apex": 2,
-      "card:SCHEMA": 4
+      "card:SCHEMA": 3
     },
     "loop": {
       "card:bamr87": 2,
@@ -6872,7 +7411,7 @@
       "nav:zer0-CMS": 1
     },
     "lsat": {
-      "card:law-ai": 14,
+      "card:law-ai": 13,
       "nav:law-ai": 12
     },
     "lsat-static": {
@@ -6883,7 +7422,7 @@
     },
     "machine": {
       "apex": 2,
-      "card:cv-pro": 6,
+      "card:cv-pro": 7,
       "card:it-journey": 1,
       "nav:cv-pro": 1,
       "nav:it-journey": 1
@@ -6897,7 +7436,7 @@
     },
     "mailbox": {
       "apex": 2,
-      "card:outbox": 4
+      "card:outbox": 3
     },
     "main": {
       "card:zer0-mistakes": 1,
@@ -6913,20 +7452,40 @@
     "maintainer-held": {
       "card:githubai": 2
     },
+    "maintaining": {
+      "card:cv-pro": 1,
+      "card:lifehacker.dev": 1
+    },
     "maintenance": {
+      "card:bash-365-apex": 1,
       "card:scripts": 2
+    },
+    "make": {
+      "card:bashcrawl": 1
     },
     "make-to-stock": {
       "card:djangoerp": 2
     },
+    "making": {
+      "card:bashos": 1,
+      "card:fredgar-ai": 1,
+      "card:law-ai": 1
+    },
     "management": {
       "apex": 2,
-      "card:scripts": 4,
+      "card:scripts": 3,
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
+    "managing": {
+      "card:zer0-CMS": 1,
+      "card:zpl-viewer": 1
+    },
     "manifest": {
       "apex": 1
+    },
+    "manipulation": {
+      "card:csv-vscoode": 1
     },
     "manpage": {
       "card:OverTheWire-website": 1,
@@ -6965,7 +7524,7 @@
     "manufacturing": {
       "apex": 2,
       "card:bash-365.com": 2,
-      "card:djangoerp": 2
+      "card:djangoerp": 1
     },
     "map": {
       "apex": 26,
@@ -7013,7 +7572,7 @@
       "card:it-journey": 2,
       "card:ocrmd": 4,
       "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 4,
+      "card:zer0-CMS": 3,
       "card:zer0-mistakes": 2
     },
     "marrage": {
@@ -7029,6 +7588,7 @@
       "nav:it-journey": 2
     },
     "materials": {
+      "card:bashcrawl": 1,
       "card:godotgo": 1,
       "nav:godotgo": 1
     },
@@ -7168,7 +7728,7 @@
       "nav:law-ai": 1
     },
     "media": {
-      "card:vs-sonic-pi": 5,
+      "card:vs-sonic-pi": 6,
       "card:zer0-CMS": 7,
       "nav:vs-sonic-pi": 1,
       "nav:zer0-CMS": 2
@@ -7179,7 +7739,7 @@
     "merge": {
       "apex": 2,
       "card:gitorio": 1,
-      "card:zpl-viewer": 4,
+      "card:zpl-viewer": 3,
       "nav:gitorio": 1
     },
     "mermaid": {
@@ -7219,7 +7779,8 @@
       "card:githubai": 1
     },
     "migration": {
-      "card:bash-365.com": 2,
+      "card:bash-365.com": 3,
+      "card:githubai": 1,
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
@@ -7239,6 +7800,11 @@
       "card:bamr87.github.io": 1,
       "nav:bamr87.github.io": 1
     },
+    "mission": {
+      "card:fredgar-ai": 1,
+      "card:it-journey": 1,
+      "card:zpl-viewer": 1
+    },
     "missions": {
       "card:bamr87": 1,
       "nav:bamr87": 1
@@ -7250,18 +7816,24 @@
       "card:rewind-arcade": 3
     },
     "mobile": {
-      "card:ocrmd": 1
+      "card:ocrmd": 2
     },
     "moc": {
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
     "mode": {
-      "card:githubai": 1
+      "card:githubai": 2
+    },
+    "model": {
+      "card:gitorio": 1
+    },
+    "modes": {
+      "card:OverTheWire-website": 1
     },
     "modular": {
       "apex": 2,
-      "card:djangoerp": 4,
+      "card:djangoerp": 3,
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
@@ -7284,7 +7856,7 @@
     },
     "mrp": {
       "apex": 2,
-      "card:djangoerp": 2
+      "card:djangoerp": 1
     },
     "multi-format": {
       "card:cv-pro": 2
@@ -7381,13 +7953,13 @@
       "apex": 1
     },
     "navigate": {
-      "apex": 1
+      "apex": 2
     },
     "navigation": {
       "apex": 27,
       "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
-      "card:bamr87": 2,
+      "card:bamr87": 3,
       "card:bamr87.github.io": 2,
       "card:bash-365-apex": 2,
       "card:bash-365.com": 2,
@@ -7426,7 +7998,7 @@
       "nav:lifehacker.dev": 1
     },
     "never": {
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 1
     },
     "news": {
       "card:lifehacker.dev": 1,
@@ -7510,7 +8082,7 @@
       "nav:law-ai": 1
     },
     "observability": {
-      "card:bamr87": 3,
+      "card:bamr87": 4,
       "nav:bamr87": 1
     },
     "obsidian": {
@@ -7523,7 +8095,7 @@
     },
     "ocr": {
       "apex": 2,
-      "card:ocrmd": 4
+      "card:ocrmd": 3
     },
     "ocrmd": {
       "apex": 6,
@@ -7541,12 +8113,24 @@
       "card:ocrmd": 2
     },
     "offered": {
-      "card:OverTheWire-website": 2
+      "card:OverTheWire-website": 1
+    },
+    "offering": {
+      "card:bamr87.github.io": 1,
+      "card:bashcrawl": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-mistakes": 1
+    },
+    "official": {
+      "card:OverTheWire-website": 1
     },
     "offline": {
       "apex": 2,
       "card:outbox": 2,
-      "card:zpl-viewer": 4
+      "card:zpl-viewer": 3
     },
     "ollama": {
       "apex": 1,
@@ -7562,32 +8146,39 @@
       "card:bashos": 6,
       "nav:bashos": 1
     },
+    "ongoing": {
+      "card:vs-sonic-pi": 1
+    },
     "onto": {
       "apex": 2,
       "card:bashos": 2
     },
     "open": {
       "apex": 2,
+      "card:OverTheWire-website": 1,
       "card:SCHEMA": 2,
-      "card:bamr87.github.io": 2,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 3,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
       "card:bashcrawl": 2,
       "card:bashos": 2,
       "card:csv-vscoode": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
+      "card:cv-pro": 3,
+      "card:djangoerp": 3,
+      "card:fredgar-ai": 3,
       "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
+      "card:gitorio": 3,
+      "card:godotgo": 3,
+      "card:it-journey": 3,
       "card:law-ai": 4,
-      "card:lifehacker.dev": 2,
+      "card:lifehacker.dev": 3,
       "card:ocrmd": 2,
       "card:outbox": 2,
       "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 4,
-      "card:zer0-CMS": 2,
+      "card:scripts": 3,
+      "card:vs-sonic-pi": 5,
+      "card:zer0-CMS": 3,
       "card:zer0-mistakes": 2,
       "card:zpl-viewer": 2
     },
@@ -7601,6 +8192,9 @@
     "openinference": {
       "card:bamr87": 2
     },
+    "opening": {
+      "card:csv-vscoode": 1
+    },
     "opentelemetry": {
       "card:bamr87": 2
     },
@@ -7611,7 +8205,7 @@
       "card:bash-365-apex": 1,
       "card:bash-365.com": 1,
       "card:bashcrawl": 1,
-      "card:bashos": 5,
+      "card:bashos": 6,
       "card:csv-vscoode": 1,
       "card:cv-pro": 1,
       "card:djangoerp": 1,
@@ -7635,11 +8229,15 @@
     "operating-systems": {
       "card:bashos": 2
     },
+    "operation": {
+      "card:githubai": 1
+    },
     "operational": {
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
     "operations": {
+      "card:djangoerp": 1,
       "card:zer0-CMS": 2
     },
     "operator": {
@@ -7661,14 +8259,14 @@
       "nav:zer0-CMS": 1
     },
     "optional": {
-      "card:zer0-CMS": 1
+      "card:zer0-CMS": 2
     },
     "orb": {
       "card:godotgo": 1,
       "nav:godotgo": 1
     },
     "orchestration": {
-      "card:githubai": 3,
+      "card:githubai": 4,
       "card:it-journey": 1,
       "card:law-ai": 1,
       "nav:githubai": 1,
@@ -7685,21 +8283,43 @@
     },
     "org": {
       "apex": 2,
-      "card:bash-365.com": 3
+      "card:bash-365.com": 2
     },
     "org-scale": {
       "card:githubai": 1
     },
+    "organization": {
+      "card:SCHEMA": 1
+    },
+    "organizational": {
+      "card:bash-365.com": 1
+    },
+    "organized": {
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:gitorio": 1,
+      "card:it-journey": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
     "osc": {
       "apex": 2,
-      "card:vs-sonic-pi": 4
+      "card:vs-sonic-pi": 3
     },
     "other": {
       "card:csv-vscoode": 2
     },
     "outbox": {
       "apex": 8,
-      "card:outbox": 32,
+      "card:outbox": 31,
       "nav:outbox": 1
     },
     "outbox.json": {
@@ -7716,11 +8336,11 @@
     },
     "overthewire": {
       "apex": 2,
-      "card:OverTheWire-website": 5
+      "card:OverTheWire-website": 3
     },
     "overthewire-website": {
       "apex": 5,
-      "card:OverTheWire-website": 23
+      "card:OverTheWire-website": 24
     },
     "overthewire-website.json": {
       "apex": 3,
@@ -7768,9 +8388,9 @@
       "nav:lifehacker.dev": 2
     },
     "packages": {
-      "card:gitorio": 6,
+      "card:gitorio": 7,
       "card:rewind-arcade": 1,
-      "card:zer0-CMS": 5,
+      "card:zer0-CMS": 6,
       "nav:gitorio": 1,
       "nav:rewind-arcade": 1,
       "nav:zer0-CMS": 1
@@ -7782,31 +8402,31 @@
     },
     "pages": {
       "apex": 34,
-      "card:OverTheWire-website": 8,
+      "card:OverTheWire-website": 9,
       "card:SCHEMA": 12,
-      "card:bamr87": 23,
-      "card:bamr87.github.io": 25,
-      "card:bash-365-apex": 7,
+      "card:bamr87": 24,
+      "card:bamr87.github.io": 26,
+      "card:bash-365-apex": 8,
       "card:bash-365.com": 21,
-      "card:bashcrawl": 10,
-      "card:bashos": 12,
+      "card:bashcrawl": 11,
+      "card:bashos": 13,
       "card:csv-vscoode": 4,
       "card:cv-pro": 8,
       "card:djangoerp": 4,
       "card:fredgar-ai": 4,
       "card:githubai": 10,
-      "card:gitorio": 14,
+      "card:gitorio": 15,
       "card:godotgo": 6,
-      "card:it-journey": 13,
-      "card:law-ai": 10,
-      "card:lifehacker.dev": 18,
+      "card:it-journey": 14,
+      "card:law-ai": 11,
+      "card:lifehacker.dev": 19,
       "card:ocrmd": 6,
       "card:outbox": 6,
-      "card:rewind-arcade": 12,
+      "card:rewind-arcade": 13,
       "card:scripts": 8,
       "card:vs-sonic-pi": 6,
       "card:zer0-CMS": 25,
-      "card:zer0-mistakes": 32,
+      "card:zer0-mistakes": 31,
       "card:zpl-viewer": 4,
       "nav:bamr87": 1,
       "nav:bash-365.com": 1,
@@ -7843,6 +8463,12 @@
     "parsing": {
       "card:cv-pro": 2
     },
+    "part": {
+      "card:zpl-viewer": 1
+    },
+    "participating": {
+      "card:OverTheWire-website": 1
+    },
     "partners": {
       "card:bash-365.com": 1
     },
@@ -7874,11 +8500,17 @@
       "card:zer0-mistakes": 11,
       "card:zpl-viewer": 2
     },
+    "paths": {
+      "card:it-journey": 1
+    },
+    "pattern": {
+      "card:zer0-mistakes": 1
+    },
     "patterns": {
       "apex": 2,
       "card:bamr87": 2,
       "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
+      "card:zer0-mistakes": 1,
       "nav:bamr87": 2,
       "nav:zer0-CMS": 2
     },
@@ -7900,10 +8532,10 @@
     },
     "perform": {
       "apex": 2,
-      "card:vs-sonic-pi": 2
+      "card:vs-sonic-pi": 1
     },
     "personal": {
-      "apex": 2,
+      "apex": 3,
       "card:bamr87.github.io": 3
     },
     "personnalisation": {
@@ -7915,7 +8547,7 @@
     },
     "physical": {
       "apex": 2,
-      "card:rewind-arcade": 4
+      "card:rewind-arcade": 3
     },
     "pick": {
       "card:zer0-mistakes": 1
@@ -7937,9 +8569,9 @@
       "nav:bamr87": 1
     },
     "pipelines": {
-      "apex": 1,
+      "apex": 2,
       "card:bashcrawl": 1,
-      "card:csv-vscoode": 4,
+      "card:csv-vscoode": 3,
       "nav:bashcrawl": 1
     },
     "pipelines.md": {
@@ -7984,14 +8616,15 @@
       "card:zer0-CMS": 3
     },
     "plane": {
-      "apex": 1
+      "apex": 1,
+      "card:bamr87": 1
     },
     "plannin": {
       "apex": 1
     },
     "planning": {
       "apex": 1,
-      "card:djangoerp": 4
+      "card:djangoerp": 3
     },
     "plans": {
       "card:bashos": 1,
@@ -8008,7 +8641,7 @@
     "platform": {
       "apex": 4,
       "card:bamr87": 1,
-      "card:it-journey": 2,
+      "card:it-journey": 1,
       "card:law-ai": 3,
       "card:zer0-CMS": 5,
       "nav:bamr87": 1,
@@ -8016,7 +8649,7 @@
       "nav:zer0-CMS": 3
     },
     "play": {
-      "card:rewind-arcade": 5,
+      "card:rewind-arcade": 6,
       "nav:rewind-arcade": 1
     },
     "ploiement": {
@@ -8030,6 +8663,17 @@
     "plugins": {
       "card:bashos": 1,
       "nav:bashos": 1
+    },
+    "point": {
+      "card:bamr87": 1
+    },
+    "policies": {
+      "card:bash-365.com": 1,
+      "card:godotgo": 1,
+      "card:law-ai": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:scripts": 1
     },
     "policy": {
       "card:bash-365-apex": 1,
@@ -8054,7 +8698,7 @@
       "card:zpl-viewer": 1
     },
     "politics": {
-      "card:lifehacker.dev": 20,
+      "card:lifehacker.dev": 21,
       "nav:lifehacker.dev": 18
     },
     "portal": {
@@ -8062,7 +8706,7 @@
       "nav:bamr87": 2
     },
     "portfolio": {
-      "apex": 2,
+      "apex": 3,
       "card:bamr87": 2,
       "card:bamr87.github.io": 4
     },
@@ -8078,7 +8722,7 @@
       "apex": 2,
       "card:bamr87": 1,
       "card:gitorio": 1,
-      "card:it-journey": 3,
+      "card:it-journey": 2,
       "card:lifehacker.dev": 13,
       "card:zer0-CMS": 6,
       "card:zer0-mistakes": 2,
@@ -8090,7 +8734,7 @@
       "nav:zer0-mistakes": 2
     },
     "power": {
-      "card:zer0-mistakes": 1
+      "card:zer0-mistakes": 2
     },
     "powershell": {
       "card:bamr87.github.io": 4,
@@ -8105,7 +8749,7 @@
       "card:bash-365.com": 2
     },
     "practitioner": {
-      "card:bamr87.github.io": 2
+      "card:bamr87.github.io": 1
     },
     "prd": {
       "card:bamr87": 1,
@@ -8171,7 +8815,7 @@
     },
     "preview": {
       "apex": 2,
-      "card:zpl-viewer": 4
+      "card:zpl-viewer": 3
     },
     "principles": {
       "card:bamr87.github.io": 2
@@ -8182,32 +8826,39 @@
     "printer": {
       "card:zpl-viewer": 1
     },
+    "prioritizes": {
+      "card:zer0-mistakes": 1
+    },
     "prise": {
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
+    "privacy": {
+      "card:zer0-mistakes": 1
+    },
     "privacy-first": {
-      "card:zer0-mistakes": 2
+      "card:zer0-mistakes": 1
     },
     "privacy.md": {
       "card:bash-365.com": 1
     },
     "pro": {
       "apex": 2,
-      "card:cv-pro": 8,
+      "card:cv-pro": 7,
       "nav:cv-pro": 1
     },
     "procure-to-pay": {
       "card:djangoerp": 2
     },
     "professional": {
-      "card:bamr87.github.io": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 2,
       "card:cv-pro": 2
     },
     "profile": {
       "apex": 5,
       "card:bamr87": 3,
-      "card:bamr87.github.io": 7,
+      "card:bamr87.github.io": 6,
       "nav:bamr87": 1
     },
     "profiles": {
@@ -8219,33 +8870,33 @@
       "nav:gitorio": 1
     },
     "project": {
-      "apex": 13,
-      "card:OverTheWire-website": 1,
-      "card:SCHEMA": 2,
-      "card:bamr87": 4,
-      "card:bamr87.github.io": 3,
-      "card:bash-365-apex": 2,
-      "card:bash-365.com": 1,
-      "card:bashcrawl": 2,
-      "card:bashos": 1,
-      "card:csv-vscoode": 1,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 1,
-      "card:gitorio": 3,
+      "apex": 12,
+      "card:OverTheWire-website": 2,
+      "card:SCHEMA": 4,
+      "card:bamr87": 6,
+      "card:bamr87.github.io": 4,
+      "card:bash-365-apex": 3,
+      "card:bash-365.com": 2,
+      "card:bashcrawl": 3,
+      "card:bashos": 2,
+      "card:csv-vscoode": 3,
+      "card:cv-pro": 3,
+      "card:djangoerp": 3,
+      "card:fredgar-ai": 3,
+      "card:githubai": 2,
+      "card:gitorio": 4,
       "card:godotgo": 4,
-      "card:it-journey": 2,
-      "card:law-ai": 3,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 1,
-      "card:rewind-arcade": 2,
+      "card:it-journey": 3,
+      "card:law-ai": 4,
+      "card:lifehacker.dev": 3,
+      "card:ocrmd": 3,
+      "card:outbox": 3,
+      "card:rewind-arcade": 3,
       "card:scripts": 6,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 1,
-      "card:zer0-mistakes": 1,
-      "card:zpl-viewer": 1,
+      "card:vs-sonic-pi": 4,
+      "card:zer0-CMS": 2,
+      "card:zer0-mistakes": 2,
+      "card:zpl-viewer": 3,
       "nav:bamr87": 1,
       "nav:gitorio": 1
     },
@@ -8278,8 +8929,9 @@
       "card:zpl-viewer": 1
     },
     "projects": {
+      "apex": 1,
       "card:bamr87": 6,
-      "card:bamr87.github.io": 2,
+      "card:bamr87.github.io": 3,
       "card:it-journey": 1,
       "nav:bamr87": 1,
       "nav:bamr87.github.io": 1
@@ -8323,8 +8975,8 @@
       "nav:it-journey": 1
     },
     "protocol": {
-      "apex": 4,
-      "card:SCHEMA": 10,
+      "apex": 5,
+      "card:SCHEMA": 11,
       "card:outbox": 5,
       "nav:SCHEMA": 1
     },
@@ -8332,9 +8984,30 @@
       "apex": 2,
       "card:law-ai": 2
     },
+    "prototypes": {
+      "apex": 1
+    },
+    "provided": {
+      "card:vs-sonic-pi": 1
+    },
     "provider": {
       "card:law-ai": 1,
       "nav:law-ai": 1
+    },
+    "provides": {
+      "card:csv-vscoode": 1,
+      "card:cv-pro": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:godotgo": 1
+    },
+    "providing": {
+      "card:bamr87": 1,
+      "card:gitorio": 1,
+      "card:outbox": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zpl-viewer": 1
     },
     "prs": {
       "apex": 2,
@@ -8377,6 +9050,7 @@
       "card:zpl-viewer": 1
     },
     "publishing": {
+      "card:cv-pro": 1,
       "card:lifehacker.dev": 2,
       "card:zer0-CMS": 1
     },
@@ -8385,7 +9059,7 @@
     },
     "purchasing": {
       "apex": 2,
-      "card:djangoerp": 2
+      "card:djangoerp": 1
     },
     "pure": {
       "card:zer0-CMS": 1,
@@ -8396,7 +9070,7 @@
     },
     "pyramid": {
       "apex": 5,
-      "card:SCHEMA": 8,
+      "card:SCHEMA": 6,
       "card:bamr87": 1,
       "card:githubai": 1,
       "card:outbox": 1,
@@ -8462,7 +9136,7 @@
     },
     "queries": {
       "apex": 1,
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "query": {
       "apex": 4,
@@ -8510,7 +9184,7 @@
     },
     "quests": {
       "apex": 3,
-      "card:it-journey": 8,
+      "card:it-journey": 7,
       "nav:it-journey": 3
     },
     "quick": {
@@ -8521,7 +9195,7 @@
       "card:bash-365.com": 2,
       "card:bashcrawl": 1,
       "card:bashos": 1,
-      "card:cv-pro": 1,
+      "card:cv-pro": 2,
       "card:djangoerp": 1,
       "card:fredgar-ai": 1,
       "card:githubai": 1,
@@ -8550,12 +9224,40 @@
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 1
     },
+    "qwen3.5-9b": {
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:bash-365-apex": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:csv-vscoode": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
+    },
     "race": {
       "apex": 2,
-      "card:outbox": 2
+      "card:outbox": 1
     },
     "races": {
-      "card:outbox": 2
+      "card:outbox": 3
     },
     "rails": {
       "apex": 2,
@@ -8565,6 +9267,12 @@
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
     },
+    "ranges": {
+      "apex": 1
+    },
+    "ranging": {
+      "card:lifehacker.dev": 1
+    },
     "rapide": {
       "card:zer0-mistakes": 2,
       "nav:zer0-mistakes": 2
@@ -8573,7 +9281,7 @@
       "card:bamr87.github.io": 2
     },
     "re-run": {
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "re-runnable": {
       "apex": 1,
@@ -8603,10 +9311,10 @@
       "card:OverTheWire-website": 3
     },
     "readme": {
-      "apex": 7,
+      "apex": 6,
       "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
-      "card:bamr87": 3,
+      "card:bamr87": 2,
       "card:bamr87.github.io": 1,
       "card:bash-365-apex": 1,
       "card:bash-365.com": 1,
@@ -8674,7 +9382,7 @@
       "apex": 1,
       "card:bamr87": 3,
       "card:bamr87.github.io": 1,
-      "card:bash-365-apex": 3,
+      "card:bash-365-apex": 2,
       "card:bash-365.com": 1,
       "card:bashcrawl": 1,
       "card:bashos": 1,
@@ -8723,7 +9431,7 @@
     },
     "recreations": {
       "apex": 2,
-      "card:rewind-arcade": 2
+      "card:rewind-arcade": 1
     },
     "redirect": {
       "apex": 2,
@@ -8739,7 +9447,7 @@
     },
     "reference": {
       "apex": 2,
-      "card:OverTheWire-website": 2,
+      "card:OverTheWire-website": 1,
       "card:bashcrawl": 1,
       "card:bashos": 1,
       "card:djangoerp": 3,
@@ -8800,7 +9508,7 @@
       "card:zpl-viewer": 1
     },
     "registry": {
-      "apex": 1
+      "card:vs-sonic-pi": 1
     },
     "registry_description": {
       "card:OverTheWire-website": 1,
@@ -8831,6 +9539,7 @@
       "card:zpl-viewer": 1
     },
     "related": {
+      "card:bamr87.github.io": 1,
       "card:it-journey": 1
     },
     "release": {
@@ -8846,9 +9555,12 @@
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
+    "rendering": {
+      "card:cv-pro": 1
+    },
     "renders": {
       "apex": 2,
-      "card:cv-pro": 2
+      "card:cv-pro": 1
     },
     "repeated": {
       "card:csv-vscoode": 2
@@ -8861,7 +9573,7 @@
       "card:outbox": 2
     },
     "repo": {
-      "apex": 3,
+      "apex": 2,
       "card:OverTheWire-website": 2,
       "card:SCHEMA": 4,
       "card:bamr87": 2,
@@ -8906,32 +9618,32 @@
       "card:bamr87.github.io": 1
     },
     "repository": {
-      "apex": 29,
-      "card:OverTheWire-website": 1,
+      "apex": 30,
+      "card:OverTheWire-website": 2,
       "card:SCHEMA": 3,
       "card:bamr87": 2,
       "card:bamr87.github.io": 1,
-      "card:bash-365-apex": 1,
+      "card:bash-365-apex": 2,
       "card:bash-365.com": 4,
-      "card:bashcrawl": 4,
+      "card:bashcrawl": 5,
       "card:bashos": 1,
       "card:csv-vscoode": 1,
       "card:cv-pro": 6,
-      "card:djangoerp": 1,
-      "card:fredgar-ai": 1,
+      "card:djangoerp": 2,
+      "card:fredgar-ai": 3,
       "card:githubai": 1,
-      "card:gitorio": 2,
-      "card:godotgo": 1,
-      "card:it-journey": 4,
-      "card:law-ai": 1,
-      "card:lifehacker.dev": 1,
-      "card:ocrmd": 1,
-      "card:outbox": 1,
-      "card:rewind-arcade": 1,
-      "card:scripts": 6,
-      "card:vs-sonic-pi": 1,
-      "card:zer0-CMS": 1,
-      "card:zer0-mistakes": 4,
+      "card:gitorio": 3,
+      "card:godotgo": 2,
+      "card:it-journey": 6,
+      "card:law-ai": 2,
+      "card:lifehacker.dev": 2,
+      "card:ocrmd": 2,
+      "card:outbox": 2,
+      "card:rewind-arcade": 3,
+      "card:scripts": 7,
+      "card:vs-sonic-pi": 2,
+      "card:zer0-CMS": 2,
+      "card:zer0-mistakes": 5,
       "card:zpl-viewer": 1,
       "nav:bashcrawl": 1,
       "nav:gitorio": 1,
@@ -8942,9 +9654,15 @@
     "reproducible": {
       "card:outbox": 2
     },
+    "required": {
+      "card:bashcrawl": 1
+    },
     "requirements": {
       "card:csv-vscoode": 1,
       "card:vs-sonic-pi": 1
+    },
+    "requiring": {
+      "card:zpl-viewer": 1
     },
     "research": {
       "card:bamr87": 1,
@@ -8952,35 +9670,41 @@
       "nav:bamr87": 1,
       "nav:zer0-CMS": 2
     },
+    "resolution": {
+      "card:fredgar-ai": 1
+    },
     "resolve": {
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
     "resource": {
+      "card:bashos": 1,
       "card:djangoerp": 2
     },
     "resources": {
-      "card:SCHEMA": 2,
-      "card:bamr87.github.io": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87.github.io": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
       "card:cv-pro": 2,
-      "card:djangoerp": 2,
+      "card:djangoerp": 1,
       "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
+      "card:githubai": 1,
+      "card:gitorio": 1,
       "card:godotgo": 2,
       "card:it-journey": 2,
       "card:law-ai": 2,
       "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
       "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
       "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:zpl-viewer": 1
     },
     "rest": {
       "apex": 2,
@@ -8991,32 +9715,37 @@
       "nav:law-ai": 1
     },
     "retro": {
-      "apex": 2,
-      "card:rewind-arcade": 4
+      "apex": 3,
+      "card:rewind-arcade": 3
     },
     "retro-pi": {
-      "card:rewind-arcade": 10,
+      "card:rewind-arcade": 11,
       "nav:rewind-arcade": 2
     },
     "reusable": {
       "apex": 4,
       "card:githubai": 2,
-      "card:godotgo": 4
+      "card:godotgo": 3
     },
     "review": {
       "apex": 2,
-      "card:githubai": 2,
-      "card:law-ai": 2
+      "card:bamr87": 1,
+      "card:djangoerp": 1,
+      "card:githubai": 1,
+      "card:law-ai": 3
     },
     "reviewable": {
       "card:githubai": 2
     },
     "reviewed": {
-      "card:cv-pro": 2
+      "card:cv-pro": 1
     },
     "reviewer": {
       "card:law-ai": 1,
       "nav:law-ai": 1
+    },
+    "reviewing": {
+      "card:githubai": 1
     },
     "rewind": {
       "apex": 1,
@@ -9024,8 +9753,8 @@
       "nav:rewind-arcade": 1
     },
     "rewind-arcade": {
-      "apex": 5,
-      "card:rewind-arcade": 28,
+      "apex": 6,
+      "card:rewind-arcade": 29,
       "nav:rewind-arcade": 1
     },
     "rewind-arcade.json": {
@@ -9042,7 +9771,7 @@
     },
     "roadmap": {
       "card:bamr87": 1,
-      "card:djangoerp": 1,
+      "card:djangoerp": 3,
       "nav:bamr87": 1
     },
     "roadmap.d": {
@@ -9124,12 +9853,13 @@
       "nav:zer0-CMS": 1
     },
     "rules": {
-      "card:OverTheWire-website": 4
+      "card:OverTheWire-website": 5
     },
     "run": {
       "apex": 3,
+      "card:bashcrawl": 1,
       "card:godotgo": 1,
-      "card:lifehacker.dev": 2,
+      "card:lifehacker.dev": 1,
       "nav:godotgo": 1
     },
     "running": {
@@ -9139,7 +9869,7 @@
     },
     "runtime": {
       "apex": 2,
-      "card:bashos": 4,
+      "card:bashos": 3,
       "card:law-ai": 2,
       "nav:law-ai": 2
     },
@@ -9149,16 +9879,16 @@
     },
     "sales": {
       "apex": 2,
-      "card:djangoerp": 2
+      "card:djangoerp": 1
     },
     "same": {
       "apex": 1,
       "card:bashcrawl": 2,
-      "card:godotgo": 2
+      "card:godotgo": 1
     },
     "sample": {
       "apex": 2,
-      "card:godotgo": 3
+      "card:godotgo": 4
     },
     "samples": {
       "card:OverTheWire-website": 1,
@@ -9199,14 +9929,17 @@
     },
     "scan": {
       "apex": 2,
-      "card:ocrmd": 2
+      "card:ocrmd": 1
     },
     "scanning.md": {
       "card:ocrmd": 3
     },
+    "scans": {
+      "card:ocrmd": 1
+    },
     "schema": {
-      "apex": 8,
-      "card:SCHEMA": 32,
+      "apex": 9,
+      "card:SCHEMA": 31,
       "card:law-ai": 2,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 2,
@@ -9280,7 +10013,8 @@
       "card:outbox": 2
     },
     "scraping": {
-      "card:bamr87.github.io": 1
+      "card:bamr87.github.io": 1,
+      "card:fredgar-ai": 1
     },
     "screenshots": {
       "card:bamr87": 1,
@@ -9297,7 +10031,7 @@
       "card:bash-365.com": 6,
       "card:it-journey": 5,
       "card:lifehacker.dev": 5,
-      "card:scripts": 34,
+      "card:scripts": 33,
       "card:zer0-mistakes": 5,
       "nav:bash-365.com": 1,
       "nav:it-journey": 4,
@@ -9366,7 +10100,7 @@
     },
     "sec": {
       "apex": 2,
-      "card:fredgar-ai": 5,
+      "card:fredgar-ai": 4,
       "nav:fredgar-ai": 1
     },
     "sec-edgar": {
@@ -9408,9 +10142,9 @@
     "sections": {
       "apex": 27,
       "card:OverTheWire-website": 2,
-      "card:SCHEMA": 2,
-      "card:bamr87": 2,
-      "card:bamr87.github.io": 2,
+      "card:SCHEMA": 3,
+      "card:bamr87": 3,
+      "card:bamr87.github.io": 3,
       "card:bash-365-apex": 2,
       "card:bash-365.com": 2,
       "card:bashcrawl": 2,
@@ -9420,40 +10154,40 @@
       "card:djangoerp": 2,
       "card:fredgar-ai": 2,
       "card:githubai": 2,
-      "card:gitorio": 2,
+      "card:gitorio": 3,
       "card:godotgo": 2,
-      "card:it-journey": 3,
+      "card:it-journey": 4,
       "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
+      "card:lifehacker.dev": 3,
       "card:ocrmd": 2,
       "card:outbox": 2,
-      "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
+      "card:rewind-arcade": 3,
+      "card:scripts": 3,
+      "card:vs-sonic-pi": 3,
+      "card:zer0-CMS": 3,
+      "card:zer0-mistakes": 3,
       "card:zpl-viewer": 2,
       "nav:it-journey": 1
     },
     "security": {
       "apex": 1,
-      "card:OverTheWire-website": 4,
+      "card:OverTheWire-website": 6,
       "card:bash-365-apex": 1,
-      "card:bash-365.com": 2,
+      "card:bash-365.com": 3,
       "card:bashcrawl": 1,
       "card:bashos": 3,
       "card:cv-pro": 1,
       "card:fredgar-ai": 1,
       "card:githubai": 1,
       "card:gitorio": 1,
-      "card:godotgo": 1,
+      "card:godotgo": 2,
       "card:it-journey": 1,
-      "card:law-ai": 1,
+      "card:law-ai": 2,
       "card:lifehacker.dev": 4,
-      "card:ocrmd": 1,
-      "card:outbox": 1,
+      "card:ocrmd": 2,
+      "card:outbox": 2,
       "card:rewind-arcade": 1,
-      "card:scripts": 1,
+      "card:scripts": 2,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 1,
@@ -9462,10 +10196,10 @@
     },
     "security-challenge": {
       "apex": 2,
-      "card:OverTheWire-website": 2
+      "card:OverTheWire-website": 1
     },
     "security.md": {
-      "card:bash-365-apex": 4,
+      "card:bash-365-apex": 5,
       "card:bash-365.com": 4,
       "card:bashcrawl": 4,
       "card:bashos": 4,
@@ -9494,11 +10228,13 @@
       "card:lifehacker.dev": 3
     },
     "seeds": {
-      "apex": 1,
       "card:gitorio": 7,
       "card:lifehacker.dev": 4,
       "nav:gitorio": 2,
       "nav:lifehacker.dev": 4
+    },
+    "seeking": {
+      "card:bashos": 1
     },
     "self-growing": {
       "card:lifehacker.dev": 3,
@@ -9533,9 +10269,15 @@
       "card:zer0-mistakes": 3,
       "nav:zer0-mistakes": 3
     },
+    "serve": {
+      "card:bashos": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:law-ai": 1
+    },
     "served": {
       "apex": 2,
-      "card:bash-365-apex": 3
+      "card:bash-365-apex": 2
     },
     "server": {
       "apex": 2,
@@ -9596,6 +10338,18 @@
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
     },
+    "serves": {
+      "apex": 1,
+      "card:bamr87": 1,
+      "card:bash-365.com": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:lifehacker.dev": 1,
+      "card:outbox": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1
+    },
     "services": {
       "apex": 2,
       "card:bash-365.com": 4,
@@ -9603,8 +10357,13 @@
       "nav:bash-365.com": 1,
       "nav:law-ai": 1
     },
+    "serving": {
+      "card:bamr87.github.io": 1,
+      "card:rewind-arcade": 1
+    },
     "set": {
-      "card:rewind-arcade": 2
+      "card:rewind-arcade": 2,
+      "card:vs-sonic-pi": 1
     },
     "settings": {
       "card:bamr87.github.io": 1,
@@ -9633,7 +10392,7 @@
       "card:gitorio": 1
     },
     "shared": {
-      "apex": 2,
+      "apex": 3,
       "card:bamr87": 2
     },
     "shawarma": {
@@ -9641,8 +10400,9 @@
       "nav:bamr87.github.io": 1
     },
     "shell": {
+      "apex": 1,
       "card:bamr87.github.io": 3,
-      "card:bashcrawl": 3,
+      "card:bashcrawl": 2,
       "card:bashos": 2,
       "card:it-journey": 1,
       "card:law-ai": 2,
@@ -9658,6 +10418,30 @@
     "shore": {
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
+    },
+    "should": {
+      "card:OverTheWire-website": 1,
+      "card:SCHEMA": 1,
+      "card:bamr87": 1,
+      "card:bash-365-apex": 1,
+      "card:bashcrawl": 1,
+      "card:csv-vscoode": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1
     },
     "sight": {
       "card:bashcrawl": 1,
@@ -9695,18 +10479,22 @@
       "card:zpl-viewer": 2
     },
     "simulation": {
-      "card:djangoerp": 4
+      "card:djangoerp": 5
+    },
+    "single": {
+      "card:cv-pro": 1,
+      "card:rewind-arcade": 1
     },
     "site": {
-      "apex": 13,
+      "apex": 12,
       "card:OverTheWire-website": 3,
-      "card:bamr87.github.io": 8,
-      "card:bash-365-apex": 3,
+      "card:bamr87.github.io": 7,
+      "card:bash-365-apex": 5,
       "card:bash-365.com": 7,
       "card:csv-vscoode": 1,
-      "card:it-journey": 3,
+      "card:it-journey": 4,
       "card:law-ai": 2,
-      "card:lifehacker.dev": 5,
+      "card:lifehacker.dev": 6,
       "card:zer0-CMS": 3,
       "card:zpl-viewer": 1,
       "nav:bash-365.com": 1,
@@ -9723,8 +10511,9 @@
       "nav:zer0-mistakes": 2
     },
     "sites": {
-      "apex": 1,
-      "card:zer0-CMS": 7,
+      "apex": 3,
+      "card:zer0-CMS": 8,
+      "card:zer0-mistakes": 1,
       "nav:zer0-CMS": 1
     },
     "sits": {
@@ -9732,7 +10521,7 @@
     },
     "skills": {
       "card:bamr87": 1,
-      "card:bamr87.github.io": 1,
+      "card:bamr87.github.io": 2,
       "card:bash-365.com": 1,
       "card:bashos": 2,
       "nav:bash-365.com": 1,
@@ -9768,7 +10557,7 @@
     },
     "slash": {
       "apex": 2,
-      "card:bashos": 4
+      "card:bashos": 3
     },
     "small": {
       "card:bash-365.com": 2
@@ -9786,27 +10575,32 @@
     },
     "software": {
       "apex": 2,
-      "card:githubai": 2,
+      "card:githubai": 1,
       "card:zer0-mistakes": 2
     },
     "solutions": {
-      "card:bamr87": 2,
-      "card:bash-365.com": 2
+      "card:bamr87": 1,
+      "card:bash-365.com": 1
     },
     "solving": {
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
+    "someone": {
+      "card:zpl-viewer": 1
+    },
     "sonic": {
       "apex": 3,
-      "card:vs-sonic-pi": 12
+      "card:vs-sonic-pi": 10
     },
     "source": {
       "card:SCHEMA": 1,
-      "card:bamr87.github.io": 3,
+      "card:bamr87.github.io": 4,
       "card:bash-365.com": 2,
+      "card:cv-pro": 1,
       "card:gitorio": 2,
       "card:zer0-CMS": 4,
+      "card:zpl-viewer": 1,
       "nav:SCHEMA": 1,
       "nav:bamr87.github.io": 1,
       "nav:zer0-CMS": 2
@@ -9852,7 +10646,7 @@
       "nav:lifehacker.dev": 1
     },
     "space": {
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 3
     },
     "spec": {
       "card:SCHEMA": 8,
@@ -9861,18 +10655,33 @@
       "nav:gitorio": 1
     },
     "spec-driven": {
-      "card:gitorio": 3,
-      "card:law-ai": 3,
+      "card:gitorio": 4,
+      "card:law-ai": 4,
       "nav:gitorio": 1,
       "nav:law-ai": 1
     },
     "specialist": {
-      "card:bamr87": 2
+      "card:bamr87": 1
+    },
+    "specialized": {
+      "apex": 1
+    },
+    "specific": {
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 1,
+      "card:rewind-arcade": 1
+    },
+    "specifically": {
+      "card:fredgar-ai": 1
+    },
+    "specifications": {
+      "card:SCHEMA": 1,
+      "card:outbox": 1
     },
     "specs": {
       "card:bamr87": 1,
-      "card:gitorio": 6,
-      "card:law-ai": 9,
+      "card:gitorio": 7,
+      "card:law-ai": 10,
       "nav:bamr87": 1,
       "nav:gitorio": 1,
       "nav:law-ai": 1
@@ -9882,7 +10691,7 @@
     },
     "spreadsheet": {
       "apex": 2,
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "spreadsheet-style": {
       "card:csv-vscoode": 2
@@ -9894,7 +10703,7 @@
     "sql": {
       "apex": 2,
       "card:bash-365.com": 2,
-      "card:csv-vscoode": 6,
+      "card:csv-vscoode": 5,
       "card:fredgar-ai": 2,
       "card:law-ai": 2
     },
@@ -9907,6 +10716,9 @@
       "card:zer0-CMS": 6,
       "card:zpl-viewer": 4,
       "nav:zer0-CMS": 3
+    },
+    "ssh": {
+      "card:OverTheWire-website": 1
     },
     "sshinfra.md": {
       "card:OverTheWire-website": 3
@@ -9928,13 +10740,18 @@
       "card:scripts": 2
     },
     "standard": {
+      "card:SCHEMA": 1,
       "card:bamr87": 1,
+      "card:bash-365-apex": 1,
       "nav:bamr87": 1
     },
+    "standardized": {
+      "card:godotgo": 1
+    },
     "standards": {
-      "apex": 2,
+      "apex": 3,
       "card:bamr87": 2,
-      "card:githubai": 1,
+      "card:githubai": 2,
       "card:it-journey": 1,
       "nav:it-journey": 1
     },
@@ -9973,7 +10790,10 @@
       "nav:zer0-mistakes": 1
     },
     "starter": {
-      "card:zer0-mistakes": 1
+      "card:zer0-mistakes": 2
+    },
+    "starts": {
+      "card:cv-pro": 1
     },
     "stash": {
       "card:scripts": 3,
@@ -9984,7 +10804,7 @@
       "card:scripts": 2
     },
     "stashme": {
-      "card:scripts": 9,
+      "card:scripts": 10,
       "nav:scripts": 1
     },
     "stashme-examples.md": {
@@ -10020,7 +10840,7 @@
       "card:gitorio": 3,
       "card:godotgo": 3,
       "card:it-journey": 3,
-      "card:law-ai": 4,
+      "card:law-ai": 5,
       "card:lifehacker.dev": 3,
       "card:ocrmd": 3,
       "card:outbox": 3,
@@ -10054,12 +10874,18 @@
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
     },
+    "strategies": {
+      "card:bash-365.com": 1
+    },
     "strategy": {
       "card:law-ai": 2
     },
     "streaming": {
       "card:law-ai": 2,
       "nav:law-ai": 2
+    },
+    "streamline": {
+      "card:scripts": 1
     },
     "strengthen": {
       "card:law-ai": 2
@@ -10070,7 +10896,7 @@
     "structure": {
       "apex": 2,
       "card:OverTheWire-website": 1,
-      "card:SCHEMA": 8,
+      "card:SCHEMA": 6,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
       "card:bash-365-apex": 2,
@@ -10089,7 +10915,7 @@
       "card:lifehacker.dev": 2,
       "card:ocrmd": 2,
       "card:outbox": 1,
-      "card:rewind-arcade": 2,
+      "card:rewind-arcade": 3,
       "card:scripts": 2,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 1,
@@ -10097,6 +10923,10 @@
       "card:zpl-viewer": 1
     },
     "structured": {
+      "apex": 1,
+      "card:it-journey": 1
+    },
+    "structures": {
       "apex": 1
     },
     "studies": {
@@ -10106,11 +10936,11 @@
     },
     "studio": {
       "apex": 3,
-      "card:gitorio": 3,
+      "card:gitorio": 2,
       "card:law-ai": 1,
-      "card:zer0-CMS": 2,
+      "card:zer0-CMS": 1,
       "card:zer0-mistakes": 6,
-      "card:zpl-viewer": 7,
+      "card:zpl-viewer": 6,
       "nav:gitorio": 1,
       "nav:law-ai": 1,
       "nav:zer0-mistakes": 1
@@ -10122,12 +10952,14 @@
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
+    "subdomain": {
+      "card:bash-365-apex": 1
+    },
     "subject": {
       "card:lifehacker.dev": 2,
       "nav:lifehacker.dev": 2
     },
     "submodule": {
-      "apex": 1,
       "card:bamr87": 3,
       "nav:bamr87": 1
     },
@@ -10141,12 +10973,15 @@
       "nav:law-ai": 1
     },
     "suite": {
+      "card:bash-365.com": 1,
+      "card:cv-pro": 1,
       "card:zer0-CMS": 2,
+      "card:zer0-mistakes": 1,
       "nav:zer0-CMS": 2
     },
     "sum": {
       "apex": 3,
-      "card:bamr87.github.io": 4
+      "card:bamr87.github.io": 3
     },
     "summaries": {
       "apex": 2,
@@ -10186,8 +11021,14 @@
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
+    "support": {
+      "card:cv-pro": 1
+    },
     "supported": {
       "card:zpl-viewer": 1
+    },
+    "supports": {
+      "apex": 1
     },
     "surfaces": {
       "card:bamr87": 1,
@@ -10215,11 +11056,13 @@
     },
     "system": {
       "card:bashcrawl": 1,
-      "card:bashos": 4,
+      "card:bashos": 6,
+      "card:gitorio": 1,
       "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
       "card:rewind-arcade": 2,
       "card:zer0-CMS": 4,
-      "card:zer0-mistakes": 4,
+      "card:zer0-mistakes": 5,
       "nav:bashcrawl": 1,
       "nav:bashos": 1,
       "nav:law-ai": 1,
@@ -10231,7 +11074,7 @@
       "card:gitorio": 1
     },
     "systems": {
-      "card:bamr87.github.io": 1,
+      "card:bamr87.github.io": 2,
       "card:it-journey": 1,
       "card:rewind-arcade": 2,
       "nav:it-journey": 1,
@@ -10283,6 +11126,7 @@
       "card:outbox": 1
     },
     "tasks": {
+      "card:csv-vscoode": 1,
       "card:fredgar-ai": 1
     },
     "tasks.md": {
@@ -10293,11 +11137,12 @@
     },
     "tech": {
       "apex": 2,
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 1
     },
     "technical": {
       "apex": 2,
-      "card:bamr87.github.io": 1,
+      "card:bamr87": 1,
+      "card:bamr87.github.io": 2,
       "card:it-journey": 2
     },
     "technical-concepts-library.md": {
@@ -10326,7 +11171,7 @@
       "nav:law-ai": 1
     },
     "templates": {
-      "card:SCHEMA": 5,
+      "card:SCHEMA": 6,
       "card:godotgo": 1,
       "card:it-journey": 1,
       "card:lifehacker.dev": 2,
@@ -10347,16 +11192,19 @@
     },
     "terminal": {
       "card:bamr87": 1,
-      "card:bashcrawl": 5,
+      "card:bashcrawl": 6,
       "card:bashos": 3,
       "card:it-journey": 2,
       "nav:bamr87": 1,
       "nav:bashcrawl": 1,
       "nav:it-journey": 2
     },
+    "terminal-based": {
+      "card:bashos": 1
+    },
     "terminal-first": {
       "apex": 2,
-      "card:bashos": 4
+      "card:bashos": 3
     },
     "test": {
       "card:zer0-CMS": 2,
@@ -10364,6 +11212,7 @@
     },
     "testing": {
       "card:it-journey": 1,
+      "card:outbox": 1,
       "card:zer0-CMS": 1,
       "nav:it-journey": 1,
       "nav:zer0-CMS": 1
@@ -10388,52 +11237,65 @@
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 2
     },
+    "their": {
+      "card:bashcrawl": 1,
+      "card:csv-vscoode": 1
+    },
+    "them": {
+      "card:SCHEMA": 1
+    },
     "theme": {
       "apex": 6,
       "card:lifehacker.dev": 2,
-      "card:zer0-mistakes": 10,
+      "card:zer0-mistakes": 9,
       "nav:zer0-mistakes": 1
     },
     "themes": {
-      "card:zer0-mistakes": 2
+      "card:zer0-mistakes": 1
     },
     "thermal": {
       "apex": 2,
-      "card:zpl-viewer": 4
+      "card:zpl-viewer": 5
+    },
+    "these": {
+      "card:OverTheWire-website": 1
     },
     "things": {
-      "card:SCHEMA": 2,
-      "card:bash-365.com": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
-      "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
-      "card:scripts": 2,
-      "card:vs-sonic-pi": 2,
-      "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 3
+      "card:SCHEMA": 1,
+      "card:bash-365.com": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
+      "card:scripts": 1,
+      "card:vs-sonic-pi": 1,
+      "card:zer0-CMS": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 2
     },
     "three": {
       "apex": 2,
       "card:bamr87": 1,
-      "card:bash-365.com": 2,
+      "card:bash-365.com": 1,
       "card:outbox": 2,
       "nav:bamr87": 1
     },
     "through": {
       "apex": 3,
-      "card:bashos": 2
+      "card:OverTheWire-website": 1,
+      "card:bamr87.github.io": 1,
+      "card:bashos": 2,
+      "card:it-journey": 1
     },
     "timer": {
       "card:law-ai": 1,
@@ -10478,20 +11340,20 @@
       "card:rewind-arcade": 2
     },
     "tooling": {
-      "apex": 11,
-      "card:SCHEMA": 3,
+      "apex": 12,
+      "card:SCHEMA": 4,
       "card:bashcrawl": 3,
       "card:bashos": 3,
-      "card:csv-vscoode": 3,
+      "card:csv-vscoode": 4,
       "card:githubai": 3,
-      "card:godotgo": 4,
-      "card:it-journey": 3,
-      "card:ocrmd": 3,
-      "card:outbox": 3,
+      "card:godotgo": 3,
+      "card:it-journey": 4,
+      "card:ocrmd": 4,
+      "card:outbox": 4,
       "card:scripts": 3,
-      "card:vs-sonic-pi": 3,
+      "card:vs-sonic-pi": 4,
       "card:zer0-mistakes": 3,
-      "card:zpl-viewer": 3,
+      "card:zpl-viewer": 4,
       "nav:bashcrawl": 1,
       "nav:it-journey": 1,
       "nav:zer0-mistakes": 1
@@ -10501,28 +11363,31 @@
       "card:bash-365.com": 4,
       "nav:bash-365.com": 1
     },
+    "toolkits": {
+      "card:bash-365.com": 1
+    },
     "tools": {
-      "apex": 3,
+      "apex": 4,
       "card:SCHEMA": 3,
-      "card:bamr87": 14,
-      "card:bamr87.github.io": 2,
+      "card:bamr87": 15,
+      "card:bamr87.github.io": 1,
       "card:bash-365.com": 1,
       "card:bashcrawl": 3,
-      "card:bashos": 3,
-      "card:cv-pro": 2,
-      "card:djangoerp": 3,
+      "card:bashos": 2,
+      "card:cv-pro": 1,
+      "card:djangoerp": 4,
       "card:fredgar-ai": 3,
-      "card:githubai": 3,
+      "card:githubai": 2,
       "card:gitorio": 3,
       "card:godotgo": 3,
-      "card:it-journey": 7,
+      "card:it-journey": 6,
       "card:law-ai": 3,
-      "card:lifehacker.dev": 7,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
+      "card:lifehacker.dev": 5,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
       "card:rewind-arcade": 2,
       "card:scripts": 3,
-      "card:vs-sonic-pi": 5,
+      "card:vs-sonic-pi": 4,
       "card:zer0-CMS": 11,
       "card:zer0-mistakes": 2,
       "card:zpl-viewer": 3,
@@ -10634,12 +11499,12 @@
       "card:githubai": 1,
       "card:gitorio": 1,
       "card:godotgo": 1,
-      "card:it-journey": 1,
+      "card:it-journey": 2,
       "card:law-ai": 1,
-      "card:lifehacker.dev": 1,
+      "card:lifehacker.dev": 2,
       "card:ocrmd": 1,
       "card:outbox": 1,
-      "card:rewind-arcade": 1,
+      "card:rewind-arcade": 2,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -10702,38 +11567,51 @@
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
     },
+    "totaling": {
+      "card:djangoerp": 1
+    },
     "touch": {
       "card:bamr87": 1
+    },
+    "traffic": {
+      "card:bash-365-apex": 1
     },
     "trainer": {
       "card:bashcrawl": 2
     },
     "transparency": {
-      "card:SCHEMA": 2,
+      "card:SCHEMA": 1,
       "card:bamr87.github.io": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
       "card:cv-pro": 2,
       "card:djangoerp": 2,
       "card:fredgar-ai": 2,
-      "card:githubai": 2,
+      "card:githubai": 1,
       "card:gitorio": 2,
       "card:godotgo": 2,
-      "card:it-journey": 2,
-      "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
       "card:scripts": 2,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:zpl-viewer": 1
+    },
+    "transparent": {
+      "card:SCHEMA": 1,
+      "card:law-ai": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1
     },
     "treats": {
       "apex": 2,
-      "card:godotgo": 2
+      "card:godotgo": 1
     },
     "tree": {
       "apex": 27,
@@ -10766,7 +11644,10 @@
     },
     "triage": {
       "apex": 2,
-      "card:githubai": 2
+      "card:githubai": 1
+    },
+    "triaging": {
+      "card:githubai": 1
     },
     "true": {
       "apex": 1,
@@ -10798,13 +11679,16 @@
       "card:zpl-viewer": 8,
       "nav:bashcrawl": 1
     },
+    "truth": {
+      "card:cv-pro": 1
+    },
     "truthful": {
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
     "tsv": {
       "apex": 2,
-      "card:csv-vscoode": 4
+      "card:csv-vscoode": 3
     },
     "tui": {
       "card:bamr87": 1,
@@ -10815,10 +11699,10 @@
       "nav:it-journey": 1
     },
     "turn": {
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "tutorial": {
-      "apex": 4,
+      "apex": 5,
       "card:bashcrawl": 2,
       "card:vs-sonic-pi": 4,
       "card:zer0-CMS": 1,
@@ -11022,34 +11906,54 @@
       "card:zer0-mistakes": 3
     },
     "ultimate": {
-      "card:SCHEMA": 2,
-      "card:bamr87.github.io": 2,
-      "card:bashcrawl": 2,
-      "card:bashos": 2,
-      "card:cv-pro": 2,
-      "card:djangoerp": 2,
-      "card:fredgar-ai": 2,
-      "card:githubai": 2,
-      "card:gitorio": 2,
-      "card:godotgo": 2,
-      "card:it-journey": 2,
-      "card:law-ai": 2,
-      "card:lifehacker.dev": 2,
-      "card:ocrmd": 2,
-      "card:outbox": 2,
-      "card:rewind-arcade": 2,
+      "card:SCHEMA": 1,
+      "card:bamr87.github.io": 1,
+      "card:bashcrawl": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
+      "card:djangoerp": 1,
+      "card:fredgar-ai": 1,
+      "card:githubai": 1,
+      "card:gitorio": 1,
+      "card:godotgo": 1,
+      "card:it-journey": 1,
+      "card:law-ai": 1,
+      "card:lifehacker.dev": 1,
+      "card:ocrmd": 1,
+      "card:outbox": 1,
+      "card:rewind-arcade": 1,
       "card:scripts": 2,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 2,
-      "card:zer0-mistakes": 2,
-      "card:zpl-viewer": 2
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1
     },
     "ulysses": {
       "card:zer0-mistakes": 2,
       "nav:zer0-mistakes": 2
     },
+    "under": {
+      "apex": 1,
+      "card:lifehacker.dev": 1,
+      "card:rewind-arcade": 1
+    },
+    "understand": {
+      "card:SCHEMA": 1,
+      "card:bash-365-apex": 1,
+      "card:bashos": 1,
+      "card:fredgar-ai": 1,
+      "card:lifehacker.dev": 1
+    },
     "undo": {
       "card:csv-vscoode": 2
+    },
+    "unified": {
+      "apex": 1,
+      "card:bamr87": 1
+    },
+    "unifies": {
+      "card:cv-pro": 1,
+      "card:rewind-arcade": 1
     },
     "united": {
       "card:lifehacker.dev": 1
@@ -11106,7 +12010,10 @@
       "nav:bashos": 1
     },
     "users": {
-      "card:zer0-mistakes": 1
+      "card:OverTheWire-website": 1,
+      "card:bashcrawl": 1,
+      "card:csv-vscoode": 1,
+      "card:zer0-mistakes": 2
     },
     "utilities": {
       "card:scripts": 2
@@ -11115,6 +12022,9 @@
       "card:scripts": 6,
       "nav:scripts": 2
     },
+    "utilize": {
+      "card:godotgo": 1
+    },
     "utumno": {
       "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
@@ -11122,7 +12032,7 @@
       "nav:lifehacker.dev": 1
     },
     "v0.x": {
-      "card:githubai": 1
+      "card:githubai": 2
     },
     "validation": {
       "card:fredgar-ai": 1
@@ -11138,6 +12048,9 @@
     "variations": {
       "card:law-ai": 1,
       "nav:law-ai": 1
+    },
+    "various": {
+      "card:OverTheWire-website": 1
     },
     "vault": {
       "card:lifehacker.dev": 1,
@@ -11156,6 +12069,7 @@
     },
     "verification": {
       "card:gitorio": 1,
+      "card:godotgo": 1,
       "nav:gitorio": 1
     },
     "verification.md": {
@@ -11168,7 +12082,8 @@
     "via": {
       "apex": 3,
       "card:law-ai": 2,
-      "card:rewind-arcade": 2
+      "card:rewind-arcade": 1,
+      "card:vs-sonic-pi": 1
     },
     "view": {
       "card:lifehacker.dev": 2,
@@ -11179,10 +12094,14 @@
     },
     "vision": {
       "apex": 2,
+      "card:law-ai": 1,
       "card:ocrmd": 2
     },
+    "visitors": {
+      "card:bamr87.github.io": 1
+    },
     "visual": {
-      "card:gitorio": 2
+      "card:gitorio": 3
     },
     "vortex": {
       "card:OverTheWire-website": 1,
@@ -11192,7 +12111,7 @@
     },
     "vs-sonic-pi": {
       "apex": 5,
-      "card:vs-sonic-pi": 24,
+      "card:vs-sonic-pi": 25,
       "nav:vs-sonic-pi": 1
     },
     "vs-sonic-pi.json": {
@@ -11221,12 +12140,12 @@
     },
     "wargame": {
       "apex": 2,
-      "card:OverTheWire-website": 2
+      "card:OverTheWire-website": 1
     },
     "wargames": {
       "apex": 2,
       "card:OverTheWire-website": 28,
-      "card:lifehacker.dev": 3,
+      "card:lifehacker.dev": 4,
       "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 2
     },
@@ -11237,7 +12156,7 @@
       "card:outbox": 1
     },
     "way": {
-      "card:csv-vscoode": 2
+      "card:csv-vscoode": 1
     },
     "weaken": {
       "card:law-ai": 1
@@ -11245,6 +12164,8 @@
     "web": {
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
+      "card:fredgar-ai": 1,
+      "card:it-journey": 1,
       "card:zer0-CMS": 6,
       "nav:bamr87": 1,
       "nav:zer0-CMS": 1
@@ -11285,6 +12206,12 @@
     "where": {
       "card:zpl-viewer": 1
     },
+    "which": {
+      "card:rewind-arcade": 1
+    },
+    "while": {
+      "card:lifehacker.dev": 1
+    },
     "white-paper": {
       "card:bash-365.com": 1
     },
@@ -11313,6 +12240,15 @@
     },
     "wired": {
       "card:bashos": 1
+    },
+    "within": {
+      "card:bashcrawl": 1,
+      "card:csv-vscoode": 1,
+      "card:rewind-arcade": 1,
+      "card:vs-sonic-pi": 1
+    },
+    "without": {
+      "card:zpl-viewer": 1
     },
     "wizard": {
       "card:zer0-CMS": 1,
@@ -11349,7 +12285,11 @@
     "work": {
       "apex": 2,
       "card:bamr87.github.io": 2,
+      "card:bash-365-apex": 1,
       "card:githubai": 2
+    },
+    "workaround": {
+      "card:bash-365-apex": 1
     },
     "workbench": {
       "card:it-journey": 1,
@@ -11360,15 +12300,23 @@
       "nav:gitorio": 1
     },
     "workflow": {
+      "card:csv-vscoode": 1,
       "card:law-ai": 1,
       "card:zer0-mistakes": 1,
       "nav:law-ai": 1
     },
     "workflows": {
       "apex": 2,
+      "card:bamr87": 1,
+      "card:bashos": 1,
+      "card:cv-pro": 1,
       "card:githubai": 2,
-      "card:gitorio": 4,
+      "card:gitorio": 3,
       "card:it-journey": 1,
+      "card:ocrmd": 1,
+      "card:scripts": 1,
+      "card:zer0-mistakes": 1,
+      "card:zpl-viewer": 1,
       "nav:it-journey": 1
     },
     "working": {
@@ -11386,7 +12334,7 @@
       "nav:bashcrawl": 1
     },
     "workspace": {
-      "apex": 4,
+      "apex": 5,
       "card:djangoerp": 1,
       "card:godotgo": 2,
       "card:rewind-arcade": 2
@@ -11401,10 +12349,14 @@
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 2
     },
+    "would": {
+      "card:bamr87.github.io": 1,
+      "card:zpl-viewer": 1
+    },
     "write": {
       "apex": 2,
       "card:it-journey": 1,
-      "card:vs-sonic-pi": 2,
+      "card:vs-sonic-pi": 1,
       "nav:it-journey": 1
     },
     "written": {
@@ -11451,14 +12403,14 @@
     },
     "zer0": {
       "card:bash-365.com": 1,
-      "card:it-journey": 2,
+      "card:it-journey": 1,
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 6,
       "nav:zer0-mistakes": 3
     },
     "zer0-cms": {
       "apex": 8,
-      "card:zer0-CMS": 35,
+      "card:zer0-CMS": 34,
       "nav:zer0-CMS": 1
     },
     "zer0-cms.json": {
@@ -11496,20 +12448,20 @@
     },
     "zer0-themed": {
       "apex": 2,
-      "card:zer0-CMS": 2
+      "card:zer0-CMS": 1
     },
     "zero": {
       "card:law-ai": 1,
-      "card:zer0-mistakes": 1,
+      "card:zer0-mistakes": 2,
       "nav:law-ai": 1
     },
     "zpl": {
       "apex": 2,
-      "card:zpl-viewer": 7
+      "card:zpl-viewer": 6
     },
     "zpl-viewer": {
       "apex": 5,
-      "card:zpl-viewer": 23
+      "card:zpl-viewer": 24
     },
     "zpl-viewer.json": {
       "apex": 3,

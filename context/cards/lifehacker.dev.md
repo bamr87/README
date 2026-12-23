@@ -6,7 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 9368259990f2cfaf
 tags:
   - ctf
@@ -25,7 +26,7 @@ tags:
 
 # lifehacker.dev
 
-> Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. lifehacker.dev's direction is to become the ultimate open home for all things practical technology: data, tools, resources and transparency, with hacks, tools and field notes that keep satire in the framing and never in the facts, and a human-gated publishing loop for everyone (constitution §1).
+> The lifehacker.dev project is an active Jekyll site that serves as an open home for practical technology, blending data, tools, and resources with satire in its framing while maintaining factual integrity. It contains 2191 files organized into sections like agencies, pages, and documentation, offering a human-gated publishing loop and field notes on topics ranging from cybersecurity and wargames to politics and space. Developers should open this repository to explore its hand-written configuration, understand the autopilot system, or contribute to the site's evolution under the zer0-mistakes theme.
 
 | | |
 |---|---|

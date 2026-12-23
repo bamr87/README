@@ -16,7 +16,7 @@ title: Python
 # Python
 
 > [!abstract] Summary
-> 29 pages across 6 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
+> Python serves as the primary language for modernizing legacy COBOL systems through shadowing gates, porting relics, and building reconciliation ledgers within the IT Journey projects. It powers scalable ETL pipelines, data analysis with Pandas, and statistical workloads while supporting the development of Django applications, Jupyter notebooks, and system design frameworks across the fleet. Specific initiatives include breaching SEC EDGAR data, analyzing the Barodybroject stack, and automating hardware procurement checks via scripts in the War Chest project.
 
 ## Across the fleet
 

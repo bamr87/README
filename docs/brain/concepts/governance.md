@@ -16,7 +16,7 @@ title: Governance
 # Governance
 
 > [!abstract] Summary
-> 18 pages across 7 projects (Zer0 Mistakes, BASH Consulting, Lifehacker, Fleet Hub) cover this subject.
+> Governance across the fleet encompasses establishing structured rules and oversight mechanisms to ensure safety, consistency, and strategic alignment in both human and AI-driven environments. Projects like Zer0 Mistakes define this through a high-precedence constitution with mission invariants and quality gates, while BASH Consulting applies it to cloud infrastructure, AI adoption pilots, and native context frameworks that enforce data rules and repeatable outputs. The IT Journey and Fleet Hub extend these principles to technical communities and autonomous agents, utilizing autonomy scales and review gates to manage risk without granting unrestricted write access, whereas Lifehacker and Zer0 CMS draw historical and philosophical parallels to stakeholder influence and constitutional legacy.
 
 ## Across the fleet
 

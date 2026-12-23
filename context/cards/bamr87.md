@@ -6,7 +6,8 @@ kind: hub
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: da2770c845f487da
 tags:
   - claude-code
@@ -25,7 +26,7 @@ tags:
 
 # 👋 Hi, I'm Amr Abdel-Motaleb
 
-> Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. Solutions Architect | ERP Specialist | Full-Stack Developer.
+> This project serves as the central hub and control plane for the bamr87 monorepo, housing Amr Abdel-Motaleb's professional profile alongside shared standards, CI configurations, and dashboards for approximately 40 project submodules. It contains 329 documentation pages organized into sections like tools, infrastructure, and data, providing a comprehensive entry point for governance, observability, and development workflows. Developers should open it to access the fleet's unified navigation, review the project catalog, or locate specific technical documentation and agent instructions.
 
 | | |
 |---|---|

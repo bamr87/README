@@ -6,7 +6,8 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 58b555267d6094ce
 tags:
   - accessibility
@@ -25,7 +26,7 @@ tags:
 
 # zer0-CMS
 
-> Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. zer0-CMS's direction is to become the ultimate open home for all things markdown site operations: data, tools, resources and transparency, with a governed studio, a human publish gate, and agent-declared effects, for everyone (constitution §1).
+> zer0-CMS is a fork of Front Matter CMS reworked into a governed VS Code and Rails environment for managing markdown sites, featuring a human publish gate and agent-declared effects. The repository contains 747 files organized into sections like sites, apps, and packages, and serves as the ultimate open home for site operations including data, tools, and transparency. Developers should open this project to access its comprehensive documentation on configuration, the `.cms/` contract, and the optional AI agent capabilities.
 
 | | |
 |---|---|
