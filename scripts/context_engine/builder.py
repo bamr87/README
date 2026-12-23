@@ -26,7 +26,7 @@ from .assembler import (
     build_apex, fleet_table, inject_auto_span, write_context_tree,
     write_site_index,
 )
-from .extractor import attach_nav_facts, extract_facts, load_docs_index
+from .extractor import attach_nav_facts, extract_facts
 from .hooks import run_hooks
 from .indexer import build_index, write_index
 from .navigator import navigate
@@ -73,13 +73,15 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
         changed = sync_kilocodeignore(registry)
         print(f"[sync] .kilocodeignore {'regenerated' if changed else 'up to date'}")
 
-    docs_index = load_docs_index()
-    facts_by_name = {
-        project.name: extract_facts(project, docs_index=docs_index)
-        for project in registry.active()
+    facts_by_name = {project.name: extract_facts(project) for project in registry.active()}
+    corpus = {
+        "pages": sum((f.get("rollups") or {}).get("indexed_documents", 0)
+                     for f in facts_by_name.values()),
+        "words": sum((f.get("rollups") or {}).get("total_words", 0)
+                     for f in facts_by_name.values()),
     }
-    print(f"[extract] {len(facts_by_name)} projects "
-          f"(corpus index: {'present' if docs_index else 'absent'})")
+    print(f"[extract] {len(facts_by_name)} projects, "
+          f"{corpus['pages']} pages, {corpus['words']} words")
     hooks("post_extract")
 
     brain = generate_brain(registry, ai=provider)
@@ -132,7 +134,7 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
 
     index = build_index(registry, facts_by_name, cards, apex_md, written,
                         fleet_nav=fleet_nav)
-    write_index(index, docs_index, fleet_nav=fleet_nav, quarantined=quarantined,
+    write_index(index, corpus=corpus, fleet_nav=fleet_nav, quarantined=quarantined,
                 project_enrichment=project_enrichment)
     print(f"[index] {len(index['terms'])} terms across {len(index['documents'])} documents")
     hooks("post_index")

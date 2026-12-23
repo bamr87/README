@@ -24,7 +24,6 @@ coverage: full
 | `fix_h1.py` | file | H1 heading fixer | |
 | `fix_mkdocs_links.py` | file | MkDocs link converter/validator | |
 | `fix_whitespace.py` | file | Trailing-whitespace fixer | |
-| `generate_docs_index.py` | file | Stage 4: corpus index (docs/docs_index.json) | required |
 | `generate_docs_report.py` | file | Quality report generator (docs/results/) | required |
 | `harmonize/` | dir | AI harmonization package (Grok-based corpus reorganization) | terminal |
 | `harmonize_docs.py` | file | AI harmonization CLI (session-based) | |

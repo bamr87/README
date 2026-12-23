@@ -34,7 +34,7 @@ A README that is **built, not written**. This repo crawls the fleet, distills wh
 | L0 apex | `context/README.md` + root README `AUTO:projects` span + `docs/index.md` | humans skimming the fleet | assembler |
 | L1 cards | `context/cards/<project>.md` | humans + agents needing one project's essence | synthesizer |
 | L2 facts | `context/facts/<project>.json` | machines, diffing, enrichment prompts | extractor |
-| L3 corpus | `docs/<project>/**` + `docs/docs_index.json` | deep dives, full-text search | aggregation stages 1–4 |
+| L3 corpus | `docs/<project>/**` | deep dives, full-text search | aggregation stages 1–4 |
 | Navigation | `context/nav/<project>.json` + `nav.yml` + `docs/browse/**` | readers browsing the site, and any other frontend | navigator |
 | Query | `context/index/` + CLI + MCP server | everyone | indexer + `mcp/server.py` |
 
@@ -59,7 +59,7 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **FR6 · Index**: build a term index + manifest so queries need no rescan; navigation section titles are indexed alongside cards and facts.
 - **FR7 · Serve**: answer queries via CLI (`query/card/facts/nav/apex/status/projects/features`) and via MCP (`list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, `get_note`, `get_neighbours`, `get_hot`, `vault_lint`, `find_features` + `context://` resources).
 - **FR8 · Evolve**: scheduled CI re-crawls, rebuilds, schema-lints, and commits; hooks allow agents to extend every build.
-- **FR9 · Read a document** (shipped, README-010, #59): an MCP `get_doc` tool returns one indexed corpus page by path, confined to `docs/` and capped in size, so a client can follow a `search_context`/`get_nav` pointer without leaving MCP.
+- **FR9 · Read a document** (shipped, README-010, #59): an MCP `get_doc` tool returns one corpus page by path, confined to Markdown pages inside `docs/` and capped in size, so a client can follow a `search_context`/`get_nav` pointer without leaving MCP.
 - **FR10 · Provenance** (shipped, README-011, #60): every MCP answer carries its source (engine or upstream repo), commit, path, enrichment mode and a trust marker, with upstream text fenced as untrusted data.
 - **FR11 · Survey and docs review**: survey the documentation of every repository in the fleet inventory (`_data/fleet.yml`) on its default branch — a shallow clone each, run through the registered checks and scored — and write a manifest per repository (`context/sources/<name>.json`), the health report (`context/reports/fleet_health.{json,md}`) and the docs review (`context/reports/docs_review.{json,md}`): every repository's documents in one place, checked against the hub's documentation framework (`specs/DOCS.md`). `survey --workspace DIR` reviews the local checkouts under `DIR`, each on its current branch, and writes only the docs review; `survey --local PATH` checks one working tree and writes nothing. The survey never touches the corpus, the navigation surfaces or the pyramid.
 - **FR12 · Vault**: `docs/` opens as an Obsidian vault. Every link is resolved by one resolver, and permalink and title links that would not resolve in Obsidian or MkDocs are woven into path-qualified wikilinks at ingest.

@@ -110,7 +110,7 @@ features:
     evidence: []
   - id: README-010
     title: "MCP get_doc tool"
-    description: "Read one indexed corpus page by path over MCP, confined to docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59."
+    description: "Read one corpus page by path over MCP, confined to Markdown pages inside docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59."
     implemented: true
     status: shipped
     prd: ["FR9"]

@@ -439,7 +439,7 @@ def sync_repos_txt(registry: Registry, path: Path = REPOS_TXT_PATH) -> bool:
 #: machine form, so a code index that skips the copies skips these too.
 DERIVED_CORPUS_PATHS = (
     "context/facts/", "context/index/", "context/nav/", "context/sources/", "context/vault/",
-    "docs/browse/", "docs/docs_index.json", "docs/results/", "nav.yml",
+    "docs/browse/", "docs/results/", "nav.yml",
 )
 
 

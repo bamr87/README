@@ -144,9 +144,9 @@ TOOLS: List[Dict[str, Any]] = [
         "description": "Read one page of the docs/ corpus by path: its body "
                        "without front matter, headed by the project, upstream "
                        "repo and path, an upstream page's body fenced as "
-                       "untrusted data. Only pages listed in "
-                       "docs/docs_index.json are served; take the path from "
-                       "get_nav (flat) or a search_context key_docs entry.",
+                       "untrusted data. Only Markdown pages inside docs/ are "
+                       "served; take the path from get_nav (flat) or a "
+                       "search_context key_docs entry.",
         "inputSchema": {
             "type": "object",
             "properties": {

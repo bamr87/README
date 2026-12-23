@@ -97,7 +97,6 @@ def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
             "engine_version": ENGINE_VERSION,
             "enrichment": enrichment,
             "project_count": len(registry.active()),
-            "corpus_index": "docs/docs_index.json",
             "nav_manifest": "context/nav/index.json",
         },
         "projects": {
@@ -123,12 +122,14 @@ def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
     return index
 
 
-def write_index(index: Dict, docs_index: Optional[Dict] = None,
+def write_index(index: Dict, corpus: Optional[Dict[str, int]] = None,
                 fleet_nav: Optional[Dict] = None,
                 quarantined: Optional[Dict[str, List[str]]] = None,
                 project_enrichment: Optional[Dict[str, str]] = None) -> None:
     """
-    Write the query index and the freshness manifest. `quarantined` maps a
+    Write the query index and the freshness manifest. `corpus` is the
+    registered projects' page and word totals from their rollups (the
+    manifest's `corpus`). `quarantined` maps a
     project (or `apex`) to the injection screen's hits; the manifest carries
     it only when there are any, so a clean build stays diff-stable.
     `project_enrichment` maps each project to how its card was enriched
@@ -149,8 +150,7 @@ def write_index(index: Dict, docs_index: Optional[Dict] = None,
         "project_count": index["metadata"]["project_count"],
         "fingerprints": {name: info.get("fingerprint")
                          for name, info in index["projects"].items()},
-        "corpus_index_present": docs_index is not None,
-        "corpus_index_generated_at": (docs_index or {}).get("metadata", {}).get("generated_at"),
+        "corpus": dict(corpus or {}),
         "navigation": {
             "pages": (fleet_nav or {}).get("counts", {}).get("pages", 0),
             "corpora": (fleet_nav or {}).get("counts", {}).get("projects", 0),

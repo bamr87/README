@@ -268,28 +268,38 @@ class TestExtractor(ContextEngineFixture):
         self.assertFalse(facts["corpus"]["present"])
         self.assertEqual(facts["key_docs"], [])
 
-    def test_rollups_match_documents_by_path_prefix(self):
-        # The corpus index's `repository` field is legacy (holds the
-        # project's subdirectory); rollups must attribute by path prefix.
-        docs_index = {"documents": [
-            {"path": "alpha/guides/x.md", "repository": "guides",
-             "word_count": 100, "tags": ["Python"], "category": "alpha",
-             "code_blocks": [{"language": "bash", "lines": 3}]},
-            {"path": "alpha/y.md", "repository": None, "word_count": 50,
-             "tags": ["automation"], "category": "alpha", "code_blocks": []},
-            {"path": "alphabet/z.md", "repository": "alpha",  # decoy
-             "word_count": 999, "tags": ["decoy"], "category": "alphabet",
-             "code_blocks": []},
-        ]}
-        alpha = self.registry.get("alpha")
-        facts = extractor.extract_facts(alpha, docs_dir=self.docs_dir,
-                                        docs_index=docs_index)
-        rollups = facts["rollups"]
-        self.assertEqual(rollups["indexed_documents"], 2)
-        self.assertEqual(rollups["total_words"], 150)
-        self.assertIn("python", rollups["top_tags"])
-        self.assertNotIn("decoy", rollups["top_tags"])
-        self.assertEqual(rollups["code_languages"], ["bash"])
+    def test_rollups_count_the_projects_own_pages(self):
+        docs = self.tmp / "rollup-docs"
+        (docs / "alpha" / "guides").mkdir(parents=True)
+        (docs / "alphabet").mkdir()
+        (docs / "alpha" / "guides" / "x.md").write_text(
+            "---\ntags: [Python, CLI]\n---\n# Install\n\nRun it.\n\n```bash\nmake\n```\n",
+            encoding="utf-8")
+        # A front-matter value of '---' does not end the front matter early
+        # (the retired corpus index counted these lines as body).
+        (docs / "alpha" / "y.md").write_text(
+            "---\ndescription: '---'\ntags: [python]\n---\nfour words of body\n",
+            encoding="utf-8")
+        # A tags string is not a list: it counts no tags, not its letters.
+        (docs / "alpha" / "z.md").write_text(
+            "---\ntags: cli\n---\n```\nplain\n```\n", encoding="utf-8")
+        # A sibling whose name starts with the project's is another project.
+        (docs / "alphabet" / "decoy.md").write_text(
+            "---\ntags: [decoy]\n---\n" + "word " * 999, encoding="utf-8")
+        rollups = extractor.extract_facts(self.registry.get("alpha"), docs_dir=docs)["rollups"]
+        self.assertEqual(rollups, {
+            "indexed_documents": 3,
+            "total_words": 10,     # Install Run it bash make + four words of body + plain
+            "top_tags": ["python", "cli"],
+            "categories": {"alpha": 3},
+            "code_languages": ["bash", "plaintext"],
+        })
+
+    def test_rollups_are_empty_without_pages(self):
+        docs = self.tmp / "empty-docs"
+        (docs / "alpha").mkdir(parents=True)
+        facts = extractor.extract_facts(self.registry.get("alpha"), docs_dir=docs)
+        self.assertEqual(facts["rollups"], {})
 
 
 class TestNavigator(ContextEngineFixture):
@@ -794,9 +804,8 @@ class TestInjectionScreen(ContextEngineFixture):
                 load_registry=lambda: self.alpha_only,
                 sync_repos_txt=lambda registry: False,
                 sync_kilocodeignore=lambda registry: False,
-                load_docs_index=lambda: None,
-                extract_facts=lambda project, docs_index=None: extractor.extract_facts(
-                    project, docs_dir=self.docs_dir, docs_index=docs_index),
+                extract_facts=lambda project: extractor.extract_facts(
+                    project, docs_dir=self.docs_dir),
                 navigate=lambda registry, **_: navigator.build_fleet_nav(
                     registry, docs_dir=self.docs_dir),
                 # The brain and the graph write into docs/ and context/vault/;
@@ -948,6 +957,16 @@ class TestInjectionScreen(ContextEngineFixture):
         _, _, _, manifest, _ = self._build()
         self.assertEqual(manifest["enrichment"], "heuristic")
         self.assertEqual(manifest["project_enrichment"], {"alpha": "quarantined"})
+
+    def test_manifest_totals_the_corpus_from_the_rollups(self):
+        """ADR 0005 R2: no corpus index, so no index timestamp to churn."""
+        _, _, _, manifest, _ = self._build()
+        rollups = extractor.extract_facts(self.alpha_only.get("alpha"),
+                                          docs_dir=self.docs_dir)["rollups"]
+        self.assertEqual(manifest["corpus"], {"pages": rollups["indexed_documents"],
+                                              "words": rollups["total_words"]})
+        self.assertGreater(manifest["corpus"]["pages"], 0)
+        self.assertFalse(any(key.startswith("corpus_index") for key in manifest))
 
 
 class TestIndexAndQuery(ContextEngineFixture):
@@ -1736,7 +1755,7 @@ class TestMCPConfinement(unittest.TestCase):
 
 
 class TestMCPGetDoc(unittest.TestCase):
-    """get_doc serves only pages listed in docs/docs_index.json (README-010)."""
+    """get_doc serves only Markdown pages inside docs/ (README-010)."""
 
     MARKER = "TOP-SECRET-GET-DOC-MARKER"
 
@@ -1757,21 +1776,21 @@ class TestMCPGetDoc(unittest.TestCase):
             encoding="utf-8")
         (self.docs / "demo" / "long.md").write_text("x" * 500, encoding="utf-8")
         (self.docs / "own.md").write_text("# Own page\n", encoding="utf-8")
-        # Forbidden: a page under docs/ that is not indexed, a file outside
-        # docs/, and an indexed symlink that resolves outside docs/.
-        self.unindexed = self.docs / "demo" / "unindexed.md"
-        self.unindexed.write_text(self.MARKER, encoding="utf-8")
+        # Forbidden: a page under a dot-prefixed folder, a file under docs/
+        # that is not Markdown, a file outside docs/, and a symlink inside
+        # docs/ that resolves outside it.
+        (self.docs / ".obsidian").mkdir()
+        self.hidden = self.docs / ".obsidian" / "notes.md"
+        self.hidden.write_text(self.MARKER, encoding="utf-8")
+        self.data = self.docs / "demo" / "data.json"
+        self.data.write_text(self.MARKER, encoding="utf-8")
         self.secret = self.tmp / "secret.md"
         self.secret.write_text(self.MARKER, encoding="utf-8")
         (self.docs / "demo" / "link.md").symlink_to(self.secret)
-        self._write_index(["demo/guide/intro.md", "demo/long.md", "own.md",
-                           "demo/link.md", "../secret.md"])
 
-        for name, value in (("DOCS_DIR", self.docs),
-                            ("DOCS_INDEX_PATH", self.docs / "docs_index.json")):
-            patcher = patch.object(query, name, value)
-            patcher.start()
-            self.addCleanup(patcher.stop)
+        patcher = patch.object(query, "DOCS_DIR", self.docs)
+        patcher.start()
+        self.addCleanup(patcher.stop)
         patcher = patch.object(query, "load_index", return_value={
             "projects": {"demo": {"repo": "owner/demo"}}})
         patcher.start()
@@ -1788,17 +1807,13 @@ class TestMCPGetDoc(unittest.TestCase):
         patcher.start()
         self.addCleanup(patcher.stop)
 
-    def _write_index(self, paths):
-        (self.docs / "docs_index.json").write_text(
-            json.dumps({"documents": [{"path": p} for p in paths]}), encoding="utf-8")
-
     def _call(self, arguments):
         response = self.server.handle_request(
             {"jsonrpc": "2.0", "id": 1, "method": "tools/call",
              "params": {"name": "get_doc", "arguments": arguments}})
         return response["result"]
 
-    def test_indexed_page_returns_body_with_header(self):
+    def test_corpus_page_returns_body_with_header(self):
         for path in ("demo/guide/intro.md", "docs/demo/guide/intro.md"):
             with self.subTest(path=path):
                 result = self._call({"path": path})
@@ -1817,11 +1832,17 @@ class TestMCPGetDoc(unittest.TestCase):
         self.assertEqual(text, "project: (none) · repo: (this repository)"
                                " · path: docs/own.md\n\n# Own page\n")
 
-    def test_refuses_unindexed_traversal_absolute_and_symlink(self):
+    def test_refuses_anything_but_a_markdown_page_inside_docs(self):
         cases = {
-            "unindexed": "demo/unindexed.md",
+            "dot-prefixed folder": ".obsidian/notes.md",
+            "not markdown": "demo/data.json",
+            "missing page": "demo/missing.md",
             "traversal": "demo/../../secret.md",
-            "indexed traversal": "../secret.md",
+            "parent": "../secret.md",
+            "dot segment": "demo/./guide/intro.md",
+            "empty segment": "demo//guide/intro.md",
+            "backslash": "demo\\guide\\intro.md",
+            "nul byte": "demo/guide/intro.md\0.md",
             "absolute outside": str(self.secret),
             "absolute inside": str(self.docs / "demo" / "guide" / "intro.md"),
             "symlink": "demo/link.md",
@@ -1838,7 +1859,8 @@ class TestMCPGetDoc(unittest.TestCase):
                 self.assertNotIn(str(self.tmp), text)
                 self.assertNotIn(str(self.server.ROOT), text)
         self.assertNotIn(self.secret, self.reads, "a file outside docs/ was read")
-        self.assertNotIn(self.unindexed, self.reads, "an unindexed page was read")
+        self.assertNotIn(self.hidden, self.reads, "a dot-prefixed page was read")
+        self.assertNotIn(self.data, self.reads, "a non-Markdown file was read")
         self.assertNotIn(self.docs / "demo" / "guide" / "intro.md", self.reads)
 
     def test_max_chars_truncates_with_note(self):
@@ -1863,22 +1885,19 @@ class TestMCPGetDoc(unittest.TestCase):
                 self._call(arguments)
                 self.assertEqual(get_doc.call_args.kwargs["max_chars"], expected)
 
-    def test_rebuilt_index_is_picked_up(self):
-        self._write_index(["demo/guide/intro.md"])
-        self.assertTrue(self._call({"path": "own.md"})["isError"])
-        self._write_index(["demo/guide/intro.md", "own.md"])
-        self.assertFalse(self._call({"path": "own.md"})["isError"])
-
-    def test_missing_index_is_a_hint_not_a_crash(self):
-        (self.docs / "docs_index.json").unlink()
-        result = self._call({"path": "own.md"})
-        self.assertTrue(result["isError"])
-        self.assertIn("generate_docs_index.py", result["content"][0]["text"])
+    def test_the_corpus_is_read_as_it_is_now(self):
+        # No index to go stale: a page a rebuild adds is served at once, and
+        # one it removes is refused.
+        page = self.docs / "demo" / "new.md"
+        self.assertTrue(self._call({"path": "demo/new.md"})["isError"])
+        page.write_text("# New\n", encoding="utf-8")
+        self.assertFalse(self._call({"path": "demo/new.md"})["isError"])
+        page.unlink()
+        self.assertTrue(self._call({"path": "demo/new.md"})["isError"])
 
 
-@unittest.skipUnless((PROJECT_ROOT / "docs" / "docs_index.json").is_file()
-                     and (PROJECT_ROOT / "context" / "nav" / "index.json").is_file(),
-                     "corpus index or navigation not built")
+@unittest.skipUnless((PROJECT_ROOT / "context" / "nav" / "index.json").is_file(),
+                     "navigation not built")
 class TestMCPGetDocOverCorpus(unittest.TestCase):
     """A get_nav page path resolves through get_doc on the committed corpus."""
 

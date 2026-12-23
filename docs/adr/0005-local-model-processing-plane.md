@@ -180,8 +180,8 @@ These change no behaviour, and each lands before the stage that needs it:
 | # | Refactor |
 | --- | --- |
 | R1 | One page store and one front-matter parser, replacing the four scans and about seven parsers |
-| R2 | `generate_docs_index.py` folded into the engine as a stage. `docs/docs_index.json` stops being committed, which also ends the absolute-path leak |
-| R3 | The provider layer of § 4, with a per-item cache at every AI call site |
+| R2 | `generate_docs_index.py` folded into the engine as a stage. `docs/docs_index.json` stops being committed, which also ends the absolute-path leak. **Done (P1):** the extractor's rollups read every page in the pass that lists them and `get_doc` checks the path itself, so nothing replaces the file. Two outputs moved: three pages whose front matter holds `'---'` no longer have it counted as body, and `get_doc` serves the corpus as it is rather than as last indexed |
+| R3 | The provider layer of § 4, with a per-item cache at every AI call site. **Done (P1):** `ai.LocalProvider` and `ai_cache.py` |
 | R4 | Hook stages for collect and chunk (`post_collect`, `post_chunk`), so pre-processing has a plug point |
 | R5 | One search path in `query.py`: `features.search` and `get_doc` ride on it |
 | R6 | An MCP transport split: stdio and loopback HTTP over one dispatcher |

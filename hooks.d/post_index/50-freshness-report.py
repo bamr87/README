@@ -20,8 +20,8 @@ lines = [
     f"- Generated at: `{manifest.get('generated_at')}`",
     f"- Engine: `{manifest.get('engine_version')}` · enrichment: `{manifest.get('enrichment')}`",
     f"- Projects: {manifest.get('project_count')}",
-    f"- Corpus index present: {manifest.get('corpus_index_present')}"
-    f" (generated {manifest.get('corpus_index_generated_at') or 'n/a'})",
+    f"- Corpus: {(manifest.get('corpus') or {}).get('pages', 'n/a')} pages,"
+    f" {(manifest.get('corpus') or {}).get('words', 'n/a')} words",
     "",
     "| Project | corpus fingerprint |",
     "|---|---|",

@@ -153,7 +153,6 @@ These are the roles of README's row in the hub's `_data/hf_profiles.yml`. A run 
 | --- | --- | --- | --- | --- | --- |
 | Corpus | `docs/<project>/**` | 112 MB, 8,889 pages | yes | `collect` | git |
 | Pyramid, navigation, vault | `context/**`, `nav.yml`, `docs/brain/**`, `docs/browse/**` | 9.0 MB (`context/`), 1 MB (`nav.yml`) | yes | `build` | git |
-| Corpus page index | `docs/docs_index.json` | 25 MB | yes, until ADR 0005 R2 | `scripts/generate_docs_index.py` | git |
 | Clone caches | `.cache/collect/`, `.cache/fleet/` | varies | no | `collect`, `survey` | none needed |
 | Page store and chunks (**planned**, R1/P2) | `.cache/pages.db` | — | no | `build` | none needed |
 | Section index (**planned**, P2) | `.cache/knowledge.db` (SQLite FTS5) | about 61 MB at 4,177 pages (ADR 0003 prototype); more at today's 8,889 | no | `build` | none needed |

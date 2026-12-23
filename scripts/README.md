@@ -86,7 +86,6 @@ scripts/
 ├── fix_frontmatter_icons.py # Navigation gate: icon: frontmatter normalizer
 ├── fix_h1.py               # H1 heading fixer
 ├── fix_whitespace.py       # Trailing whitespace remover
-├── generate_docs_index.py  # Comprehensive JSON index generator
 ├── generate_docs_report.py # Quality report generator (docs/results/)
 ├── lint_docs.py            # Documentation linter
 ├── normalize_tags.py       # Tag normalization utility
@@ -139,8 +138,7 @@ scripts/
 |-------|-------|--------|---------|
 | 1-2. Collect | `_data/projects.yml` | `docs/{project}/` (secret-screened; `docs/results/secret_screen.json` on a hit), `context/vault/collect.json` | `context_engine/collect.py`, `context_engine/redact.py`, `../tools/unwrap-prose.py` |
 | 3. Validation | `docs/` | Reports/Fixes | All validation scripts |
-| 4. Indexing | `docs/` | `docs/docs_index.json` | `generate_docs_index.py` |
-| 4b. Brain | `docs/` + registry `brain:` + `../notes/` | `docs/brain/`, `docs/.obsidian/` | `context_engine/brain.py` |
+| 4. Brain | `docs/` + registry `brain:` + `../notes/` | `docs/brain/`, `docs/.obsidian/` | `context_engine/brain.py` |
 | 5. Navigation | `docs/` + registry `navigation:` | `context/nav/`, `nav.yml`, `docs/browse/` | `context_engine/navigator.py` |
 | 6. Distillation | `docs/` + registry + nav | `context/` pyramid, README AUTO span, `docs/index.md` | `context_engine` package |
 | 7. Serving | `context/` | CLI / MCP answers | `context_engine/cli.py`, `../mcp/server.py` |
@@ -442,134 +440,13 @@ python3 scripts/generate_docs_report.py
 
 ---
 
-#### `generate_docs_index.py`
-
-**Purpose**: Generate a comprehensive JSON index of all documentation files for easy searching and indexing.
-
-**Features**:
-- **Full Metadata Extraction**: Parses all YAML frontmatter fields
-- **Content Analysis**: Extracts headings, links, code blocks, word counts
-- **Multi-Index Generation**: Creates indices by category, tag, repository, and code language
-- **Statistics Calculation**: Aggregate stats for all documentation
-- **Change Detection**: MD5 content hashes for detecting modifications
-- **Reading Time Estimation**: Automatic reading time calculation
-
-**Usage**:
-```bash
-# Basic usage
-python3 scripts/generate_docs_index.py
-
-# Pretty-printed output with progress
-python3 scripts/generate_docs_index.py --pretty --verbose
-
-# Custom output location
-python3 scripts/generate_docs_index.py --output custom/path/index.json
-```
-
-**Command Line Options**:
-| Option | Description |
-|--------|-------------|
-| `--docs-dir PATH` | Path to docs directory (default: `docs`) |
-| `--output, -o PATH` | Output JSON file path (default: `docs/docs_index.json`) |
-| `--pretty, -p` | Pretty-print JSON with indentation |
-| `--verbose, -v` | Print progress information |
-
-**Output Location**: `docs/docs_index.json`
-
-**Index Structure**:
-```json
-{
-  "metadata": {
-    "generated_at": "2025-12-04T10:30:00",
-    "generator": "generate_docs_index.py",
-    "version": "1.0.0",
-    "docs_root": "/absolute/path/to/docs"
-  },
-  "statistics": {
-    "total_documents": 2749,
-    "valid_documents": 2745,
-    "documents_with_errors": 4,
-    "documents_with_frontmatter": 2700,
-    "total_words": 1250000,
-    "total_reading_time_minutes": 6250,
-    "unique_tags": 150,
-    "categories": {
-      "api": 450,
-      "setup": 380,
-      "user-guides": 520,
-      "development": 610,
-      "architecture": 290,
-      "misc": 499
-    }
-  },
-  "indices": {
-    "by_category": {
-      "api": ["doc_id_1", "doc_id_2"],
-      "setup": ["doc_id_3"]
-    },
-    "by_tag": {
-      "python": ["doc_id_1", "doc_id_4"],
-      "docker": ["doc_id_2", "doc_id_5"]
-    },
-    "by_repository": {
-      "repo-name": ["doc_id_1", "doc_id_2"]
-    },
-    "code_languages": {
-      "python": 450,
-      "javascript": 320,
-      "bash": 180
-    }
-  },
-  "documents": [
-    {
-      "id": "api_repo_file_md",
-      "path": "api/repo/file.md",
-      "filename": "file.md",
-      "category": "api",
-      "repository": "repo",
-      "title": "Document Title",
-      "description": "Document description",
-      "tags": ["tag1", "tag2"],
-      "frontmatter": { /* all frontmatter fields */ },
-      "headings": [
-        {"level": 1, "text": "Main Title", "anchor": "main-title"}
-      ],
-      "links": {
-        "internal": ["./other-doc.md"],
-        "external": ["https://example.com"]
-      },
-      "code_blocks": [
-        {"language": "python", "lines": 15}
-      ],
-      "word_count": 1250,
-      "reading_time_minutes": 6,
-      "content_hash": "abc123...",
-      "file_stats": {
-        "size_bytes": 4096,
-        "created": "2025-01-01T00:00:00",
-        "modified": "2025-12-04T10:00:00"
-      },
-      "has_frontmatter": true,
-      "has_yaml_error": false
-    }
-  ]
-}
-```
-
-**Use Cases**:
-- **Search Implementation**: Use indices for fast tag/category lookups
-- **Static Site Generation**: Feed metadata to site generators
-- **Documentation Auditing**: Identify missing frontmatter or broken links
-- **Change Detection**: Compare content hashes between runs
-- **Analytics**: Track documentation growth and coverage
-
----
-
 ### Context Engine (`context_engine/`)
 
 **Purpose**: Distill the aggregated corpus into the context pyramid — the machinery behind the repo's identity as the monorepo's consolidated README. See `PRD.md` for the product spec and `AGENTS.md` for architecture notes.
 
 **Pipeline** (one `build` run): `registry` → `extractor` (facts, L2) → `navigator` (navigation tree + published surfaces) → `synthesizer` (cards, L1) → `assembler` (apex + root README `AUTO:projects` span + `docs/index.md`, L0) → `indexer` (query index + manifest), with `hooks.d/<stage>/` executables fired between stages.
+
+**Rollups**: the extractor reads every page of a project in the same pass that lists them, and counts its words, front-matter tags and fenced-code languages into `facts.rollups`. There is no separate corpus index: `scripts/generate_docs_index.py` and the 25 MB `docs/docs_index.json` it committed were folded in here (ADR 0005 R2), and `get_doc` serves any Markdown page inside `docs/` instead of only the pages that index listed.
 
 **Usage**:
 ```bash
@@ -942,7 +819,6 @@ client = GrokClient(config)
 4. `normalize_tags.py` - Normalize tags
 5. `fix_h1.py` - Add missing H1 headings
 6. `clean_frontmatter.py` - Normalize frontmatter format
-7. `generate_docs_index.py` - Regenerate documentation index
 
 ---
 

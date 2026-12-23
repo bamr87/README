@@ -100,7 +100,7 @@ AI clients query the same pyramid through MCP — the server is registered in [`
 |---|---|---|---|
 | 1. Collect | `_data/projects.yml` | `docs/{project}/` corpus (L3), links woven | `python3 -m scripts.context_engine collect` |
 | 2. Validate | `docs/` | reports + in-place fixes | `scripts/run_doc_checks.sh` |
-| 3. Index | `docs/` | `docs/docs_index.json`, `docs/results/docs_quality_report.json` | `scripts/generate_docs_index.py`, `scripts/generate_docs_report.py` |
+| 3. Report | `docs/` | `docs/results/docs_quality_report.json` | `scripts/generate_docs_report.py` |
 | 4. Brain | `docs/` + registry `brain:` + `notes/` | `docs/brain/`, `docs/.obsidian/` | `scripts/context_engine/brain.py` |
 | 5. Navigate | `docs/` + registry `navigation:` | `nav.yml`, `context/nav/`, `docs/browse/` | `scripts/context_engine/navigator.py` |
 | 6. Distill | corpus + registry + nav | `context/` pyramid (L2→L0) | `python3 -m scripts.context_engine build` |

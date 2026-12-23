@@ -79,7 +79,7 @@ Two adjacent defects surfaced in the same audit:
 | F1 | Search covers cards, facts, apex and section titles only; corpus body text is not searchable via CLI or MCP, and results carry no snippets or filters | `indexer.py`, `query.search` | High |
 | F2 | No provenance: no commit SHA, commit date, or upstream URL on any document or fact | `process.py` frontmatter = `title` + `source_file` | High |
 | F3 | Three unregistered corpora (`docs/setup`, `docs/wargames`, `docs/results`) are v1 leftovers that still surface in the sidebar under "Reference" | `docs/browse/index.md` | Medium |
-| F4 | `docs/docs_index.json` (13.1 MB) is committed and published to Pages on every deploy; it is a build intermediate, not a product | `du`, `deploy-pages.yaml` | Medium |
+| F4 | `docs/docs_index.json` (13.1 MB) is committed and published to Pages on every deploy; it is a build intermediate, not a product. **Resolved by ADR 0005 R2:** it is no longer generated | `du`, `deploy-pages.yaml` | Medium |
 | F5 | Governance signals are six boolean file checks; no LICENSE, CODEOWNERS, workflow, MCP or AGENTS-section awareness; `rollups.top_tags` is empty for most projects | `extractor.py`, `context/facts/*.json` | Medium |
 | F6 | AI enrichment is uncached: every keyed build re-spends tokens on unchanged corpora; outputs are not verified against the facts they were given | `synthesizer._ai_essence`, `assembler._fleet_overview` | Medium |
 | F7 | Hook documentation lists six stages; the engine has seven (`post_navigate` is undocumented) | `hooks.d/SCHEMA.md` vs `config.HOOK_STAGES` | Low |
@@ -537,7 +537,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 | PR | Change | Exit criterion |
 |---|---|---|
 | 1.1 | `gather/` package: `git` adapter with `--filter=blob:none` partial clones, per-file last-commit dates, full file tree, license and manifest detection; `local` adapter for the monorepo checkout and tests; `aggregate.sh` becomes a thin wrapper | **Shipped (partial):** the `git` and `local` adapters and `context/sources/<name>.json` exist; per-file commit dates and the `aggregate.sh` rewrite do not |
-| 1.2 | Organize v2: provenance frontmatter, `doc_type` classifier, prune, sharded corpus index at `context/corpus/`; `docs/docs_index.json` kept for one release as a compatibility build | Every corpus page has `source_sha`, `source_date`, `source_url`; index out of `docs/` |
+| 1.2 | Organize v2: provenance frontmatter, `doc_type` classifier, prune, sharded corpus index at `context/corpus/`; `docs/docs_index.json` kept for one release as a compatibility build | Every corpus page has `source_sha`, `source_date`, `source_url`; index out of `docs/`. **Shipped (partial), ADR 0005 R2:** the index is gone rather than moved, because nothing needed it: the extractor's rollups read the corpus directly and `get_doc` serves any Markdown page inside `docs/`. Provenance front matter, `doc_type` and pruning are not done |
 | 1.3 | D4 freshness and D7 ghost checks; Q3 determinism check in CI | `freshness.json` published |
 | 1.4 | Non-markdown inputs for facts only (`.rst`, `.adoc`, `.txt` counted; manifests parsed) | `facts.manifests` populated |
 | 1.5 | **Minimum viable autonomy**: `engine gate` at stage S0 only (path allowlist, determinism, deletion provenance, non-empty answer delta) plus `auto-merge.yaml`; no reviewer, no AI | A refresh that only regenerates surfaces reaches `main` and deploys without a human; anything else waits |
