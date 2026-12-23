@@ -19,7 +19,8 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from . import ENGINE_VERSION, screen
-from .ai import AIError, BaseProvider, wrap_facts
+from .ai import SYSTEM_PROMPT, AIError, BaseProvider, wrap_facts
+from .ai_cache import CompletionCache, cache_key
 from .config import (
     APEX_PATH, AUTO_BEGIN, AUTO_END, CONTEXT_DIR, GENERATED_NOTICE,
     ROOT_README_PATH, SITE_INDEX_PATH,
@@ -66,14 +67,18 @@ def fleet_table(registry: Registry, facts_by_name: Dict[str, Dict],
     return "\n".join(rows)
 
 
+OVERVIEW_MAX_TOKENS = 400
+
+
 def _fleet_overview(registry: Registry, facts_by_name: Dict[str, Dict],
                     ai: Optional[BaseProvider],
-                    findings: Optional[List[Dict]] = None) -> str:
+                    findings: Optional[List[Dict]] = None,
+                    cache: Optional[CompletionCache] = None) -> str:
     hub = registry.hub or {}
     heuristic = " ".join(str(hub.get("description", "")).split()) or (
         "Consolidated context for the project fleet."
     )
-    if ai is None:
+    if ai is None and cache is None:
         return heuristic
     digest = {
         name: {
@@ -91,30 +96,48 @@ def _fleet_overview(registry: Registry, facts_by_name: Dict[str, Dict],
     prompt = (
         "Write a 2-3 sentence overview paragraph for the consolidated README "
         "of this project fleet - what the fleet collectively covers and how "
-        "the pieces relate.\n\n"
+        "the pieces relate. Describe it in words, not statistics: use at most "
+        "one number, written exactly as the facts give it, and never round it.\n\n"
         + wrap_facts(json.dumps(digest, indent=2, sort_keys=True))
     )
-    try:
-        completion = ai.complete(prompt, max_tokens=400).strip()
-    except AIError as exc:
-        print(f"[assembler] AI fleet overview failed, using registry text: {exc}")
+    key = cache_key(SYSTEM_PROMPT, prompt, OVERVIEW_MAX_TOKENS)
+    cached = cache.lookup("apex", key, ai.identity if ai else None) if cache else None
+    origin = "cached " if cached else ""
+    if cached:
+        completion = cached["text"]
+    elif ai is None:
         return heuristic
-    hits = [("ai overview", label) for label in screen.screen_text(completion)]
+    else:
+        try:
+            completion = ai.complete(prompt, max_tokens=OVERVIEW_MAX_TOKENS).strip()
+        except AIError as exc:
+            print(f"[assembler] AI fleet overview failed, using registry text: {exc}")
+            return heuristic
+    hits = [(f"{origin}ai overview", label) for label in screen.screen_text(completion)]
     if hits:
         screen.report("apex", hits, findings)
         return heuristic
     problem = screen.completion_problem(completion, screen.source_text(digest))
     if problem:
-        print(f"[screen] apex: AI overview rejected ({problem}), using registry text")
+        print(f"[screen] apex: {origin}AI overview rejected ({problem}), using registry text")
         return heuristic
-    return screen.one_paragraph(completion)
+    unsupported = screen.unsupported_numbers(completion, digest)
+    if unsupported:
+        print(f"[screen] apex: {origin}AI overview states {', '.join(unsupported)}, "
+              "which the facts do not carry; using registry text")
+        return heuristic
+    overview = screen.one_paragraph(completion)
+    if cache is not None and not cached and ai is not None:
+        cache.store("apex", key, overview, ai.name, ai.model_label)
+    return overview
 
 
 def build_apex(registry: Registry, facts_by_name: Dict[str, Dict],
                ai: Optional[BaseProvider] = None,
-               findings: Optional[List[Dict]] = None) -> str:
+               findings: Optional[List[Dict]] = None,
+               cache: Optional[CompletionCache] = None) -> str:
     hub = registry.hub or {}
-    overview = _fleet_overview(registry, facts_by_name, ai, findings)
+    overview = _fleet_overview(registry, facts_by_name, ai, findings, cache)
     lines: List[str] = [
         "---",
         'title: "bamr87 - consolidated README"',
@@ -289,6 +312,7 @@ def build_context_schema() -> str:
         "| `index/` | dir | Query layer - context_index.json + manifest.json | generated |",
         "| `reports/` | dir | Analysis reports - fleet documentation health and the fleet documentation review | generated |",
         "| `sources/` | dir | Source manifests, one per surveyed repository | generated |",
+        "| `enrich/` | dir | Model output kept under the hash of its input: `distill.json` holds card essences and the apex overview (ADR 0005) | generated |",
         "| `vault/` | dir | The note graph, crawl manifest, change log and cached AI summaries | generated |",
         "",
         "## Forbidden",

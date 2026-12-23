@@ -61,7 +61,7 @@ The Mac has no standing containers. The stores and heavy work run on x870e, so a
 | MCP over HTTP (**planned**, P6) | `mcp/` | x870e | the same dispatcher | streamable HTTP on `127.0.0.1`, bearer token | read-only |
 | Site | `mkdocs.yml`, `brain_site/`, `overrides/` | CI → Pages; `site` container | the committed corpus and graph | static HTTPS | `site/` (build output) |
 | AI enrichment, hosted | `ai.py` (`AnthropicProvider`, `XAIProvider`) | any, when keyed | `api.anthropic.com`, `api.x.ai` | HTTPS | `context/vault/synthesis.json` (concept summaries) |
-| AI processing, local (**planned**, P1) | `ai.py` OpenAI-compatible provider, `engine process` | x870e, or the Mac through a forward | llama-server | HTTP on loopback or `fleet-net` | `context/enrich/` |
+| AI processing, local | `ai.py` `LocalProvider` (`build --ai local`); `engine process` is **planned** (P3) | x870e, or the Mac through a forward | llama-server | HTTP on loopback or `fleet-net` | `context/enrich/distill.json` (card essences, the apex); `context/vault/synthesis.json` (concept summaries) |
 | Vector store (**planned**, P4) | Qdrant collection `readme-sections` | x870e, the hub's Qdrant | — | HTTP on loopback | not committed; rebuilt from chunks |
 | Hooks | `hooks.d/<stage>/` | wherever the build runs | — | subprocess, allowlisted environment | stdout only |
 | Wiki.js (legacy) | `docker-compose.yml` profile `wikijs` | a clone outside the hub | Postgres | HTTP | Docker volumes |
@@ -75,11 +75,13 @@ Configuration comes from the environment, from `.env` (copied from [`.env.exampl
 | `ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, `CLAUDE_CODE_OAUTH_TOKEN` | `ai.py` | unset (heuristic build) | Anthropic enrichment; OAuth bearer when no API key |
 | `XAI_API_KEY` (or `GROK_API_KEY`), `GROK_MODEL` | `ai.py` | unset | xAI enrichment |
 | `CONTEXT_AI_MODEL` | `ai.py` | `claude-opus-5-5` | Anthropic model |
-| `CONTEXT_AI_MAX_CALLS`, `CONTEXT_AI_DEADLINE_S` | `ai.py` | unlimited, `600` | Per-build model budget |
+| `CONTEXT_AI_MAX_CALLS`, `CONTEXT_AI_DEADLINE_S` | `ai.py` | unlimited, `600` (`3600` with `--ai local`) | Per-build model budget |
 | `CONTEXT_INJECTION_STRICT` | `screen.py` | `0` | A quarantined AI output fails the build |
 | `CONTEXT_HOOKS_STRICT`, `CONTEXT_HOOK_ENV` | `hooks.py` | `0`, empty | A failing hook fails the build; extra variables a hook may see |
-| `OPENAI_BASE_URL` (**planned**, P1) | `ai.py` | unset (no local model) | The OpenAI-compatible model server; the hub's `tools/dash hf env README` writes it |
-| `CONTEXT_LOCAL_CHAT_MODEL`, `CONTEXT_LOCAL_EMBED_MODEL`, `CONTEXT_LOCAL_RERANK_MODEL`, `CONTEXT_LOCAL_VISION_MODEL` (**planned**) | `ai.py` | the registry's `processing:` roles | Override a role for one run |
+| `OPENAI_BASE_URL` | `ai.py` | unset (no local model) | The OpenAI-compatible model server `--ai local` uses; the hub's `tools/dash hf env README` writes it |
+| `OPENAI_API_KEY` | `ai.py` | unset | A bearer for a server that needs one; llama-server does not |
+| `CONTEXT_LOCAL_TIMEOUT_S` | `ai.py` | `300` | Per-call timeout for the local server, which loads a model from disk on its first call |
+| `CONTEXT_LOCAL_CHAT_MODEL`, `CONTEXT_LOCAL_EMBED_MODEL`, `CONTEXT_LOCAL_RERANK_MODEL`, `CONTEXT_LOCAL_VISION_MODEL` | `ai.py` | the registry's `processing.roles` | Override a role for one run |
 | `QDRANT_URL` (**planned**, P4) | the index | unset (lexical only) | The vector store |
 | `OTEL_EXPORTER_OTLP_ENDPOINT` (**planned**) | `ai.py` | unset | Spans for every model call to Phoenix (UPS-OPS-15) |
 | `README_SITE_PORT` | `docker-compose.yml` | `8002` | Host port of the `site` container |
@@ -155,6 +157,7 @@ These are the roles of README's row in the hub's `_data/hf_profiles.yml`. A run 
 | Clone caches | `.cache/collect/`, `.cache/fleet/` | varies | no | `collect`, `survey` | none needed |
 | Page store and chunks (**planned**, R1/P2) | `.cache/pages.db` | — | no | `build` | none needed |
 | Section index (**planned**, P2) | `.cache/knowledge.db` (SQLite FTS5) | about 61 MB at 4,177 pages (ADR 0003 prototype); more at today's 8,889 | no | `build` | none needed |
+| Completion cache | `context/enrich/distill.json` | a few KB: one entry per card and the apex | yes | `build --ai local` (or a hosted provider) | git |
 | Enrichment caches (**planned**, P3) | `context/enrich/<project>.jsonl` | estimate about 5 MB | yes | `engine process` on x870e | git |
 | Vectors (**planned**, P4) | the hub's Qdrant on x870e, collection `readme-sections` | estimate a few hundred MB at 1,024 dimensions | no | `engine process` | none needed: rebuilt from chunks |
 | Wiki.js (legacy) | Docker volumes `wiki-data`, `wiki-repo`, `db-data` | — | no | — | `scripts/wiki-manage.sh backup` (OPERATIONS.md § 7) |
@@ -226,7 +229,7 @@ These rows belong to the hub, one pull request there each, after this repository
 
 | Missing | Effect | Recovery |
 | --- | --- | --- |
-| No AI key | Heuristic cards, apex and concept summaries; the build passes | Set a key, or run `--ai local` on x870e (P1) |
+| No AI key | Cards and the apex whose facts did not move keep their cached model-written prose; the rest are heuristic; the build passes | Set a key, or run `--ai local` against x870e (OPERATIONS.md § 4) |
 | x870e off, or its model server not started | No new enrichment or embeddings; builds use the committed caches; search is lexical | Start the node's model plane (OPERATIONS.md § 5) and rerun `engine process` |
 | The card is busy (Ollama loaded, a game running) | `engine process` stops before its first call, with the role it could not load | Rerun later; runs resume by content hash |
 | Qdrant unreachable | The vector leg is off; answers come from FTS5 | None needed; the next processing run rebuilds the collection |

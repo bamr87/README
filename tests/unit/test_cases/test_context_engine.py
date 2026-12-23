@@ -809,7 +809,8 @@ class TestInjectionScreen(ContextEngineFixture):
                 patch.multiple(assembler, CONTEXT_DIR=context,
                                APEX_PATH=context / "README.md"), \
                 patch.multiple(config, CARDS_DIR=context / "cards",
-                               FACTS_DIR=context / "facts"), \
+                               FACTS_DIR=context / "facts",
+                               DISTILL_CACHE_PATH=context / "enrich" / "distill.json"), \
                 patch.multiple(indexer, INDEX_DIR=index_dir,
                                CONTEXT_INDEX_PATH=index_dir / "context_index.json",
                                MANIFEST_PATH=index_dir / "manifest.json"), \
@@ -936,13 +937,16 @@ class TestInjectionScreen(ContextEngineFixture):
         self.assertIn("\nenrichment: ai:mock\n", card)
 
     def test_manifest_records_each_projects_enrichment(self):
-        """README-011: per-project enrichment, not only the build-wide mode."""
+        """README-011: per-project enrichment, not only the build-wide mode.
+
+        The build-wide mode describes the cards as written (ADR 0005 R3): a
+        build whose one AI card was quarantined wrote no AI prose."""
         _, _, _, manifest, _ = self._build()
         self.assertEqual(manifest["enrichment"], "ai:mock")
         self.assertEqual(manifest["project_enrichment"], {"alpha": "ai:mock"})
         self._inject()
         _, _, _, manifest, _ = self._build()
-        self.assertEqual(manifest["enrichment"], "ai:mock")
+        self.assertEqual(manifest["enrichment"], "heuristic")
         self.assertEqual(manifest["project_enrichment"], {"alpha": "quarantined"})
 
 

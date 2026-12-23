@@ -26,11 +26,11 @@ from typing import Dict, Iterable, List, Optional, Sequence
 import yaml
 
 from .config import CARDS_DIR, FACTS_DIR, ROOT
+from .screen import NUMBER_RE, fact_numbers
 from .query import load_index, search
 
 QUESTIONS_PATH = ROOT / "evals" / "questions.yml"
 PATH_RE = re.compile(r"(?:docs|context)/[A-Za-z0-9._/-]+\.md")
-NUMBER_RE = re.compile(r"\d[\d,]*")
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 QUERY_HEADING = "## Query this context"
 
@@ -169,30 +169,6 @@ def _frontmatter(text: str):
     return (loaded if isinstance(loaded, dict) else {}), parts[2]
 
 
-def _fact_numbers(value) -> set:
-    found = set()
-
-    def walk(node) -> None:
-        if isinstance(node, bool):
-            return
-        if isinstance(node, int):
-            found.add(str(node))
-        elif isinstance(node, float) and node.is_integer():
-            found.add(str(int(node)))
-        elif isinstance(node, str):
-            for raw in NUMBER_RE.findall(node):
-                found.add(raw.replace(",", ""))
-        elif isinstance(node, dict):
-            for child in node.values():
-                walk(child)
-        elif isinstance(node, list):
-            for child in node:
-                walk(child)
-
-    walk(value)
-    return found
-
-
 def _claim_text(body: str) -> str:
     """Card body with the engine's query boilerplate, links and code spans removed."""
     body = body.split(QUERY_HEADING, 1)[0]
@@ -232,7 +208,7 @@ def faithfulness_one(project: str, card: str, facts: Dict) -> List[Dict]:
         if stated is not None and str(stated) != str(actual):
             fail(key, f"card says {stated}, facts say {actual}")
 
-    known = _fact_numbers(facts)
+    known = fact_numbers(facts)
     for raw in NUMBER_RE.findall(_claim_text(body)):
         number = raw.replace(",", "")
         if number not in known:

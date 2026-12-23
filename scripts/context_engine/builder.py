@@ -9,12 +9,18 @@ shows, so the two can never drift.
 
 `brain` comes before `navigate` so its notes get sidebar entries, and `graph`
 comes last so it covers every note the build wrote.
+
+Model-written prose comes from the completion cache (ai_cache.py) whenever
+its input is unchanged, so the build-wide `enrichment` the index and the
+manifest record describes the cards as written, not the provider of this
+run: a keyless rebuild reproduces a keyed one.
 """
 
 import re
 from typing import Dict, Optional
 
-from .ai import BaseProvider, get_provider, reset_budget
+from .ai import BaseProvider, get_provider, reset_budget, usage
+from .ai_cache import CompletionCache
 from .brain import generate as generate_brain
 from .assembler import (
     build_apex, fleet_table, inject_auto_span, write_context_tree,
@@ -33,6 +39,15 @@ from .vault import build_graph, scan, write_graph
 _CARD_ENRICHMENT = re.compile(r"^enrichment: (\S+)$", re.M)
 
 
+def _content_enrichment(project_enrichment: Dict[str, str]) -> str:
+    """How the cards are written: `heuristic`, the one `ai:<provider>`, or `ai:mixed`."""
+    providers = sorted({value for value in project_enrichment.values()
+                        if value.startswith("ai:")})
+    if not providers:
+        return "heuristic"
+    return providers[0] if len(providers) == 1 else "ai:mixed"
+
+
 def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
               run_stage_hooks: bool = True, sync: bool = True,
               update_readme: bool = True, update_site_index: bool = True,
@@ -40,8 +55,11 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     """Run the full pipeline; returns a summary dict."""
     registry = registry or load_registry()
     provider: Optional[BaseProvider] = get_provider(ai_spec)
-    reset_budget()
+    if provider is not None:
+        provider.prepare()      # fail before spending anything when it cannot serve
+    reset_budget(provider.default_deadline_s if provider else None)
     enrichment = f"ai:{provider.name}" if provider else "heuristic"
+    cache = CompletionCache()
 
     def hooks(stage: str) -> None:
         if run_stage_hooks:
@@ -79,9 +97,15 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     hooks("post_navigate")
 
     findings = []   # injection screen hits, filled by build_card and build_apex
-    cards = {name: build_card(facts, ai=provider, findings=findings)
+    cards = {name: build_card(facts, ai=provider, findings=findings, cache=cache)
              for name, facts in facts_by_name.items()}
-    print(f"[synthesize] {len(cards)} cards ({enrichment})")
+    project_enrichment = {}
+    for name, card in cards.items():
+        found = _CARD_ENRICHMENT.search(card)
+        project_enrichment[name] = found.group(1) if found else "heuristic"
+    written = _content_enrichment(project_enrichment)
+    print(f"[synthesize] {len(cards)} cards ({written}; {cache.hits} from the cache"
+          + (f", {cache.stored} written by {enrichment})" if provider else ")"))
     # Cards that asked for AI but fell back to the heuristic essence (budget
     # exhausted or provider error); each card's frontmatter records it too.
     ai_skipped = sorted(name for name, card in cards.items()
@@ -91,7 +115,9 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
               + ", ".join(ai_skipped))
     hooks("post_synthesize")
 
-    apex_md = build_apex(registry, facts_by_name, ai=provider, findings=findings)
+    apex_md = build_apex(registry, facts_by_name, ai=provider, findings=findings, cache=cache)
+    if provider is not None and cache.save():
+        print(f"[cache] {cache.path.relative_to(cache.path.parents[2])} updated")
     quarantined = screen.quarantined(findings)
     if quarantined:
         print(f"[screen] quarantined: {', '.join(quarantined)}")
@@ -104,12 +130,8 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     print("[assemble] context/ tree written")
     hooks("post_assemble")
 
-    index = build_index(registry, facts_by_name, cards, apex_md, enrichment,
+    index = build_index(registry, facts_by_name, cards, apex_md, written,
                         fleet_nav=fleet_nav)
-    project_enrichment = {}
-    for name, card in cards.items():
-        found = _CARD_ENRICHMENT.search(card)
-        project_enrichment[name] = found.group(1) if found else enrichment
     write_index(index, docs_index, fleet_nav=fleet_nav, quarantined=quarantined,
                 project_enrichment=project_enrichment)
     print(f"[index] {len(index['terms'])} terms across {len(index['documents'])} documents")
@@ -120,10 +142,16 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     print(f"[graph] {graph['counts']['notes']} notes, {graph['counts']['edges']} edges, "
           f"{graph['counts']['unresolved']} unresolved targets")
 
+    for identity, row in usage().items():
+        print(f"[ai] {identity}: {row['calls']} call(s), {row['tokens_in']} tokens in, "
+              f"{row['tokens_out']} out"
+              + (", $0 metered (local model)" if identity.startswith("local:") else ""))
+
     hooks("post_build")
     return {
         "projects": len(facts_by_name),
-        "enrichment": enrichment,
+        "enrichment": written,
+        "provider": enrichment,
         "quarantined": quarantined,
         "terms": len(index["terms"]),
         "nav_pages": fleet_nav["counts"]["pages"],

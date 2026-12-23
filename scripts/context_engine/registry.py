@@ -144,6 +144,37 @@ class BrainConfig:
     concept_aliases: Dict[str, str] = field(default_factory=dict)
 
 
+# The roles a local model plays (ADR 0005 § 4), by the model server's preset
+# name; ai.LOCAL_ROLES holds the same defaults for a build without a registry.
+PROCESSING_ROLES = ("chat", "embed", "rerank", "vision")
+
+
+@dataclass
+class ProcessingConfig:
+    """How the processing plane runs (`processing:` in the registry; ADR 0005 § 5)."""
+
+    roles: Dict[str, str] = field(default_factory=dict)
+
+
+def _parse_processing(raw: Any) -> ProcessingConfig:
+    config = ProcessingConfig()
+    if raw is None:
+        return config
+    if not isinstance(raw, dict):
+        raise RegistryError("`processing` must be a mapping")
+    roles = raw.get("roles") or {}
+    if not isinstance(roles, dict):
+        raise RegistryError("`processing.roles` must be a mapping")
+    for role, model in roles.items():
+        if role not in PROCESSING_ROLES:
+            raise RegistryError(f"`processing.roles.{role}`: unknown role "
+                                f"(known: {', '.join(PROCESSING_ROLES)})")
+        if not isinstance(model, str) or not model.strip():
+            raise RegistryError(f"`processing.roles.{role}` must name a model")
+        config.roles[str(role)] = model.strip()
+    return config
+
+
 def _string_list(raw: Any, where: str) -> List[str]:
     if raw is None:
         return []
@@ -301,6 +332,7 @@ class Registry:
     navigation: NavDefaults = field(default_factory=NavDefaults)
     collect: CollectRules = field(default_factory=CollectRules)
     brain: BrainConfig = field(default_factory=BrainConfig)
+    processing: ProcessingConfig = field(default_factory=ProcessingConfig)
 
     def nav_ordered(self) -> List[Project]:
         """Active projects in sidebar order (`nav.order`, then registry order)."""
@@ -368,7 +400,8 @@ def load_registry(path: Path = REGISTRY_PATH) -> Registry:
                     version=int(data.get("version", 1)),
                     navigation=_parse_nav_defaults(data.get("navigation")),
                     collect=_parse_collect(data.get("collect"), "`collect`"),
-                    brain=_parse_brain(data.get("brain")))
+                    brain=_parse_brain(data.get("brain")),
+                    processing=_parse_processing(data.get("processing")))
 
 
 def render_repos_txt(registry: Registry) -> str:

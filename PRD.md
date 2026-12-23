@@ -73,9 +73,10 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **NFR1 · Offline-first**: a full build must succeed with no network and no API keys (heuristic enrichment); AI is an enhancement, never a dependency.
 - **NFR2 · Deterministic surfaces**: generated markdown carries fingerprints, not timestamps — reruns over an unchanged corpus produce empty diffs.
 - **NFR3 · Dependency-light**: engine + MCP server run on pyyaml/requests + stdlib; the MCP server is stdlib-only.
-- **NFR4 · Provider-agnostic AI**: Anthropic and xAI supported behind one interface with a mock for tests; keys via environment only.
+- **NFR4 · Provider-agnostic AI**: Anthropic, xAI and a local OpenAI-compatible server (NFR7) supported behind one interface with a mock for tests; keys and endpoints via environment only.
 - **NFR5 · Gate-friendly**: schema lint and unit suite run in the standard CI gate; failures block merges, not the cron.
 - **NFR6 · Navigable by construction**: a page that cannot be placed in a navigation entry is a corpus defect, not a nav exception. Frontmatter that breaks nav rendering (an unresolvable `icon:`) is normalized at ingest.
+- **NFR7 · Local models, reproducible output**: an OpenAI-compatible model server (`OPENAI_BASE_URL`, the x870e node's llama-server) is a provider chosen only by name (`--ai local`), its models named by role in the registry and recorded with the revision they were served from; every model-written paragraph is cached under the hash of its input, so a build with no provider reproduces it and a changed input never serves stale prose (ADR 0005).
 
 ## 6. Interfaces
 
@@ -135,6 +136,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-020](features/features.yml) | Atlas and project emblems | shipped | route `/brain/atlas/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
 | [README-021](features/features.yml) | Fleet feature catalog (find_features) | shipped | [`scripts/context_engine/features.py`](scripts/context_engine/features.py) · [`scripts/README.md`](scripts/README.md) | FR1, FR7 |
 | [README-022](features/features.yml) | Context eval | shipped | [`scripts/context_engine/evaluate.py`](scripts/context_engine/evaluate.py) · [`evals/README.md`](evals/README.md) | FR16 |
+| [README-023](features/features.yml) | Local-model enrichment and the completion cache | shipped | [`scripts/context_engine/ai.py`](scripts/context_engine/ai.py) · [`scripts/README.md`](scripts/README.md) | FR4, NFR7 |
 
 **Requirement → feature trace**
 
@@ -143,7 +145,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR1 | README-001, README-014, README-021 |
 | FR2 | README-002 |
 | FR3 | README-003, README-009 |
-| FR4 | README-004 |
+| FR4 | README-004, README-023 |
 | FR5 | README-005, README-009 |
 | FR6 | README-006 |
 | FR7 | README-007, README-018, README-021 |
@@ -157,6 +159,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR14 | README-017, README-020 |
 | FR15 | README-019 |
 | FR16 | README-022 |
+| NFR7 | README-023 |
 <!-- features:end -->
 
 ## 7. Success criteria
@@ -171,7 +174,7 @@ clicks, and the sidebar needs no hand edits when a corpus gains or loses folders
 ## 8. Future work
 
 - Enrich facts from full clones (manifests, languages, git activity) during the aggregation window, not just the markdown mirror.
-- Embedding-based retrieval behind the same `search_context` contract.
+- Embedding-based retrieval behind the same `search_context` contract (ADR 0005 P4: the x870e embedder and a Qdrant collection).
 - Cross-project relationship graph (shared topics/links) as an L2 artifact.
 - A second frontend over `context/nav/*.json` (the trees are renderer- agnostic on purpose) — e.g. the Wiki.js stack or a static SPA.
 - Fold the harmonize (Grok) corpus-reorganization system onto the same provider-agnostic AI layer.

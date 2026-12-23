@@ -178,6 +178,16 @@ def _heuristic_summary(concept: Concept, notes: Dict[str, Note],
     return f"{lead} {verb}"
 
 
+def _summary_problem(text: str, pages: str) -> Optional[str]:
+    """Why a concept summary may not be published: an injection hit, a broken
+    output contract, or a number its pages do not carry (screen.py)."""
+    unsupported = screen.unsupported_numbers(text, pages)
+    return (", ".join(screen.screen_text(text))
+            or screen.completion_problem(text, pages)
+            or (f"states {', '.join(unsupported)}, which its pages do not carry"
+                if unsupported else None))
+
+
 def summarize_concepts(concepts: List[Concept], notes: Dict[str, Note],
                        titles: Dict[str, str], ai: Optional[BaseProvider], budget: int,
                        cache_path: Path = SYNTHESIS_PATH) -> int:
@@ -193,10 +203,19 @@ def summarize_concepts(concepts: List[Concept], notes: Dict[str, Note],
     for concept in concepts:
         entry = cache.get(concept.slug)
         print_key = _fingerprint(concept)
+        ranked = sorted(concept.members, key=lambda m: (-len(notes[m].links), m))[:20]
+        pages = "\n".join(f"- {notes[m].title} ({titles.get(notes[m].project, notes[m].project)})"
+                          f": {notes[m].summary}" for m in ranked)
+        # A cached summary is untrusted on the way back in, exactly like a
+        # fresh one: a hand-edited synthesis.json cannot publish past the screen.
+        if entry and not isinstance(entry.get("text"), str):
+            entry = None
+        if entry:
+            problem = _summary_problem(entry["text"], pages)
+            if problem:
+                print(f"[screen] concept {concept.slug}: cached summary dropped ({problem})")
+                entry = None
         if ai is not None and spent < budget and (not entry or entry["members"] != print_key):
-            ranked = sorted(concept.members, key=lambda m: (-len(notes[m].links), m))[:20]
-            pages = "\n".join(f"- {notes[m].title} ({titles.get(notes[m].project, notes[m].project)})"
-                              f": {notes[m].summary}" for m in ranked)
             # The pages are untrusted upstream text: screen what goes into the
             # prompt and what comes back, as cards and the apex do (screen.py).
             blocked = screen.screen_text(pages)
@@ -208,8 +227,7 @@ def summarize_concepts(concepts: List[Concept], notes: Dict[str, Note],
             try:
                 text = ai.complete(CONCEPT_PROMPT.format(title=concept.title, pages=pages),
                                    max_tokens=400)
-                problem = (", ".join(screen.screen_text(text))
-                           or screen.completion_problem(text, pages))
+                problem = _summary_problem(text, pages)
                 if problem:
                     raise AIError(f"completion rejected by the screen: {problem}")
             except AIError as exc:

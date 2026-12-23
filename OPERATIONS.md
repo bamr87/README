@@ -107,7 +107,17 @@ The model servers bind the node's loopback, so the Mac reaches them through an S
 | Check | `curl -s http://127.0.0.1:11435/v1/models` lists the presets (`qwen3.5-9b`, `qwen3-embedding-0.6b`, …). `curl -s http://127.0.0.1:11435/v1/embeddings -H 'Content-Type: application/json' -d '{"model":"qwen3-embedding-0.6b","input":["hello"]}'` returns one vector of 1,024 numbers |
 | Undo | Stop the `ssh -N` process |
 
-Then point the engine at it: `OPENAI_BASE_URL=http://127.0.0.1:11435/v1` on the host, or `http://host.docker.internal:11435/v1` in `.env` for the `engine` container. The hub prints README's values with `tools/dash hf env README --from host`. The engine reads `OPENAI_BASE_URL` from ADR 0005 phase P1; until then, only the checks above use it.
+Then point the engine at it: `OPENAI_BASE_URL=http://127.0.0.1:11435/v1` on the host, or `http://host.docker.internal:11435/v1` in `.env` for the `engine` container. The hub prints README's values with `tools/dash hf env README --from host`.
+
+### 4.1 Write the cards with the local model
+
+| | |
+| --- | --- |
+| Do | `OPENAI_BASE_URL=http://127.0.0.1:11435/v1 python3 -m scripts.context_engine build --ai local` |
+| Check | The log opens with `[ai] local: chat qwen3.5-9b@<revision> (…) at …` and includes one `[ai] local:… N call(s), … tokens in, … out, $0 metered` total. `python3 -m scripts.context_engine eval` passes, so every card states only what its facts carry. A second, keyless `build --ai off` changes no card: `git status --short context/cards` is empty |
+| Undo | `git checkout -- context docs README.md` before committing; after merging, revert the commit |
+
+The build stops before any call when the server does not list the chat model (`processing.roles.chat` in `_data/projects.yml`). The first call loads the model from the node's disk, which is why each call gets 300 seconds. Commit `context/enrich/distill.json`, `context/vault/synthesis.json` and the regenerated cards together, in a pull request: the cache is what lets every keyless build after it reproduce the prose.
 
 An empty model list means the node's model server is not started (§ 5). Connection refused means the forward is down.
 

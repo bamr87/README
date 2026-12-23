@@ -80,6 +80,17 @@ collect:
 #                       before the cards and the apex, so keep it small
 #   concept_stop      - tags that describe a page's status, not its subject
 #   concept_aliases   - spelling variants folded into one concept
+# The processing plane (ADR 0005 § 5): which local model plays each role when a
+# build runs with `--ai local`. The names are presets of the model server
+# OPENAI_BASE_URL points at (the x870e node's llama-server; INFRA.md § 5); no
+# URL, host or key lives here. CONTEXT_LOCAL_<ROLE>_MODEL overrides one run.
+processing:
+  roles:
+    chat: qwen3.5-9b
+    embed: qwen3-embedding-0.6b
+    rerank: qwen3-reranker-0.6b
+    vision: qwen3-vl-8b
+
 brain:
   concept_min_pages: 5
   concept_min_links: 3

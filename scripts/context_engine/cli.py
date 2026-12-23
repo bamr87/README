@@ -292,8 +292,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     build = sub.add_parser("build", help="run the full pipeline")
     build.add_argument("--ai", default="auto",
-                       choices=["auto", "off", "anthropic", "xai", "mock"],
-                       help="AI enrichment provider (default: auto-detect from env)")
+                       choices=["auto", "off", "anthropic", "xai", "local", "mock"],
+                       help="AI enrichment provider (default: auto-detect a hosted key "
+                            "from env; `local` is the OpenAI-compatible server at "
+                            "OPENAI_BASE_URL)")
     build.add_argument("--no-hooks", action="store_true", help="skip hooks.d/ hooks")
     build.add_argument("--no-readme", action="store_true",
                        help="don't rewrite the root README AUTO span")
@@ -415,7 +417,7 @@ def build_parser() -> argparse.ArgumentParser:
     eval_cmd.add_argument("--trace", type=Path, action="append",
                           help="a recorded agent session to attribute; repeatable")
     eval_cmd.add_argument("--agent", default="cite-context",
-                          choices=["cite-context", "off", "mock", "anthropic", "xai"],
+                          choices=["cite-context", "off", "mock", "anthropic", "xai", "local"],
                           help="completer for the paired arm (default: cite-context, "
                                "a keyless self-check of the rubric)")
     eval_cmd.add_argument("--strict-agent", action="store_true",
