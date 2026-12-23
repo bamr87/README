@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:11:49+00:00",
+  "generated_at": "2026-12-23T16:31:23+00:00",
   "engine_version": "1.0.0",
   "enrichment": "ai:local",
   "project_enrichment": {
@@ -27,7 +27,7 @@
     "scripts": "ai:local",
     "vs-sonic-pi": "ai:local",
     "zer0-CMS": "ai:local",
-    "zer0-mistakes": "ai:local",
+    "zer0-mistakes": "heuristic",
     "zpl-viewer": "ai:local"
   },
   "project_count": 26,
@@ -59,8 +59,10 @@
     "bash-365-apex": "33673a7eba1e17b6",
     "csv-vscoode": "144a9841152b491c"
   },
-  "corpus_index_present": true,
-  "corpus_index_generated_at": "2026-12-14T22:17:14.813984",
+  "corpus": {
+    "pages": 8653,
+    "words": 9394564
+  },
   "navigation": {
     "pages": 8844,
     "corpora": 26,
