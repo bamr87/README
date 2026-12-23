@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/bamr87/README/compare/v0.8.0...v0.8.1) (2026-12-23)
+
+
+### Documentation
+
+* **infra:** infrastructure docs, a container stack, and ADR 0005's local-model processing plane ([8a31dcd](https://github.com/bamr87/README/commit/8a31dcde02312376d041f06029f9aa54c82e6289))
+
 ## [0.8.0](https://github.com/bamr87/README/compare/v0.7.0...v0.8.0) (2026-12-18)
 
 
