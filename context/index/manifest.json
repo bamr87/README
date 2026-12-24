@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:31:23+00:00",
+  "generated_at": "2026-12-24T03:36:21+00:00",
   "engine_version": "1.0.0",
   "enrichment": "ai:local",
   "project_enrichment": {
@@ -20,7 +20,7 @@
     "godotgo": "ai:local",
     "it-journey": "ai:local",
     "law-ai": "ai:local",
-    "lifehacker.dev": "ai:local",
+    "lifehacker.dev": "heuristic",
     "ocrmd": "ai:local",
     "outbox": "ai:local",
     "rewind-arcade": "ai:local",
@@ -82,7 +82,7 @@
       "gitorio": "93265378ad22b394",
       "godotgo": "3a629d1a218f61ce",
       "law-ai": "94f5776bf7bc72b0",
-      "lifehacker.dev": "0932fdcea92186cb",
+      "lifehacker.dev": "670aff93f8d038e8",
       "ocrmd": "4cc9056a5cb9fb7a",
       "outbox": "92d7f799cdb06f1a",
       "rewind-arcade": "e66df70f2234405e",
