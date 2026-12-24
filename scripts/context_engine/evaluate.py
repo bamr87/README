@@ -26,6 +26,7 @@ from typing import Dict, Iterable, List, Optional, Sequence
 import yaml
 
 from .config import CARDS_DIR, FACTS_DIR, ROOT
+from .pages import split_front_matter
 from .screen import NUMBER_RE, fact_numbers
 from .query import load_index, search
 
@@ -159,16 +160,6 @@ def score_retrieval(questions: Sequence[Dict], index: Dict, k: int) -> Dict:
     }
 
 
-def _frontmatter(text: str):
-    if not text.startswith("---\n"):
-        return {}, text
-    parts = text.split("---", 2)
-    if len(parts) < 3:
-        return {}, text
-    loaded = yaml.safe_load(parts[1]) or {}
-    return (loaded if isinstance(loaded, dict) else {}), parts[2]
-
-
 def _claim_text(body: str) -> str:
     """Card body with the engine's query boilerplate, links and code spans removed."""
     body = body.split(QUERY_HEADING, 1)[0]
@@ -194,7 +185,7 @@ def faithfulness_one(project: str, card: str, facts: Dict) -> List[Dict]:
     def fail(claim: str, detail: str) -> None:
         findings.append({"project": project, "claim": claim, "detail": detail})
 
-    meta, body = _frontmatter(card)
+    meta, body = split_front_matter(card)
     project_facts = facts.get("project") or {}
     corpus = facts.get("corpus") or {}
     for key, fact_key, source in (

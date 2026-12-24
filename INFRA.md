@@ -154,7 +154,8 @@ These are the roles of README's row in the hub's `_data/hf_profiles.yml`. A run 
 | Corpus | `docs/<project>/**` | 112 MB, 8,889 pages | yes | `collect` | git |
 | Pyramid, navigation, vault | `context/**`, `nav.yml`, `docs/brain/**`, `docs/browse/**` | 9.0 MB (`context/`), 1 MB (`nav.yml`) | yes | `build` | git |
 | Clone caches | `.cache/collect/`, `.cache/fleet/` | varies | no | `collect`, `survey` | none needed |
-| Page store and chunks (**planned**, R1/P2) | `.cache/pages.db` | — | no | `build` | none needed |
+| Page store (R1) | in memory, one per `build` (`scripts/context_engine/pages.py`) | the corpus text: a build peaks at 352 MB of memory, 32 MB more than before (2026-12-23, the Mac) | no | every `build` | none needed |
+| Chunks (**planned**, P2) | `.cache/pages.db` | — | no | `build` | none needed |
 | Section index (**planned**, P2) | `.cache/knowledge.db` (SQLite FTS5) | about 61 MB at 4,177 pages (ADR 0003 prototype); more at today's 8,889 | no | `build` | none needed |
 | Completion cache | `context/enrich/distill.json` | a few KB: one entry per card and the apex | yes | `build --ai local` (or a hosted provider) | git |
 | Enrichment caches (**planned**, P3) | `context/enrich/<project>.jsonl` | estimate about 5 MB | yes | `engine process` on x870e | git |

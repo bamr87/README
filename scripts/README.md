@@ -99,6 +99,7 @@ scripts/
 ├── wiki-manage.sh          # Wiki.js stack wrapper (see ../WIKIJS-QUICKSTART.md)
 ├── context_engine/         # Context engine package (stages 1-2, 4b, 5-7, 10)
 │   ├── config.py           # Shared paths and constants
+│   ├── pages.py            # Page store (docs/ read once per build) + the one front-matter parser
 │   ├── registry.py         # Fleet registry (_data/projects.yml), clone-target checks + repos.txt and .kilocodeignore sync
 │   ├── collect.py          # Extract, transform, load: repositories -> docs/
 │   ├── vault.py            # Notes, link resolution, weaving, the graph
@@ -189,6 +190,8 @@ These scripts are specifically designed for MkDocs compatibility and should be u
 - Identifies MkDocs compatibility issues
 - Generates comprehensive quality metrics
 - Exports detailed JSON reports
+
+Front matter is read with the engine's parser (`context_engine/pages.py`).
 
 **Usage:**
 ```bash
@@ -317,6 +320,8 @@ python3 scripts/check_frontmatter.py --quiet
 - Non-lowercase tags: Normalizes to lowercase
 - Missing `last_updated`: Adds with `null` value
 
+It reads the block with the engine's parser (`context_engine/pages.py`), so it agrees with every build stage: a value of `'---'` no longer cuts the block short, and a block that is not valid YAML or not a mapping is reported as `Invalid frontmatter: …` and never rewritten by `--fix`.
+
 ---
 
 #### `clean_frontmatter.py`
@@ -335,7 +340,7 @@ python3 scripts/check_frontmatter.py --quiet
 python3 scripts/clean_frontmatter.py
 ```
 
-**Note**: This script removes any fields not in the normalized list. Use with caution if you have custom frontmatter fields.
+**Note**: This script removes any fields not in the normalized list, which on the corpus includes collect's provenance (`source_repo`, `source_url`). Like `fix_h1.py` and `normalize_tags.py`, it still splits the block at the first `---` it finds rather than with the engine's parser, so on today's corpus it stops with a YAML error at the first page whose front matter holds `'---'`, after rewriting the pages it reached first (ADR 0005 R1 leaves these three rewriters to be fixed or retired).
 
 ---
 
@@ -446,6 +451,8 @@ python3 scripts/generate_docs_report.py
 
 **Pipeline** (one `build` run): `registry` → `extractor` (facts, L2) → `navigator` (navigation tree + published surfaces) → `synthesizer` (cards, L1) → `assembler` (apex + root README `AUTO:projects` span + `docs/index.md`, L0) → `indexer` (query index + manifest), with `hooks.d/<stage>/` executables fired between stages.
 
+**Page store** (`pages.py`): `build` opens one `PageStore` over `docs/` and refreshes it before each stage that reads the corpus (extract, brain, navigate, graph). A refresh lists the tree and re-reads only the pages whose size or modification time moved, or that were read within two seconds of being written (a filesystem that keeps whole seconds cannot show a second change inside that window), so every stage sees what the stages and hooks before it wrote while a page nobody changed is read and parsed once. The build's last line says so: `[pages] 8890 pages, 9266 file reads`. A page's text is what `Path.read_text(encoding="utf-8", errors="replace")` gives. `parse_front_matter` is the one reading of a page's `---` block, for the engine and for `check_frontmatter.py`, `mkdocs_quality_report.py` and `fix_frontmatter_icons.py`: the block ends at the first line that is `---` alone, a value of `'---'` does not end it, a block that is not a YAML mapping is not front matter and stays in the body (its `error` says why), and an empty block is front matter with no keys. It parses with libyaml and falls back to the pure-Python loader when libyaml refuses a block, so a page reads as `yaml.safe_load` reads it on any machine. Readers given no store (the CLI, `navcheck`, tests) open their own.
+
 **Rollups**: the extractor reads every page of a project in the same pass that lists them, and counts its words, front-matter tags and fenced-code languages into `facts.rollups`. There is no separate corpus index: `scripts/generate_docs_index.py` and the 25 MB `docs/docs_index.json` it committed were folded in here (ADR 0005 R2), and `get_doc` serves any Markdown page inside `docs/` instead of only the pages that index listed.
 
 **Usage**:
@@ -503,7 +510,7 @@ python3 scripts/fix_frontmatter_icons.py --apply            # rewrite in place
 python3 scripts/fix_frontmatter_icons.py --root docs/zer0-mistakes --apply
 ```
 
-Runs automatically in two places: `context_engine/collect.py` normalizes at ingest, and `run_doc_checks.sh` reports it in check mode and fixes it under `--apply`.
+Runs automatically in two places: `context_engine/collect.py` normalizes at ingest, and `run_doc_checks.sh` reports it in check mode and fixes it under `--apply`. It finds the block with the engine's parser (`context_engine/pages.py`) and edits the `icon:` line as text, so the rest of the block stays byte-stable.
 
 ---
 
@@ -819,6 +826,8 @@ client = GrokClient(config)
 4. `normalize_tags.py` - Normalize tags
 5. `fix_h1.py` - Add missing H1 headings
 6. `clean_frontmatter.py` - Normalize frontmatter format
+
+`--apply` is not safe on the aggregated corpus: `clean_frontmatter.py` drops every key but five, collect's provenance among them (see its section).
 
 ---
 

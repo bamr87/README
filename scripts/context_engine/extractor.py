@@ -3,9 +3,10 @@ Facts extraction (L2 of the pyramid).
 
 Distills each project's aggregated corpus (docs/<name>/) plus its registry
 entry into a structured, machine-readable fact sheet. Works entirely
-offline from the committed corpus, in one pass over each project's pages:
-the pass that lists them also counts their words, tags and code languages
-(the rollups), which used to come from a separate, committed corpus index.
+offline from the committed corpus, in one pass over each project's pages in
+the page store (pages.py): the pass that lists them also counts their words,
+tags and code languages (the rollups), which used to come from a separate,
+committed corpus index.
 
 `attach_nav_facts` folds the navigator's tree in afterwards, so a project's
 facts describe its structure with the same sections the published sidebar
@@ -13,15 +14,15 @@ shows - one shape, not two.
 """
 
 import hashlib
+import posixpath
 import re
 from collections import Counter
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-import yaml
-
 from . import ENGINE_VERSION
 from .config import DOCS_DIR
+from .pages import Page, PageStore
 from .registry import Project
 
 FACTS_SCHEMA_VERSION = "1.0"
@@ -36,25 +37,7 @@ README_CANDIDATES = ("README.md", "readme.md", "index.md", "home.md")
 
 _BOILERPLATE_LINE = re.compile(r"^(\[!\[|!\[|<|\||#|---|===|```|\{%|\{\{)")
 _WORD = re.compile(r"\w+")
-# libyaml when PyYAML has it: the same parse as SafeLoader on every page of
-# the corpus, at about an eighth of the time, which the rollups need.
-_YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 _CODE_FENCE = re.compile(r"```(\w*)\n(.*?)```", re.DOTALL)
-
-
-def _split_frontmatter(text: str) -> Tuple[Dict, str]:
-    if text.startswith("---"):
-        match = re.search(r"\n---\s*\n", text[3:])
-        if match:
-            try:
-                fm = yaml.load(text[3 : match.start() + 3], Loader=_YAML_LOADER)
-                if isinstance(fm, dict):
-                    return fm, text[3 + match.end():]
-            except yaml.YAMLError:
-                # Malformed front matter reads as none; the validate stage
-                # (scripts/check_frontmatter.py) reports it as invalid YAML.
-                return {}, text
-    return {}, text
 
 
 def _extract_title(fm: Dict, body: str, fallback: str) -> str:
@@ -84,29 +67,27 @@ def _extract_summary(body: str, limit: int = 320) -> str:
     return ""
 
 
-def _find_readme(corpus_dir: Path) -> Optional[Path]:
+def _find_readme(pages: Dict[str, Page]) -> Optional[str]:
+    """The page that introduces a corpus, by path relative to the corpus."""
     for name in README_CANDIDATES:
-        candidate = corpus_dir / name
-        if candidate.is_file():
-            return candidate
-    for candidate in sorted(corpus_dir.glob("*.md")):
-        return candidate
-    return None
+        if name in pages:
+            return name
+    return next((rel for rel in pages if "/" not in rel), None)
 
 
 # One page's contribution to the rollups: words, tags, fenced-code languages.
 PageStats = Tuple[int, List[str], List[str]]
 
 
-def _page_stats(text: str) -> PageStats:
+def _page_stats(page: Page) -> PageStats:
     """
     Word count of a page's body, its front-matter tags and the languages of
     its fenced code blocks (`plaintext` when a fence names none).
 
     A `tags:` value that is not a list counts no tags; malformed front
-    matter counts as body, as `_split_frontmatter` reads it.
+    matter counts as body, as `pages.parse_front_matter` reads it.
     """
-    fm, body = _split_frontmatter(text)
+    fm, body = page.meta, page.body
     tags = fm.get("tags")
     return (
         len(_WORD.findall(body)),
@@ -140,8 +121,16 @@ def _rollups(name: str, stats: Dict[str, PageStats]) -> Dict:
     }
 
 
-def extract_facts(project: Project, docs_dir: Path = DOCS_DIR) -> Dict:
-    """Build the L2 fact sheet for one project."""
+def extract_facts(project: Project, docs_dir: Path = DOCS_DIR,
+                  store: Optional[PageStore] = None) -> Dict:
+    """
+    Build the L2 fact sheet for one project.
+
+    `store` holds docs/ as its owner last refreshed it; without one, the
+    project's corpus under docs_dir is read now.
+    """
+    if store is not None:
+        docs_dir = store.root
     corpus_dir = docs_dir / project.name
     facts: Dict = {
         "schema_version": FACTS_SCHEMA_VERSION,
@@ -168,21 +157,23 @@ def extract_facts(project: Project, docs_dir: Path = DOCS_DIR) -> Dict:
     if not corpus_dir.is_dir():
         return facts
 
+    if store is None:
+        store = PageStore(docs_dir, scope=project.name)
+    prefix = f"{project.name}/"
+    pages = {page.path[len(prefix):]: page for page in store.pages(project.name)}
     entries: List[Tuple[str, int]] = []       # (relpath, size) for every md file
     stats: Dict[str, PageStats] = {}
     top_dirs: Counter = Counter()
     signals = {name: False for name in SIGNAL_FILES}
-    for path in sorted(corpus_dir.rglob("*.md")):
-        if not path.is_file():
-            continue
-        rel = path.relative_to(corpus_dir).as_posix()
-        entries.append((rel, path.stat().st_size))
-        stats[rel] = _page_stats(path.read_text(encoding="utf-8", errors="replace"))
+    for rel, page in pages.items():
+        entries.append((rel, page.size))
+        stats[rel] = _page_stats(page)
         parts = rel.split("/")
         if len(parts) > 1:
             top_dirs[parts[0]] += 1
+        name = posixpath.basename(rel)
         for signal in SIGNAL_FILES:
-            if path.name == signal:
+            if name == signal:
                 signals[signal] = True
 
     fingerprint = hashlib.sha256(
@@ -210,11 +201,11 @@ def extract_facts(project: Project, docs_dir: Path = DOCS_DIR) -> Dict:
         "root_docs": [rel for rel, _ in entries if "/" not in rel][:15],
     }
 
-    readme = _find_readme(corpus_dir)
+    readme = _find_readme(pages)
     if readme is not None:
-        fm, body = _split_frontmatter(readme.read_text(encoding="utf-8", errors="replace"))
+        fm, body = pages[readme].meta, pages[readme].body
         facts["identity"] = {
-            "readme": readme.relative_to(corpus_dir).as_posix(),
+            "readme": readme,
             "title": _extract_title(fm, body, project.name),
             "summary": _extract_summary(body),
             "headings": re.findall(r"^##\s+(.+)$", body, re.MULTILINE)[:10],
@@ -224,10 +215,10 @@ def extract_facts(project: Project, docs_dir: Path = DOCS_DIR) -> Dict:
     ranked = sorted(entries, key=lambda item: item[1], reverse=True)
     key_docs: List[str] = []
     if readme is not None:
-        key_docs.append(readme.relative_to(corpus_dir).as_posix())
+        key_docs.append(readme)
     for signal in SIGNAL_FILES:
         rel = signal
-        if signals[signal] and rel not in key_docs and (corpus_dir / rel).is_file():
+        if signals[signal] and rel not in key_docs and rel in pages:
             key_docs.append(rel)
     for rel, size in ranked:
         if len(key_docs) >= 8:

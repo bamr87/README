@@ -10,6 +10,10 @@ shows, so the two can never drift.
 `brain` comes before `navigate` so its notes get sidebar entries, and `graph`
 comes last so it covers every note the build wrote.
 
+One page store (pages.py) holds docs/ for the whole build. It is refreshed
+before each stage that reads it, so a stage sees what the stages and hooks
+before it wrote, and a page that did not change is read and parsed once.
+
 Model-written prose comes from the completion cache (ai_cache.py) whenever
 its input is unchanged, so the build-wide `enrichment` the index and the
 manifest record describes the cards as written, not the provider of this
@@ -30,6 +34,7 @@ from .extractor import attach_nav_facts, extract_facts
 from .hooks import run_hooks
 from .indexer import build_index, write_index
 from .navigator import navigate
+from .pages import PageStore
 from .registry import Registry, load_registry, sync_kilocodeignore, sync_repos_txt
 from .synthesizer import build_card
 from . import screen
@@ -73,7 +78,9 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
         changed = sync_kilocodeignore(registry)
         print(f"[sync] .kilocodeignore {'regenerated' if changed else 'up to date'}")
 
-    facts_by_name = {project.name: extract_facts(project) for project in registry.active()}
+    store = PageStore()
+    facts_by_name = {project.name: extract_facts(project, store=store)
+                     for project in registry.active()}
     corpus = {
         "pages": sum((f.get("rollups") or {}).get("indexed_documents", 0)
                      for f in facts_by_name.values()),
@@ -84,12 +91,14 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
           f"{corpus['pages']} pages, {corpus['words']} words")
     hooks("post_extract")
 
-    brain = generate_brain(registry, ai=provider)
+    brain = generate_brain(registry, ai=provider, store=store)   # refreshes it first
     print(f"[brain] {brain['concepts']} concepts ({brain['stubs']} stubs), "
           f"{brain['projects']} project notes, {brain['ai_summaries']} AI summaries")
     hooks("post_brain")
 
-    fleet_nav = navigate(registry, write_mkdocs=update_nav, write_browse=update_nav)
+    store.refresh()
+    fleet_nav = navigate(registry, write_mkdocs=update_nav, write_browse=update_nav,
+                         store=store)
     for name, facts in facts_by_name.items():
         attach_nav_facts(facts, fleet_nav["projects"].get(name))
     print(f"[navigate] {fleet_nav['counts']['pages']} pages across "
@@ -139,10 +148,13 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     print(f"[index] {len(index['terms'])} terms across {len(index['documents'])} documents")
     hooks("post_index")
 
-    graph = build_graph(scan()[0])
+    store.refresh()
+    graph = build_graph(scan(store=store)[0])
     write_graph(graph)
     print(f"[graph] {graph['counts']['notes']} notes, {graph['counts']['edges']} edges, "
           f"{graph['counts']['unresolved']} unresolved targets")
+    print(f"[pages] {len(store)} pages, {store.reads} file reads "
+          f"(each page once, plus the ones this build wrote)")
 
     for identity, row in usage().items():
         print(f"[ai] {identity}: {row['calls']} call(s), {row['tokens_in']} tokens in, "

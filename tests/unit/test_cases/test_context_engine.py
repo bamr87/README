@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -302,6 +303,182 @@ class TestExtractor(ContextEngineFixture):
         self.assertEqual(facts["rollups"], {})
 
 
+class TestFrontMatter(unittest.TestCase):
+    """pages.parse_front_matter: the one reading of a page's `---` block."""
+
+    def parse(self, text):
+        from scripts.context_engine.pages import parse_front_matter
+        return parse_front_matter(text)
+
+    def test_a_mapping_is_front_matter_and_the_body_follows_the_fence(self):
+        front = self.parse("---\ntitle: T\ntags: [a]\n---\n# T\n")
+        self.assertEqual(front.meta, {"title": "T", "tags": ["a"]})
+        self.assertEqual("---\ntitle: T\ntags: [a]\n---\n# T\n"[front.body_start:], "# T\n")
+        self.assertEqual(front.error, "")
+
+    def test_a_dashed_value_does_not_end_the_block(self):
+        # The pages the retired corpus index misread: a value of `'---'`.
+        front = self.parse("---\ntitle: T\ndescription: '---'\n---\nbody\n")
+        self.assertEqual(front.meta, {"title": "T", "description": "---"})
+
+    def test_fences_may_carry_spaces_and_the_block_may_end_the_text(self):
+        self.assertEqual(self.parse("---  \ntitle: T\n--- \nbody").meta, {"title": "T"})
+        text = "---\ntitle: T\n---"
+        front = self.parse(text)
+        self.assertEqual((front.meta, front.body_start), ({"title": "T"}, len(text)))
+
+    def test_an_empty_or_comment_only_block_is_front_matter_without_keys(self):
+        for text in ("---\n---\nbody\n", "---\n# a comment\n---\nbody\n"):
+            front = self.parse(text)
+            self.assertEqual((front.meta, text[front.body_start:], front.error),
+                             ({}, "body\n", ""), text)
+
+    def test_a_block_that_is_not_a_mapping_stays_in_the_body(self):
+        cases = {"---\nbad: [\n---\n# T\n": "invalid YAML",
+                 "---\n- a\n- b\n---\n# T\n": "not a mapping: list",
+                 "---\njust words\n---\n# T\n": "not a mapping: str",
+                 "---\nwhen: 2024-13-45\n---\n# T\n": "invalid YAML"}
+        for text, reason in cases.items():
+            front = self.parse(text)
+            self.assertEqual((front.meta, front.body_start), ({}, 0), text)
+            self.assertTrue(front.error.startswith(reason), front.error)
+            self.assertIsNotNone(front.block)
+
+    def test_no_fences_means_no_block(self):
+        for text in ("# T\n", "--- not a fence\ntitle: T\n---\n", "\ufeff---\ntitle: T\n---\n"):
+            front = self.parse(text)
+            self.assertEqual((front.meta, front.body_start, front.block), ({}, 0, None), text)
+
+    def test_every_block_parses_as_safe_load_parses_it(self):
+        # libyaml refuses JSON-style surrogate escapes; the pure-Python loader
+        # takes them, so the one parser does too, with or without libyaml.
+        import yaml
+        block = 'title: "\\ud83d\\udc4b Hi"\nn: 1'
+        self.assertEqual(self.parse(f"---\n{block}\n---\n").meta, yaml.safe_load(block))
+
+    def test_split_front_matter_returns_the_mapping_and_the_body(self):
+        from scripts.context_engine.pages import split_front_matter
+        self.assertEqual(split_front_matter("---\na: 1\n---\nbody\n"), ({"a": 1}, "body\n"))
+        self.assertEqual(split_front_matter("---\nbad: [\n---\n"), ({}, "---\nbad: [\n---\n"))
+
+
+class TestPageStore(unittest.TestCase):
+    """pages.PageStore: docs/ read once, then only what changed."""
+
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.root, ignore_errors=True)
+
+    def write(self, rel, text, age_s=60):
+        """A page last modified `age_s` seconds ago (0: just now)."""
+        path = self.root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+        if age_s:
+            when = time.time_ns() - age_s * 1_000_000_000
+            os.utime(path, ns=(when, when))
+        return path
+
+    def store(self, **kwargs):
+        from scripts.context_engine.pages import PageStore
+        return PageStore(self.root, **kwargs)
+
+    def test_text_is_what_read_text_returns_and_size_is_on_disk(self):
+        from scripts.context_engine.pages import decode
+        raw = b"\xef\xbb\xbfa\r\nb\rc\n\xff end\n"
+        (self.root / "p.md").write_bytes(raw)
+        page = self.store().get("p.md")
+        self.assertEqual(page.text, (self.root / "p.md").read_text(encoding="utf-8",
+                                                                  errors="replace"))
+        self.assertEqual(page.text, decode(raw))
+        self.assertEqual(page.size, len(raw))
+
+    def test_pages_come_folder_by_folder_like_a_sorted_walk(self):
+        for rel in ("a-b/c.md", "a/b.md", "a/z/y.md", "b.md", "a.md"):
+            self.write(rel, "x\n")
+        self.assertEqual([p.path for p in self.store()],
+                         [p.relative_to(self.root).as_posix()
+                          for p in sorted(self.root.rglob("*.md"))])
+        self.assertEqual([p.path for p in self.store()],
+                         ["a/b.md", "a/z/y.md", "a-b/c.md", "a.md", "b.md"])
+
+    def test_under_and_scope_keep_to_one_folder(self):
+        self.write("alpha/a.md", "a\n")
+        self.write("alpha/sub/b.md", "b\n")
+        self.write("alphabet/c.md", "c\n")
+        self.write("top.md", "t\n")
+        store = self.store()
+        self.assertEqual([p.path for p in store.pages("alpha")], ["alpha/a.md", "alpha/sub/b.md"])
+        scoped = self.store(scope="alpha")
+        self.assertEqual([p.path for p in scoped], ["alpha/a.md", "alpha/sub/b.md"])
+        self.assertEqual(scoped.reads, 2)
+
+    def test_only_markdown_files_are_pages(self):
+        self.write("a.md", "a\n")
+        (self.root / "folder.md").mkdir()
+        self.write("notes.txt", "n\n")
+        self.assertEqual([p.path for p in self.store()], ["a.md"])
+
+    def test_a_refresh_reads_only_what_changed(self):
+        self.write("same.md", "---\ntitle: Same\n---\nbody\n")
+        self.write("edit.md", "one\n")
+        self.write("gone.md", "bye\n")
+        store = self.store()
+        same = store.get("same.md")
+        self.assertEqual(same.meta, {"title": "Same"})
+        self.assertEqual(store.reads, 3)
+        self.write("edit.md", "two, longer\n")
+        (self.root / "gone.md").unlink()
+        self.write("new.md", "hello\n")
+        self.assertEqual(store.refresh(), 2)              # edit.md and new.md
+        self.assertIs(store.get("same.md"), same)          # neither read nor parsed again
+        self.assertEqual(store.get("edit.md").text, "two, longer\n")
+        self.assertNotIn("gone.md", store)
+        self.assertEqual(sorted(p.path for p in store), ["edit.md", "new.md", "same.md"])
+
+    def test_a_page_read_just_after_it_was_written_is_read_again(self):
+        # On a filesystem that keeps whole seconds, a same-size rewrite in the
+        # same second leaves size and mtime as they were.
+        path = self.write("racy.md", "aaaa\n", age_s=0)
+        store = self.store()
+        stamp = path.stat().st_mtime_ns
+        path.write_text("bbbb\n", encoding="utf-8")
+        os.utime(path, ns=(stamp, stamp))
+        store.refresh()
+        self.assertEqual(store.get("racy.md").text, "bbbb\n")
+
+    def test_an_unchanged_page_reread_keeps_its_parse(self):
+        self.write("fresh.md", "---\na: 1\n---\n", age_s=0)
+        store = self.store()
+        page = store.get("fresh.md")
+        page.meta
+        self.assertEqual(store.refresh(), 1)              # inside the window: read again
+        self.assertIs(store.get("fresh.md"), page)
+
+
+class TestStagesReadTheStore(ContextEngineFixture):
+    """With a store, the extractor, the vault and the navigator read it, not the disk."""
+
+    def test_each_stage_reads_the_pages_the_store_holds(self):
+        from scripts.context_engine import vault
+        from scripts.context_engine.pages import PageStore
+        store = PageStore(self.docs_dir)
+        reads = store.reads
+        # Change the disk behind the store's back: the stages must not see it.
+        (self.docs_dir / "alpha" / "README.md").write_text(
+            "---\ntitle: Changed On Disk\n---\n\n# Changed\n", encoding="utf-8")
+        facts = extractor.extract_facts(self.registry.get("alpha"), store=store)
+        self.assertEqual(facts["identity"]["title"], "Alpha Tools")
+        notes, _ = vault.scan(store=store)
+        self.assertEqual(notes["alpha/README.md"].title, "Alpha Tools")
+        fleet = navigator.build_fleet_nav(self.registry, store=store)
+        self.assertEqual(fleet["projects"]["alpha"]["title"], "Alpha Tools")
+        self.assertEqual(store.reads, reads)
+        store.refresh()
+        notes, _ = vault.scan(store=store)
+        self.assertEqual(notes["alpha/README.md"].title, "Changed On Disk")
+
+
 class TestNavigator(ContextEngineFixture):
     """The navigation layer: folder hierarchy + registry contract -> sidebar."""
 
@@ -322,6 +499,15 @@ class TestNavigator(ContextEngineFixture):
 
     def _titles(self, node):
         return [child["title"] for child in node.get("children") or []]
+
+    def test_a_long_front_matter_still_names_its_page(self):
+        # The navigator used to read an 8 KB head: past it, a page fell back
+        # to its file name (`Index` for lifehacker.dev's IT Alphabet book).
+        (self.docs_dir / "alpha" / "guides" / "long.md").write_text(
+            "---\ntitle: The Long One\nblurb: " + "word " * 3000 + "\n---\n\nBody.\n",
+            encoding="utf-8")
+        guides = next(c for c in self._nav()["tree"]["children"] if c.get("rel") == "guides")
+        self.assertIn("The Long One", self._titles(guides))
 
     def test_registry_navigation_contract_parses(self):
         alpha = self.registry.get("alpha")
@@ -795,7 +981,7 @@ class TestInjectionScreen(ContextEngineFixture):
         import io
         from contextlib import redirect_stderr, redirect_stdout
         from unittest.mock import patch
-        from scripts.context_engine import builder, cli, config, vault
+        from scripts.context_engine import builder, cli, config, pages, vault
         context = self.tmp / "context"
         index_dir = context / "index"
         out, err = io.StringIO(), io.StringIO()
@@ -804,15 +990,14 @@ class TestInjectionScreen(ContextEngineFixture):
                 load_registry=lambda: self.alpha_only,
                 sync_repos_txt=lambda registry: False,
                 sync_kilocodeignore=lambda registry: False,
-                extract_facts=lambda project: extractor.extract_facts(
-                    project, docs_dir=self.docs_dir),
-                navigate=lambda registry, **_: navigator.build_fleet_nav(
-                    registry, docs_dir=self.docs_dir),
+                # The build's one page store reads the fixture corpus.
+                PageStore=lambda: pages.PageStore(self.docs_dir),
+                navigate=lambda registry, store=None, **_: navigator.build_fleet_nav(
+                    registry, store=store),
                 # The brain and the graph write into docs/ and context/vault/;
                 # keep them in the fixture too.
-                generate_brain=lambda registry, ai=None: {
+                generate_brain=lambda registry, ai=None, store=None: {
                     "concepts": 0, "stubs": 0, "projects": 0, "ai_summaries": 0},
-                scan=lambda: vault.scan(self.docs_dir),
                 write_graph=lambda graph: vault.write_graph(
                     graph, context / "vault" / "graph.json")), \
                 patch.multiple(assembler, CONTEXT_DIR=context,

@@ -155,7 +155,7 @@ Undo: close the pull request and delete the branch. A Qdrant collection from a r
 | Store | Backup | Restore | Retention |
 | --- | --- | --- | --- |
 | Everything committed: corpus, pyramid, navigation, enrichment caches | git and GitHub | `git checkout` | history |
-| `.cache/` (clones, and the planned page store and section index) | none: rebuilt | `collect`, `build` | delete freely |
+| `.cache/` (clones, and the planned chunk store and section index) | none: rebuilt | `collect`, `build` | delete freely |
 | The Qdrant collection (planned) | none: rebuilt from chunks | the next processing run | replaced on every run |
 | Wiki.js and its Postgres volumes (legacy) | `scripts/wiki-manage.sh backup` writes `backups/wiki-backup-<time>.{sql,-data.tar.gz,-config.tar.gz}` | `scripts/wiki-manage.sh restore backups/<file>.sql` | the maintainer's; `backups/` holds a copy of `.env` and is not committed |
 

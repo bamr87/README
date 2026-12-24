@@ -6,7 +6,6 @@ the MCP server (mcp/server.py). Purely read-only: it never rebuilds.
 """
 
 import json
-import re
 from pathlib import Path
 from typing import Dict, List, Optional
 
@@ -16,14 +15,11 @@ from .config import (
     NAV_FLEET_PATH, ROOT, SECRET_SCREEN_PATH, SOURCES_DIR,
 )
 from . import features as _features
+from .pages import read_page
 from .vault import Resolver, notes_from_graph
 
 # get_doc returns at most this many characters of a page body by default.
 DOC_MAX_CHARS = 20000
-
-# A leading YAML front matter block: `---` lines around it, the corpus contract.
-_FRONT_MATTER = re.compile(r"\A---[ \t]*\r?\n(?:.*?\r?\n)?---[ \t]*(?:\r?\n|\Z)",
-                           re.DOTALL)
 
 
 class ContextMissing(RuntimeError):
@@ -135,8 +131,7 @@ def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
     """
     target = _corpus_page(path)
     rel = target.relative_to(DOCS_DIR).as_posix()
-    body = _FRONT_MATTER.sub("", target.read_text(encoding="utf-8", errors="replace"),
-                             count=1).lstrip("\r\n")
+    body = read_page(target).body.lstrip("\n")
     total = len(body)
     limit = max(1, int(max_chars))
     truncated = total > limit
