@@ -22,6 +22,10 @@ lines = [
     f"- Projects: {manifest.get('project_count')}",
     f"- Corpus: {(manifest.get('corpus') or {}).get('pages', 'n/a')} pages,"
     f" {(manifest.get('corpus') or {}).get('words', 'n/a')} words",
+    (f"- Section index: {sections['sections']} sections of {sections['pages']} pages,"
+     f" fingerprint `{sections['fingerprint']}` (`.cache/knowledge.db`, not committed)"
+     if (sections := manifest.get("sections") or {}).get("fingerprint")
+     else "- Section index: not built"),
     "",
     "| Project | corpus fingerprint |",
     "|---|---|",

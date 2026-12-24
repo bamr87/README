@@ -108,6 +108,8 @@ scripts/
 │   ├── navigator.py        # Corpus + navigation contract -> context/nav/, nav.yml, docs/browse/
 │   ├── synthesizer.py      # Facts -> project cards (L1)
 │   ├── assembler.py        # Apex README, AUTO span, site index (L0)
+│   ├── chunk.py            # Pages -> sections at H1-H3 (breadcrumb, anchor, doc_type, tier, commit)
+│   ├── sections.py         # Section index: SQLite FTS5 + BM25 in .cache/knowledge.db
 │   ├── indexer.py          # Query index + freshness manifest
 │   ├── query.py            # Read-side API (shared by CLI and MCP)
 │   ├── ai.py               # Provider-agnostic enrichment (Anthropic/xAI/local/mock)
@@ -453,6 +455,8 @@ python3 scripts/generate_docs_report.py
 
 **Page store** (`pages.py`): `build` opens one `PageStore` over `docs/` and refreshes it before each stage that reads the corpus (extract, brain, navigate, graph). A refresh lists the tree and re-reads only the pages whose size or modification time moved, or that were read within two seconds of being written (a filesystem that keeps whole seconds cannot show a second change inside that window), so every stage sees what the stages and hooks before it wrote while a page nobody changed is read and parsed once. The build's last line says so: `[pages] 8890 pages, 9266 file reads`. A page's text is what `Path.read_text(encoding="utf-8", errors="replace")` gives. `parse_front_matter` is the one reading of a page's `---` block, for the engine and for `check_frontmatter.py`, `mkdocs_quality_report.py` and `fix_frontmatter_icons.py`: the block ends at the first line that is `---` alone, a value of `'---'` does not end it, a block that is not a YAML mapping is not front matter and stays in the body (its `error` says why), and an empty block is front matter with no keys. It parses with libyaml and falls back to the pure-Python loader when libyaml refuses a block, so a page reads as `yaml.safe_load` reads it on any machine. Readers given no store (the CLI, `navcheck`, tests) open their own.
 
+**Section index** (`chunk.py`, `sections.py`; ADR 0005 P2, ADR 0003 K1): after `assemble`, `build` cuts every page of the registered corpora, plus this repository's own records (`docs/README.md`, the constitution, `adr/`, `amendments/`), into sections. A heading at a `processing.chunk.split_at` level (H1–H3) starts one; a longer one is cut at paragraph breaks to `max_chars` (2,400), and one shorter than `min_chars` (120) joins the section before it. Headings inside fenced code are text. Each section carries its page, its heading's anchor as the site renders it (Python-Markdown's slugs; on 400 sampled pages, 3,592 of 3,594 anchors exist on the rendered page), a breadcrumb, a document type (`agents`, `readme`, `docs`, `adr`, `page`, `post`, `quest`, `changelog`, from where the page sits), a tier (`authored`, or `derived` under `_derived/`) and the commit collect crawled it at. They go into one SQLite FTS5 table (`porter unicode61` tokenizer) in `.cache/knowledge.db`, written whole to a temporary file and renamed, never committed: 74,044 sections of 8,586 pages, 164 MB, about 5 s. A query's words become quoted phrases ORed together (`release-please` matches the two words side by side; FTS5 syntax in a query is only text), common English words drop out, and ranking is BM25 weighted 5/3/2/1 over title, heading trail, path and text, times a document-type prior (agents 1.6, readme 1.5, docs 1.2 … changelog 0.5). Each section answers once, by its best part. The manifest records the index's fingerprint, so `status` and MCP `context_status` say whether the local index matches the build that wrote the committed pyramid. `query --scope corpus|all [--project P] [--doc-type T]` and MCP `search_context` read it read-only; the default scope stays `cards`.
+
 **Rollups**: the extractor reads every page of a project in the same pass that lists them, and counts its words, front-matter tags and fenced-code languages into `facts.rollups`. There is no separate corpus index: `scripts/generate_docs_index.py` and the 25 MB `docs/docs_index.json` it committed were folded in here (ADR 0005 R2), and `get_doc` serves any Markdown page inside `docs/` instead of only the pages that index listed.
 
 **Usage**:
@@ -461,6 +465,7 @@ python3 -m scripts.context_engine build            # full rebuild (heuristic wit
 python3 -m scripts.context_engine build --ai off   # force-disable AI enrichment
 python3 -m scripts.context_engine sync             # _data/projects.yml -> repos.txt, .kilocodeignore
 python3 -m scripts.context_engine query mcp agent  # search the pyramid
+python3 -m scripts.context_engine query release-please --scope corpus   # search the corpus by section
 python3 -m scripts.context_engine card bashcrawl   # print one project card
 python3 -m scripts.context_engine facts bashcrawl  # print one fact sheet (JSON)
 python3 -m scripts.context_engine nav              # list every navigable corpus

@@ -25,12 +25,12 @@ Any other MCP client can launch it the same way (command `python3`, args `mcp/se
 |---|---|---|
 | `list_projects` | — | Fleet roster with kind, status, corpus size, context paths |
 | `get_project` | `name` | The project's card (markdown) + facts (JSON), fenced as untrusted upstream data, then their provenance (JSON) |
-| `search_context` | `query`, `limit?` | Ranked matches across cards/facts/apex, with pointers into `docs/`; each row has a `provenance` object, and an upstream row's `title` and `summary` are fenced |
+| `search_context` | `query`, `limit?`, `scope?`, `project?`, `doc_type?` | `scope: cards` (default): ranked matches across cards/facts/apex, with pointers into `docs/`. `scope: corpus`: the corpus sections that answer (`.cache/knowledge.db`, built by `build`), each with its page `path`, heading `anchor`, `breadcrumb`, `doc_type`, `tier` and a `snippet` with the matched words in `**bold**`; read the page with `get_doc`. `scope: all`: both, fused by reciprocal rank. `project` keeps one project's rows, `doc_type` one kind of section. Each row has a `provenance` object (a section's `commit` is the one its text was crawled at); an upstream row's `title`, `summary`, `heading`, `breadcrumb` and `snippet` are fenced. Without a built index, `corpus` and `all` answer with an error that says to run `build` |
 | `get_readme` | — | The consolidated fleet README (L0 apex), each project's section fenced as untrusted data from that project's repo |
 | `get_nav` | `name?`, `depth?`, `flat?` | A corpus's published section/page hierarchy — omit `name` to list every navigable corpus, `flat: true` for every page with its breadcrumb; a corpus's answer has a `provenance` object |
 | `get_doc` | `path`, `max_chars?` | One Markdown page of the `docs/` corpus: its body without front matter, headed by `project · repo · path`, an upstream page's body fenced, truncated at `max_chars` (default 20000) with a `[truncated: N of M characters]` note after the fence |
 | `get_schema` | `path?` | A `SCHEMA.md` from the structure pyramid (default: root) |
-| `context_status` | — | Freshness manifest: generation time, enrichment, fingerprints, plus `projects`: each project's `enrichment` and `screen` result |
+| `context_status` | — | Freshness manifest: generation time, enrichment, fingerprints, plus `projects`: each project's `enrichment` and `screen` result, and `section_index`: whether `.cache/knowledge.db` is present, its counts, and `stale: true` when it was built from another corpus than the committed manifest records |
 | `get_note` | `target` | One vault note with its text, backlinks and outgoing links; takes a path, title or alias |
 | `get_neighbours` | `target`, `depth?` | Notes within `depth` links of a note, in either direction |
 | `get_hot` | — | The hot cache: recent changes, most linked pages, cross-repository concepts |

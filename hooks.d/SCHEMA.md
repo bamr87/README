@@ -20,8 +20,8 @@ coverage: listed
   Their output is secret-screened before it is logged.
 - Failures are reported but non-fatal; set `CONTEXT_HOOKS_STRICT=1` to make
   a failing hook abort the build.
-- Stages: `pre_build`, `post_extract`, `post_brain`, `post_navigate`, `post_synthesize`, `post_assemble`,
-  `post_index`, `post_build`.
+- Stages: `post_collect` (fired by `collect`), `pre_build`, `post_extract`, `post_brain`, `post_navigate`,
+  `post_synthesize`, `post_assemble`, `post_chunk`, `post_index`, `post_build`.
 
 ## Structure
 
