@@ -42,15 +42,19 @@ BRAIN_DIR = DOCS_DIR / "brain"              # generated second-brain notes
 NOTES_DIR = ROOT / "notes"                  # hand and agent-written notes (the only source)
 OBSIDIAN_DIR = DOCS_DIR / ".obsidian"       # vault settings for the Obsidian app
 CACHE_DIR = ROOT / ".cache" / "collect"     # shallow clones kept between crawls
+# The section index (chunk + FTS5, ADR 0005 P2): a build artifact, never committed.
+KNOWLEDGE_DB_PATH = ROOT / ".cache" / "knowledge.db"
 
 HOOKS_DIR = ROOT / "hooks.d"
 HOOK_STAGES = (
+    "post_collect",     # after `collect` writes docs/ (its own command, not `build`)
     "pre_build",
     "post_extract",
     "post_brain",
     "post_navigate",
     "post_synthesize",
     "post_assemble",
+    "post_chunk",       # after the section index is written
     "post_index",
     "post_build",
 )

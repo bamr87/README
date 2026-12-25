@@ -14,6 +14,10 @@ One page store (pages.py) holds docs/ for the whole build. It is refreshed
 before each stage that reads it, so a stage sees what the stages and hooks
 before it wrote, and a page that did not change is read and parsed once.
 
+`chunk` comes after `assemble`: it cuts the corpus into sections and writes
+the section index (`.cache/knowledge.db`, never committed), whose
+fingerprint the manifest then records.
+
 Model-written prose comes from the completion cache (ai_cache.py) whenever
 its input is unchanged, so the build-wide `enrichment` the index and the
 manifest record describes the cards as written, not the provider of this
@@ -37,7 +41,9 @@ from .navigator import navigate
 from .pages import PageStore
 from .registry import Registry, load_registry, sync_kilocodeignore, sync_repos_txt
 from .synthesizer import build_card
-from . import screen
+from . import config, screen
+from . import sections as section_index
+from .chunk import chunk_corpus, crawled_commits
 from .vault import build_graph, scan, write_graph
 
 # The `enrichment:` line of a card's frontmatter (synthesizer.build_card).
@@ -51,6 +57,21 @@ def _content_enrichment(project_enrichment: Dict[str, str]) -> str:
     if not providers:
         return "heuristic"
     return providers[0] if len(providers) == 1 else "ai:mixed"
+
+
+def _index_sections(registry: Registry, store: PageStore) -> Dict:
+    """Chunk the corpus and write the section index; what the manifest records."""
+    path = config.KNOWLEDGE_DB_PATH
+    found = chunk_corpus(store, registry, crawled_commits(config.COLLECT_MANIFEST_PATH))
+    try:
+        summary = section_index.build(found, registry.processing.chunk, path)
+    except section_index.SectionsUnavailable as exc:
+        print(f"[sections] skipped: {exc}")
+        return {"present": False}
+    size = path.stat().st_size / 1_000_000
+    print(f"[sections] {summary['sections']} sections of {summary['pages']} pages "
+          f"-> {path.relative_to(path.parents[1])} ({size:.0f} MB)")
+    return summary
 
 
 def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
@@ -141,10 +162,14 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     print("[assemble] context/ tree written")
     hooks("post_assemble")
 
+    store.refresh()
+    sections = _index_sections(registry, store)
+    hooks("post_chunk")
+
     index = build_index(registry, facts_by_name, cards, apex_md, written,
                         fleet_nav=fleet_nav)
     write_index(index, corpus=corpus, fleet_nav=fleet_nav, quarantined=quarantined,
-                project_enrichment=project_enrichment)
+                project_enrichment=project_enrichment, sections=sections)
     print(f"[index] {len(index['terms'])} terms across {len(index['documents'])} documents")
     hooks("post_index")
 

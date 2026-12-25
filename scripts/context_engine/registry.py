@@ -20,7 +20,7 @@ anything else fails with the project's name before `sync` writes repos.txt.
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 import yaml
 
@@ -149,11 +149,44 @@ class BrainConfig:
 PROCESSING_ROLES = ("chat", "embed", "rerank", "vision")
 
 
+@dataclass(frozen=True)
+class ChunkRules:
+    """How pages are cut into sections (`processing.chunk`; chunk.py)."""
+
+    split_at: Tuple[int, ...] = (1, 2, 3)    # heading levels that start a section
+    max_chars: int = 2400                    # the hub code index's cap
+    min_chars: int = 120                     # shorter sections join the one before
+
+
 @dataclass
 class ProcessingConfig:
     """How the processing plane runs (`processing:` in the registry; ADR 0005 § 5)."""
 
     roles: Dict[str, str] = field(default_factory=dict)
+    chunk: ChunkRules = field(default_factory=ChunkRules)
+
+
+def _parse_chunk(raw: Any) -> ChunkRules:
+    if raw is None:
+        return ChunkRules()
+    if not isinstance(raw, dict):
+        raise RegistryError("`processing.chunk` must be a mapping")
+    defaults = ChunkRules()
+    split_at = raw.get("split_at", list(defaults.split_at))
+    if (not isinstance(split_at, list) or not split_at
+            or not all(isinstance(level, int) and not isinstance(level, bool)
+                       and 1 <= level <= 6 for level in split_at)):
+        raise RegistryError("`processing.chunk.split_at` must list heading levels 1-6")
+    sizes = {}
+    for key in ("max_chars", "min_chars"):
+        value = raw.get(key, getattr(defaults, key))
+        if not isinstance(value, int) or isinstance(value, bool) or value < 0:
+            raise RegistryError(f"`processing.chunk.{key}` must be a whole number")
+        sizes[key] = value
+    if sizes["max_chars"] < 200 or sizes["min_chars"] >= sizes["max_chars"]:
+        raise RegistryError("`processing.chunk`: max_chars must be at least 200 "
+                            "and larger than min_chars")
+    return ChunkRules(split_at=tuple(sorted(set(split_at))), **sizes)
 
 
 def _parse_processing(raw: Any) -> ProcessingConfig:
@@ -172,6 +205,7 @@ def _parse_processing(raw: Any) -> ProcessingConfig:
         if not isinstance(model, str) or not model.strip():
             raise RegistryError(f"`processing.roles.{role}` must name a model")
         config.roles[str(role)] = model.strip()
+    config.chunk = _parse_chunk(raw.get("chunk"))
     return config
 
 

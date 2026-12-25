@@ -125,11 +125,14 @@ def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
 def write_index(index: Dict, corpus: Optional[Dict[str, int]] = None,
                 fleet_nav: Optional[Dict] = None,
                 quarantined: Optional[Dict[str, List[str]]] = None,
-                project_enrichment: Optional[Dict[str, str]] = None) -> None:
+                project_enrichment: Optional[Dict[str, str]] = None,
+                sections: Optional[Dict] = None) -> None:
     """
     Write the query index and the freshness manifest. `corpus` is the
     registered projects' page and word totals from their rollups (the
-    manifest's `corpus`). `quarantined` maps a
+    manifest's `corpus`). `sections` is what the section index was built
+    from (its fingerprint and counts; sections.build), so a reader can tell
+    whether its local `.cache/knowledge.db` matches. `quarantined` maps a
     project (or `apex`) to the injection screen's hits; the manifest carries
     it only when there are any, so a clean build stays diff-stable.
     `project_enrichment` maps each project to how its card was enriched
@@ -151,6 +154,7 @@ def write_index(index: Dict, corpus: Optional[Dict[str, int]] = None,
         "fingerprints": {name: info.get("fingerprint")
                          for name, info in index["projects"].items()},
         "corpus": dict(corpus or {}),
+        "sections": dict(sections or {"present": False}),
         "navigation": {
             "pages": (fleet_nav or {}).get("counts", {}).get("pages", 0),
             "corpora": (fleet_nav or {}).get("counts", {}).get("projects", 0),

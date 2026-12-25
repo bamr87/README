@@ -564,7 +564,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 
 | PR | Change | Exit criterion |
 |---|---|---|
-| 4.1 | MCP v2 tools, resources and prompts; corpus search with snippets through `query.py` | MCP test suite covers every tool |
+| 4.1 | MCP v2 tools, resources and prompts; corpus search with snippets through `query.py` | MCP test suite covers every tool. **Shipped (partial), ADR 0005 P2:** corpus search by section with snippets, `search_context` `scope` (`cards`, `corpus`, `all`), `project` and `doc_type`; the other v2 tools are not done |
 | 4.2 | `llms.txt`, `llms-full.txt`, context packs, badges, feed; site reports section and home-page health table | Files served from Pages; a fleet README can embed a badge |
 | 4.3 | Retire the Wiki.js stack (Decision 3) | Root listing shrinks by five entries |
 

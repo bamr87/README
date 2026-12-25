@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:36:21+00:00",
+  "generated_at": "2026-12-24T04:38:59+00:00",
   "engine_version": "1.0.0",
   "enrichment": "ai:local",
   "project_enrichment": {
@@ -62,6 +62,12 @@
   "corpus": {
     "pages": 8653,
     "words": 9394564
+  },
+  "sections": {
+    "schema_version": 1,
+    "fingerprint": "90afe3909d6ef8ad",
+    "sections": 74044,
+    "pages": 8586
   },
   "navigation": {
     "pages": 8844,

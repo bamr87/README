@@ -14,7 +14,9 @@ from .config import (
     FACTS_DIR, GRAPH_PATH, MANIFEST_PATH, NAV_DIR,
     NAV_FLEET_PATH, ROOT, SECRET_SCREEN_PATH, SOURCES_DIR,
 )
+from . import config as _config
 from . import features as _features
+from . import sections as _sections
 from .pages import read_page
 from .vault import Resolver, notes_from_graph
 
@@ -235,10 +237,14 @@ def with_provenance(results: List[Dict], manifest: Optional[Dict] = None,
         manifest = _json_or_empty(MANIFEST_PATH)
     if index is None:
         index = _json_or_empty(CONTEXT_INDEX_PATH)
-    return [{**row, "provenance": provenance(row.get("project"),
-                                             row.get("path") or row.get("id"),
-                                             manifest, index)}
-            for row in results]
+    rows = []
+    for row in results:
+        source = provenance(row.get("project"), row.get("path") or row.get("id"),
+                            manifest, index)
+        if row.get("type") == "section" and row.get("commit") and row.get("project"):
+            source["commit"] = row["commit"]    # the commit its text was crawled at
+        rows.append({**row, "provenance": source})
+    return rows
 
 
 def project_status(manifest: Optional[Dict] = None) -> Dict[str, Dict]:
@@ -316,6 +322,56 @@ def search(terms: List[str], index: Optional[Dict] = None, limit: int = 10) -> L
             "key_docs": doc.get("key_docs", [])[:5],
         })
     return results
+
+
+SCOPES = ("cards", "corpus", "all")
+
+
+def search_sections(terms: List[str], project: Optional[str] = None,
+                    doc_type: Optional[str] = None, limit: int = 10) -> List[Dict]:
+    """The corpus sections that best answer `terms` (sections.py), best first."""
+    try:
+        return _sections.search(" ".join(terms), _config.KNOWLEDGE_DB_PATH,
+                                project=project, doc_type=doc_type, limit=limit)
+    except _sections.SectionsUnavailable as exc:
+        raise ContextMissing(str(exc)) from exc
+
+
+def search_scoped(terms: List[str], scope: str = "cards", project: Optional[str] = None,
+                  doc_type: Optional[str] = None, limit: int = 10,
+                  index: Optional[Dict] = None) -> List[Dict]:
+    """
+    `cards`: the pyramid (cards, apex, navigation), as `search`. `corpus`: the
+    section index. `all`: both, merged by reciprocal rank fusion. `project`
+    keeps one project's rows; `doc_type` applies to sections only.
+    """
+    if scope not in SCOPES:
+        raise ValueError(f"unknown scope {scope!r} (known: {', '.join(SCOPES)})")
+    cards: List[Dict] = []
+    if scope in ("cards", "all"):
+        cards = search(terms, index=index, limit=limit if project is None else 200)
+        if project is not None:
+            cards = [row for row in cards if row.get("project") == project]
+        cards = cards[:limit]
+    if scope == "cards":
+        return cards
+    found = search_sections(terms, project=project, doc_type=doc_type, limit=limit)
+    return found if scope == "corpus" else _sections.merge(cards, found, limit)
+
+
+def sections_status(manifest: Optional[Dict] = None) -> Dict:
+    """
+    The local section index against the build that wrote the committed
+    manifest: `stale` when its fingerprint differs (pull, then rebuild).
+    """
+    if manifest is None:
+        manifest = _json_or_empty(MANIFEST_PATH)
+    local = _sections.status(_config.KNOWLEDGE_DB_PATH)
+    built = manifest.get("sections") or {}
+    report = {"path": ".cache/knowledge.db", **local}
+    if local.get("present") and built.get("fingerprint"):
+        report["stale"] = local.get("fingerprint") != built.get("fingerprint")
+    return report
 
 
 def load_graph() -> Dict:

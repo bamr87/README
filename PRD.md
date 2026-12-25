@@ -67,6 +67,7 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **FR14 · Obsidian on the site**: the published site shows wikilinks, callouts, backlinks, a global and a local graph, hover previews, a quick switcher, a canvas and a table of every note.
 - **FR15 · Workspace**: the published site opens the vault in one window at `/brain/workspace/`: a file explorer, tabs and split panes, a search over titles, tags, paths and summaries, backlinks, outgoing links, an outline, a local graph and a command palette, on a desktop and on a phone. It reads the graph and the pages the site already publishes, so it renders no Markdown and resolves no link itself, and it writes nothing but its layout, in the reader's own browser.
 - **FR16 · Evaluate**: score the committed pyramid with no API key. Retrieval reports whether each gold question in `evals/questions.yml` places its expected page in the top hits. Faithfulness reports whether every card states only numbers, paths and identity its fact sheet carries. An agent trace is attributed from the pages the tools returned (`retrieval_hit`, `agent_ignored`, `retrieval_miss`, `no_retrieval`), and a keyless completer that cites exactly those pages guards the rubric. A provider completion is reported and stays outside the gate unless asked.
+- **FR17 · Search the corpus by section** (README-024, ADR 0005 P2): every build cuts the registered corpora and this repository's own records into sections at H1–H3 and indexes them with SQLite FTS5 in `.cache/knowledge.db`, which is never committed. `query --scope corpus|all` and MCP `search_context` with `scope` return the section that answers, with its page, heading anchor, breadcrumb, document type, tier, crawled commit and a snippet, ranked by BM25 with heavier title and heading weights and a document-type prior. The manifest records the index's fingerprint, so a stale local index is reported, and the eval reports section hit@1 and hit@5 against the gold questions without gating on them.
 
 ## 5. Non-functional requirements
 
@@ -137,6 +138,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-021](features/features.yml) | Fleet feature catalog (find_features) | shipped | [`scripts/context_engine/features.py`](scripts/context_engine/features.py) · [`scripts/README.md`](scripts/README.md) | FR1, FR7 |
 | [README-022](features/features.yml) | Context eval | shipped | [`scripts/context_engine/evaluate.py`](scripts/context_engine/evaluate.py) · [`evals/README.md`](evals/README.md) | FR16 |
 | [README-023](features/features.yml) | Local-model enrichment and the completion cache | shipped | [`scripts/context_engine/ai.py`](scripts/context_engine/ai.py) · [`scripts/README.md`](scripts/README.md) | FR4, NFR7 |
+| [README-024](features/features.yml) | Corpus search by section | shipped | [`scripts/context_engine/sections.py`](scripts/context_engine/sections.py) · [`scripts/README.md`](scripts/README.md) | FR17 |
 
 **Requirement → feature trace**
 
@@ -160,6 +162,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR15 | README-019 |
 | FR16 | README-022 |
 | NFR7 | README-023 |
+| FR17 | README-024 |
 <!-- features:end -->
 
 ## 7. Success criteria
