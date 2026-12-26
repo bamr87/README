@@ -40,6 +40,7 @@ from .config import (
     BRAIN_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, DOCS_DIR, GENERATED_NOTICE,
     NOTES_DIR, OBSIDIAN_DIR, SYNTHESIS_PATH,
 )
+from .pages import PageStore
 from .registry import Registry
 from .vault import Note, norm, parse_note, scan, wikilink_for
 
@@ -576,15 +577,26 @@ def generate(registry: Registry, ai: Optional[BaseProvider] = None,
              docs_dir: Path = DOCS_DIR, brain_dir: Optional[Path] = None,
              notes_dir: Path = NOTES_DIR, obsidian_dir: Optional[Path] = None,
              cache_path: Path = SYNTHESIS_PATH, log_path: Path = CHANGE_LOG_PATH,
-             manifest_path: Path = COLLECT_MANIFEST_PATH) -> Dict:
-    """Regenerate docs/brain/ from the corpus. Returns a summary."""
+             manifest_path: Path = COLLECT_MANIFEST_PATH,
+             store: Optional[PageStore] = None) -> Dict:
+    """
+    Regenerate docs/brain/ from the corpus. Returns a summary.
+
+    `store` is the build's page store over docs_dir: the brain refreshes it
+    once it has cleared docs/brain/, so the scan reads the vault without the
+    notes it is about to replace.
+    """
+    if store is not None:
+        docs_dir = store.root
     brain_dir = brain_dir or (BRAIN_DIR if docs_dir == DOCS_DIR else docs_dir / "brain")
     obsidian_dir = obsidian_dir or (OBSIDIAN_DIR if docs_dir == DOCS_DIR
                                     else docs_dir / ".obsidian")
     shutil.rmtree(brain_dir, ignore_errors=True)
     _copy_own_notes(notes_dir, brain_dir)
 
-    notes, _ = scan(docs_dir)
+    if store is not None:
+        store.refresh()
+    notes, _ = scan(docs_dir, store)
     unresolved: Dict[str, List[str]] = defaultdict(list)
     incoming: Counter = Counter()
     for note in notes.values():

@@ -11,7 +11,7 @@ Analyzes documentation for MkDocs compatibility and quality:
 """
 
 import re
-import yaml
+import sys
 import json
 import argparse
 from pathlib import Path
@@ -19,6 +19,9 @@ from typing import Dict, List, Set, Tuple, Optional
 from collections import defaultdict
 from dataclasses import dataclass, asdict
 from urllib.parse import urlparse
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.context_engine.pages import parse_front_matter  # noqa: E402
 
 
 @dataclass
@@ -89,21 +92,11 @@ class MkDocsQualityAnalyzer:
         Returns:
             Tuple of (frontmatter dict, body content)
         """
-        if not content.startswith('---'):
+        front = parse_front_matter(content)     # the engine's reading (pages.py)
+        if front.block is None or front.error:
+            # No block, or one that is not a mapping: analyze_file reports it missing.
             return None, content
-        
-        try:
-            parts = content.split('---', 2)
-            if len(parts) >= 3:
-                fm_content = parts[1]
-                body_content = parts[2]
-                frontmatter = yaml.safe_load(fm_content)
-                return frontmatter, body_content
-        except yaml.YAMLError:
-            # Unparseable front matter reads as missing; analyze_file reports it.
-            return None, content
-        
-        return None, content
+        return front.meta, content[front.body_start:]
     
     def _extract_headings(self, content: str) -> List[str]:
         """Extract all markdown headings"""

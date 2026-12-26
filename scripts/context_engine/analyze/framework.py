@@ -18,6 +18,7 @@ import re
 from typing import Dict, List, Optional
 
 from ..config import ROOT
+from ..pages import parse_front_matter
 from .checks import check
 from .finding import Finding
 
@@ -226,9 +227,9 @@ def check_root_docs(source, ctx) -> List[Finding]:
     for path in source.tree:
         if "/" in path or not path.lower().endswith(".md") or path in ROOT_RECORDS:
             continue
-        head = (source.read(path) or "")[:4000]
-        front = head.split("---", 2)[1] if head.startswith("---") and head.count("---") >= 2 else ""
-        if re.search(r"^(layout|permalink):", front, re.M) or re.match(r"\s*<!--\s*generated\b", head, re.I):
+        text = source.read(path) or ""
+        meta = parse_front_matter(text).meta
+        if "layout" in meta or "permalink" in meta or re.match(r"\s*<!--\s*generated\b", text, re.I):
             continue
         stray.append(path)
     if not stray:

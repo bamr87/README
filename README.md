@@ -92,6 +92,8 @@ python3 -m scripts.context_engine eval
 
 The same commands run in a container from this checkout: `docker compose build engine site`, then `docker compose run --rm engine status`, or `docker compose --profile standalone up -d site` for the site at `http://127.0.0.1:8002/README/` ([OPERATIONS.md](OPERATIONS.md) § 2).
 
+`query <terms> --scope corpus` searches the corpus itself: every page of the registered projects is cut into sections at its headings and indexed with SQLite FTS5, so a question lands on the section that answers it, with its heading anchor and a snippet (`--scope all` fuses that with the pyramid). The index lives in `.cache/knowledge.db`, rebuilt by every `build`.
+
 AI clients query the same pyramid through MCP — the server is registered in [`.mcp.json`](.mcp.json), so Claude Code picks it up automatically in this repo. Tools: `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, and the vault reads `get_note`, `get_neighbours`, `get_hot`, `vault_lint`. See [mcp/README.md](mcp/README.md).
 
 ## How it works
@@ -104,6 +106,7 @@ AI clients query the same pyramid through MCP — the server is registered in [`
 | 4. Brain | `docs/` + registry `brain:` + `notes/` | `docs/brain/`, `docs/.obsidian/` | `scripts/context_engine/brain.py` |
 | 5. Navigate | `docs/` + registry `navigation:` | `nav.yml`, `context/nav/`, `docs/browse/` | `scripts/context_engine/navigator.py` |
 | 6. Distill | corpus + registry + nav | `context/` pyramid (L2→L0) | `python3 -m scripts.context_engine build` |
+| 6b. Chunk | the registered corpora | `.cache/knowledge.db`: every page cut into sections, searchable with BM25 (never committed) | `scripts/context_engine/chunk.py`, `sections.py` |
 | 7. Serve | `context/` | CLI + MCP answers | `mcp/server.py` |
 | 8. Publish | `docs/` + `context/vault/graph.json` + `context/nav/` | the site, with Obsidian's views, the graph explorer, the Atlas and the workspace | `brain_site/hook.py`, `brain_site/views.py` |
 
@@ -111,7 +114,7 @@ Ingest normalizes as it writes: upstream `icon:` frontmatter is mapped onto bund
 
 Collect also screens for secrets (`scripts/context_engine/redact.py`): a credential committed upstream by mistake (a GitHub, Anthropic, xAI, AWS or Slack token, or a PEM private key) is replaced with `[REDACTED:<kind>]`, listed in `docs/results/secret_screen.json` without its value, and `collect` exits 1 so the crawl fails before it commits, so it never reaches the corpus, the site, AI prompts or MCP answers. Documentation placeholders such as `ghp_yourToken` pass.
 
-The engine (`scripts/context_engine/`) runs **extract → brain → navigate → synthesize → assemble → index → graph**, firing hooks from [`hooks.d/`](hooks.d/README.md) at each stage. Enrichment is provider-agnostic: with an Anthropic credential (`ANTHROPIC_API_KEY`, or Claude Code OAuth via `CLAUDE_CODE_OAUTH_TOKEN` / `ANTHROPIC_AUTH_TOKEN`) or an xAI one (`XAI_API_KEY` / `GROK_API_KEY`) set, cards and the apex get AI-distilled prose; with no key the build is fully heuristic and deterministic. Rebuilds are diff-stable — outputs carry corpus fingerprints, not timestamps.
+The engine (`scripts/context_engine/`) runs **extract → brain → navigate → synthesize → assemble → chunk → index → graph**, firing hooks from [`hooks.d/`](hooks.d/README.md) at each stage. Enrichment is provider-agnostic: with an Anthropic credential (`ANTHROPIC_API_KEY`, or Claude Code OAuth via `CLAUDE_CODE_OAUTH_TOKEN` / `ANTHROPIC_AUTH_TOKEN`) or an xAI one (`XAI_API_KEY` / `GROK_API_KEY`) set, cards and the apex get AI-distilled prose; with no key the build is fully heuristic and deterministic. Rebuilds are diff-stable — outputs carry corpus fingerprints, not timestamps.
 
 ## The second brain
 

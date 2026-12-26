@@ -179,10 +179,10 @@ These change no behaviour, and each lands before the stage that needs it:
 
 | # | Refactor |
 | --- | --- |
-| R1 | One page store and one front-matter parser, replacing the four scans and about seven parsers |
+| R1 | One page store and one front-matter parser, replacing the four scans and about seven parsers. **Done (P1):** `pages.py`. A build opens one store and refreshes it before each stage that reads `docs/`, so the extractor, the brain, the navigator and the graph read each page once (8,890 pages, 9,266 reads: the rest are pages the build itself wrote), and a keyless build takes 8.8 s instead of 13.4 s on the Mac. Every engine reader, and the validate stage's `check_frontmatter.py`, `mkdocs_quality_report.py` and icon gate, split a page's block with `parse_front_matter`: libyaml, with the pure-Python loader when libyaml refuses a block, so a block parses as `yaml.safe_load` parses it on any machine. The store lives in memory; `.cache/pages.db` comes with P2's chunks, its first reader. One output moved: the navigator read an 8 KB head, so a page with longer front matter lost its title (lifehacker.dev's IT Alphabet book was "Index"). `fix_h1.py`, `normalize_tags.py` and `clean_frontmatter.py` keep their own split, because they rewrite pages and `clean_frontmatter.py` drops collect's provenance: they are to be fixed or retired, not given a parser that lets them finish |
 | R2 | `generate_docs_index.py` folded into the engine as a stage. `docs/docs_index.json` stops being committed, which also ends the absolute-path leak. **Done (P1):** the extractor's rollups read every page in the pass that lists them and `get_doc` checks the path itself, so nothing replaces the file. Two outputs moved: three pages whose front matter holds `'---'` no longer have it counted as body, and `get_doc` serves the corpus as it is rather than as last indexed |
 | R3 | The provider layer of § 4, with a per-item cache at every AI call site. **Done (P1):** `ai.LocalProvider` and `ai_cache.py` |
-| R4 | Hook stages for collect and chunk (`post_collect`, `post_chunk`), so pre-processing has a plug point |
+| R4 | Hook stages for collect and chunk (`post_collect`, `post_chunk`), so pre-processing has a plug point. **Done (P2):** `collect` fires `post_collect`, and `build` fires `post_chunk` after the section index |
 | R5 | One search path in `query.py`: `features.search` and `get_doc` ride on it |
 | R6 | An MCP transport split: stdio and loopback HTTP over one dispatcher |
 | R7 | `scripts/harmonize/` archived (PLAN Decision 6); its document-type vocabulary moves into enrich |
@@ -194,7 +194,7 @@ These change no behaviour, and each lands before the stage that needs it:
 | --- | --- | --- |
 | P0 | This ADR, [INFRA.md](../../INFRA.md), [OPERATIONS.md](../../OPERATIONS.md), the container stack (`Dockerfile`, `docker-compose.yml`) | `docker compose run --rm engine build --ai off` reproduces the committed `context/` |
 | P1 | R1–R3; `--ai local` against XE for today's card essences and concept summaries | A keyless rebuild reproduces the model-written essences from the cache |
-| P2 | Chunk and FTS5 (ADR 0003 K1) with the retrieval eval | hit@1 and hit@5 reported; "release-please" returns sections |
+| P2 | Chunk and FTS5 (ADR 0003 K1) with the retrieval eval | hit@1 and hit@5 reported; "release-please" returns sections. **Done:** `chunk.py` and `sections.py`; the sections live in `.cache/knowledge.db` with their index, so stage 4 writes no separate `pages.db` until enrich needs a per-section cache. On the 8 gold questions the expected page is first for 4 and in the top 5 for 7, the right project first for 7 and in the top 5 for all 8; "release-please" and "kill switch" land on the sections that describe them. `search_context` and `query` take `scope` (`cards`, `corpus`, `all`), `project` and `doc_type` |
 | P3 | Enrich on XE behind its eval sets; caches delivered by pull request | `doc_type` accuracy and summary faithfulness reported per run |
 | P4 | Embed, the Qdrant collection, fusion and rerank (ADR 0003 K7) | Hybrid beats lexical on hit@5, or stays off |
 | P5 | Derive from code, then inferred summaries | Every active project has derived pages; inferred text carries its tier everywhere it appears |

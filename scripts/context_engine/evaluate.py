@@ -18,14 +18,21 @@ self-check of the rubric, and it needs no API key. A provider completer
     python3 -m scripts.context_engine eval --trace session.json --json
 """
 
+import atexit
 import json
 import re
+import shutil
+import tempfile
 from pathlib import Path
-from typing import Dict, Iterable, List, Optional, Sequence
+from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 import yaml
 
+from . import config
+from . import sections as section_index
+from .chunk import chunk_corpus, crawled_commits
 from .config import CARDS_DIR, FACTS_DIR, ROOT
+from .pages import PageStore, split_front_matter
 from .screen import NUMBER_RE, fact_numbers
 from .query import load_index, search
 
@@ -159,16 +166,6 @@ def score_retrieval(questions: Sequence[Dict], index: Dict, k: int) -> Dict:
     }
 
 
-def _frontmatter(text: str):
-    if not text.startswith("---\n"):
-        return {}, text
-    parts = text.split("---", 2)
-    if len(parts) < 3:
-        return {}, text
-    loaded = yaml.safe_load(parts[1]) or {}
-    return (loaded if isinstance(loaded, dict) else {}), parts[2]
-
-
 def _claim_text(body: str) -> str:
     """Card body with the engine's query boilerplate, links and code spans removed."""
     body = body.split(QUERY_HEADING, 1)[0]
@@ -194,7 +191,7 @@ def faithfulness_one(project: str, card: str, facts: Dict) -> List[Dict]:
     def fail(claim: str, detail: str) -> None:
         findings.append({"project": project, "claim": claim, "detail": detail})
 
-    meta, body = _frontmatter(card)
+    meta, body = split_front_matter(card)
     project_facts = facts.get("project") or {}
     corpus = facts.get("corpus") or {}
     for key, fact_key, source in (
@@ -406,11 +403,78 @@ def _completer(spec: str):
     return ProviderCompleter(spec)
 
 
+# One index built from docs/ per process, when the build's own does not match:
+# its path, and whether its fingerprint is the committed manifest's.
+_EVAL_INDEX: Dict[str, object] = {}
+
+
+def eval_section_index() -> Tuple[Optional[Path], str]:
+    """
+    The section index the eval scores, and where it came from: the build's
+    `.cache/knowledge.db` when its fingerprint is the committed manifest's,
+    otherwise one built now from docs/ (CI runs the eval without a build).
+    """
+    if not section_index.fts5_available():
+        return None, "this Python's SQLite has no FTS5"
+    try:
+        built = json.loads(config.MANIFEST_PATH.read_text(encoding="utf-8")).get("sections") or {}
+    except (OSError, ValueError):
+        built = {}
+    local = section_index.status(config.KNOWLEDGE_DB_PATH)
+    if local.get("present") and built.get("fingerprint") == local.get("fingerprint"):
+        return config.KNOWLEDGE_DB_PATH, "the build's"
+    if "path" not in _EVAL_INDEX:
+        from .registry import load_registry
+        registry = load_registry()
+        found = chunk_corpus(PageStore(config.DOCS_DIR), registry,
+                             crawled_commits(config.COLLECT_MANIFEST_PATH))
+        scratch = Path(tempfile.mkdtemp(prefix="readme-eval-"))
+        atexit.register(shutil.rmtree, scratch, True)
+        summary = section_index.build(found, registry.processing.chunk, scratch / "knowledge.db")
+        _EVAL_INDEX["path"] = scratch / "knowledge.db"
+        _EVAL_INDEX["matches"] = summary["fingerprint"] == built.get("fingerprint")
+    note = "built from docs/ for this run"
+    if not _EVAL_INDEX["matches"]:
+        note += "; the committed manifest records another build"
+    path = _EVAL_INDEX["path"]
+    return (path if isinstance(path, Path) else None), note
+
+
+def score_sections(questions: Sequence[Dict], path: Path, k: int) -> Dict:
+    """
+    Section search against the gold set: where the expected page first
+    appears, and where the question's project first appears, in the top k.
+    """
+    rows = []
+    for question in questions:
+        results = section_index.search(question["question"], path, limit=k)
+        expected = set(question["expected_paths"])
+        page_rank = next((rank for rank, row in enumerate(results, start=1)
+                          if row["path"] in expected), None)
+        project_rank = next((rank for rank, row in enumerate(results, start=1)
+                             if row["project"] == question["project"]), None)
+        rows.append({"id": question["id"], "page_rank": page_rank,
+                     "project_rank": project_rank,
+                     "top": results[0]["id"] if results else None})
+    total = len(rows)
+    return {
+        "k": k,
+        "questions": total,
+        "page_hit_1": sum(1 for row in rows if row["page_rank"] == 1),
+        "page_hit_k": sum(1 for row in rows if row["page_rank"]),
+        "project_hit_1": sum(1 for row in rows if row["project_rank"] == 1),
+        "project_hit_k": sum(1 for row in rows if row["project_rank"]),
+        "mrr": sum(1.0 / row["page_rank"] for row in rows if row["page_rank"]) / total,
+        "rows": rows,
+    }
+
+
 def run_eval(questions_path: Optional[Path] = None,
              trace_paths: Optional[Sequence[Path]] = None,
              agent: str = "cite-context",
              strict_agent: bool = False,
-             index: Optional[Dict] = None) -> Dict:
+             index: Optional[Dict] = None,
+             sections: bool = True) -> Dict:
     """Score the committed pyramid. ``passed`` is the gate, with no clock in it."""
     spec = load_questions(questions_path or QUESTIONS_PATH)
     k = spec["gate"]["recall_at"]
@@ -421,6 +485,11 @@ def run_eval(questions_path: Optional[Path] = None,
         "retrieval": retrieval,
         "faithfulness": faithful,
     }
+    if sections:
+        path, source = eval_section_index()
+        report["sections"] = ({**score_sections(spec["questions"], path, k), "index": source,
+                               "gated": False}
+                              if path is not None else {"index": source, "gated": False})
     passed = (retrieval["recall"] + 1e-9 >= spec["gate"]["min_recall"]
               and faithful["unsupported"] == 0)
     completer = _completer(agent)
@@ -450,6 +519,20 @@ def render(report: Dict) -> str:
     for row in retrieval["rows"]:
         rank = str(row["rank"]) if row["rank"] else "miss"
         lines.append(f"  {row['id']}: rank {rank}")
+    found = report.get("sections")
+    if found and "rows" in found:
+        n, k = found["questions"], found["k"]
+        lines.append(
+            f"Sections (report only; index {found['index']}): page hit@1 "
+            f"{found['page_hit_1']}/{n}, hit@{k} {found['page_hit_k']}/{n}, "
+            f"MRR {found['mrr']:.2f}; project first {found['project_hit_1']}/{n}, "
+            f"in the top {k} {found['project_hit_k']}/{n}")
+        for row in found["rows"]:
+            page = str(row["page_rank"]) if row["page_rank"] else "miss"
+            project = str(row["project_rank"]) if row["project_rank"] else "miss"
+            lines.append(f"  {row['id']}: page {page}, project {project}")
+    elif found:
+        lines.append(f"Sections: not scored ({found['index']})")
     faithful = report["faithfulness"]
     lines.append(
         f"Faithfulness: {faithful['faithfulness']:.2f} "
