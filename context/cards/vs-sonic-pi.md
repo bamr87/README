@@ -6,15 +6,14 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: e68e32b938d92812
+enrichment: heuristic
+source_fingerprint: 6991157b889c2de9
 tags:
 ---
 
 # Sonic Pi for VS Code
 
-> The vs-sonic-pi project is an active tooling repository that serves as the ultimate open home for Sonic Pi within the VS Code editor, providing IntelliSense, hover documentation, a built-in tutorial, and OSC control for the Sonic Pi server. It contains 118 indexed documents organized into sections like documentation and media, offering transparency and open teaching tools for live-coding music. Developers should open this project to access the extension's registry description, explore its comprehensive feature set, or contribute to its ongoing development via the provided contributing guidelines and changelog.
+> VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control. VS Sonic Pi's direction is to become the ultimate open home for all things Sonic Pi in the editor: data, tools, resources and transparency, with live-coding in VS Code, OSC control of the Sonic Pi server, and open teaching tools for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -22,7 +21,7 @@ tags:
 | Kind | tooling |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/vs-sonic-pi` - 118 docs |
+| Corpus | `docs/vs-sonic-pi` - 121 docs |
 | External | no |
 
 ## Signals
@@ -32,14 +31,14 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~83,651 words across 118 indexed documents
-- code samples in: plaintext, typescript, ruby, bash, jsonc, markdown, json, cpp
+- ~90,464 words across 121 indexed documents
+- code samples in: plaintext, typescript, ruby, bash, jsonc, json, markdown, cpp
 
 ## Navigation
 
-118 published pages in 6 sections (max depth 3) — [browse the full map](../../docs/browse/vs-sonic-pi.md) · [tree as JSON](../nav/vs-sonic-pi.json)
+121 published pages in 6 sections (max depth 3) — [browse the full map](../../docs/browse/vs-sonic-pi.md) · [tree as JSON](../nav/vs-sonic-pi.json)
 
-- **Documentation** (25 pages)
+- **Documentation** (28 pages)
 - **Media** (85 pages)
 
 ## Key documents

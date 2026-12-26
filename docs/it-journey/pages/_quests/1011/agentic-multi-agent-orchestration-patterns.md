@@ -98,9 +98,7 @@ graph LR
 - [ ] **Test aggregation** — orchestrator collects sub-agent results into a unified report
 - [ ] **Define sub-agent contracts** — standardise inputs and outputs for reusable sub-agents
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — Three Orchestration Patterns
+## 🧙‍♂️ Chapter 1: Three Orchestration Patterns
 
 | Pattern | When to Use | GitHub Implementation |
 |---|---|---|
@@ -110,7 +108,7 @@ graph LR
 
 ---
 
-### Chapter 2 — Fan-Out Pattern: Parallel Sub-Agent Dispatch
+## 🧙‍♂️ Chapter 2: Fan-Out Pattern: Parallel Sub-Agent Dispatch
 
 > **Exercise 14.1:** Create an orchestrator workflow that fans out to parallel sub-agents.
 
@@ -216,7 +214,7 @@ jobs:
 
 ---
 
-### Chapter 3 — Sequential Chain Pattern
+## 🧙‍♂️ Chapter 3: Sequential Chain Pattern
 
 > **Exercise 14.2:** Create a sequential chain where research feeds into implementation.
 
@@ -279,7 +277,7 @@ jobs:
 
 ---
 
-### Chapter 4 — Sub-Agent Contracts
+## 🧙‍♂️ Chapter 4: Sub-Agent Contracts
 
 Every sub-agent in a multi-agent system needs a well-defined contract — standard inputs and outputs. Save this as `work/gh-600/schemas/sub-agent-contract.json` (plain `.json` files can't contain `//` comments, so the path lives here in prose rather than inside the block):
 
@@ -320,7 +318,7 @@ Every sub-agent in a multi-agent system needs a well-defined contract — standa
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 Run this manual self-check from your repo root — it verifies your Q14 deliverables directly, so you don't need any external validator script:
 
@@ -336,7 +334,7 @@ test -f work/gh-600/schemas/sub-agent-contract.json \
 # 🏆 Quest Q14 complete when all three checks print ✅
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -349,5 +347,5 @@ test -f work/gh-600/schemas/sub-agent-contract.json \
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/1011/README|Level 1011 - Feature Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[Reforging the Agent's Mind: Behavior Tuning Through Instructions]] **Unlocks:** [[The Scribe's Codex: Observability in Multi-Agent Systems]] **Sequel quests:** [[The Scribe's Codex: Observability in Multi-Agent Systems]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1011/README|Level 1011 - Feature Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[Reforging the Agent's Mind: Tuning Behavior by Instruction]] **Unlocks:** [[The Scribe's Codex: Observability in Multi-Agent Systems]] **Sequel quests:** [[The Scribe's Codex: Observability in Multi-Agent Systems]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

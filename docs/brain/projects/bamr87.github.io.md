@@ -16,7 +16,7 @@ title: Personal Site
 > [!info] site: `bamr87/bamr87.github.io`
 > Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages.
 
-**99** pages collected from commit `5c9d3d29ec98` (2026-12-14).
+**99** pages collected from commit `ea0dd54017b2` (2026-12-19).
 
 ## Most connected pages
 

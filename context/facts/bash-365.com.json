@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 129,
-    "fingerprint": "f0c9dd26f389e35a",
+    "fingerprint": "30b107ba18442a2b",
     "path": "docs/bash-365.com",
     "present": true,
-    "total_bytes": 1203919
+    "total_bytes": 1209509
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -146,7 +146,7 @@
       "azure",
       "manufacturing"
     ],
-    "total_words": 170643
+    "total_words": 171508
   },
   "schema_version": "1.0",
   "signals": {

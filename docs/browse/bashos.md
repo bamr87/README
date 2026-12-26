@@ -9,7 +9,7 @@ nav_exclude: true
 
 # BashOS - content map
 
-Every published page in [`docs/bashos/`](../bashos/) as it appears in the sidebar: **2,689 pages** across **78 sections** (max depth 6).
+Every published page in [`docs/bashos/`](../bashos/) as it appears in the sidebar: **2,753 pages** across **84 sections** (max depth 6).
 
 - [bashOS (README)](../bashos/README.md)
 - [bashos (AGENTS)](../bashos/AGENTS.md)
@@ -23,15 +23,15 @@ Every published page in [`docs/bashos/`](../bashos/) as it appears in the sideba
   - **Documentation** <small>(2)</small>
     - [Keyboard](../bashos/chui/docs/KEYS.md)
     - [Rebuild / deploy](../bashos/chui/docs/REBUILD.md)
-- **[Documentation](../bashos/docs/README.md)** <small>(31)</small>
+- **[Documentation](../bashos/docs/README.md)** <small>(36)</small>
   - [bashos documentation](../bashos/docs/README.md)
   - [amrchy, the framework under bashOS](../bashos/docs/AMRCHY.md)
   - [bashOS Services](../bashos/docs/SERVICES.md)
   - [bashos — Constitution](../bashos/docs/constitution.md)
   - [bashOS, the operating system](../bashos/docs/OS.md)
   - [bashOS: a reference architecture for the agent appliance](../bashos/docs/ARCHITECTURE.md)
+  - [Boot review and the boot screen](../bashos/docs/BOOT.md)
   - [one-os](../bashos/docs/ONE-OS.md)
-  - [Plan: Amrchy as bashOS's foundation](../bashos/docs/plans/amrchy-foundation.md)
   - [The bashOS Desktop](../bashos/docs/DESKTOP.md)
   - [The bashOS Desktop — a tour](../bashos/docs/DESKTOP-TOUR.md)
   - [The bashOS Orchestration Harness](../bashos/docs/HARNESS.md)
@@ -43,13 +43,16 @@ Every published page in [`docs/bashos/`](../bashos/) as it appears in the sideba
     - [0002 — The mission: one platform, from the terminal to the machine it…](../bashos/docs/amendments/0002-mission-a-platform-from-terminal-to-machine.md)
     - [0003 — Missions](../bashos/docs/amendments/0003-mission-statement.md)
     - [NNNN — Title of the amendment](../bashos/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../bashos/docs/adr/README.md)** <small>(7)</small>
+  - **[Architecture Decision Records](../bashos/docs/adr/README.md)** <small>(10)</small>
     - [Architecture Decision Records](../bashos/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../bashos/docs/adr/0001-record-architecture-decisions.md)
     - [ADR 0002 — bashOS the OS is an Omarchy-style layer on Debian 13, imaged…](../bashos/docs/adr/0002-bashos-os-debian-mkosi.md)
     - [ADR 0003 — bashOS by BASH Consulting is a fork of Omarchy, kept current…](../bashos/docs/adr/0003-bashos-on-omarchy.md)
     - [ADR 0004 — one-os lives in bashos: one tool to build, boot, manage and…](../bashos/docs/adr/0004-one-os.md)
     - [ADR 0005 — The bootable bashOS is Amrchy plus the bashOS layer, and…](../bashos/docs/adr/0005-bashos-is-amrchy-plus-a-layer.md)
+    - [ADR 0006 — Boot review and the boot screen are a standard-library…](../bashos/docs/adr/0006-boot-review-and-boot-screen.md)
+    - [ADR 0007 — The LPIC-1 course lives in bashos, as lpic-1/](../bashos/docs/adr/0007-lpic-1-course.md)
+    - [ADR 0008 — One public site on GitHub Pages, made from the documents in…](../bashos/docs/adr/0008-public-site.md)
     - [ADR NNNN — Title in sentence case](../bashos/docs/adr/0000-template.md)
   - **[bashOS L6 OS Shell — Frontend Docs](../bashos/docs/frontend/README.md)** <small>(6)</small>
     - [bashOS L6 OS Shell — Frontend Docs](../bashos/docs/frontend/README.md)
@@ -58,6 +61,66 @@ Every published page in [`docs/bashos/`](../bashos/) as it appears in the sideba
     - [Relation: desktop GUI (PR #20) ↔ OS-shell evolution (this folder)](../bashos/docs/frontend/RELATION-TO-DESKTOP.md)
     - [ROADMAP: bashOS L6 OS Shell (on desktop GUI)](../bashos/docs/frontend/ROADMAP-os-shell.md)
     - [SPEC: bashOS L6 OS Shell (evolution of gui/web)](../bashos/docs/frontend/SPEC-os-shell.md)
+  - **Plans** <small>(2)</small>
+    - [Plan: Amrchy as bashOS's foundation](../bashos/docs/plans/amrchy-foundation.md)
+    - [Plan: Proxmox VE as bash-365's datacenter on the X870E](../bashos/docs/plans/proxmox-datacenter.md)
+- **[LPIC-1](../bashos/lpic-1/README.md)** <small>(54)</small>
+  - [LPIC-1 (README)](../bashos/lpic-1/README.md)
+  - [Claude](../bashos/lpic-1/CLAUDE.md)
+  - [lpic-1 (AGENTS)](../bashos/lpic-1/AGENTS.md)
+  - **Labs** <small>(41)</small>
+    - [Audit a system and limit its users](../bashos/lpic-1/labs/110.1-security-audit/task.md)
+    - [Change the boot target and plan a reboot](../bashos/lpic-1/labs/101.3-targets/task.md)
+    - [Check, repair and tune filesystems](../bashos/lpic-1/labs/104.2-filesystem-repair/task.md)
+    - [Close what is open](../bashos/lpic-1/labs/110.2-host-security/task.md)
+    - [Configure and repair a network by hand](../bashos/lpic-1/labs/109.3-troubleshooting/task.md)
+    - [Configure GRUB 2](../bashos/lpic-1/labs/102.2-grub/task.md)
+    - [Configure rsyslog, logrotate and the journal](../bashos/lpic-1/labs/108.2-logging/task.md)
+    - [Configure the network permanently with NetworkManager](../bashos/lpic-1/labs/109.2-network-configuration/task.md)
+    - [Configure X11 without a screen](../bashos/lpic-1/labs/106.1-x11/task.md)
+    - [Control how names are resolved](../bashos/lpic-1/labs/109.4-dns-client/task.md)
+    - [Control running processes](../bashos/lpic-1/labs/103.5-processes/task.md)
+    - [Create partitions and filesystems](../bashos/lpic-1/labs/104.1-partitions/task.md)
+    - [Edit a file with vi](../bashos/lpic-1/labs/103.8-vi/task.md)
+    - [Find system files, and know where they belong](../bashos/lpic-1/labs/104.7-find-files/task.md)
+    - [Find the hardware and control kernel modules](../bashos/lpic-1/labs/101.1-hardware/task.md)
+    - [Find, copy and archive files](../bashos/lpic-1/labs/103.3-files/task.md)
+    - [Get answers out of a web server's log](../bashos/lpic-1/labs/103.2-text-filters/task.md)
+    - [Give processes less or more of the processor](../bashos/lpic-1/labs/103.6-priorities/task.md)
+    - [Keep the clock right with chrony](../bashos/lpic-1/labs/108.1-time/task.md)
+    - [Lay out a disk with LVM](../bashos/lpic-1/labs/102.1-disk-layout/task.md)
+    - [Make a cloned machine unique](../bashos/lpic-1/labs/102.6-cloned-machine/task.md)
+    - [Manage packages on Debian](../bashos/lpic-1/labs/102.4-debian-packages/task.md)
+    - [Manage packages with RPM and DNF](../bashos/lpic-1/labs/102.5-rpm-dnf/task.md)
+    - [Manage packages with Zypper](../bashos/lpic-1/labs/102.5-zypper/task.md)
+    - [Manage printers and print jobs](../bashos/lpic-1/labs/108.4-printing/task.md)
+    - [Manage users and groups](../bashos/lpic-1/labs/107.1-users/task.md)
+    - [Mount filesystems at boot and by hand](../bashos/lpic-1/labs/104.3-mounting/task.md)
+    - [Quote, export and look things up](../bashos/lpic-1/labs/103.1-command-line/task.md)
+    - [Read what happened during the boot](../bashos/lpic-1/labs/101.2-boot/task.md)
+    - [Redirect mail and look after the queue](../bashos/lpic-1/labs/108.3-mail/task.md)
+    - [Repair a program that cannot find its library](../bashos/lpic-1/labs/102.3-shared-libraries/task.md)
+    - [Schedule jobs with cron, at and systemd](../bashos/lpic-1/labs/107.2-scheduling/task.md)
+    - [Search and change text with regular expressions](../bashos/lpic-1/labs/103.7-regular-expressions/task.md)
+    - [Send output where you want it](../bashos/lpic-1/labs/103.4-streams/task.md)
+    - [Set the time zone, the language and the encoding](../bashos/lpic-1/labs/107.3-localisation/task.md)
+    - [Set up the shell for yourself and for others](../bashos/lpic-1/labs/105.1-shell-environment/task.md)
+    - [Share a directory with a team](../bashos/lpic-1/labs/104.5-permissions/task.md)
+    - [Use SSH keys, tunnels and GnuPG](../bashos/lpic-1/labs/110.3-ssh-gpg/task.md)
+    - [Work out networks, addresses and ports](../bashos/lpic-1/labs/109.1-addresses/task.md)
+    - [Work with hard and symbolic links](../bashos/lpic-1/labs/104.6-links/task.md)
+    - [Write two shell scripts](../bashos/lpic-1/labs/105.2-scripts/task.md)
+  - **Notes** <small>(10)</small>
+    - [Topic 101: System Architecture](../bashos/lpic-1/notes/101-system-architecture.md)
+    - [Topic 102: Linux Installation and Package Management](../bashos/lpic-1/notes/102-installation-and-packages.md)
+    - [Topic 103: GNU and Unix Commands](../bashos/lpic-1/notes/103-gnu-and-unix-commands.md)
+    - [Topic 104: Devices, Linux Filesystems, Filesystem Hierarchy Standard](../bashos/lpic-1/notes/104-devices-and-filesystems.md)
+    - [Topic 105: Shells and Shell Scripting](../bashos/lpic-1/notes/105-shells-and-scripting.md)
+    - [Topic 106: User Interfaces and Desktops](../bashos/lpic-1/notes/106-user-interfaces-and-desktops.md)
+    - [Topic 107: Administrative Tasks](../bashos/lpic-1/notes/107-administrative-tasks.md)
+    - [Topic 108: Essential System Services](../bashos/lpic-1/notes/108-essential-services.md)
+    - [Topic 109: Networking Fundamentals](../bashos/lpic-1/notes/109-networking-fundamentals.md)
+    - [Topic 110: Security](../bashos/lpic-1/notes/110-security.md)
 - **[Omarchy](../bashos/amrchy/README.md)** <small>(2603)</small>
   - [Omarchy](../bashos/amrchy/README.md)
   - [Claude](../bashos/amrchy/CLAUDE.md)
@@ -2778,3 +2841,10 @@ Every published page in [`docs/bashos/`](../bashos/) as it appears in the sideba
   - **[os/image — the bootable bashOS image](../bashos/os/image/README.md)** <small>(2)</small>
     - [os/image — the bootable bashOS image](../bashos/os/image/README.md)
     - [bashOS first-boot seed (example)](../bashos/os/image/seed.example/README.md)
+- **[The public site](../bashos/site/README.md)** <small>(5)</small>
+  - [The public site](../bashos/site/README.md)
+  - **[bashOS](../bashos/site/pages/index.md)** <small>(4)</small>
+    - [bashOS](../bashos/site/pages/index.md)
+    - [All labs](../bashos/site/pages/lpic-1/labs.md)
+    - [Commands](../bashos/site/pages/commands.md)
+    - [Get started](../bashos/site/pages/start.md)

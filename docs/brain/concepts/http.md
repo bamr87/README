@@ -22,8 +22,8 @@ title: Http
 
 ### [[brain/projects/it-journey|IT Journey]] (3)
 
-- [[it-journey/pages/_quests/0111/rate-limiting|Rate Limiting: Token Buckets, 429s, and Quotas]]
 - [[it-journey/pages/_quests/0111/error-handling|Error Handling: Status Codes, Problem Details, and Retries]]
+- [[it-journey/pages/_quests/0111/rate-limiting|Rate Limiting: Token Buckets, 429s, and Quotas]]
 - [[it-journey/pages/_quests/0111/api-fundamentals|API Fundamentals: HTTP, Requests, and JSON]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
@@ -37,7 +37,6 @@ title: Http
 
 ## Related concepts
 
-- [[brain/concepts/level-0111-api-development|Level 0111 - API Development]] (3 shared pages)
 - [[brain/concepts/security|Security]] (3 shared pages)
 - [[brain/concepts/threat-modeling|Threat Modeling]] (3 shared pages)
 - [[brain/concepts/web|WEB]] (3 shared pages)

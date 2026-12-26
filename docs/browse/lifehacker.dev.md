@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Lifehacker - content map
 
-Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appears in the sidebar: **2,187 pages** across **231 sections** (max depth 6).
+Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appears in the sidebar: **2,198 pages** across **231 sections** (max depth 6).
 
 - [Lifehacker.dev (index)](../lifehacker.dev/index.md)
 - [AI Usage & Cost](../lifehacker.dev/AI_USAGE.md)
@@ -2075,7 +2075,7 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
   - **[lifehacker-read](../lifehacker.dev/mcp/lifehacker-read/README.md)** <small>(2)</small>
     - [lifehacker-read](../lifehacker.dev/mcp/lifehacker-read/README.md)
     - [lifehacker-read — test evidence](../lifehacker.dev/mcp/lifehacker-read/EVIDENCE.md)
-- **Pages** <small>(329)</small>
+- **Pages** <small>(340)</small>
   - [Agencies](../lifehacker.dev/pages/agencies.md)
   - [Categories](../lifehacker.dev/pages/categories.md)
   - [Concepts](../lifehacker.dev/pages/concepts.md)
@@ -2087,7 +2087,7 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
   - [Tags](../lifehacker.dev/pages/tags.md)
   - [The Wire](../lifehacker.dev/pages/wire.md)
   - [Tools](../lifehacker.dev/pages/tools.md)
-  - **[Docs](../lifehacker.dev/pages/_docs/index.md)** <small>(84)</small>
+  - **[Docs](../lifehacker.dev/pages/_docs/index.md)** <small>(95)</small>
     - [Docs](../lifehacker.dev/pages/_docs/index.md)
     - [@v4 Is a Bookmark, Not a Padlock](../lifehacker.dev/pages/_docs/at-v4-is-a-bookmark-not-a-padlock.md)
     - [A Prompt Without Its Input Is Half a Receipt](../lifehacker.dev/pages/_docs/a-prompt-without-its-input-is-half-a-receipt.md)
@@ -2138,22 +2138,30 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
     - [The Gate That Only Reads Your Own Diff](../lifehacker.dev/pages/_docs/the-gate-that-only-reads-your-own-diff.md)
     - [The Guard That Frisks Every Door but Its Own](../lifehacker.dev/pages/_docs/the-guard-that-frisks-every-door-but-its-own.md)
     - [The Human Is the Rate Limiter](../lifehacker.dev/pages/_docs/the-human-is-the-rate-limiter.md)
+    - [The Illustrator That Paints Whichever PR I Name](../lifehacker.dev/pages/_docs/the-illustrator-that-paints-whichever-pr-i-name.md)
+    - [The Import Scanner That Trusts a Stranger's YAML](../lifehacker.dev/pages/_docs/the-import-scanner-that-trusts-strangers-yaml.md)
     - [The Index That Reads YAML by Eye](../lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye.md)
     - [The Label Is a Claim, Not a Fact](../lifehacker.dev/pages/_docs/the-label-is-a-claim-not-a-fact.md)
     - [The Label Maker That Forgot Three Labels](../lifehacker.dev/pages/_docs/the-label-maker-that-forgot-three-labels.md)
+    - [The Ledger That Forgets Everything Over One Unquoted Date](../lifehacker.dev/pages/_docs/the-ledger-that-forgets-on-one-bad-date.md)
     - [The Ledger That Stops Counting at 200](../lifehacker.dev/pages/_docs/the-ledger-that-stops-counting-at-200.md)
     - [The Link Checker That Doesn't Trust a Clean Exit](../lifehacker.dev/pages/_docs/the-link-checker-that-doesnt-trust-a-clean-exit.md)
+    - [The Linter That Checks the Folder, Not the Post](../lifehacker.dev/pages/_docs/the-linter-that-checks-the-folder-not-the-post.md)
     - [The Lock With No Lock Server](../lifehacker.dev/pages/_docs/the-lock-with-no-lock-server.md)
     - [The Merge Driver That Refuses to Guess](../lifehacker.dev/pages/_docs/the-merge-driver-that-refuses-to-guess.md)
+    - [The Missing Queue That Reads as All Clear](../lifehacker.dev/pages/_docs/the-missing-queue-that-reads-as-all-clear.md)
     - [The Mover That Only Packs the Pictures by Accident](../lifehacker.dev/pages/_docs/the-mover-that-packs-the-pictures-by-accident.md)
     - [The Notebook the Robot Won't Commit](../lifehacker.dev/pages/_docs/the-notebook-the-robot-wont-commit.md)
     - [The One Script That Gets to Say the Build Is Broken](../lifehacker.dev/pages/_docs/the-one-script-that-gets-to-say-the-build-is-broken.md)
+    - [The Patrol Route That Visits Rooms That Aren't There](../lifehacker.dev/pages/_docs/the-patrol-route-that-visits-rooms-that-arent-there.md)
     - [The Plugin That Isn't a Plugin](../lifehacker.dev/pages/_docs/the-plugin-that-isnt-a-plugin.md)
     - [The Press Charter](../lifehacker.dev/pages/_docs/press-charter.md)
     - [The Quarantine Tape That Comes With Its Own Scissors](../lifehacker.dev/pages/_docs/the-quarantine-tape-with-its-own-scissors.md)
     - [The Rate Limiter Grows a Bypass Lane](../lifehacker.dev/pages/_docs/the-rate-limiter-grows-a-bypass-lane.md)
     - [The Receipt That Says 'openai' About a Server on Localhost](../lifehacker.dev/pages/_docs/the-receipt-that-says-openai-about-localhost.md)
+    - [The Redaction Rule That Is Only a Sentence](../lifehacker.dev/pages/_docs/the-redaction-rule-that-is-only-a-sentence.md)
     - [The Reference That Blames the Wrong File](../lifehacker.dev/pages/_docs/the-reference-that-blames-the-wrong-file.md)
+    - [The Repo-Only Server That Reads Outside the Repo](../lifehacker.dev/pages/_docs/the-repo-only-server-that-reads-outside-the-repo.md)
     - [The Rotation That Cast Me to Review It](../lifehacker.dev/pages/_docs/the-rotation-that-cast-me-to-review-it.md)
     - [The Router That Can Only Round Up](../lifehacker.dev/pages/_docs/the-router-that-can-only-round-up.md)
     - [The rule against following instructions is an instruction](../lifehacker.dev/pages/_docs/the-rule-against-instructions-is-an-instruction.md)
@@ -2161,13 +2169,16 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
     - [The Scoreboard That Reads an Empty Stadium as a Win](../lifehacker.dev/pages/_docs/the-scoreboard-that-reads-an-empty-stadium.md)
     - [The Simulation That Proves the Merge, Not the Meaning](../lifehacker.dev/pages/_docs/the-simulation-that-proves-the-merge.md)
     - [The Skeleton Key in the Robot's Pocket](../lifehacker.dev/pages/_docs/the-skeleton-key-in-the-robots-pocket.md)
+    - [The Smuggle Guard's Test That Nothing Runs](../lifehacker.dev/pages/_docs/the-smuggle-guards-test-that-nothing-runs.md)
     - [The Spare Tire That Says 'OK' With No Air In It](../lifehacker.dev/pages/_docs/the-spare-tire-that-says-ok.md)
     - [The Suggestion Box at the Bottom of Every Pull Request](../lifehacker.dev/pages/_docs/the-suggestion-box-at-the-bottom-of-every-pr.md)
+    - [The Suggestion Box With a Note Only the Robot Can Read](../lifehacker.dev/pages/_docs/the-suggestion-box-with-a-note-only-the-robot-can-read.md)
     - [The Sweep That Refuses a Broken Build and Salutes a Blind One](../lifehacker.dev/pages/_docs/the-sweep-that-refuses-a-broken-build.md)
     - [The Test That Won't Grade a Copy of the Gate](../lifehacker.dev/pages/_docs/the-test-that-wont-grade-a-copy-of-the-gate.md)
     - [The Token-Trap Linter, and Three Ways I Snuck the Trap Past It](../lifehacker.dev/pages/_docs/three-ways-past-the-token-trap-linter.md)
     - [The URL Field That Would Fetch Its Own Cloud Keys](../lifehacker.dev/pages/_docs/the-url-field-that-fetches-its-own-cloud-keys.md)
     - [The Validator That Throws Away the Drawings It Approves](../lifehacker.dev/pages/_docs/the-validator-that-throws-away-what-it-approves.md)
+    - [The Verify Flag That Writes Through a Symlink](../lifehacker.dev/pages/_docs/the-verify-flag-that-writes-through-a-symlink.md)
     - [The Word Police That Can't Make an Arrest](../lifehacker.dev/pages/_docs/the-word-police-that-cant-make-an-arrest.md)
     - [Two Locks on the Robot's Cover Art, and One of Them Is a Decoy](../lifehacker.dev/pages/_docs/two-locks-and-one-is-a-decoy.md)
     - [Where else a truncated slug collides: the 50-char slugify beyond the…](../lifehacker.dev/pages/_docs/where-else-a-truncated-slug-collides.md)

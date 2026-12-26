@@ -485,7 +485,7 @@ The hazard the familiar named became a reproduced failure, a verified fix, and a
 - [ ] The relic's silent acceptance of garbage is "correct" for 1997. Which ADR would you write about it, and what would its Consequences say?
 - [ ] Which of the familiar's other hazards (concurrency, missing binary, slow engine) would you reproduce next, and how?
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** a fig that could carry real traffic tomorrow, and be uprooted in seconds.
 
@@ -494,7 +494,7 @@ The hazard the familiar named became a reproduced failure, a verified fix, and a
 - [ ] The bad-asof hazard is reproduced (relic: silent garbage; port: `ValueError`; gate: no response), fixed with a `400`, and covered by `test_gate.py`
 - [ ] `lore/ADR-0004` records that shadow runs before any cutover, with the gate log as evidence
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🌳 **Gatekeeper of the Fig** — you routed one request at a time with shadow mode and rollback
 - 🚪 **Skill unlocked:** an HTTP gate in front of a batch relic
@@ -520,7 +520,7 @@ graph LR
 
 *Chapters sit at different levels by design: the campaign runs through the levels, and each chapter also appears on its own level hub.*
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The relic lives behind a gate it never knew was built. One chapter remains: leave the map, the reasons, and the roadmap where the next raiser will dig.
 
@@ -528,7 +528,7 @@ The relic lives behind a gate it never knew was built. One chapter remains: leav
 - 🏺 **Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]]
 - 🚪 **More on gates:** [[it-journey/pages/_quests/0111/api-fundamentals|API Fundamentals]] · [[it-journey/pages/_quests/0111/error-handling|Error Handling]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [Strangler Fig Application](https://martinfowler.com/bliki/StranglerFigApplication.html) — Martin Fowler's original note on the pattern
 - [Python `http.server`](https://docs.python.org/3/library/http.server.html) — the standard-library server the gate is built on
@@ -539,4 +539,4 @@ The relic lives behind a gate it never knew was built. One chapter remains: leav
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Previous:** [[The Rosetta Ledger: Translate the Relic and Prove It Ties Out]] **Next:** [[Write for the Archaeologist: Leave the Lore Where the Next One Digs]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Previous:** [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic, Prove It Ties Out]] **Next:** [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave Lore for the Next Digger]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic, Prove It Ties Out]] **Unlocks:** [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave Lore for the Next Digger]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

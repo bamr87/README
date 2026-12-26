@@ -5,18 +5,18 @@
   "title": "IT Journey",
   "corpus": "docs/it-journey",
   "counts": {
-    "pages": 561,
-    "sections": 55,
+    "pages": 578,
+    "sections": 54,
     "max_depth": 5,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "65e430d6cd438861",
+  "fingerprint": "617cf61bcf9b8d7a",
   "tree": {
     "type": "section",
     "title": "IT Journey",
     "index": "it-journey/README.md",
-    "pages": 561,
+    "pages": 578,
     "children": [
       {
         "type": "group",
@@ -579,7 +579,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "it-journey/docs/README.md",
-        "pages": 44,
+        "pages": 47,
         "children": [
           {
             "type": "page",
@@ -759,7 +759,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "it-journey/docs/adr/README.md",
-            "pages": 3,
+            "pages": 4,
             "children": [
               {
                 "type": "page",
@@ -773,6 +773,12 @@
                 "title": "ADR 0001 \u2014 Record architecture decisions",
                 "path": "it-journey/docs/adr/0001-record-architecture-decisions.md",
                 "rel": "docs/adr/0001-record-architecture-decisions.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0003 \u2014 Quest overhaul: one skeleton, frontmatter as the source\u2026",
+                "path": "it-journey/docs/adr/0003-quest-overhaul-skeleton-figures-and-verification.md",
+                "rel": "docs/adr/0003-quest-overhaul-skeleton-figures-and-verification.md"
               },
               {
                 "type": "page",
@@ -836,7 +842,7 @@
             "type": "section",
             "title": "Quests",
             "rel": "docs/quests",
-            "pages": 5,
+            "pages": 7,
             "children": [
               {
                 "type": "page",
@@ -861,6 +867,18 @@
                 "title": "Quest Environment Matrix \u2014 the refactoring plan",
                 "path": "it-journey/docs/quests/ENVIRONMENT_MATRIX.md",
                 "rel": "docs/quests/ENVIRONMENT_MATRIX.md"
+              },
+              {
+                "type": "page",
+                "title": "Quest Figures and Screenshots",
+                "path": "it-journey/docs/quests/SCREENSHOTS.md",
+                "rel": "docs/quests/SCREENSHOTS.md"
+              },
+              {
+                "type": "page",
+                "title": "Quest System Overhaul Plan",
+                "path": "it-journey/docs/quests/QUEST_OVERHAUL_PLAN.md",
+                "rel": "docs/quests/QUEST_OVERHAUL_PLAN.md"
               },
               {
                 "type": "page",
@@ -963,7 +981,7 @@
         "title": "IT-Journey \u2014 Home",
         "rel": "pages",
         "index": "it-journey/pages/home.md",
-        "pages": 442,
+        "pages": 456,
         "children": [
           {
             "type": "page",
@@ -1153,7 +1171,7 @@
             "title": "Notes Workbench \u2014 Clip, Pin, and Write",
             "rel": "pages/_notes",
             "index": "it-journey/pages/_notes/index.md",
-            "pages": 30,
+            "pages": 35,
             "children": [
               {
                 "type": "page",
@@ -1161,6 +1179,19 @@
                 "path": "it-journey/pages/_notes/index.md",
                 "rel": "pages/_notes/index.md",
                 "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "DR: IT\u2019s Kind of Doctor",
+                "path": "it-journey/pages/_notes/resilience/dr-its-kind-of-doctor.md",
+                "rel": "pages/_notes/resilience/dr-its-kind-of-doctor.md",
+                "folder": "pages/_notes/resilience"
+              },
+              {
+                "type": "page",
+                "title": "Forging a certification epic with an AI pair",
+                "path": "it-journey/pages/_notes/2026-12-13-forging-the-sky-citadel.md",
+                "rel": "pages/_notes/2026-12-13-forging-the-sky-citadel.md"
               },
               {
                 "type": "page",
@@ -1176,9 +1207,27 @@
               },
               {
                 "type": "page",
+                "title": "Measure the quests before rewriting them",
+                "path": "it-journey/pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them.md",
+                "rel": "pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them.md"
+              },
+              {
+                "type": "page",
+                "title": "One definition first, then the codemods",
+                "path": "it-journey/pages/_notes/2026-12-18-one-definition-then-the-codemods.md",
+                "rel": "pages/_notes/2026-12-18-one-definition-then-the-codemods.md"
+              },
+              {
+                "type": "page",
                 "title": "Replaying a repository's whole history",
                 "path": "it-journey/pages/_notes/2026-11-21-a-repository-chronicle.md",
                 "rel": "pages/_notes/2026-11-21-a-repository-chronicle.md"
+              },
+              {
+                "type": "page",
+                "title": "Run the quest before you rewrite it",
+                "path": "it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it.md",
+                "rel": "pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it.md"
               },
               {
                 "type": "page",
@@ -2179,7 +2228,7 @@
             "title": "Quests",
             "rel": "pages/_quests",
             "index": "it-journey/pages/_quests/README.md",
-            "pages": 258,
+            "pages": 267,
             "children": [
               {
                 "type": "page",
@@ -2187,6 +2236,13 @@
                 "path": "it-journey/pages/_quests/README.md",
                 "rel": "pages/_quests/README.md",
                 "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Tools Collection - Development Tools & Workflows",
+                "path": "it-journey/pages/_quests/tools/README.md",
+                "rel": "pages/_quests/tools/README.md",
+                "folder": "pages/_quests/tools"
               },
               {
                 "type": "page",
@@ -2220,6 +2276,12 @@
                     "title": "bashcrawl and Beyond: Extending a Terminal Dungeon Adventure",
                     "path": "it-journey/pages/_quests/0000/bash-run.md",
                     "rel": "pages/_quests/0000/bash-run.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Bashcrawl Quest: Terminal Adventure RPG",
+                    "path": "it-journey/pages/_quests/0000/bashcrawl.md",
+                    "rel": "pages/_quests/0000/bashcrawl.md"
                   },
                   {
                     "type": "page",
@@ -2319,18 +2381,10 @@
                   },
                   {
                     "type": "section",
-                    "title": "Bashcrawl Quest: Terminal Adventure RPG",
+                    "title": "Bashcrawl",
                     "rel": "pages/_quests/0000/bashcrawl",
-                    "index": "it-journey/pages/_quests/0000/bashcrawl/README.md",
-                    "pages": 11,
+                    "pages": 10,
                     "children": [
-                      {
-                        "type": "page",
-                        "title": "Bashcrawl Quest: Terminal Adventure RPG",
-                        "path": "it-journey/pages/_quests/0000/bashcrawl/README.md",
-                        "rel": "pages/_quests/0000/bashcrawl/README.md",
-                        "is_index": true
-                      },
                       {
                         "type": "page",
                         "title": "Bashcrawl Agent Mode: AI Automation and Contribution",
@@ -2572,7 +2626,7 @@
                 "title": "Level 0010 - Terminal Enhancement & Shell Mastery",
                 "rel": "pages/_quests/0010",
                 "index": "it-journey/pages/_quests/0010/README.md",
-                "pages": 11,
+                "pages": 18,
                 "children": [
                   {
                     "type": "page",
@@ -2589,6 +2643,18 @@
                   },
                   {
                     "type": "page",
+                    "title": "Commit Hygiene: Crafting Clean, Atomic Commits",
+                    "path": "it-journey/pages/_quests/0010/commitments-to-clean-commits.md",
+                    "rel": "pages/_quests/0010/commitments-to-clean-commits.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Conjure a Django Project into a GitHub Vault",
+                    "path": "it-journey/pages/_quests/0010/django-and-git.md",
+                    "rel": "pages/_quests/0010/django-and-git.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Contribution Calendar: Mapping Your Journey Through Time",
                     "path": "it-journey/pages/_quests/0010/side-quest-contribution-calendar.md",
                     "rel": "pages/_quests/0010/side-quest-contribution-calendar.md"
@@ -2601,15 +2667,39 @@
                   },
                   {
                     "type": "page",
+                    "title": "Level 0010: Changelogs & the Chronicles of Code",
+                    "path": "it-journey/pages/_quests/0010/change-logs.md",
+                    "rel": "pages/_quests/0010/change-logs.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Mastering Branches and Pull Requests for Developers",
+                    "path": "it-journey/pages/_quests/0010/branches-and-pull-requests.md",
+                    "rel": "pages/_quests/0010/branches-and-pull-requests.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Nerd Font Enchantment: Terminal Icon Mastery",
                     "path": "it-journey/pages/_quests/0010/nerd-font-enchantment.md",
                     "rel": "pages/_quests/0010/nerd-font-enchantment.md"
                   },
                   {
                     "type": "page",
+                    "title": "Planting Seeds: Set Up Your Dev Toolkit",
+                    "path": "it-journey/pages/_quests/0010/planting-seeds.md",
+                    "rel": "pages/_quests/0010/planting-seeds.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Recursive Realms: Testing Infinite Loops with AI",
                     "path": "it-journey/pages/_quests/0010/testing-quests-with-recursive-questing.md",
                     "rel": "pages/_quests/0010/testing-quests-with-recursive-questing.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Revolutionizing Work with AI Automation",
+                    "path": "it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation.md",
+                    "rel": "pages/_quests/0010/revolutionizing-work-with-ai-automation.md"
                   },
                   {
                     "type": "page",
@@ -2640,6 +2730,12 @@
                     "title": "The War Chest: Plan Two Rigs Before You Spend a Coin",
                     "path": "it-journey/pages/_quests/0010/twin-rigs-01-the-war-chest.md",
                     "rel": "pages/_quests/0010/twin-rigs-01-the-war-chest.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Understanding Action Triggers in Depth",
+                    "path": "it-journey/pages/_quests/0010/action-triggers.md",
+                    "rel": "pages/_quests/0010/action-triggers.md"
                   }
                 ]
               },
@@ -3052,7 +3148,7 @@
                 "title": "Level 1000 (8) - Cloud Computing Fundamentals",
                 "rel": "pages/_quests/1000",
                 "index": "it-journey/pages/_quests/1000/README.md",
-                "pages": 14,
+                "pages": 15,
                 "children": [
                   {
                     "type": "page",
@@ -3117,6 +3213,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Charter of the Realm: Azure Identity and Governance",
+                    "path": "it-journey/pages/_quests/1000/sky-citadel-01-the-charter-of-the-realm.md",
+                    "rel": "pages/_quests/1000/sky-citadel-01-the-charter-of-the-realm.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "The Deaf Gatekeeper: When Your Own Server Stops Listening",
                     "path": "it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper.md",
                     "rel": "pages/_quests/1000/silent-network-02-the-deaf-gatekeeper.md"
@@ -3146,7 +3248,7 @@
                 "title": "Level 1001 (9) - Kubernetes Orchestration",
                 "rel": "pages/_quests/1001",
                 "index": "it-journey/pages/_quests/1001/README.md",
-                "pages": 12,
+                "pages": 13,
                 "children": [
                   {
                     "type": "page",
@@ -3211,6 +3313,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Walled Roads: Azure Virtual Networking",
+                    "path": "it-journey/pages/_quests/1001/sky-citadel-02-the-walled-roads.md",
+                    "rel": "pages/_quests/1001/sky-citadel-02-the-walled-roads.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Vaults of Recollection: Agent Memory Strategies",
                     "path": "it-journey/pages/_quests/1001/agentic-memory-strategies.md",
                     "rel": "pages/_quests/1001/agentic-memory-strategies.md"
@@ -3228,7 +3336,7 @@
                 "title": "Level 1010 - Automation & Testing",
                 "rel": "pages/_quests/1010",
                 "index": "it-journey/pages/_quests/1010/README.md",
-                "pages": 19,
+                "pages": 20,
                 "children": [
                   {
                     "type": "page",
@@ -3311,6 +3419,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Forge and the Vault: Azure Compute and Storage",
+                    "path": "it-journey/pages/_quests/1010/sky-citadel-03-the-forge-and-the-vault.md",
+                    "rel": "pages/_quests/1010/sky-citadel-03-the-forge-and-the-vault.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "The Mana Ledger: Budgets, Windows, and Coverage",
                     "path": "it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger.md",
                     "rel": "pages/_quests/1010/ouroboros-loop-05-the-mana-ledger.md"
@@ -3352,7 +3466,7 @@
                 "title": "Level 1011 - Feature Development",
                 "rel": "pages/_quests/1011",
                 "index": "it-journey/pages/_quests/1011/README.md",
-                "pages": 13,
+                "pages": 14,
                 "children": [
                   {
                     "type": "page",
@@ -3423,6 +3537,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Watchtower Trial: Monitor, Recover and Pass AZ-104",
+                    "path": "it-journey/pages/_quests/1011/sky-citadel-04-the-watchtower-trial.md",
+                    "rel": "pages/_quests/1011/sky-citadel-04-the-watchtower-trial.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Threat Modeling: STRIDE Framework and Attack Trees Analysis",
                     "path": "it-journey/pages/_quests/1011/threat-modeling.md",
                     "rel": "pages/_quests/1011/threat-modeling.md"
@@ -3440,7 +3560,7 @@
                 "title": "Level 1100 - Data Integration & Template Systems",
                 "rel": "pages/_quests/1100",
                 "index": "it-journey/pages/_quests/1100/README.md",
-                "pages": 16,
+                "pages": 18,
                 "children": [
                   {
                     "type": "page",
@@ -3481,6 +3601,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "Mastering Version Control Workflows: The Grand Merge Ritual",
+                    "path": "it-journey/pages/_quests/1100/mastering-version-control-workflows.md",
+                    "rel": "pages/_quests/1100/mastering-version-control-workflows.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Stream Processing: Real-Time Data with Apache Kafka & Flink",
                     "path": "it-journey/pages/_quests/1100/stream-processing.md",
                     "rel": "pages/_quests/1100/stream-processing.md"
@@ -3508,6 +3634,12 @@
                     "title": "The Editor's Eye: A Reviewer, and the Dragon It Becomes",
                     "path": "it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye.md",
                     "rel": "pages/_quests/1100/self-operating-website-06-the-editors-eye.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "The Landing Ground: Design Azure Landing Zones and Identity",
+                    "path": "it-journey/pages/_quests/1100/sky-citadel-05-the-landing-ground.md",
+                    "rel": "pages/_quests/1100/sky-citadel-05-the-landing-ground.md"
                   },
                   {
                     "type": "page",
@@ -3546,7 +3678,7 @@
                 "title": "Level 1101: Machine Learning & AI",
                 "rel": "pages/_quests/1101",
                 "index": "it-journey/pages/_quests/1101/README.md",
-                "pages": 11,
+                "pages": 12,
                 "children": [
                   {
                     "type": "page",
@@ -3611,6 +3743,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Ledger Keeper's Choice: Azure Data Architecture",
+                    "path": "it-journey/pages/_quests/1101/sky-citadel-06-the-ledger-keepers-choice.md",
+                    "rel": "pages/_quests/1101/sky-citadel-06-the-ledger-keepers-choice.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "The Named Familiars: Agents, Skills, and a Self-Review Loop",
                     "path": "it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars.md",
                     "rel": "pages/_quests/1101/self-operating-website-07-the-named-familiars.md"
@@ -3622,7 +3760,7 @@
                 "title": "Level 1110 - Quality Assurance",
                 "rel": "pages/_quests/1110",
                 "index": "it-journey/pages/_quests/1110/README.md",
-                "pages": 12,
+                "pages": 13,
                 "children": [
                   {
                     "type": "page",
@@ -3687,6 +3825,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Unbroken Realm: Business Continuity and Trade-offs",
+                    "path": "it-journey/pages/_quests/1110/sky-citadel-07-the-unbroken-realm.md",
+                    "rel": "pages/_quests/1110/sky-citadel-07-the-unbroken-realm.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Weaving the Whole: The Serpent Closes the Circle",
                     "path": "it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole.md",
                     "rel": "pages/_quests/1110/ouroboros-loop-07-weaving-the-whole.md"
@@ -3704,7 +3848,7 @@
                 "title": "Level 1111: Leadership & Innovation",
                 "rel": "pages/_quests/1111",
                 "index": "it-journey/pages/_quests/1111/README.md",
-                "pages": 10,
+                "pages": 11,
                 "children": [
                   {
                     "type": "page",
@@ -3763,6 +3907,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "The Architect's Crown: ERP Capstone and the AZ-305 Trial",
+                    "path": "it-journey/pages/_quests/1111/sky-citadel-08-the-architects-crown.md",
+                    "rel": "pages/_quests/1111/sky-citadel-08-the-architects-crown.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "The Elders: Recover the Reasons Before They Retire",
                     "path": "it-journey/pages/_quests/1111/relic-raisers-03-the-elders.md",
                     "rel": "pages/_quests/1111/relic-raisers-03-the-elders.md"
@@ -3771,14 +3921,14 @@
               },
               {
                 "type": "section",
-                "title": "Quest Templates and Tools",
+                "title": "Quest Templates",
                 "rel": "pages/_quests/templates",
                 "index": "it-journey/pages/_quests/templates/README.md",
                 "pages": 3,
                 "children": [
                   {
                     "type": "page",
-                    "title": "Quest Templates and Tools",
+                    "title": "Quest Templates",
                     "path": "it-journey/pages/_quests/templates/README.md",
                     "rel": "pages/_quests/templates/README.md",
                     "is_index": true
@@ -3802,7 +3952,7 @@
                 "title": "The Codex: Epic Quests & Reference",
                 "rel": "pages/_quests/codex",
                 "index": "it-journey/pages/_quests/codex/index.md",
-                "pages": 10,
+                "pages": 11,
                 "children": [
                   {
                     "type": "page",
@@ -3849,6 +3999,12 @@
                   },
                   {
                     "type": "page",
+                    "title": "Epic Quest: The Sky Citadel \u2014 Azure Solutions Architect Expert",
+                    "path": "it-journey/pages/_quests/codex/sky-citadel.md",
+                    "rel": "pages/_quests/codex/sky-citadel.md"
+                  },
+                  {
+                    "type": "page",
                     "title": "Epic Quest: The Twin Rigs",
                     "path": "it-journey/pages/_quests/codex/twin-rigs.md",
                     "rel": "pages/_quests/codex/twin-rigs.md"
@@ -3864,70 +4020,6 @@
                     "title": "\ud83d\uddfa\ufe0f World Map: Navigation Guide to the IT-Journey Realm",
                     "path": "it-journey/pages/_quests/codex/world_map.md",
                     "rel": "pages/_quests/codex/world_map.md"
-                  }
-                ]
-              },
-              {
-                "type": "section",
-                "title": "Tools Collection - Development Tools & Workflows",
-                "rel": "pages/_quests/tools",
-                "index": "it-journey/pages/_quests/tools/README.md",
-                "pages": 9,
-                "children": [
-                  {
-                    "type": "page",
-                    "title": "Tools Collection - Development Tools & Workflows",
-                    "path": "it-journey/pages/_quests/tools/README.md",
-                    "rel": "pages/_quests/tools/README.md",
-                    "is_index": true
-                  },
-                  {
-                    "type": "page",
-                    "title": "Commit Hygiene: Crafting Clean, Atomic Commits",
-                    "path": "it-journey/pages/_quests/tools/commitments-to-clean-commits.md",
-                    "rel": "pages/_quests/tools/commitments-to-clean-commits.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Conjure a Django Project into a GitHub Vault",
-                    "path": "it-journey/pages/_quests/tools/django-and-git.md",
-                    "rel": "pages/_quests/tools/django-and-git.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Level 0010: Changelogs & the Chronicles of Code",
-                    "path": "it-journey/pages/_quests/tools/change-logs.md",
-                    "rel": "pages/_quests/tools/change-logs.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Mastering Branches and Pull Requests for Developers",
-                    "path": "it-journey/pages/_quests/tools/branches-and-pull-requests.md",
-                    "rel": "pages/_quests/tools/branches-and-pull-requests.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Mastering Version Control Workflows: The Grand Merge Ritual",
-                    "path": "it-journey/pages/_quests/tools/mastering-version-control-workflows.md",
-                    "rel": "pages/_quests/tools/mastering-version-control-workflows.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Planting Seeds: Set Up Your Dev Toolkit",
-                    "path": "it-journey/pages/_quests/tools/planting-seeds.md",
-                    "rel": "pages/_quests/tools/planting-seeds.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Revolutionizing Work with AI Automation",
-                    "path": "it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation.md",
-                    "rel": "pages/_quests/tools/revolutionizing-work-with-ai-automation.md"
-                  },
-                  {
-                    "type": "page",
-                    "title": "Understanding Action Triggers in Depth",
-                    "path": "it-journey/pages/_quests/tools/action-triggers.md",
-                    "rel": "pages/_quests/tools/action-triggers.md"
                   }
                 ]
               }

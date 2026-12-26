@@ -188,9 +188,13 @@ This guide covers essential Linux concepts that every IT professional should kno
 - `ss` - Modern socket statistics
 - `curl` and `wget` - Download and test HTTP endpoints
 
-## Resources
+## 📚 Resources
 
-## 🏆 Quest Completion Validation
+- [Linux Command Line Basics](https://www.gnu.org/software/bash/manual/)
+- [Advanced Bash Scripting Guide](https://tldp.org/LDP/abs/html/)
+- [Linux Security Best Practices](https://www.cisecurity.org/)
+
+## 🤝 Quest Completion Checklist
 
 ### Skills Demonstrated
 - [ ] **File System Navigation** — Confident use of `ls`, `cd`, `pwd`, `find`, `locate`
@@ -199,15 +203,9 @@ This guide covers essential Linux concepts that every IT professional should kno
 - [ ] **Security** — Managing permissions and understanding `sudo`
 - [ ] **Networking** — Basic connectivity diagnostics and HTTP testing
 
-## 📚 References & Resources
-
-- [Linux Command Line Basics](https://www.gnu.org/software/bash/manual/)
-- [Advanced Bash Scripting Guide](https://tldp.org/LDP/abs/html/)
-- [Linux Security Best Practices](https://www.cisecurity.org/)
-
 ## 🕸️ Knowledge Graph
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[OS Selection]] · [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]] **Unlocks:** [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] · [[it-journey/pages/_quests/0000/bash-run|bashcrawl and Beyond: Extending a Terminal Dungeon Adventure]] **Sequel quests:** [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] **Parallel quests:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0000/os-selection|OS Selection: Choose Your Realm of Power]] · [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]] · [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]] **Unlocks:** [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] · [[it-journey/pages/_quests/0000/bash-run|bashcrawl and Beyond: Extending a Terminal Dungeon Adventure]] **Sequel quests:** [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] **Parallel quests:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

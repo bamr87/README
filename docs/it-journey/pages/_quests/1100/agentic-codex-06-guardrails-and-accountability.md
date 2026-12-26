@@ -448,7 +448,7 @@ These quests put the Warden Pact in your hands. Play them in order; each one dri
 - 🛡️ **[[it-journey/pages/_quests/1100/agentic-guardrails-and-human-in-the-loop|The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]]** — implement all three guardrail types, the Environment approval gate, the forbidden-actions list, and the audit-trail workflow end-to-end (sub-skill 6.2).
 - 🏆 **[[it-journey/pages/_quests/1100/agentic-codex-capstone-exam-trial|Trial of the Agentic Codex: The Grand Capstone]]** — the campaign's final exam: a full-length GH-600 trial spanning all six domains, where the Warden Pact you forged here is tested under pressure.
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Stand as Warden over a real agent and prove the gate holds.
 
@@ -458,7 +458,7 @@ These quests put the Warden Pact in your hands. Play them in order; each one dri
 - [ ] Add a **forbidden-actions** section to `AGENTS.md` and write a workflow step that fails the run if a forbidden path appears in the diff
 - [ ] Produce one **audit entry** for a completed agent run and reconstruct, from that entry plus the PR, exactly what the agent was told and what it did
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 **🎖️ Badges**
 - 🛡️ **Warden of the Pact** — you designed and enforced a full guardrail layer behind a human gate
@@ -484,7 +484,7 @@ graph LR
   class This current;
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The Warden stands her post; the gate holds. Every clause of the Pact is sworn — autonomy is mapped, guardrails are raised, and the ledger records all. Only the trial remains.
 
@@ -492,7 +492,7 @@ The Warden stands her post; the gate holds. Every clause of the Pact is sworn �
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] — return to the overworld and review every domain you have cleared.
 - ↩️ **Previous chapter:** [[it-journey/pages/_quests/1011/agentic-codex-05-multi-agent-coordination|Chapter 5 — Multi-Agent Coordination]] — revisit the council of familiars you learned to constrain.
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GH-600 Study Guide — Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) — the official skills-measured breakdown, Domain 6 included
 - [GitHub Copilot coding agent documentation](https://docs.github.com/en/copilot/using-github-copilot/coding-agent) — the agent the guardrails constrain
@@ -507,4 +507,4 @@ The Warden stands her post; the gate holds. Every clause of the Pact is sworn �
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Chapter 5 — Multi-Agent Coordination]] **This chapter:** [[it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability|The Warden Pact: Guardrails & Accountability]] **Next:** [[it-journey/pages/_quests/1100/agentic-codex-capstone-exam-trial|Trial of the Agentic Codex: The Grand Capstone]] **Domain quests:** [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]] · [[The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]] **Reference:** [[Agent Guardrails and Responsible Autonomy]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Chapter 5 — Multi-Agent Coordination]] **This chapter:** [[it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability|The Warden Pact: Guardrails & Accountability]] **Next:** [[it-journey/pages/_quests/1100/agentic-codex-capstone-exam-trial|Trial of the Agentic Codex: The Grand Capstone]] **Domain quests:** [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]] · [[The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]] **Reference:** [[Agent Guardrails and Responsible Autonomy]] **Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1011/agentic-codex-05-multi-agent-coordination|The Council of Many: Multi-Agent Coordination]] **Unlocks:** [[it-journey/pages/_quests/1100/agentic-codex-capstone-exam-trial|Trial of the Agentic Codex: The Grand Capstone]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

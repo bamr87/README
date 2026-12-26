@@ -12,7 +12,7 @@ title: cv-pro — the CV machine and its builder, in one repository
 
 ## Overview
 
-Two repositories used to carry one workflow. [bamr87/cv](https://github.com/bamr87/cv) kept the CV as data (`cv.json`), rendered it to Markdown, LaTeX, HTML and PDF, and published it; [bamr87/cv-builder-pro](https://github.com/bamr87/cv-builder-pro) was the web app that imports and exports that same `cv.json`, with a vendored copy of the schema and a contract gate that turned red whenever the two drifted. They now live side by side, imported with their full history, so the contract is one file away instead of one repository away.
+Two repositories used to carry one workflow. bamr87/cv kept the CV as data (`cv.json`), rendered it to Markdown, LaTeX, HTML and PDF, and published it; bamr87/cv-builder-pro was the web app that imports and exports that same `cv.json`, with a vendored copy of the schema and a contract gate that turned red whenever the two drifted. Both originals have since been retired; they now live side by side here, imported with their full history, so the contract is one file away instead of one repository away.
 
 | Path | Was | What it is |
 |---|---|---|
@@ -55,12 +55,9 @@ python3 tools/docs_index.py --check     # rebuild with --write
 
 ## Status
 
-This repository is the consolidation of the two originals. Their histories were rewritten with `git filter-repo --to-subdirectory-filter` and merged, so `git log` and `git blame` under `cv/` and `app/` work as they did before; commit hashes changed, bare issue references were qualified (`bamr87/cv#N`, `bamr87/cv-builder-pro#N`) and tags were not imported. The nested `.github/workflows/` under each half do not run from here and are kept as the reference for porting:
+This repository is the consolidation of the two originals. Their histories were rewritten with `git filter-repo --to-subdirectory-filter` and merged, so `git log` and `git blame` under `cv/` and `app/` work as they did before; commit hashes changed, bare issue references were qualified (`bamr87/cv#N`, `bamr87/cv-builder-pro#N`) and tags were not imported. The CV machine's loops have been ported from bamr87/cv and run from the root against `cv/`: `cv-publish.yml` (rebuild, recompile `cv.pdf`, deploy `cv/dist` to GitHub Pages, plus the weekly freshness reminder), `cv-latex-preview.yml` (a compiled PDF on any pull request touching the LaTeX lane) and `cv-release.yml` (a snapshot release with recruiter-named assets on a `cv-v*` tag or a manual run; the prefix keeps it apart from this repository's own release-please tags). The nested `.github/workflows/` under each half were removed once ported: their CI and `@claude` callers are the root's `ci.yml` and `claude.yml`. No root workflow runs the Markdown prose gate, so the one-paragraph-per-line check is run locally: `python3 cv/tools/unwrap-prose.py --check <files>` (fix with `--write`).
 
-- `cv/`: the CI, LaTeX preview, publish (GitHub Pages) and release-please workflows.
-- `app/`: CI and the contract gate.
-
-The root `ci.yml` is the fleet's shared standard gate, plus this repo's `cv + app + contract` job. Until the publish and release workflows are ported, the originals remain where the live site and releases come from.
+The root `ci.yml` is the fleet's shared standard gate, plus this repo's `cv + app + contract` job. GitHub Pages is enabled for this repository with GitHub Actions as the source, so the live CV publishes to <https://bamr87.github.io/cv-pro/> and the PDF to <https://bamr87.github.io/cv-pro/cv.pdf>; should a publish run ever find Pages unavailable, it ships the bundle as its `cv-publish-bundle` artifact instead.
 
 ## Documentation
 

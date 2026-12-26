@@ -39,7 +39,7 @@ keywords:
 - AI readiness assessment
 - cash flow forecasting
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/ai/
 preview: /images/previews/ai-solutions-and-intelligent-automation.jpg
 slug: ai-solutions

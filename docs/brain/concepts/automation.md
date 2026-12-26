@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 78
+pages: 79
 projects: 5
 tags:
 - brain/concept
@@ -21,7 +21,7 @@ title: Automation
 
 ## Across the fleet
 
-### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (37)
+### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (38)
 
 - [[zer0-mistakes/fr/about/features/index|Fonctionnalités du thème Zer0-Mistakes]]
 - [[zer0-mistakes/pages/_about/features/index|Zer0-Mistakes Theme Features]]
@@ -35,15 +35,14 @@ title: Automation
 - [[zer0-mistakes/pages/_docs/development/scripts|Scripts]]
 - [[zer0-mistakes/docs/systems/ZERO_PIN_STRATEGY|Zero Version Pin Strategy]]
 - [[zer0-mistakes/docs/systems/release-automation|Release Automation System]]
-- and 25 more
+- and 26 more
 
 ### [[brain/projects/it-journey|IT Journey]] (25)
 
 - [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]]
 - [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 - [[it-journey/pages/_notes/gh-600/implemented-in-it-journey|GH-600 in the Wild: Implemented in IT-Journey]]
-- [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
-- [[it-journey/pages/_quests/0010/bash-scripting|Bash Incantations: Level 0010 Scripting Quest]]
+- [[it-journey/pages/_quests/0000/ouroboros-loop-01-the-first-turn|The First Turn: A Loop That Checks One Scroll a Day]]
 - [[it-journey/pages/_quests/0100/self-operating-website-02-the-proving-grounds|The Proving Grounds: The Repo's First CI Gate]]
 - [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]]
 - [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]]
@@ -51,6 +50,7 @@ title: Automation
 - [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]]
 - [[it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye|The Editor's Eye: A Reviewer, and the Dragon It Becomes]]
 - [[it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars|The Named Familiars: Agents, Skills, and a Self-Review Loop]]
+- [[it-journey/pages/_quests/1110/self-operating-website-09-the-chronicle|The Chronicle: A SessionEnd Hook That Remembers]]
 - and 13 more
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (8)

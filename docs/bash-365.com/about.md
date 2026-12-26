@@ -15,11 +15,9 @@ keywords:
 - accounting information systems
 - QuickBooks to ERP migration
 lastmod: 2026-12-14 05:03:16+00:00
-layout: default
+layout: marketing
 permalink: /about/
 preview: /assets/images/office.jpg
-sidebar:
-  nav: dynamic
 slug: about
 source_file: about.md
 source_repo: bash-365/bash-365.com

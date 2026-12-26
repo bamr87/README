@@ -12,7 +12,7 @@ keywords:
 - IT roadmap
 - technology assessment
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/strat/
 preview: /images/previews/it-strategy.jpg
 slug: it-strategy

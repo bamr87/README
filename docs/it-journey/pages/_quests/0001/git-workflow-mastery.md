@@ -467,4 +467,4 @@ git merge --abort      # or: git rebase --abort
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 0001 - Web Fundamentals]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[Git Basics]] **Unlocks:** [[Jekyll Fundamentals]] · [[GitHub Pages Basics]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0001/README|Level 001 - Journeyman Challenges]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0000/git-basics|Git Basics: Version Control Introduction]] **Unlocks:** [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]] **Recommended:** [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

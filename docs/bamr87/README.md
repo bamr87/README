@@ -12,7 +12,7 @@ title: 👋 Hi, I'm Amr Abdel-Motaleb
 
 I build sustainable enterprise systems and empower internal teams, transforming technology from a cost center into a strategic advantage.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/amrabdel) [![Portfolio](https://img.shields.io/badge/Portfolio-bashconsultants.com-green?style=for-the-badge&logo=googlechrome)](https://bashconsultants.com) [![Email](https://img.shields.io/badge/Email-amr.abdel%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:amr.abdel@gmail.com) [![CV](https://img.shields.io/badge/CV-Download-orange?style=for-the-badge&logo=adobeacrobatreader)](https://github.com/bamr87/cv-pro/blob/main/cv/cv.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/amrabdel) [![Portfolio](https://img.shields.io/badge/Portfolio-www.bash--365.com-green?style=for-the-badge&logo=googlechrome)](https://www.bash-365.com) [![Email](https://img.shields.io/badge/Email-amr.abdel%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:amr.abdel@gmail.com) [![CV](https://img.shields.io/badge/CV-Download-orange?style=for-the-badge&logo=adobeacrobatreader)](https://bamr87.github.io/cv-pro/cv.pdf)
 
 **This profile is also a control plane:** one repository that manages, monitors and standardizes about forty others, their AI agents and budgets included.
 
@@ -56,10 +56,10 @@ Marks: `🧪 experimental` prototype or research · `🛠️ maintenance mode` f
 The control plane, shared CI and the standards every repo follows.
 
 - **[.github](https://github.com/bamr87/.github)**: Shared reusable GitHub Actions workflows, release-please setup and community health files for every bamr87 repo.
+- **[arch](https://github.com/bamr87/arch)**: Architecture studio for the fleet: one typed model of a system, read from its code, drawn, checked, compared with the code again, and generated back out as code, infrastructure and documents. · `🧪 experimental`
 - **[bamr87](https://github.com/bamr87/bamr87)**: Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. · [live site](https://bamr87.github.io/bamr87/)
 - **[fleet-infra](https://github.com/bamr87/fleet-infra)**: GitOps infrastructure for the bamr87 fleet: Terraform/HCL provisioning, a k3s cluster, and Helm charts reconciled from git. · `🧪 experimental`
 - **[fleet-mobile](https://github.com/bamr87/fleet-mobile)**: Kotlin Multiplatform app to monitor the bamr87 fleet's bots, CI and PRs from a phone. · `🧪 experimental`
-- **[fleet-observe](https://github.com/bamr87/fleet-observe)**: Observability stack for the bamr87 fleet: OpenTelemetry Collector, Prometheus and Grafana, wired for every fleet service. · `🧪 experimental`
 - **[README](https://github.com/bamr87/README)**: Context engine for the bamr87 fleet: crawlers and distillers that build queryable docs for every project, incl. MCP. · [live site](https://bamr87.github.io/README/)
 - **[SCHEMA](https://github.com/bamr87/SCHEMA)**: Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up repo structure instead of guessing it.
 - **[scripts](https://github.com/bamr87/scripts)**: Standalone Bash utilities for project scaffolding, GitHub repository management and multi-repo maintenance.
@@ -99,17 +99,16 @@ Applications and experiments built on LLMs.
 
 Frameworks that put AI agents to work on repositories.
 
-- **[ai-seed](https://github.com/bamr87/ai-seed)**: Self-evolving project template: plant a kernel in any repo and let Claude Code Actions germinate and grow it. · `💤 unmaintained`
 - **[bashos](https://github.com/bash-365/bashos)**: Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine.
 - **[githubai](https://github.com/bamr87/githubai)**: Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases.
 - **[gitorio](https://github.com/bamr87/gitorio)**: Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude Code. · [live site](https://bamr87.github.io/gitorio/)
-- **[schema-lang](https://github.com/bamr87/schema-lang)**: A Rust DSL and compiler for gitorio/SCHEMA blueprints: parse, type-check and emit SCHEMA.md contracts. · `🧪 experimental`
 
 ### 💼 Business & career apps
 
 ERP, finance data and CV tooling.
 
-- **[djangoerp](https://github.com/bamr87/djangoerp)**: Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. · `🧪 experimental`
+- **[1984-bookstore](https://github.com/bash-365/1984-bookstore)**: Back from the memory hole: scan, catalog, track, search, organize and analyze a bookstore's stock, with barcode and inventory-card intake, Open Library matching with a review queue, a web app and an API.
+- **[djangoerp](https://github.com/bash-365/djangoerp)**: Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. · `🧪 experimental`
 - **[fredgar-ai](https://github.com/bamr87/fredgar-ai)**: Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. · [live site](https://bamr87.github.io/fredgar-ai/)
 
 ### 🛠️ Developer tools & extensions
@@ -117,11 +116,11 @@ ERP, finance data and CV tooling.
 VS Code extensions and terminal tooling.
 
 - **[csv-vscoode](https://github.com/bash-365/csv-vscoode)**: CSV Grid Editor: a VS Code extension that edits CSV and TSV files in a spreadsheet grid, with Excel-style filters, SQL queries and re-runnable pipelines. · [live site](https://apps.bash-365.com/csv-vscode/)
-- **[kvlite](https://github.com/bamr87/kvlite)**: A small LSM-tree key-value store in Rust, growing into a Raft-replicated cluster. · `🧪 experimental`
+- **[kvlite](https://github.com/bamr87/kvlite)**: A small LSM-tree key-value store in Rust, growing into a Raft-replicated cluster. · `💤 unmaintained`
 - **[label-studio](https://github.com/bash-365/label-studio)**: Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels.
 - **[netprobe](https://github.com/bamr87/netprobe)**: A Go network diagnostics toolkit with a terminal UI: ping, port scan, DNS, traceroute and HTTP probes. · `🧪 experimental`
+- **[ryuoctl](https://github.com/bamr87/ryuoctl)**: Linux control for the ASUS ROG Ryuo IV cooler screen (live telemetry, a desktop app, Prometheus metrics), with ESP32 sensor firmware that publishes readings over MQTT.
 - **[sec-lab](https://github.com/bamr87/sec-lab)**: A deliberately vulnerable practice app with SAST/DAST pipelines and CTF-style challenges. Local use only. · `🧪 experimental`
-- **[sensor-mesh](https://github.com/bamr87/sensor-mesh)**: ESP32 sensor firmware that publishes readings over MQTT, with a host-testable core. · `🧪 experimental`
 - **[vs-sonic-pi](https://github.com/bamr87/vs-sonic-pi)**: VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control. · `🛠️ maintenance mode`
 
 ### 🕹️ Games & retro computing
@@ -160,7 +159,10 @@ Personal forks of other projects.
 ### 🛠️ Developer Tools & Experiments
 
 - **[amrchy](https://github.com/bamr87/amrchy)**: Personal fork of Omarchy (omacom/omarchy), the opinionated Arch Linux + Hyprland desktop setup; also home to zer0-kernel, a hobby x86_64 kernel in freestanding C. · `🛠️ maintenance mode`
+- **[email](https://github.com/bamr87/email)**: Basic local email server for people and AI agents: SMTP in, an HTTP API, MCP tools and a web inbox in one Docker container. It never relays. · `🧪 experimental`
 - **[godotgo](https://github.com/bamr87/godotgo)**: Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. · `🧪 experimental`
+- **[model-plane](https://github.com/bamr87/model-plane)**: The fleet's Hugging Face model plane: the open-weight model catalog, each repo's model profile and eval stack, the x870e node's runtimes, and the Hugging Face account with one collection per specialization (ADR 0033). · `🧪 experimental`
+- **[posthog-xe](https://github.com/bash-365/posthog-xe)**: Self-hosted PostHog on the XE node: the pinned hobby Compose stack, env templates, PostgreSQL and ClickHouse backups, monitoring notes and a rollback runbook, as shared fleet infrastructure for the fleet's public web surfaces. · `🧪 experimental`
 
 ### 📚 Where I write
 
@@ -231,150 +233,12 @@ The hub's own machinery is [MIT-licensed](LICENSE); every project under `project
 
 ## 💼 Experience & skills
 
-<details>
-<summary><b>💼 Professional experience</b></summary>
+ERP and enterprise architect with 15+ years across manufacturing, finance and accounting systems (QAD, Infor, SAP, OneStream, Oracle HFM), now building AI-assisted delivery on the open-source fleet above. The full story lives on the site, so this page stays short:
 
-### 🔷 AESSE Investments - ERP Architect (2025-Present)
-Leading enterprise architecture for polymers and automotive manufacturing across North America, focusing on ERP governance, technical oversight, and strategic roadmap development.
-
-### 🔷 BASH Consulting LLC - Solutions Architect (2020-Present)
-Providing comprehensive IT/Finance consulting with a mission-driven focus on employee empowerment and sustainable technology.
-
-**Key Achievements**:
-- ✅ **Enterprise Systems**: Led 4 major enterprise projects, including QAD EE upgrades, multi-system integrations (banking, supplier portals), and OneStream/HFM implementations for financial consolidation.
-- ✅ **Accounting Modernization**: Re-engineered accounting systems through QAD entity segmentation and QuickBooks configurations for streamlined financial operations.
-- ✅ **Custom Software Development**: Built 3 custom applications, including inventory tracking systems and a home inspection platform, using Ruby on Rails and JavaScript.
-- ✅ **Cloud & Data Governance**: Designed robust data governance frameworks and system architecture for RPM Telco and other financial systems, managing multi-cloud environments across AWS, GCP, and Azure.
-- ✅ **BI & Analytics**: Developed high-impact PowerBI dashboards, financial models, and operational reports to drive data-driven decision-making.
-- ✅ **Skills Transfer Programs**: Successfully executed knowledge transfer programs, creating comprehensive documentation and training that empowered client teams to manage their systems independently.
-
-### 🔷 Valmont Industries - Sr. Manager Financial Systems (2022-2023)
-Led global accounting systems strategy for a multi-billion dollar agriculture and infrastructure manufacturer.
-- ✅ **Compliance & Localization**: Designed and implemented a Mexico localization compliance solution with deep IFS integration.
-- ✅ **System Centralization**: Drove 3 major centralization projects for BlackLine Cash App, SAP Concur, and BlackLine GL, standardizing processes across the enterprise.
-- ✅ **Data Integration**: Architected 4 critical ERP interfaces for a supplier portal, invoice automation, account reconciliation, and a OneStream direct connect, improving data flow and efficiency.
-- ✅ **Analytics & Reporting**: Built enterprise-grade data analytics solutions, including Revenue Recognition, GL, and AR InfoMarts, and developed a centralized Chart of Accounts (COA) reporting structure.
-
-### 🔷 Previous Roles (2009-2022)
-- **AsteelFlash - Global Business Analyst, Finance (2018-2020)**: Managed 20+ ERP implementations (QAD, SAP, SyteLine) across North America, Europe, and Asia.
-- **Wolters Kluwer - Senior Business Consultant, Tagetik EPM (2017-2018)**: Implemented multiple EPM solutions (Tagetik, HFM, OneStream).
-- **QAD Inc. - Finance IT Business Consultant (2014-2017)**: Specialized in EAM, FAM, and lease management systems.
-- **Infor Global Solutions - Applications Consultant (2012-2014)**: Focused on Baan IV and Infor LN ERP solutions.
-- **Navistar International - ERP/Baan Specialist & Financial Analyst (2009-2012)**: Started my career in ERP and financial analysis in a large-scale manufacturing environment.
-
-</details>
-
-<details>
-<summary><b>🎯 Consulting services</b></summary>
-
-My consulting practice is built on a foundation of empowering your team and delivering sustainable, long-term value.
-
-#### **Enterprise Architecture & ERP Solutions**
-Transform business operations through manufacturing-focused ERP implementations and strategic technology planning.
-
-- 🏗️ **ERP Implementation & Optimization**: QAD, Infor, Oracle, SAP systems for global manufacturing
-- 🔄 **Legacy System Modernization**: Upgrade pathways and cloud migration strategies
-- 🔗 **System Integration**: Banking interfaces, supplier portals, multi-system connectivity
-- 📊 **Business Process Optimization**: Workflow automation, shop floor integration, lean manufacturing
-
-#### **Financial Technology & Automation**
-Streamline financial operations with enterprise-grade accounting technology and compliance solutions.
-
-- 💰 **Financial Systems Design**: OneStream, BlackLine, Hyperion implementations
-- 🤖 **Process Automation**: AP/AR automation, bank reconciliations, financial close acceleration
-- 📈 **Enterprise Performance Management**: Consolidation, planning, budgeting, forecasting
-- ✅ **Compliance Solutions**: SOX controls, GAAP/IFRS compliance, regulatory reporting
-
-#### **Cloud & Full-Stack Development**
-Build modern applications and cloud infrastructure that scale with your business.
-
-- ☁️ **Cloud Architecture**: AWS, Azure, GCP design and management with CI/CD pipelines
-- 🖥️ **Custom Application Development**: Django, Ruby on Rails, Angular web applications
-- 🤖 **AI Integration**: Intelligent automation, AI agent platforms, prompt engineering
-- 📊 **Data Engineering**: BI dashboards (PowerBI), data warehouses, analytics platforms
-
-#### **IT Strategy & Employee Empowerment**
-Future-proof your technology investments while building internal capabilities.
-
-- 🎓 **Skills Development Programs**: Technical training, certification guidance, knowledge transfer
-- 🏢 **Center of Excellence**: Innovation labs, best practice documentation, internal capabilities
-- 🛡️ **Technology Risk Management**: Vendor independence strategies, cybersecurity frameworks
-- 📋 **Strategic Advisory**: Technology roadmaps, investment planning, emerging tech evaluation
-
-</details>
-
-<details>
-<summary><b>🤝 Let's collaborate</b></summary>
-
-### 💡 Innovation & Collaboration Focus
-
-- 🌱 **Sustainable ERP Design**: How can we quantify environmental impact alongside profit in ERP systems?
-- 👥 **Empowerment Through Technology**: Developing programs that build internal capabilities, not vendor dependencies.
-- 🤖 **AI-Augmented Intelligence**: Using AI to enhance human decision-making, not replace it.
-- 🔗 **Future-Proof Architecture**: Designing modular, API-first systems that evolve with business needs.
-- 📊 **Data-Driven Social Impact**: Using BI to measure and optimize financial, community, and environmental performance.
-
-</details>
-
-<details>
-<summary><b>📦 Enterprise Applications</b></summary>
-
-- **ERP Systems**: QAD (SE, EE, Mfg/Pro, eB2, AUX), Infor (SyteLine, LN, Baan IV), SAP
-- **Financial Management**: Oracle HFM, OneStream, Tagetik EPM, PeopleSoft Financials
-- **Specialized**: QAD EAM, Oracle Agile PLM, BlackLine, SAP Concur
-
-</details>
-
-<details>
-<summary><b>💻 Programming & Scripting</b></summary>
-
-```
-Primary:     Python, Bash, Ruby, JavaScript, SQL
-Secondary:   PowerShell, C#, Visual Basic, PHP
-Specialized: Progress 4GL, LaTeX, MDX, DAX
-Web:         HTML5, CSS3, XML, JSON
-```
-
-</details>
-
-<details>
-<summary><b>🗄️ Databases & Data Platforms</b></summary>
-
-- **Cloud**: DataBricks, Google BigQuery, AWS DynamoDB
-- **Relational**: Microsoft SQL Server, PostgreSQL, MySQL, Oracle SQL
-- **Specialized**: Progress DB, Teradata
-
-</details>
-
-<details>
-<summary><b>📊 Analytics & BI Tools</b></summary>
-
-- PowerBI, Alteryx, Python (Pandas, NumPy, Matplotlib)
-- SQL, DAX, MDX
-- Hyperion Reporting Studio, OBIEE Dashboards
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-
-- **Cloud Platforms**: AWS, Azure, Google Cloud Platform
-- **DevOps**: Git, Docker, CI/CD Pipelines, Automated Testing
-- **Integration**: RESTful APIs, SOAP, QXtend, Apache Tomcat
-- **Automation**: Microsoft Power Automate, Zapier
-
-</details>
-
-<details>
-<summary><b>🤖 AI & Modern Development</b></summary>
-
-- AI Agent Platform Development
-- Prompt Engineering
-- Django & Ruby on Rails frameworks
-- Angular & React front-end development
-- Jekyll static site generators
-
-</details>
+- **[About](https://bamr87.github.io/bamr87/about)**: the technical stack, from ERP suites to AI agents
+- **[Experience](https://bamr87.github.io/bamr87/experience)**: roles, achievements and the skills behind them
+- **[Services](https://bamr87.github.io/bamr87/services)**: what I help teams with
+- **[CV (PDF)](https://bamr87.github.io/cv-pro/cv.pdf)**: the one-page version
 
 <details>
 <summary><b>🧭 Career map</b></summary>
@@ -405,10 +269,17 @@ mindmap
         Angular
         React
         Jekyll
+      Frontend tooling
+        TypeScript
+        Vite
+        VS Code Extensions
       DevOps
-        Docker
+        Docker Compose
+        GitHub Actions
         CI/CD Pipelines
         Cloud Orchestration
+        Infrastructure as Code
+        Observability
 
     Cloud Architecture
       AWS Services
@@ -418,9 +289,16 @@ mindmap
 
     AI & Innovation
       AI Agent Platforms
+        Claude Code Agents
+        MCP Servers
+        Multi-Agent Orchestration
+      Retrieval & Local Models
+        RAG
+        Local LLMs
       Prompt Engineering
       Intelligent Automation
       ML Integration
+      LLM Evaluation
 
     Industry Expertise
       Manufacturing
@@ -441,16 +319,18 @@ mindmap
 
 ### 🎓 Education
 
-**Bachelor of Science (BS), Finance** *Northern Illinois University* Focus: Corporate Finance
+- **Master of Science (MS), Information Systems**: *University of Colorado Denver* (2017), emphasis in mobile computing
+- **Bachelor of Science (BS), Finance**: *Northern Illinois University* (2009), cum laude, emphasis in corporate finance and accounting
+- **Study abroad, Arabic and Cultural Studies**: *American University in Cairo* (2008)
 
 ---
 
 ## 📬 Get in touch
 
 - 💼 **LinkedIn**: [linkedin.com/in/amrabdel](https://linkedin.com/in/amrabdel)
-- 🌐 **Website**: [bashconsultants.com](https://bashconsultants.com)
+- 🌐 **Website**: [www.bash-365.com](https://www.bash-365.com)
 - 📧 **Email**: [amr.abdel@gmail.com](mailto:amr.abdel@gmail.com)
-- 📄 **CV**: [Download PDF](https://github.com/bamr87/cv-pro/blob/main/cv/cv.pdf)
+- 📄 **CV**: [Download PDF](https://bamr87.github.io/cv-pro/cv.pdf)
 - 🐙 **GitHub**: [@bamr87](https://github.com/bamr87)
 
 ---

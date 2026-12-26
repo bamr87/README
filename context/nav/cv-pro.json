@@ -11,7 +11,7 @@
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "2762be7149fa0b83",
+  "fingerprint": "2c4fa3ec037a1a84",
   "tree": {
     "type": "section",
     "title": "CV Pro",
@@ -65,7 +65,7 @@
           },
           {
             "type": "page",
-            "title": "contract/ \u2014 the two-repo CVData contract",
+            "title": "contract/ \u2014 the CVData contract",
             "path": "cv-pro/app/contract/README.md",
             "rel": "app/contract/README.md",
             "folder": "app/contract"

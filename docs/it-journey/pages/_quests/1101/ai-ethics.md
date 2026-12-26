@@ -443,4 +443,4 @@ MODEL CARD — Loan Default Classifier v2.1
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 1101 - Machine Learning & AI]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Required:** [[Machine Learning Fundamentals: Supervised & Unsupervised Learning with Scikit-Learn]] **Recommended:** [[MLOps Engineering: CI/CD Pipelines for Machine Learning Production]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/1101/ml-fundamentals|Machine Learning Fundamentals with Scikit-Learn]] **Recommended:** [[it-journey/pages/_quests/1101/mlops|MLOps Engineering: CI/CD Pipelines for ML in Production]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

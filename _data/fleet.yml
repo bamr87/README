@@ -181,11 +181,6 @@ repos:
     url: https://github.com/bamr87/vs-sonic-pi
     kind: tooling
     note: "VS Code extension"
-  - name: wargames
-    repo: bamr87/wargames
-    url: https://github.com/bamr87/wargames
-    kind: docs
-    note: "Vendored OverTheWire wargame guides"
   - name: wtd
     repo: bamr87/wtd
     url: https://github.com/bamr87/wtd

@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 47
+pages: 51
 projects: 6
 tags:
 - brain/concept
@@ -50,6 +50,16 @@ title: AI
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2025-01-25-ai-tools-productivity|10 AI Tools That Will Transform Your Productivity in 2025]]
 - [[zer0-CMS/sites/zer0-pages/pages/_posts/technology/2026-04-28-building-ai-ready-knowledge-base|Building an AI-Ready Knowledge Base: From Documents to Answers]]
 
+### [[brain/projects/it-journey|IT Journey]] (7)
+
+- [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]]
+- [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
+- [[it-journey/pages/_notes/2026-12-13-forging-the-sky-citadel|Forging a certification epic with an AI pair]]
+- [[it-journey/pages/_notes/2026-11-21-a-repository-chronicle|Replaying a repository's whole history]]
+- [[it-journey/pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them|Measure the quests before rewriting them]]
+- [[it-journey/pages/_notes/2026-12-18-one-definition-then-the-codemods|One definition first, then the codemods]]
+- [[it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it|Run the quest before you rewrite it]]
+
 ### [[brain/projects/bash-365.com|BASH Consulting]] (6)
 
 - [[bash-365.com/pages/_toolkit/claude-context-framework|Building a native Claude context framework]]
@@ -58,12 +68,6 @@ title: AI
 - [[bash-365.com/pages/_toolkit/adopting-ai|Adopting AI in your business without losing control]]
 - [[bash-365.com/ai-operations|How an AI-augmented practice runs]]
 - [[bash-365.com/pages/_toolkit/preview-image-pipeline|The preview image pipeline]]
-
-### [[brain/projects/it-journey|IT Journey]] (3)
-
-- [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]]
-- [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
-- [[it-journey/pages/_notes/2026-11-21-a-repository-chronicle|Replaying a repository's whole history]]
 
 ### [[brain/projects/bashos|BashOS]] (1)
 
@@ -82,4 +86,4 @@ title: AI
 - [[brain/concepts/github|Github]] (7 shared pages)
 - [[brain/concepts/seo|SEO]] (6 shared pages)
 - [[brain/concepts/strategy|Strategy]] (6 shared pages)
-- [[brain/concepts/agents|Agents]] (4 shared pages)
+- [[brain/concepts/images|Images]] (5 shared pages)

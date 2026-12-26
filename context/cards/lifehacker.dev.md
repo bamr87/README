@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 9368259990f2cfaf
+source_fingerprint: 576b7171ed6e98e1
 tags:
   - ctf
   - cybersecurity
@@ -33,7 +33,7 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/lifehacker.dev` - 2191 docs |
+| Corpus | `docs/lifehacker.dev` - 2202 docs |
 | External | no |
 
 ## Signals
@@ -43,17 +43,17 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~3,063,928 words across 2191 indexed documents
+- ~3,088,291 words across 2202 indexed documents
 - code samples in: console, plaintext, bash, ruby, yaml, text, json, python
 
 ## Navigation
 
-2187 published pages in 231 sections (max depth 6) — [browse the full map](../../docs/browse/lifehacker.dev.md) · [tree as JSON](../nav/lifehacker.dev.json)
+2198 published pages in 231 sections (max depth 6) — [browse the full map](../../docs/browse/lifehacker.dev.md) · [tree as JSON](../nav/lifehacker.dev.json)
 
 - **Agencies** (1812 pages)
 - **Documentation** (31 pages)
 - **MCP** (2 pages)
-- **Pages** (329 pages)
+- **Pages** (340 pages)
 - **Scripts** (4 pages)
 
 ## Key documents

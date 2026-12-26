@@ -6,15 +6,14 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: 1c3bc5d501757696
+enrichment: heuristic
+source_fingerprint: 22eb03c6a992ddbe
 tags:
 ---
 
 # DjangoERP
 
-> DjangoERP is an active modular Django REST application designed to serve as an open home for enterprise resource planning, featuring a double-entry core and flows for order-to-cash, procure-to-pay, and make-to-stock operations. The project contains 25 files totaling 191964 bytes and includes documentation for its API, architecture, and development roadmap alongside simulation tools. Developers should open this repository to access its inspectable API, review the consolidation roadmap, or contribute to its evolving ecosystem of data and transparency tools.
+> Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. Django ERP's direction is to become the ultimate open home for all things enterprise resource planning: a production-grade, open-source ERP that a company can run its books on, part of the bashOS ecosystem, with a double-entry core, modular order-to-cash, procure-to-pay and make-to-stock flows, and one inspectable con….
 
 | | |
 |---|---|
@@ -22,33 +21,35 @@ tags:
 | Kind | app |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/djangoerp` - 25 docs |
+| Corpus | `docs/djangoerp` - 31 docs |
 | External | no |
 
 ## Signals
 
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
+- has a contribution guide
 - keeps a changelog
-- ~26,134 words across 25 indexed documents
+- has a security policy
+- ~32,442 words across 31 indexed documents
 - code samples in: bash, mermaid, plaintext
 
 ## Navigation
 
-25 published pages in 3 sections (max depth 3) — [browse the full map](../../docs/browse/djangoerp.md) · [tree as JSON](../nav/djangoerp.json)
+31 published pages in 4 sections (max depth 3) — [browse the full map](../../docs/browse/djangoerp.md) · [tree as JSON](../nav/djangoerp.json)
 
-- **Documentation** (17 pages)
+- **Documentation** (20 pages)
 
 ## Key documents
 
 - [`README.md`](../../docs/djangoerp/README.md)
 - [`CLAUDE.md`](../../docs/djangoerp/CLAUDE.md)
 - [`AGENTS.md`](../../docs/djangoerp/AGENTS.md)
+- [`CONTRIBUTING.md`](../../docs/djangoerp/CONTRIBUTING.md)
 - [`CHANGELOG.md`](../../docs/djangoerp/CHANGELOG.md)
+- [`SECURITY.md`](../../docs/djangoerp/SECURITY.md)
+- [`CODE_OF_CONDUCT.md`](../../docs/djangoerp/CODE_OF_CONDUCT.md)
 - [`docs/reference/api-routes.md`](../../docs/djangoerp/docs/reference/api-routes.md)
-- [`docs/plan/billing-platform.md`](../../docs/djangoerp/docs/plan/billing-platform.md)
-- [`docs/ARCHITECTURE.md`](../../docs/djangoerp/docs/ARCHITECTURE.md)
-- [`simulation/README.md`](../../docs/djangoerp/simulation/README.md)
 
 ## Query this context
 

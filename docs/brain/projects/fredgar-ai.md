@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 40
+pages: 41
 repo: bamr87/fredgar-ai
 tags:
 - brain/project
@@ -16,22 +16,22 @@ title: Fredgar AI
 > [!info] app: `bamr87/fredgar-ai`
 > Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries.
 
-**40** pages collected from commit `107ef1ea2a9f` (2026-12-13).
+**41** pages collected from commit `a82ab6b7b5bd` (2026-12-24).
 
 ## Most connected pages
 
 - [[fredgar-ai/README|Fredgar AI]]
-- [[fredgar-ai/docs/api-and-cli|API and CLI]]
 - [[fredgar-ai/docs/constitution|fredgar-ai — Constitution]]
+- [[fredgar-ai/docs/api-and-cli|API and CLI]]
+- [[fredgar-ai/docs/amendments/README|Amendments — fredgar-ai]]
 - [[fredgar-ai/AGENTS|fredgar-ai]]
 - [[fredgar-ai/docs/README|fredgar-ai documentation]]
-- [[fredgar-ai/docs/amendments/README|Amendments — fredgar-ai]]
+- [[fredgar-ai/docs/amendments/0004-jevv-valuation-toolkit|0004 — A Django-free valuation toolkit (jevv) joins the repository, advisory only]]
 - [[fredgar-ai/docs/distributed-storage|Distributed extract storage — specification]]
 - [[fredgar-ai/docs/notes/README|Notes]]
 - [[fredgar-ai/docs/amendments/0002-mission-statement|0002 — Missions]]
 - [[fredgar-ai/frontend/README|Fredgar AI — frontend]]
 - [[fredgar-ai/PRD|Product Requirements Document (PRD): Fredgar AI]]
-- [[fredgar-ai/docs/adr/README|Architecture Decision Records]]
 
 ## Concepts
 
@@ -43,8 +43,8 @@ title: Fredgar AI
 ## Shares concepts with
 
 - [[brain/projects/bash-365.com|BASH Consulting]] (4)
+- [[brain/projects/it-journey|IT Journey]] (3)
 - [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (3)
-- [[brain/projects/it-journey|IT Journey]] (2)
 - [[brain/projects/bamr87.github.io|Personal Site]] (1)
 - [[brain/projects/bashos|BashOS]] (1)

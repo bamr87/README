@@ -49,4 +49,3 @@ title: Ruby
 - [[brain/concepts/beginner|Beginner]] (5 shared pages)
 - [[brain/concepts/automation|Automation]] (4 shared pages)
 - [[brain/concepts/devops|Devops]] (4 shared pages)
-- [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (2 shared pages)

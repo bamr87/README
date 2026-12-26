@@ -24,8 +24,8 @@ title: Collaboration
 ### [[brain/projects/it-journey|IT Journey]] (4)
 
 - [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
+- [[it-journey/pages/_quests/0010/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
 - [[it-journey/pages/_quests/0100/sourcery-code-methods|Quest: Mastering the Ancient Arts of Source Control Sorcery]]
-- [[it-journey/pages/_quests/tools/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
 - [[it-journey/pages/_about/contribute/contributing|Contributing to IT-Journey]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)

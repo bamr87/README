@@ -715,4 +715,4 @@ These observations were checked against each repository and its live site on 202
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 0001 - Web Fundamentals]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Unlocks:** [[Analytics Integration]] · [[Jekyll Plugins]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0001/README|Level 001 - Journeyman Challenges]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Unlocks:** [[it-journey/pages/_quests/0001/analytics-integration|Analytics Integration: Privacy-Aware Web Measurement]] · [[it-journey/pages/_quests/0001/jekyll-plugins|Jekyll Plugins: Extend Your Static Site Safely]] **Recommended:** [[it-journey/pages/_quests/0001/advanced-markdown|Advanced Markdown: Tables, Footnotes & Kramdown]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

@@ -219,12 +219,12 @@ Reference materials and navigation aids
 
 #### 🕰️ Recent Quest Chronicles (2025)
 
-- [[it-journey/pages/_quests/tools/django-and-git|Django & Git Mastery]] - Web Framework Sorcery
-- [[it-journey/pages/_quests/tools/action-triggers|Action Triggers]] - Automation Spell Casting
-- [[it-journey/pages/_quests/tools/branches-and-pull-requests|Branches & Pull Requests]] - Version Control Mastery
-- [[it-journey/pages/_quests/tools/change-logs|Change Log Chronicles]] - Document Your Journey
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Clean Commit Commitments]] - Perfect Your Git Ritual
-- [[it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation|AI Automation Revolution]] - Summon AI Familiars
+- [[it-journey/pages/_quests/0010/django-and-git|Django & Git Mastery]] - Web Framework Sorcery
+- [[it-journey/pages/_quests/0010/action-triggers|Action Triggers]] - Automation Spell Casting
+- [[it-journey/pages/_quests/0010/branches-and-pull-requests|Branches & Pull Requests]] - Version Control Mastery
+- [[it-journey/pages/_quests/0010/change-logs|Change Log Chronicles]] - Document Your Journey
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Clean Commit Commitments]] - Perfect Your Git Ritual
+- [[it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation|AI Automation Revolution]] - Summon AI Familiars
 - [[it-journey/pages/_quests/0100/sourcery-code-methods|Sourcery Code Methods]] - Advanced Coding Incantations
 
 ## 📚 Library Domain - The Sacred Repository of Knowledge

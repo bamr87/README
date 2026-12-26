@@ -31,9 +31,9 @@ title: Frontend
 - [[it-journey/pages/_quests/0001/javascript-fundamentals|JavaScript Fundamentals: Variables, Functions & the DOM]]
 - [[it-journey/pages/_quests/0001/seo-optimization|SEO & AI-Citability: Meta Tags, Structured Data & E-E-A-T]]
 - [[it-journey/pages/_quests/0100/README|Level 0100 - Frontend Development & Docker]]
+- [[it-journey/pages/_quests/0010/terminal-artificer-frontend-building|Terminal Artificer: Forging the Glass Interface]]
 - [[it-journey/pages/_quests/0100/jekyll-component-refactoring|The Artisan's Forge: Refactoring Jekyll Theme Components]]
 - [[it-journey/pages/_quests/0101/jekyll-quest-tracking|Jekyll Quest Tracking: Building Dynamic Collection Layouts]]
-- [[it-journey/pages/_quests/0010/terminal-artificer-frontend-building|Terminal Artificer: Forging the Glass Interface]]
 - and 3 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
@@ -52,9 +52,9 @@ title: Frontend
 
 - [[brain/concepts/jekyll|Jekyll]] (10 shared pages)
 - [[brain/concepts/beginner|Beginner]] (8 shared pages)
-- [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (8 shared pages)
 - [[brain/concepts/web-development|WEB Development]] (5 shared pages)
 - [[brain/concepts/css|CSS]] (4 shared pages)
 - [[brain/concepts/accessibility|Accessibility]] (3 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (3 shared pages)
 - [[brain/concepts/html|Html]] (3 shared pages)
+- [[brain/concepts/javascript|Javascript]] (3 shared pages)

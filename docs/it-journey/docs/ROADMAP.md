@@ -139,7 +139,7 @@ Where learning becomes an adventure through Posts and Quests - 46+ gamified lear
 | [VS Code Mastery](/quests/0000/vscode-mastery-quest/) | IDE Configuration | 🟡 Medium | All |
 | [[it-journey/pages/_quests/0000/terminal-fundamentals\|Terminal Fundamentals]] | Command Line Basics | 🟢 Easy | All |
 | [Bashcrawl Online](https://bamr87.github.io/bashcrawl/) | Browser Terminal Practice | 🟢 Easy | All |
-| [[it-journey/pages/_quests/0000/bashcrawl/README\|Bashcrawl Adventure]] | Terminal Game Quest | 🟢 Easy | All |
+| [[it-journey/pages/_quests/0000/bashcrawl\|Bashcrawl Adventure]] | Terminal Game Quest | 🟢 Easy | All |
 | [Bash-run Extension Lab](/quests/0000/side-quests/bash-run/) | Local Bash Project Extension | 🟡 Medium | All |
 | [[it-journey/pages/_quests/0000/markdown-mastery\|Markdown Mastery]] | Documentation | 🟢 Easy | All |
 | [[it-journey/pages/_quests/0000/git-basics\|Git Basics]] | Version Control | 🟢 Easy | All |
@@ -245,7 +245,7 @@ Deep knowledge vaults for comprehensive understanding - your technical reference
 
 **Core Documentation:**
 - [[zer0-mistakes/pages/_docs/jekyll/index|Jekyll Documentation]] - Static site generation guides
-- [[zer0-mistakes/pages/_about/settings/config|Site Configuration]] - Platform settings and customization
+- [[bash-365.com/pages/_about/settings/config|Site Configuration]] - Platform settings and customization
 - [[zer0-mistakes/pages/_about/theme|Theme Customization]] - Visual design and layouts
 
 **Platform Guides:**
@@ -545,7 +545,7 @@ graph LR
 
 3. **Knowledge Vault** (Library)
    * [[it-journey/pages/_about/contribute/contributing|Contributing Guide]] - Collaboration workflows
-   * [[zer0-mistakes/pages/_about/settings/config|Site Configuration]] - Platform management
+   * [[bash-365.com/pages/_about/settings/config|Site Configuration]] - Platform management
    * Cloud architecture patterns and best practices
    * Security and compliance in cloud environments
    * Cost optimization strategies and tools

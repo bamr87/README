@@ -96,9 +96,7 @@ graph LR
 - [ ] **Document your autonomy matrix** — publish the decision criteria for your repository
 - [ ] **Review and adjust** — evaluate a past agent run against the matrix
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — The Autonomy Spectrum
+## 🧙‍♂️ Chapter 1: The Autonomy Spectrum
 
 | Level | Name | Definition | Example Tasks | GitHub Controls |
 |---|---|---|---|---|
@@ -110,7 +108,7 @@ graph LR
 
 ---
 
-### Chapter 2 — Task Classification Matrix
+## 🧙‍♂️ Chapter 2: Task Classification Matrix
 
 > **Exercise 18.1:** Complete the task classification matrix for your repository.
 
@@ -171,7 +169,7 @@ task_classifications:
 
 ---
 
-### Chapter 3 — Configuring GitHub Controls
+## 🧙‍♂️ Chapter 3: Configuring GitHub Controls
 
 > **Exercise 18.2:** Implement the Level 2 controls for feature implementation tasks.
 
@@ -223,7 +221,7 @@ jobs:
 
 ---
 
-### Chapter 4 — Reviewing the Matrix Against Reality
+## 🧙‍♂️ Chapter 4: Reviewing the Matrix Against Reality
 
 > **Exercise 18.3:** Review 5 past agent runs and check whether the actual autonomy level matched the matrix.
 
@@ -260,7 +258,7 @@ done
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 ```bash
 python3 scripts/validate_quest.py --quest q18
@@ -270,7 +268,7 @@ python3 scripts/validate_quest.py --quest q18
 # 🏆 Quest Q18 complete!
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -283,5 +281,5 @@ python3 scripts/validate_quest.py --quest q18
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 1100 - Data & Templates]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] · [[it-journey/pages/_notes/gh-600/autonomy-levels-matrix|Autonomy Levels Matrix]] **Prerequisites:** [[it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management|The Agent Pantheon: Multi-Agent Lifecycle Management]] **Unlocks:** [[The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]] **Sequel quests:** [[The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] · [[it-journey/pages/_notes/gh-600/autonomy-levels-matrix|Autonomy Levels Matrix]] **Prerequisites:** [[it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management|The Agent Pantheon: Multi-Agent Lifecycle Management]] **Unlocks:** [[The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]] **Sequel quests:** [[The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

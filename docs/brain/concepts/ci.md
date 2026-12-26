@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 7
+pages: 8
 projects: 4
 tags:
 - brain/concept
@@ -16,15 +16,16 @@ title: CI
 # CI
 
 > [!abstract] Summary
-> 7 pages across 4 projects (Zer0 Mistakes, IT Journey, BASH Consulting, Zer0 CMS) cover this subject.
+> 8 pages across 4 projects (Zer0 Mistakes, IT Journey, BASH Consulting, Zer0 CMS) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (3)
+### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 
 - [[zer0-mistakes/fr/docs/deployment/build-overlay|Superposition de build en mode sécurisé (compiler en dehors de GitHub Pages)]]
 - [[zer0-mistakes/pages/_docs/deployment/build-overlay|Safe-Mode Build Overlay (Building Outside GitHub Pages)]]
 - [[zer0-mistakes/docs/systems/retrospective-2026-06-pipeline-hardening|Retrospective — Release pipeline repair, autonomous issue pipeline, and CI-failure cleanup]]
+- [[zer0-mistakes/docs/systems/site-diff|Site Diff]]
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
@@ -41,6 +42,6 @@ title: CI
 
 ## Related concepts
 
+- [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/deployment|Deployment]] (3 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (3 shared pages)
-- [[brain/concepts/automation|Automation]] (2 shared pages)

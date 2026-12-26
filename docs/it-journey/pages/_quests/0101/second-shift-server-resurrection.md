@@ -197,3 +197,9 @@ With an always-available host of your own, carry your loot onward to [[it-journe
 - [ ] A compose stack reachable from a second device on the LAN
 - [ ] UFW rules scoped to the subnet, each one explainable
 - [ ] The Honest Wall challenge written up: what this machine cannot do, and why
+
+## 🕸️ Knowledge Graph
+
+*Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
+
+**Level hub:** [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0101/docker-mastery-example|Docker Containerization Mastery: Level 0101 (5) Quest]] **Recommended:** [[it-journey/pages/_quests/0101/environment-management|Environment Management: Dev, Staging, and Prod Parity]] **Unlocks:** [[it-journey/pages/_quests/0101/secrets-management|Secrets Management: Secure CI Credentials]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

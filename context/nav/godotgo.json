@@ -5,18 +5,18 @@
   "title": "GodotGo",
   "corpus": "docs/godotgo",
   "counts": {
-    "pages": 35,
-    "sections": 7,
+    "pages": 39,
+    "sections": 8,
     "max_depth": 4,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "3a629d1a218f61ce",
+  "fingerprint": "38cdc13134300664",
   "tree": {
     "type": "section",
     "title": "GodotGo",
     "index": "godotgo/README.md",
-    "pages": 35,
+    "pages": 39,
     "children": [
       {
         "type": "page",
@@ -70,18 +70,11 @@
         "rel": "SECURITY.md"
       },
       {
-        "type": "page",
-        "title": "Templates",
-        "path": "godotgo/templates/blank/README.md",
-        "rel": "templates/blank/README.md",
-        "folder": "templates"
-      },
-      {
         "type": "section",
         "title": "Documentation",
         "rel": "docs",
         "index": "godotgo/docs/README.md",
-        "pages": 16,
+        "pages": 19,
         "children": [
           {
             "type": "page",
@@ -123,6 +116,12 @@
           },
           {
             "type": "page",
+            "title": "Retro studio toolkit",
+            "path": "godotgo/docs/retro-studio.md",
+            "rel": "docs/retro-studio.md"
+          },
+          {
+            "type": "page",
             "title": "The GodotGo framework",
             "path": "godotgo/docs/framework.md",
             "rel": "docs/framework.md"
@@ -138,7 +137,7 @@
             "title": "Amendments \u2014 godotgo",
             "rel": "docs/amendments",
             "index": "godotgo/docs/amendments/README.md",
-            "pages": 4,
+            "pages": 5,
             "children": [
               {
                 "type": "page",
@@ -161,6 +160,12 @@
               },
               {
                 "type": "page",
+                "title": "0003 \u2014 Allow authored and AI-generated art in games",
+                "path": "godotgo/docs/amendments/0003-authored-and-ai-assets.md",
+                "rel": "docs/amendments/0003-authored-and-ai-assets.md"
+              },
+              {
+                "type": "page",
                 "title": "NNNN \u2014 Title of the amendment",
                 "path": "godotgo/docs/amendments/0000-template.md",
                 "rel": "docs/amendments/0000-template.md"
@@ -172,7 +177,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "godotgo/docs/adr/README.md",
-            "pages": 4,
+            "pages": 5,
             "children": [
               {
                 "type": "page",
@@ -192,6 +197,12 @@
                 "title": "ADR 0001 \u2014 Record architecture decisions",
                 "path": "godotgo/docs/adr/0001-record-architecture-decisions.md",
                 "rel": "docs/adr/0001-record-architecture-decisions.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0003 \u2014 A pinned retro studio toolkit installed into the workspace",
+                "path": "godotgo/docs/adr/0003-retro-studio-toolkit.md",
+                "rel": "docs/adr/0003-retro-studio-toolkit.md"
               },
               {
                 "type": "page",
@@ -302,6 +313,28 @@
                 "rel": "games/shellkeep/PORTING.md"
               }
             ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Templates",
+        "rel": "templates",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "GAMETITLE (README)",
+            "path": "godotgo/templates/blank/README.md",
+            "rel": "templates/blank/README.md",
+            "folder": "templates/blank"
+          },
+          {
+            "type": "page",
+            "title": "GAMETITLE (README)",
+            "path": "godotgo/templates/pixel/README.md",
+            "rel": "templates/pixel/README.md",
+            "folder": "templates/pixel"
           }
         ]
       }

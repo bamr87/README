@@ -500,7 +500,7 @@ This chapter is the map of the Vaults; these three quests are the chambers you d
 - 🧭 [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|**Anchoring the Drifting Agent: Stop Context Drift**]] — capture progress as durable artifacts, resume without repeating steps, and detect and correct drift mid-run (sub-skill 3.2).
 - 🌉 [[it-journey/pages/_quests/1010/agentic-state-continuity-cross-tools|**Crossing the Tool Planes: State Continuity Across Tools**]] — share agent state across surfaces and prevent conflicting or stale context with a handoff document (sub-skill 3.3).
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Build a workflow whose agent genuinely remembers — across jobs, across runs, and across surfaces.
 
@@ -510,7 +510,7 @@ This chapter is the map of the Vaults; these three quests are the chambers you d
 - [ ] The agent writes a `context-handoff.json` on PR creation that the PR's Actions run reads to recover intent
 - [ ] You can hand any one of these four pieces of state to a peer and have them name its correct tier
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🧠 **Keeper of the Vault** — you mastered the three tiers of agent memory
 - 🧭 **Drift Hunter** — you built a state snapshot that catches context drift
@@ -533,7 +533,7 @@ graph LR
   class T current;
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The vaults are carved and the world can no longer drift out from under your agent. But memory that is never measured is memory you cannot trust — and that is the next domain.
 
@@ -541,7 +541,7 @@ The vaults are carved and the world can no longer drift out from under your agen
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1000/agentic-codex-02-tool-use-and-environment|Chapter II — Tool Use & Environment]]
 - 🏰 **Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GH-600 Study Guide — Developing in Agentic AI Systems](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) — the official skills-measured list; Domain 3 is **10–15%** (Learn range)
 - [GitHub Copilot coding agent documentation](https://docs.github.com/en/copilot/using-github-copilot/coding-agent) — the agent whose sessions start without memory
@@ -556,4 +556,4 @@ The vaults are carved and the world can no longer drift out from under your agen
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Tool Use & Environment]] **Next:** [[Evaluation & Tuning]] **Domain quests:** [[it-journey/pages/_quests/1001/agentic-memory-strategies|Vaults of Recollection: Agent Memory Strategies]] · [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Anchoring the Drifting Agent: Stop Context Drift]] · [[it-journey/pages/_quests/1010/agentic-state-continuity-cross-tools|Crossing the Tool Planes: State Continuity Across Tools]] **Reference:** [[Taming Agent Memory and Context Drift]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Tool Use & Environment]] **Next:** [[Evaluation & Tuning]] **Domain quests:** [[it-journey/pages/_quests/1001/agentic-memory-strategies|Vaults of Recollection: Agent Memory Strategies]] · [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Anchoring the Drifting Agent: Stop Context Drift]] · [[it-journey/pages/_quests/1010/agentic-state-continuity-cross-tools|Crossing the Tool Planes: State Continuity Across Tools]] **Reference:** [[Taming Agent Memory and Context Drift]] **Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1000/agentic-codex-02-tool-use-and-environment|Forging the Arsenal: Tool Use & Environment]] **Unlocks:** [[it-journey/pages/_quests/1010/agentic-codex-04-evaluation-and-tuning|The Oracle Rubric: Evaluation & Tuning]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

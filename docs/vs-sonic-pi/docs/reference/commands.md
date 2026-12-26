@@ -28,3 +28,4 @@ title: Commands
 | Sonic Pi: Listen (Audio Stream) | `sonicpi.openAudioStream` | always | — |
 | Sonic Pi: New Loop File | `sonicpi.newLoop` | always | — |
 | Sonic Pi: Open Log | `sonicpi.openLog` | always | — |
+| Sonic Pi: Show Visuals (Timeline, Process, Piano Roll) | `sonicpi.showVisuals` | always | — |

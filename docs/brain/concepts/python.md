@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 29
+pages: 30
 projects: 6
 tags:
 - brain/concept
@@ -20,21 +20,21 @@ title: Python
 
 ## Across the fleet
 
-### [[brain/projects/it-journey|IT Journey]] (15)
+### [[brain/projects/it-journey|IT Journey]] (16)
 
 - [[it-journey/pages/_quests/0111/relic-raisers-06-the-strangler-fig|The Strangler Fig: Put a Modern Gate in Front of the Relic]]
-- [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]]
-- [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic, Prove It Ties Out]]
 - [[it-journey/pages/_quests/0110/relic-raisers-02-the-strata|The Strata: Read the Copybook, Then Let the Data Testify]]
+- [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]]
 - [[it-journey/pages/_quests/1100/etl-pipeline-design|ETL Pipeline Design: Scalable Python Data Pipelines]]
+- [[it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger|The Rosetta Ledger: Translate the Relic, Prove It Ties Out]]
 - [[it-journey/pages/_quests/1110/design-patterns|Software Design Patterns: Gang of Four and Modern Patterns]]
 - [[it-journey/pages/_quests/1110/domain-driven-design|Domain-Driven Design: Modeling the Business in Code]]
 - [[it-journey/pages/_quests/1110/system-design-interviews|System Design Interviews: A Framework for the Whiteboard]]
 - [[it-journey/pages/_quests/0010/twin-rigs-01-the-war-chest|The War Chest: Plan Two Rigs Before You Spend a Coin]]
+- [[it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger|The Mana Ledger: Budgets, Windows, and Coverage]]
 - [[it-journey/pages/_quests/0001/barodybroject-stack-analysis|Technology Stack Analysis: Barodybroject]]
 - [[it-journey/pages/_quests/0001/it-journey-stack-analysis|Stack Attack Analysis: IT-Journey]]
-- [[it-journey/pages/_quests/0010/testing-quests-with-recursive-questing|Recursive Realms: Testing Infinite Loops with AI]]
-- and 3 more
+- and 4 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (7)
 
@@ -69,8 +69,8 @@ title: Python
 
 - [[brain/concepts/jupyter|Jupyter]] (8 shared pages)
 - [[brain/concepts/data-science|Data Science]] (3 shared pages)
-- [[brain/concepts/level-1110-architecture-design-patterns|Level 1110 - Architecture & Design Patterns]] (3 shared pages)
 - [[brain/concepts/docker|Docker]] (2 shared pages)
 - [[brain/concepts/html|Html]] (2 shared pages)
 - [[brain/concepts/markdown|Markdown]] (2 shared pages)
 - [[brain/concepts/metrics|Metrics]] (2 shared pages)
+- [[brain/concepts/testing|Testing]] (2 shared pages)

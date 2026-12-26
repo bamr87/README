@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Fleet Hub - content map
 
-Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sidebar: **329 pages** across **47 sections** (max depth 5).
+Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sidebar: **378 pages** across **52 sections** (max depth 5).
 
 - [👋 Hi, I'm Amr Abdel-Motaleb](../bamr87/README.md)
 - [bamr87 (AGENTS)](../bamr87/AGENTS.md)
@@ -34,7 +34,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **[data/sprints/ — the live expedite-sprint records](../bamr87/_data/sprints/README.md)** <small>(2)</small>
     - [data/sprints/ — the live expedite-sprint records](../bamr87/_data/sprints/README.md)
     - [SCHEMA — data/sprints](../bamr87/_data/sprints/SCHEMA.md)
-- **[Documentation](../bamr87/docs/README.md)** <small>(242)</small>
+- **[Documentation](../bamr87/docs/README.md)** <small>(278)</small>
   - [bamr87 documentation](../bamr87/docs/README.md)
   - [About section — the repository site map](../bamr87/docs/ABOUT-SECTION.md)
   - [Agent Verification — proving features work the way a user experiences…](../bamr87/docs/VERIFICATION.md)
@@ -68,6 +68,8 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [Fleet uplift](../bamr87/docs/UPLIFT.md)
   - [Fleet work-tracking framework — GitHub Projects (v2)](../bamr87/docs/PROJECTS-FRAMEWORK.md)
   - [FLEET-COMPOSE — launching and debugging any submodule from the hub](../bamr87/docs/FLEET-COMPOSE.md)
+  - [fleet.yml field guide](../bamr87/docs/FLEET-CONFIG.md)
+  - [Flow](../bamr87/docs/FLOW.md)
   - [Forge as the Docker host](../bamr87/docs/FORGE-HOST.md)
   - [Game Evolution](../bamr87/docs/GAME-EVOLUTION.md)
   - [Harness Engineering — the six-layer architecture, mapped onto this…](../bamr87/docs/HARNESS.md)
@@ -90,6 +92,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [QA Lead: prior art and the build-vs-adopt decision](../bamr87/docs/qa-lead-prior-art.md)
   - [Quest Log showcase](../bamr87/docs/SHOWCASE.md)
   - [Release & Versioning Methodology](../bamr87/docs/RELEASES.md)
+  - [Release notes: every pending release, change by change, reviewed by an…](../bamr87/docs/RELEASE-NOTES.md)
   - [Repo Evolution](../bamr87/docs/EVOLUTION.md)
   - [Repo Scout](../bamr87/docs/SCOUT.md)
   - [SCHEMA — docs](../bamr87/docs/SCHEMA.md)
@@ -99,13 +102,17 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [Settings — one framework for configuration, runtime settings…](../bamr87/docs/SETTINGS.md)
   - [SMOKE — the monorepo's live smoke test](../bamr87/docs/SMOKE.md)
   - [Standardization](../bamr87/docs/STANDARDS.md)
+  - [Standing rules and gotchas](../bamr87/docs/STANDING-RULES.md)
   - [Stargazer: the open-source radar](../bamr87/docs/STARGAZER.md)
   - [Submodules](../bamr87/docs/SUBMODULES.md)
   - [The agent inventory and the efficacy contract](../bamr87/docs/AGENT-EFFICACY.md)
   - [The Daily Fleet Loop](../bamr87/docs/DAILY-ANALYSIS.md)
   - [The Dash Architecture](../bamr87/docs/DASH.md)
   - [The fleet graph](../bamr87/docs/FLEET-GRAPH.md)
+  - [The Hugging Face model plane](../bamr87/docs/HUGGINGFACE.md)
   - [The local coding model](../bamr87/docs/LOCAL-MODEL.md)
+  - [The loops and surfaces](../bamr87/docs/LOOPS.md)
+  - [The module build-out](../bamr87/docs/MODULE-BUILDOUT.md)
   - [The PM review](../bamr87/docs/PM.md)
   - [The public site is the console](../bamr87/docs/CONSOLE-PAGES.md)
   - [The spec-driven loop (AO-SDLC), run from the hub](../bamr87/docs/SPEC-DRIVEN.md)
@@ -118,7 +125,9 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - [Visual evidence backlog — hub guides lacking visuals](../bamr87/docs/visual-evidence-backlog.md)
   - [Visual evidence for guides and tutorials](../bamr87/docs/VISUAL-EVIDENCE.md)
   - [Weekly close-out](../bamr87/docs/WEEKLY-CLOSEOUT.md)
+  - [Workflow harmonization](../bamr87/docs/WORKFLOW-HARMONIZATION.md)
   - [Workflow Optimization](../bamr87/docs/WORKFLOW-OPTIMIZATION.md)
+  - [XE runbook — deploy and apply the observation platform on the workload…](../bamr87/docs/XE-RUNBOOK.md)
   - **[Agentic design patterns in the fleet](../bamr87/docs/agentic-patterns/README.md)** <small>(25)</small>
     - [Agentic design patterns in the fleet](../bamr87/docs/agentic-patterns/README.md)
     - [SCHEMA — docs/agentic-patterns](../bamr87/docs/agentic-patterns/SCHEMA.md)
@@ -146,7 +155,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
       - [Routing](../bamr87/docs/agentic-patterns/patterns/02-routing.md)
       - [SCHEMA — docs/agentic-patterns/patterns](../bamr87/docs/agentic-patterns/patterns/SCHEMA.md)
       - [Tool Use (Function Calling)](../bamr87/docs/agentic-patterns/patterns/05-tool-use.md)
-  - **[Amendments — bamr87](../bamr87/docs/amendments/README.md)** <small>(51)</small>
+  - **[Amendments — bamr87](../bamr87/docs/amendments/README.md)** <small>(55)</small>
     - [Amendments — bamr87](../bamr87/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../bamr87/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Assign sequential ids at merge, not in a pull request](../bamr87/docs/amendments/0002-conflict-free-numbering.md)
@@ -194,12 +203,16 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [0044 — A local executor: a runner on an enrolled node may execute a…](../bamr87/docs/amendments/0044-local-executor.md)
     - [0045 — Terraform is the infrastructure-as-code foundation for every…](../bamr87/docs/amendments/0045-terraform-iac-foundation.md)
     - [0046 — The hub's standard, feature index, changelog fragments…](../bamr87/docs/amendments/0046-root-cleanup.md)
+    - [0047 — Flow first: WIP limits, merge on green, a freeze, right-sized…](../bamr87/docs/amendments/0047-flow-first.md)
+    - [0048 — The same lint, format and test checks in every repository](../bamr87/docs/amendments/0048-lint-everywhere.md)
+    - [0049 — Build, align, and reuse: an OSS and fleet review before every…](../bamr87/docs/amendments/0049-build-align-reuse.md)
+    - [0050 — AI contributor attribution: a role profile, a signing key and a…](../bamr87/docs/amendments/0050-ai-contributor-attribution.md)
     - [NNNN — Title of the amendment](../bamr87/docs/amendments/0000-template.md)
     - [SCHEMA — docs/amendments](../bamr87/docs/amendments/SCHEMA.md)
     - **[docs/amendments/proposed/ — unnumbered amendment records](../bamr87/docs/amendments/proposed/README.md)** <small>(2)</small>
       - [docs/amendments/proposed/ — unnumbered amendment records](../bamr87/docs/amendments/proposed/README.md)
       - [SCHEMA — docs/amendments/proposed](../bamr87/docs/amendments/proposed/SCHEMA.md)
-  - **[Architecture Decision Records](../bamr87/docs/adr/README.md)** <small>(30)</small>
+  - **[Architecture Decision Records](../bamr87/docs/adr/README.md)** <small>(37)</small>
     - [Architecture Decision Records](../bamr87/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../bamr87/docs/adr/0001-record-architecture-decisions.md)
     - [ADR 0002 — Agent step specs and the local loop runner](../bamr87/docs/adr/0002-agent-step-specs-and-local-runner.md)
@@ -228,6 +241,13 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [ADR 0025 — One orchestration plane: every loop in one record, one write…](../bamr87/docs/adr/0025-one-orchestration-plane.md)
     - [ADR 0026 — One fleet launcher: one port map, the core as the only hub…](../bamr87/docs/adr/0026-one-fleet-launcher.md)
     - [ADR 0027 — FreeHand on the local model: every agent run moves to the…](../bamr87/docs/adr/0027-freehand-in-the-harness.md)
+    - [ADR 0028 — The hub's VS Code extension: a fifth operator surface that…](../bamr87/docs/adr/0028-hub-vscode-extension.md)
+    - [ADR 0029 — xui, the terminal toolkit repository: the toolkit layers…](../bamr87/docs/adr/0029-xui-terminal-toolkit.md)
+    - [ADR 0031 — The console's app shell: five regions, one page registry…](../bamr87/docs/adr/0031-console-app-shell.md)
+    - [ADR 0032 — Self-host PostHog on the local XE server as shared fleet…](../bamr87/docs/adr/0032-posthog-self-hosted-on-xe.md)
+    - [ADR 0033 — The Hugging Face model plane on the x870e node: one catalog…](../bamr87/docs/adr/0033-hugging-face-model-plane.md)
+    - [ADR 0034 — One backing plane per node: shared data and model services…](../bamr87/docs/adr/0034-shared-backing-plane.md)
+    - [ADR 0036 — jevv values each loop and directs every transaction by rule…](../bamr87/docs/adr/0036-jevv-value-model.md)
     - [ADR NNNN — Title in sentence case](../bamr87/docs/adr/0000-template.md)
     - [SCHEMA — docs/adr](../bamr87/docs/adr/SCHEMA.md)
   - **Assets** <small>(4)</small>
@@ -240,6 +260,20 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **[docs/changelog.d/ — pending changelog entries](../bamr87/docs/changelog.d/README.md)** <small>(2)</small>
     - [docs/changelog.d/ — pending changelog entries](../bamr87/docs/changelog.d/README.md)
     - [SCHEMA — changelog.d](../bamr87/docs/changelog.d/SCHEMA.md)
+  - **[docs/consolidation.d/ — one record per repository move](../bamr87/docs/consolidation.d/README.md)** <small>(13)</small>
+    - [docs/consolidation.d/ — one record per repository move](../bamr87/docs/consolidation.d/README.md)
+    - [aieo and raising-eliza retired: the originals were deleted](../bamr87/docs/consolidation.d/2026-10-20-aieo-and-raising-eliza.md)
+    - [edgar-pipeline retired, absorbed by fredgar-ai](../bamr87/docs/consolidation.d/2026-12-03-edgar-pipeline.md)
+    - [fleet-observe absorbed by the hub and retired](../bamr87/docs/consolidation.d/2026-12-23-fleet-observe.md)
+    - [irony-works and wargames retired](../bamr87/docs/consolidation.d/2026-10-20-irony-works-and-wargames.md)
+    - [ryuoctl absorbs sensor-mesh](../bamr87/docs/consolidation.d/2026-12-03-ryuoctl-absorbs-sensor-mesh.md)
+    - [SCHEMA — consolidation.d](../bamr87/docs/consolidation.d/SCHEMA.md)
+    - [schema-lang retired: the original was deleted](../bamr87/docs/consolidation.d/2026-12-23-schema-lang.md)
+    - [The archived checkouts of ai-seed and csv-vscoode retired](../bamr87/docs/consolidation.d/2026-10-20-ai-seed-and-csv-vscoode.md)
+    - [The first round: submodules added](../bamr87/docs/consolidation.d/2026-10-19-first-round-added.md)
+    - [The first round: submodules retired](../bamr87/docs/consolidation.d/2026-10-19-first-round-retired.md)
+    - [wtd and chui retired](../bamr87/docs/consolidation.d/2026-10-20-wtd-and-chui.md)
+    - [zer0-kernel retired, absorbed by amrchy](../bamr87/docs/consolidation.d/2026-12-03-zer0-kernel.md)
   - **[docs/diagrams/](../bamr87/docs/diagrams/README.md)** <small>(4)</small>
     - [docs/diagrams/](../bamr87/docs/diagrams/README.md)
     - [SCHEMA — diagrams](../bamr87/docs/diagrams/SCHEMA.md)
@@ -252,10 +286,11 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - **[docs/features/features.d/ — pending feature entries](../bamr87/docs/features/features.d/README.md)** <small>(2)</small>
       - [docs/features/features.d/ — pending feature entries](../bamr87/docs/features/features.d/README.md)
       - [SCHEMA — docs/features/features.d](../bamr87/docs/features/features.d/SCHEMA.md)
-  - **PRD** <small>(18)</small>
+  - **PRD** <small>(21)</small>
     - [Decisions — Fleet activity replay, P0: contracts frozen](../bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-DECISIONS.md)
     - [Plan — Fleet activity replay: implementation plan and epic](../bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-PLAN.md)
     - [Plan — GitHub Actions as the agentic SDLC platform: typed decisions…](../bamr87/docs/prd/AGENTIC-SDLC.md)
+    - [Plan — JEVV: seven phases from scope to the first adopted loop](../bamr87/docs/prd/JEVV-PLAN.md)
     - [PRD — Agent news feed](../bamr87/docs/prd/AGENT-NEWS-FEED.md)
     - [PRD — Agentic loops dashboard](../bamr87/docs/prd/AGENTIC-LOOPS-DASHBOARD.md)
     - [PRD — Automatic credential rotation](../bamr87/docs/prd/CREDENTIAL-ROTATION.md)
@@ -266,11 +301,13 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [PRD — Fleet activity replay (live and historical animated view)](../bamr87/docs/prd/FLEET-ACTIVITY-REPLAY.md)
     - [PRD — Grok ↔ Claude Code governance](../bamr87/docs/prd/GROK-CLAUDE-GOVERNANCE.md)
     - [PRD — Harness pipeline map (the "illustration")](../bamr87/docs/prd/HARNESS-PIPELINE-MAP.md)
+    - [PRD — JEVV: a financial evaluator for agent loops, with typed decisions…](../bamr87/docs/prd/JEVV.md)
     - [PRD — MCP server lifecycle](../bamr87/docs/prd/MCP-SERVERS.md)
     - [PRD — Red-main resolver](../bamr87/docs/prd/RED-MAIN-RESOLVER.md)
     - [PRD — Shared functional specification library](../bamr87/docs/prd/FUNCTIONAL-SPEC-LIBRARY.md)
     - [PRD — Visual evidence for guides and tutorials](../bamr87/docs/prd/VISUAL-EVIDENCE.md)
     - [SCHEMA — docs/prd](../bamr87/docs/prd/SCHEMA.md)
+    - [The Graph module — the module record](../bamr87/docs/prd/GRAPH-MODULE.md)
   - **[Research reports](../bamr87/docs/research/README.md)** <small>(6)</small>
     - [Research reports](../bamr87/docs/research/README.md)
     - [AMR White Paper Source Pack](../bamr87/docs/research/2026-11-23-amr-white-paper-source-pack.md)
@@ -293,7 +330,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - [UPS-QA — Quality gates](../bamr87/docs/specs/QUALITY.md)
     - [UPS-REPO — Repository layout and required files](../bamr87/docs/specs/REPOSITORY.md)
     - [UPS-WORK — Planning & delivery](../bamr87/docs/specs/WORK.md)
-- **[Infrastructure](../bamr87/infra/README.md)** <small>(14)</small>
+- **[Infrastructure](../bamr87/infra/README.md)** <small>(16)</small>
   - [infra — the fleet's infrastructure as code](../bamr87/infra/README.md)
   - [SCHEMA — infra](../bamr87/infra/SCHEMA.md)
   - [SCHEMA — infra/node](../bamr87/infra/node/SCHEMA.md)
@@ -303,6 +340,9 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
     - **[infra/azure/portal — the bash-365 portal on Azure Static Web Apps](../bamr87/infra/azure/portal/README.md)** <small>(2)</small>
       - [infra/azure/portal — the bash-365 portal on Azure Static Web Apps](../bamr87/infra/azure/portal/README.md)
       - [SCHEMA — infra/azure/portal](../bamr87/infra/azure/portal/SCHEMA.md)
+  - **[infra/cloudflared — the remote door to the fleet MCP server on a node](../bamr87/infra/cloudflared/README.md)** <small>(2)</small>
+    - [infra/cloudflared — the remote door to the fleet MCP server on a node](../bamr87/infra/cloudflared/README.md)
+    - [SCHEMA — infra/cloudflared](../bamr87/infra/cloudflared/SCHEMA.md)
   - **[infra/gcp — the platform on Google Cloud](../bamr87/infra/gcp/README.md)** <small>(5)</small>
     - [infra/gcp — the platform on Google Cloud](../bamr87/infra/gcp/README.md)
     - [SCHEMA — infra/gcp](../bamr87/infra/gcp/SCHEMA.md)
@@ -312,11 +352,12 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **[infra/ollama — the local-model server](../bamr87/infra/ollama/README.md)** <small>(2)</small>
     - [infra/ollama — the local-model server](../bamr87/infra/ollama/README.md)
     - [SCHEMA — infra/ollama](../bamr87/infra/ollama/SCHEMA.md)
-- **Pages** <small>(9)</small>
+- **Pages** <small>(10)</small>
   - [SCHEMA — pages](../bamr87/pages/SCHEMA.md)
-  - **Posts** <small>(4)</small>
+  - **Posts** <small>(5)</small>
     - [An AI reviewer that cannot touch the pull request it reviews](../bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request.md)
     - [Giving Your AI Agents a Flight Recorder](../bamr87/pages/posts/2026-09-03-observability-for-ai-agents.md)
+    - [Reviewing 485 GitHub Actions workflows before changing one](../bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one.md)
     - [Triaging a fleet backlog through a governed write path](../bamr87/pages/posts/2026-11-04-triaging-a-fleet-backlog-through-a-governed-write-path.md)
     - [Welcome to the new site](../bamr87/pages/posts/2026-06-05-welcome.md)
   - **Profile** <small>(4)</small>
@@ -330,7 +371,7 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
 - **[schemas](../bamr87/schemas/README.md)** <small>(2)</small>
   - [schemas](../bamr87/schemas/README.md)
   - [SCHEMA — schemas](../bamr87/schemas/SCHEMA.md)
-- **[tools/](../bamr87/tools/README.md)** <small>(42)</small>
+- **[tools/](../bamr87/tools/README.md)** <small>(52)</small>
   - [tools/](../bamr87/tools/README.md)
   - [SCHEMA — fleet](../bamr87/tools/fleet/SCHEMA.md)
   - [SCHEMA — tools](../bamr87/tools/SCHEMA.md)
@@ -356,13 +397,19 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
   - **Observability** <small>(2)</small>
     - [Prometheus](../bamr87/tools/observability/prometheus/scrape.d/README.md)
     - [SCHEMA — observability](../bamr87/tools/observability/SCHEMA.md)
+  - **[tools/apidocs — the Python API reference](../bamr87/tools/apidocs/README.md)** <small>(2)</small>
+    - [tools/apidocs — the Python API reference](../bamr87/tools/apidocs/README.md)
+    - [SCHEMA — tools/apidocs](../bamr87/tools/apidocs/SCHEMA.md)
   - **[tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)** <small>(3)</small>
     - [tools/fleetcore — one core, three surfaces](../bamr87/tools/fleetcore/README.md)
     - [SCHEMA — tools/fleetcore](../bamr87/tools/fleetcore/SCHEMA.md)
     - [SCHEMA — tools/fleetcore/settings](../bamr87/tools/fleetcore/settings/SCHEMA.md)
-  - **[tools/jev/ — JEV](../bamr87/tools/jev/README.md)** <small>(12)</small>
+  - **[tools/jev/ — JEV](../bamr87/tools/jev/README.md)** <small>(15)</small>
     - [tools/jev/ — JEV](../bamr87/tools/jev/README.md)
     - [SCHEMA — tools/jev](../bamr87/tools/jev/SCHEMA.md)
+    - [SCHEMA — tools/jev/decide](../bamr87/tools/jev/decide/SCHEMA.md)
+    - [SCHEMA — tools/jev/typed](../bamr87/tools/jev/typed/SCHEMA.md)
+    - [SCHEMA — tools/jev/value](../bamr87/tools/jev/value/SCHEMA.md)
     - **[tools/jev/adapters/ — loop adapters](../bamr87/tools/jev/adapters/README.md)** <small>(2)</small>
       - [tools/jev/adapters/ — loop adapters](../bamr87/tools/jev/adapters/README.md)
       - [SCHEMA — tools/jev/adapters](../bamr87/tools/jev/adapters/SCHEMA.md)
@@ -387,3 +434,10 @@ Every published page in [`docs/bamr87/`](../bamr87/) as it appears in the sideba
       - [Saturday: direction for the week](../bamr87/tools/weekly/briefs/grok-prepare.md)
       - [SCHEMA — tools/weekly/briefs](../bamr87/tools/weekly/briefs/SCHEMA.md)
       - [Sunday: the plan sign-off](../bamr87/tools/weekly/briefs/grok-plan.md)
+  - **[tools/xemeter — the hourly xe meter](../bamr87/tools/xe_meter/README.md)** <small>(2)</small>
+    - [tools/xemeter — the hourly xe meter](../bamr87/tools/xe_meter/README.md)
+    - [SCHEMA — tools/xemeter](../bamr87/tools/xe_meter/SCHEMA.md)
+  - **[twindash](../bamr87/tools/twindash/README.md)** <small>(3)</small>
+    - [twindash](../bamr87/tools/twindash/README.md)
+    - [Documentation](../bamr87/tools/twindash/docs/monitoring-plan.md)
+    - [SCHEMA — tools/twindash](../bamr87/tools/twindash/SCHEMA.md)

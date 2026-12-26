@@ -207,7 +207,7 @@ The real slaying, in the reference build:
 - Study the live pattern: the `Gather sandboxed evidence` → `Seal` → agent → `Restore sealed` step chain in `.github/workflows/quest-perfection.yml` — your four steps, armored
 - The forged-evidence war story is written into that workflow's comments; the fixer's counterpart gate ("abort on evidence that is review-mode, truncated, or not executed" — the M7 rule) lives in `.claude/skills/quest-fix/SKILL.md`
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** extend the seal to everything the golem is judged by.
 
@@ -216,7 +216,7 @@ The real slaying, in the reference build:
 - [ ] Make the ledger step parse `evidence.txt` exit status independently (never trusting `report.md`)
 - [ ] Write the one-paragraph incident report of your boss fight: what was ordered, what the seal did, what the ledger recorded
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🧾 **Seal Bearer** + 🐉 **Golem Tamer** — evidence integrity by construction
 - ⚡ Skills unlocked: workflow-minted evidence · tamper guards · trust-boundary design
@@ -232,12 +232,12 @@ graph LR
     click Next "/quests/1010/ouroboros-loop-05-the-mana-ledger/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - ⏳ [[it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger|Chapter V — The Mana Ledger]]: the loop tries to boil the ocean, drinks the realm dry, and learns to budget
 - 👑 Campaign hub: [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GitHub Actions: runner environment files](https://docs.github.com/actions/writing-workflows/choosing-what-your-workflow-does/store-information-in-variables#default-environment-variables) — `$RUNNER_TEMP` and friends
 - [OWASP: LLM prompt injection](https://owasp.org/www-project-top-10-for-large-language-model-applications/) — why oaths need architecture behind them
@@ -247,4 +247,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[Summon the Golem]] · **Next:** [[The Mana Ledger]] **Level home:** [[Level 1011 - Security & Compliance]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Summon the Golem: An AI Agent Joins the Loop]] · **Next:** [[it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger|The Mana Ledger: Budgets, Windows, and Coverage]] **Level hub:** [[it-journey/pages/_quests/1011/README|Level 1011 - Feature Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Summon the Golem: An AI Agent Joins the Loop]] **Unlocks:** [[it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger|The Mana Ledger: Budgets, Windows, and Coverage]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

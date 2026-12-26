@@ -54,13 +54,13 @@ title: Docker
 
 - [[it-journey/pages/_quests/1110/microservices-architecture|Microservices Architecture: Decomposing the Monolith]]
 - [[it-journey/pages/_quests/0101/relic-raisers-04-the-gauntlet-of-trials|The Gauntlet of Trials: Pin the Relic Before You Touch It]]
+- [[it-journey/pages/_quests/0101/second-shift-server-resurrection|The Second Shift: Resurrect an Old Tower as a Home Server]]
 - [[it-journey/pages/_quests/0100/container-fundamentals|Docker Container Fundamentals: Images to Registries]]
 - [[it-journey/pages/_quests/0100/docker-compose-orchestration|Docker Compose Orchestration: Multi-Container Apps]]
 - [[it-journey/pages/_quests/0101/docker-mastery-example|Docker Containerization Mastery: Level 0101 (5) Quest]]
 - [[it-journey/pages/_quests/0001/barodybroject-stack-analysis|Technology Stack Analysis: Barodybroject]]
 - [[it-journey/pages/_quests/0001/it-journey-stack-analysis|Stack Attack Analysis: IT-Journey]]
 - [[it-journey/pages/_quests/0100/frontend-docker|Dockering Jekyll with Bootstrap 5]]
-- [[it-journey/pages/_quests/0101/second-shift-server-resurrection|The Second Shift: Resurrect an Old Tower as a Home Server]]
 
 ## Related concepts
 

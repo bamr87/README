@@ -15,7 +15,7 @@ keywords:
 - Automation
 - Denver software consultant
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/dev/
 preview: /images/previews/software-development.jpg
 slug: software-development

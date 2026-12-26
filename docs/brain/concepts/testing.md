@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 8
+pages: 9
 projects: 3
 tags:
 - brain/concept
@@ -16,9 +16,16 @@ title: Testing
 # Testing
 
 > [!abstract] Summary
-> 8 pages across 3 projects (Zer0 Mistakes, IT Journey, Zer0 CMS) cover this subject.
+> 9 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/it-journey|IT Journey]] (4)
+
+- [[it-journey/pages/_quests/0101/testing-integration|Testing Integration: Tiered CI/CD Test Gates]]
+- [[it-journey/pages/_quests/0001/building-testing-git-init-script|Building & Testing the Git Init Shell Script]]
+- [[it-journey/pages/_quests/0010/testing-quests-with-recursive-questing|Recursive Realms: Testing Infinite Loops with AI]]
+- [[it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it|Run the quest before you rewrite it]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 
@@ -27,12 +34,6 @@ title: Testing
 - [[zer0-mistakes/fr/docs/development/testing|Tests]]
 - [[zer0-mistakes/pages/_docs/development/testing|Testing]]
 
-### [[brain/projects/it-journey|IT Journey]] (3)
-
-- [[it-journey/pages/_quests/0101/testing-integration|Testing Integration: Tiered CI/CD Test Gates]]
-- [[it-journey/pages/_quests/0001/building-testing-git-init-script|Building & Testing the Git Init Shell Script]]
-- [[it-journey/pages/_quests/0010/testing-quests-with-recursive-questing|Recursive Realms: Testing Infinite Loops with AI]]
-
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/testing|Testing]]
@@ -40,3 +41,4 @@ title: Testing
 ## Related concepts
 
 - [[brain/concepts/ci-cd|CI CD]] (3 shared pages)
+- [[brain/concepts/python|Python]] (2 shared pages)

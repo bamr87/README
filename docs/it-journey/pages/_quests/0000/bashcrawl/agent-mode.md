@@ -116,7 +116,7 @@ Or use the IT-Journey launcher from the hub directory:
 ./bash_crawl.sh tutorial # Launches --tutorial mode
 ```
 
-## 🤖 Walkthrough
+## 🗺️ Walkthrough
 
 ### Part 1 — Watch the AI play
 
@@ -278,7 +278,7 @@ Complete all 10 side-quests and you have earned the right to call yourself a Bas
 - **Share your completion** → Post in the IT-Journey Discussions
 - **Teach others** → Use your screenshots to write a blog post
 - **Advanced Shell** → Try `awk`, `sed`, `find`, `xargs` quests at level 0001
-- **Back to hub** → [[it-journey/pages/_quests/0000/bashcrawl/README|Bashcrawl Hub]]
+- **Back to hub** → [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Hub]]
 
 ---
 
@@ -291,7 +291,7 @@ Continue your terminal adventure with these resources:
 - [Bashcrawl Web Demo](https://bamr87.github.io/bashcrawl/) — Play in your browser, no installation required
 - [Bashcrawl on GitHub](https://github.com/bamr87/bashcrawl) — Source code, setup, and open contributions
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/) — Official Bash reference for every master wizard
-- [[it-journey/pages/_quests/0000/bashcrawl/README|IT-Journey Bashcrawl Hub]] — Full quest series and walkthroughs
+- [[it-journey/pages/_quests/0000/bashcrawl|IT-Journey Bashcrawl Hub]] — Full quest series and walkthroughs
 - [GitHub CLI Documentation](https://cli.github.com/manual/) — Become a hero contributor
 
 ---
@@ -302,5 +302,5 @@ Continue your terminal adventure with these resources:
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0000/bashcrawl/rift|Bashcrawl Rift: Pipes, Redirection, and the Final Boss]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0000/bashcrawl/rift|Bashcrawl Rift: Pipes, Redirection, and the Final Boss]] · [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Quest: Terminal Adventure RPG]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

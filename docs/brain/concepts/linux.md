@@ -57,4 +57,5 @@ title: Linux
 ## Related concepts
 
 - [[brain/concepts/security|Security]] (222 shared pages)
+- [[brain/concepts/ctf|CTF]] (220 shared pages)
 - [[brain/concepts/bash|Bash]] (4 shared pages)

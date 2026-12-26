@@ -44,4 +44,5 @@ title: Fintech
 ## Related concepts
 
 - [[brain/concepts/ethics|Ethics]] (4 shared pages)
+- [[brain/concepts/satire|Satire]] (4 shared pages)
 - [[brain/concepts/open-source|Open Source]] (3 shared pages)

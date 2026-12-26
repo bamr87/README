@@ -24,17 +24,17 @@ title: Devops
 ### [[brain/projects/it-journey|IT Journey]] (27)
 
 - [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]]
-- [[it-journey/pages/_quests/0001/docs-in-a-row|The Knowledge Vault: Building an Automated Documentation Hub]]
-- [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
-- [[it-journey/pages/_quests/0101/cicd-fundamentals|CI/CD Fundamentals: The Build-Test-Deploy Pipeline]]
+- [[it-journey/pages/_quests/0000/git-basics|Git Basics: Version Control Introduction]]
+- [[it-journey/pages/_quests/0101/deployment-pipelines|Deployment Pipelines: Production Release Automation]]
 - [[it-journey/pages/_quests/0101/testing-integration|Testing Integration: Tiered CI/CD Test Gates]]
 - [[it-journey/pages/_quests/0101/workflow-optimization|Workflow Optimization: Caching and Parallel CI/CD]]
 - [[it-journey/pages/_quests/1000/forge-your-own-dev-server|Forge Your Own Dev Server: Bare Metal to Watchtower]]
-- [[it-journey/pages/_quests/1010/alerting-systems|Alerting Systems: Alertmanager, Routing, On-Call & Runbooks]]
-- [[it-journey/pages/_quests/1010/monitoring-fundamentals|Monitoring Fundamentals: Metrics, Logs, and Traces]]
-- [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]]
+- [[it-journey/pages/_quests/1000/pxe-boot-server|Summon Machines From the Wire: Build a PXE Boot Server]]
+- [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
 - [[it-journey/pages/_quests/0101/artifact-management|Artifact Management: Versioned, Signed Build Output]]
-- [[it-journey/pages/_quests/0101/deployment-pipelines|Deployment Pipelines: Production Release Automation]]
+- [[it-journey/pages/_quests/0101/cicd-fundamentals|CI/CD Fundamentals: The Build-Test-Deploy Pipeline]]
+- [[it-journey/pages/_quests/0101/environment-management|Environment Management: Dev, Staging, and Prod Parity]]
+- [[it-journey/pages/_quests/0101/github-actions-basics|GitHub Actions Basics: Workflow Automation for Modern DevOps]]
 - and 15 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (10)
@@ -60,9 +60,9 @@ title: Devops
 
 - [[brain/concepts/docker|Docker]] (10 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (8 shared pages)
-- [[brain/concepts/level-0101-ci-cd-devops|Level 0101 - CI/CD & DevOps]] (8 shared pages)
-- [[brain/concepts/ci-cd-fundamentals-continuous-integration-and-continuous-deployment-essentials|CI/CD Fundamentals: Continuous Integration and Continuous Deployment Essentials]] (7 shared pages)
 - [[brain/concepts/automation|Automation]] (5 shared pages)
 - [[brain/concepts/containers|Containers]] (5 shared pages)
-- [[brain/concepts/level-1010-monitoring-observability|Level 1010 - Monitoring & Observability]] (5 shared pages)
-- [[brain/concepts/alerting-systems-alertmanager-routing-and-on-call|Alerting Systems: Alertmanager, Routing, and On-Call]] (4 shared pages)
+- [[brain/concepts/ruby|Ruby]] (4 shared pages)
+- [[brain/concepts/github-actions|Github Actions]] (3 shared pages)
+- [[brain/concepts/reference|Reference]] (3 shared pages)
+- [[brain/concepts/bash|Bash]] (2 shared pages)

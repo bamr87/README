@@ -27,9 +27,9 @@ title: Version Control
 - [[it-journey/pages/_quests/tools/README|Tools Collection - Development Tools & Workflows]]
 - [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
 - [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
+- [[it-journey/pages/_quests/0010/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 - [[it-journey/pages/_quests/0100/sourcery-code-methods|Quest: Mastering the Ancient Arts of Source Control Sorcery]]
-- [[it-journey/pages/_quests/tools/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (6)
 

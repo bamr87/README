@@ -35,3 +35,4 @@ title: article:blind-review-method
 
 - [[brain/concepts/article-pacing-and-time-management|article:pacing-and-time-management]] (3 shared pages)
 - [[brain/concepts/article-conditional-logic-foundations|article:conditional-logic-foundations]] (2 shared pages)
+- [[brain/concepts/article-error-log-and-diagnosis|article:error-log-and-diagnosis]] (2 shared pages)

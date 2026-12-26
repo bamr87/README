@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 5
+pages: 6
 projects: 4
 tags:
 - brain/concept
@@ -17,22 +17,23 @@ title: Code Review
 # Code Review
 
 > [!abstract] Summary
-> 5 pages across 4 projects (Zer0 Mistakes, Fleet Hub, IT Journey, Zer0 CMS) cover this subject.
+> 6 pages across 4 projects (Fleet Hub, Zer0 Mistakes, IT Journey, Zer0 CMS) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/bamr87|Fleet Hub]] (2)
+
+- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
+- [[bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one|Reviewing 485 GitHub Actions workflows before changing one]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 
 - [[zer0-mistakes/fr/posts/development/2025-01-22-git-workflow-best-practices|Bonnes pratiques de workflow Git pour les équipes modernes]]
 - [[zer0-mistakes/pages/_posts/development/2025-01-22-git-workflow-best-practices|Git Workflow Best Practices for Modern Teams]]
 
-### [[brain/projects/bamr87|Fleet Hub]] (1)
-
-- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
-
 ### [[brain/projects/it-journey|IT Journey]] (1)
 
-- [[it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation|Revolutionizing Work with AI Automation]]
+- [[it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation|Revolutionizing Work with AI Automation]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
@@ -43,3 +44,5 @@ title: Code Review
 - [[brain/concepts/collaboration|Collaboration]] (3 shared pages)
 - [[brain/concepts/git|GIT]] (3 shared pages)
 - [[brain/concepts/version-control|Version Control]] (3 shared pages)
+- [[brain/concepts/claude-code|Claude Code]] (2 shared pages)
+- [[brain/concepts/github-actions|Github Actions]] (2 shared pages)

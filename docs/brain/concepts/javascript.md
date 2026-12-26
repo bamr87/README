@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 10
+pages: 11
 projects: 4
 tags:
 - brain/concept
@@ -20,12 +20,13 @@ title: Javascript
 
 ## Across the fleet
 
-### [[brain/projects/it-journey|IT Journey]] (5)
+### [[brain/projects/it-journey|IT Journey]] (6)
 
-- [[it-journey/pages/_quests/0010/side-quest-stats-dashboard|Stats Dashboard: Enhancing Your Data Visualization]]
 - [[it-journey/pages/_quests/0001/javascript-fundamentals|JavaScript Fundamentals: Variables, Functions & the DOM]]
+- [[it-journey/pages/_quests/0010/side-quest-stats-dashboard|Stats Dashboard: Enhancing Your Data Visualization]]
 - [[it-journey/pages/_quests/0101/jekyll-quest-tracking|Jekyll Quest Tracking: Building Dynamic Collection Layouts]]
 - [[it-journey/pages/_digs/2020-08-23-two-branches-one-equals-sign|Two branches, one equals sign]]
+- [[it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it|Run the quest before you rewrite it]]
 - [[it-journey/pages/_quests/0010/jekyll-mermaid-integration|The Diagrammatic Enchantment: Jekyll-Mermaid Integration]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (3)

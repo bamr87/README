@@ -5,7 +5,7 @@
   "title": "Zer0 CMS",
   "corpus": "docs/zer0-CMS",
   "counts": {
-    "pages": 744,
+    "pages": 746,
     "sections": 135,
     "max_depth": 6,
     "skipped": 3
@@ -15,12 +15,12 @@
     "sites/zer0-demo-cookbook/README.md",
     "sites/zer0-demo-garden/README.md"
   ],
-  "fingerprint": "3b60391fe4011702",
+  "fingerprint": "9772db88a338f28d",
   "tree": {
     "type": "section",
     "title": "Zer0 CMS",
     "index": "zer0-CMS/README.md",
-    "pages": 744,
+    "pages": 746,
     "children": [
       {
         "type": "page",
@@ -2536,7 +2536,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "zer0-CMS/docs/README.md",
-        "pages": 36,
+        "pages": 38,
         "children": [
           {
             "type": "page",
@@ -2556,6 +2556,12 @@
             "title": "Configuration",
             "path": "zer0-CMS/docs/CONFIG.md",
             "rel": "docs/CONFIG.md"
+          },
+          {
+            "type": "page",
+            "title": "Content pipelines",
+            "path": "zer0-CMS/docs/PIPELINES.md",
+            "rel": "docs/PIPELINES.md"
           },
           {
             "type": "page",
@@ -2644,7 +2650,7 @@
             "title": "Architecture decision records",
             "rel": "docs/adr",
             "index": "zer0-CMS/docs/adr/README.md",
-            "pages": 14,
+            "pages": 15,
             "children": [
               {
                 "type": "page",
@@ -2730,6 +2736,12 @@
                 "title": "ADR 0014 \u2014 Reputation: a site's Google Business Profile, its reviews\u2026",
                 "path": "zer0-CMS/docs/adr/0014-reputation.md",
                 "rel": "docs/adr/0014-reputation.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0015 \u2014 Content pipelines: every site's generate, review and lineage\u2026",
+                "path": "zer0-CMS/docs/adr/0015-content-pipelines.md",
+                "rel": "docs/adr/0015-content-pipelines.md"
               }
             ]
           },

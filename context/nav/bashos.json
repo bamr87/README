@@ -5,18 +5,18 @@
   "title": "BashOS",
   "corpus": "docs/bashos",
   "counts": {
-    "pages": 2689,
-    "sections": 78,
+    "pages": 2753,
+    "sections": 84,
     "max_depth": 6,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "9ff3bbccf73d347f",
+  "fingerprint": "a177fe58e9cecdcd",
   "tree": {
     "type": "section",
     "title": "BashOS",
     "index": "bashos/README.md",
-    "pages": 2689,
+    "pages": 2753,
     "children": [
       {
         "type": "page",
@@ -103,7 +103,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "bashos/docs/README.md",
-        "pages": 31,
+        "pages": 36,
         "children": [
           {
             "type": "page",
@@ -144,16 +144,15 @@
           },
           {
             "type": "page",
-            "title": "one-os",
-            "path": "bashos/docs/ONE-OS.md",
-            "rel": "docs/ONE-OS.md"
+            "title": "Boot review and the boot screen",
+            "path": "bashos/docs/BOOT.md",
+            "rel": "docs/BOOT.md"
           },
           {
             "type": "page",
-            "title": "Plan: Amrchy as bashOS's foundation",
-            "path": "bashos/docs/plans/amrchy-foundation.md",
-            "rel": "docs/plans/amrchy-foundation.md",
-            "folder": "docs/plans"
+            "title": "one-os",
+            "path": "bashos/docs/ONE-OS.md",
+            "rel": "docs/ONE-OS.md"
           },
           {
             "type": "page",
@@ -230,7 +229,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "bashos/docs/adr/README.md",
-            "pages": 7,
+            "pages": 10,
             "children": [
               {
                 "type": "page",
@@ -268,6 +267,24 @@
                 "title": "ADR 0005 \u2014 The bootable bashOS is Amrchy plus the bashOS layer, and\u2026",
                 "path": "bashos/docs/adr/0005-bashos-is-amrchy-plus-a-layer.md",
                 "rel": "docs/adr/0005-bashos-is-amrchy-plus-a-layer.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0006 \u2014 Boot review and the boot screen are a standard-library\u2026",
+                "path": "bashos/docs/adr/0006-boot-review-and-boot-screen.md",
+                "rel": "docs/adr/0006-boot-review-and-boot-screen.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0007 \u2014 The LPIC-1 course lives in bashos, as lpic-1/",
+                "path": "bashos/docs/adr/0007-lpic-1-course.md",
+                "rel": "docs/adr/0007-lpic-1-course.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0008 \u2014 One public site on GitHub Pages, made from the documents in\u2026",
+                "path": "bashos/docs/adr/0008-public-site.md",
+                "rel": "docs/adr/0008-public-site.md"
               },
               {
                 "type": "page",
@@ -320,6 +337,417 @@
                 "title": "SPEC: bashOS L6 OS Shell (evolution of gui/web)",
                 "path": "bashos/docs/frontend/SPEC-os-shell.md",
                 "rel": "docs/frontend/SPEC-os-shell.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Plans",
+            "rel": "docs/plans",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "Plan: Amrchy as bashOS's foundation",
+                "path": "bashos/docs/plans/amrchy-foundation.md",
+                "rel": "docs/plans/amrchy-foundation.md"
+              },
+              {
+                "type": "page",
+                "title": "Plan: Proxmox VE as bash-365's datacenter on the X870E",
+                "path": "bashos/docs/plans/proxmox-datacenter.md",
+                "rel": "docs/plans/proxmox-datacenter.md"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "LPIC-1",
+        "rel": "lpic-1",
+        "index": "bashos/lpic-1/README.md",
+        "pages": 54,
+        "children": [
+          {
+            "type": "page",
+            "title": "LPIC-1 (README)",
+            "path": "bashos/lpic-1/README.md",
+            "rel": "lpic-1/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Claude",
+            "path": "bashos/lpic-1/CLAUDE.md",
+            "rel": "lpic-1/CLAUDE.md"
+          },
+          {
+            "type": "page",
+            "title": "lpic-1 (AGENTS)",
+            "path": "bashos/lpic-1/AGENTS.md",
+            "rel": "lpic-1/AGENTS.md"
+          },
+          {
+            "type": "section",
+            "title": "Labs",
+            "rel": "lpic-1/labs",
+            "pages": 41,
+            "children": [
+              {
+                "type": "page",
+                "title": "Audit a system and limit its users",
+                "path": "bashos/lpic-1/labs/110.1-security-audit/task.md",
+                "rel": "lpic-1/labs/110.1-security-audit/task.md",
+                "folder": "lpic-1/labs/110.1-security-audit"
+              },
+              {
+                "type": "page",
+                "title": "Change the boot target and plan a reboot",
+                "path": "bashos/lpic-1/labs/101.3-targets/task.md",
+                "rel": "lpic-1/labs/101.3-targets/task.md",
+                "folder": "lpic-1/labs/101.3-targets"
+              },
+              {
+                "type": "page",
+                "title": "Check, repair and tune filesystems",
+                "path": "bashos/lpic-1/labs/104.2-filesystem-repair/task.md",
+                "rel": "lpic-1/labs/104.2-filesystem-repair/task.md",
+                "folder": "lpic-1/labs/104.2-filesystem-repair"
+              },
+              {
+                "type": "page",
+                "title": "Close what is open",
+                "path": "bashos/lpic-1/labs/110.2-host-security/task.md",
+                "rel": "lpic-1/labs/110.2-host-security/task.md",
+                "folder": "lpic-1/labs/110.2-host-security"
+              },
+              {
+                "type": "page",
+                "title": "Configure and repair a network by hand",
+                "path": "bashos/lpic-1/labs/109.3-troubleshooting/task.md",
+                "rel": "lpic-1/labs/109.3-troubleshooting/task.md",
+                "folder": "lpic-1/labs/109.3-troubleshooting"
+              },
+              {
+                "type": "page",
+                "title": "Configure GRUB 2",
+                "path": "bashos/lpic-1/labs/102.2-grub/task.md",
+                "rel": "lpic-1/labs/102.2-grub/task.md",
+                "folder": "lpic-1/labs/102.2-grub"
+              },
+              {
+                "type": "page",
+                "title": "Configure rsyslog, logrotate and the journal",
+                "path": "bashos/lpic-1/labs/108.2-logging/task.md",
+                "rel": "lpic-1/labs/108.2-logging/task.md",
+                "folder": "lpic-1/labs/108.2-logging"
+              },
+              {
+                "type": "page",
+                "title": "Configure the network permanently with NetworkManager",
+                "path": "bashos/lpic-1/labs/109.2-network-configuration/task.md",
+                "rel": "lpic-1/labs/109.2-network-configuration/task.md",
+                "folder": "lpic-1/labs/109.2-network-configuration"
+              },
+              {
+                "type": "page",
+                "title": "Configure X11 without a screen",
+                "path": "bashos/lpic-1/labs/106.1-x11/task.md",
+                "rel": "lpic-1/labs/106.1-x11/task.md",
+                "folder": "lpic-1/labs/106.1-x11"
+              },
+              {
+                "type": "page",
+                "title": "Control how names are resolved",
+                "path": "bashos/lpic-1/labs/109.4-dns-client/task.md",
+                "rel": "lpic-1/labs/109.4-dns-client/task.md",
+                "folder": "lpic-1/labs/109.4-dns-client"
+              },
+              {
+                "type": "page",
+                "title": "Control running processes",
+                "path": "bashos/lpic-1/labs/103.5-processes/task.md",
+                "rel": "lpic-1/labs/103.5-processes/task.md",
+                "folder": "lpic-1/labs/103.5-processes"
+              },
+              {
+                "type": "page",
+                "title": "Create partitions and filesystems",
+                "path": "bashos/lpic-1/labs/104.1-partitions/task.md",
+                "rel": "lpic-1/labs/104.1-partitions/task.md",
+                "folder": "lpic-1/labs/104.1-partitions"
+              },
+              {
+                "type": "page",
+                "title": "Edit a file with vi",
+                "path": "bashos/lpic-1/labs/103.8-vi/task.md",
+                "rel": "lpic-1/labs/103.8-vi/task.md",
+                "folder": "lpic-1/labs/103.8-vi"
+              },
+              {
+                "type": "page",
+                "title": "Find system files, and know where they belong",
+                "path": "bashos/lpic-1/labs/104.7-find-files/task.md",
+                "rel": "lpic-1/labs/104.7-find-files/task.md",
+                "folder": "lpic-1/labs/104.7-find-files"
+              },
+              {
+                "type": "page",
+                "title": "Find the hardware and control kernel modules",
+                "path": "bashos/lpic-1/labs/101.1-hardware/task.md",
+                "rel": "lpic-1/labs/101.1-hardware/task.md",
+                "folder": "lpic-1/labs/101.1-hardware"
+              },
+              {
+                "type": "page",
+                "title": "Find, copy and archive files",
+                "path": "bashos/lpic-1/labs/103.3-files/task.md",
+                "rel": "lpic-1/labs/103.3-files/task.md",
+                "folder": "lpic-1/labs/103.3-files"
+              },
+              {
+                "type": "page",
+                "title": "Get answers out of a web server's log",
+                "path": "bashos/lpic-1/labs/103.2-text-filters/task.md",
+                "rel": "lpic-1/labs/103.2-text-filters/task.md",
+                "folder": "lpic-1/labs/103.2-text-filters"
+              },
+              {
+                "type": "page",
+                "title": "Give processes less or more of the processor",
+                "path": "bashos/lpic-1/labs/103.6-priorities/task.md",
+                "rel": "lpic-1/labs/103.6-priorities/task.md",
+                "folder": "lpic-1/labs/103.6-priorities"
+              },
+              {
+                "type": "page",
+                "title": "Keep the clock right with chrony",
+                "path": "bashos/lpic-1/labs/108.1-time/task.md",
+                "rel": "lpic-1/labs/108.1-time/task.md",
+                "folder": "lpic-1/labs/108.1-time"
+              },
+              {
+                "type": "page",
+                "title": "Lay out a disk with LVM",
+                "path": "bashos/lpic-1/labs/102.1-disk-layout/task.md",
+                "rel": "lpic-1/labs/102.1-disk-layout/task.md",
+                "folder": "lpic-1/labs/102.1-disk-layout"
+              },
+              {
+                "type": "page",
+                "title": "Make a cloned machine unique",
+                "path": "bashos/lpic-1/labs/102.6-cloned-machine/task.md",
+                "rel": "lpic-1/labs/102.6-cloned-machine/task.md",
+                "folder": "lpic-1/labs/102.6-cloned-machine"
+              },
+              {
+                "type": "page",
+                "title": "Manage packages on Debian",
+                "path": "bashos/lpic-1/labs/102.4-debian-packages/task.md",
+                "rel": "lpic-1/labs/102.4-debian-packages/task.md",
+                "folder": "lpic-1/labs/102.4-debian-packages"
+              },
+              {
+                "type": "page",
+                "title": "Manage packages with RPM and DNF",
+                "path": "bashos/lpic-1/labs/102.5-rpm-dnf/task.md",
+                "rel": "lpic-1/labs/102.5-rpm-dnf/task.md",
+                "folder": "lpic-1/labs/102.5-rpm-dnf"
+              },
+              {
+                "type": "page",
+                "title": "Manage packages with Zypper",
+                "path": "bashos/lpic-1/labs/102.5-zypper/task.md",
+                "rel": "lpic-1/labs/102.5-zypper/task.md",
+                "folder": "lpic-1/labs/102.5-zypper"
+              },
+              {
+                "type": "page",
+                "title": "Manage printers and print jobs",
+                "path": "bashos/lpic-1/labs/108.4-printing/task.md",
+                "rel": "lpic-1/labs/108.4-printing/task.md",
+                "folder": "lpic-1/labs/108.4-printing"
+              },
+              {
+                "type": "page",
+                "title": "Manage users and groups",
+                "path": "bashos/lpic-1/labs/107.1-users/task.md",
+                "rel": "lpic-1/labs/107.1-users/task.md",
+                "folder": "lpic-1/labs/107.1-users"
+              },
+              {
+                "type": "page",
+                "title": "Mount filesystems at boot and by hand",
+                "path": "bashos/lpic-1/labs/104.3-mounting/task.md",
+                "rel": "lpic-1/labs/104.3-mounting/task.md",
+                "folder": "lpic-1/labs/104.3-mounting"
+              },
+              {
+                "type": "page",
+                "title": "Quote, export and look things up",
+                "path": "bashos/lpic-1/labs/103.1-command-line/task.md",
+                "rel": "lpic-1/labs/103.1-command-line/task.md",
+                "folder": "lpic-1/labs/103.1-command-line"
+              },
+              {
+                "type": "page",
+                "title": "Read what happened during the boot",
+                "path": "bashos/lpic-1/labs/101.2-boot/task.md",
+                "rel": "lpic-1/labs/101.2-boot/task.md",
+                "folder": "lpic-1/labs/101.2-boot"
+              },
+              {
+                "type": "page",
+                "title": "Redirect mail and look after the queue",
+                "path": "bashos/lpic-1/labs/108.3-mail/task.md",
+                "rel": "lpic-1/labs/108.3-mail/task.md",
+                "folder": "lpic-1/labs/108.3-mail"
+              },
+              {
+                "type": "page",
+                "title": "Repair a program that cannot find its library",
+                "path": "bashos/lpic-1/labs/102.3-shared-libraries/task.md",
+                "rel": "lpic-1/labs/102.3-shared-libraries/task.md",
+                "folder": "lpic-1/labs/102.3-shared-libraries"
+              },
+              {
+                "type": "page",
+                "title": "Schedule jobs with cron, at and systemd",
+                "path": "bashos/lpic-1/labs/107.2-scheduling/task.md",
+                "rel": "lpic-1/labs/107.2-scheduling/task.md",
+                "folder": "lpic-1/labs/107.2-scheduling"
+              },
+              {
+                "type": "page",
+                "title": "Search and change text with regular expressions",
+                "path": "bashos/lpic-1/labs/103.7-regular-expressions/task.md",
+                "rel": "lpic-1/labs/103.7-regular-expressions/task.md",
+                "folder": "lpic-1/labs/103.7-regular-expressions"
+              },
+              {
+                "type": "page",
+                "title": "Send output where you want it",
+                "path": "bashos/lpic-1/labs/103.4-streams/task.md",
+                "rel": "lpic-1/labs/103.4-streams/task.md",
+                "folder": "lpic-1/labs/103.4-streams"
+              },
+              {
+                "type": "page",
+                "title": "Set the time zone, the language and the encoding",
+                "path": "bashos/lpic-1/labs/107.3-localisation/task.md",
+                "rel": "lpic-1/labs/107.3-localisation/task.md",
+                "folder": "lpic-1/labs/107.3-localisation"
+              },
+              {
+                "type": "page",
+                "title": "Set up the shell for yourself and for others",
+                "path": "bashos/lpic-1/labs/105.1-shell-environment/task.md",
+                "rel": "lpic-1/labs/105.1-shell-environment/task.md",
+                "folder": "lpic-1/labs/105.1-shell-environment"
+              },
+              {
+                "type": "page",
+                "title": "Share a directory with a team",
+                "path": "bashos/lpic-1/labs/104.5-permissions/task.md",
+                "rel": "lpic-1/labs/104.5-permissions/task.md",
+                "folder": "lpic-1/labs/104.5-permissions"
+              },
+              {
+                "type": "page",
+                "title": "Use SSH keys, tunnels and GnuPG",
+                "path": "bashos/lpic-1/labs/110.3-ssh-gpg/task.md",
+                "rel": "lpic-1/labs/110.3-ssh-gpg/task.md",
+                "folder": "lpic-1/labs/110.3-ssh-gpg"
+              },
+              {
+                "type": "page",
+                "title": "Work out networks, addresses and ports",
+                "path": "bashos/lpic-1/labs/109.1-addresses/task.md",
+                "rel": "lpic-1/labs/109.1-addresses/task.md",
+                "folder": "lpic-1/labs/109.1-addresses"
+              },
+              {
+                "type": "page",
+                "title": "Work with hard and symbolic links",
+                "path": "bashos/lpic-1/labs/104.6-links/task.md",
+                "rel": "lpic-1/labs/104.6-links/task.md",
+                "folder": "lpic-1/labs/104.6-links"
+              },
+              {
+                "type": "page",
+                "title": "Write two shell scripts",
+                "path": "bashos/lpic-1/labs/105.2-scripts/task.md",
+                "rel": "lpic-1/labs/105.2-scripts/task.md",
+                "folder": "lpic-1/labs/105.2-scripts"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Notes",
+            "rel": "lpic-1/notes",
+            "pages": 10,
+            "children": [
+              {
+                "type": "page",
+                "title": "Topic 101: System Architecture",
+                "path": "bashos/lpic-1/notes/101-system-architecture.md",
+                "rel": "lpic-1/notes/101-system-architecture.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 102: Linux Installation and Package Management",
+                "path": "bashos/lpic-1/notes/102-installation-and-packages.md",
+                "rel": "lpic-1/notes/102-installation-and-packages.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 103: GNU and Unix Commands",
+                "path": "bashos/lpic-1/notes/103-gnu-and-unix-commands.md",
+                "rel": "lpic-1/notes/103-gnu-and-unix-commands.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 104: Devices, Linux Filesystems, Filesystem Hierarchy Standard",
+                "path": "bashos/lpic-1/notes/104-devices-and-filesystems.md",
+                "rel": "lpic-1/notes/104-devices-and-filesystems.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 105: Shells and Shell Scripting",
+                "path": "bashos/lpic-1/notes/105-shells-and-scripting.md",
+                "rel": "lpic-1/notes/105-shells-and-scripting.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 106: User Interfaces and Desktops",
+                "path": "bashos/lpic-1/notes/106-user-interfaces-and-desktops.md",
+                "rel": "lpic-1/notes/106-user-interfaces-and-desktops.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 107: Administrative Tasks",
+                "path": "bashos/lpic-1/notes/107-administrative-tasks.md",
+                "rel": "lpic-1/notes/107-administrative-tasks.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 108: Essential System Services",
+                "path": "bashos/lpic-1/notes/108-essential-services.md",
+                "rel": "lpic-1/notes/108-essential-services.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 109: Networking Fundamentals",
+                "path": "bashos/lpic-1/notes/109-networking-fundamentals.md",
+                "rel": "lpic-1/notes/109-networking-fundamentals.md"
+              },
+              {
+                "type": "page",
+                "title": "Topic 110: Security",
+                "path": "bashos/lpic-1/notes/110-security.md",
+                "rel": "lpic-1/notes/110-security.md"
               }
             ]
           }
@@ -16807,6 +17235,57 @@
                 "path": "bashos/os/image/seed.example/README.md",
                 "rel": "os/image/seed.example/README.md",
                 "folder": "os/image/seed.example"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "The public site",
+        "rel": "site",
+        "index": "bashos/site/README.md",
+        "pages": 5,
+        "children": [
+          {
+            "type": "page",
+            "title": "The public site",
+            "path": "bashos/site/README.md",
+            "rel": "site/README.md",
+            "is_index": true
+          },
+          {
+            "type": "section",
+            "title": "bashOS",
+            "rel": "site/pages",
+            "index": "bashos/site/pages/index.md",
+            "pages": 4,
+            "children": [
+              {
+                "type": "page",
+                "title": "bashOS",
+                "path": "bashos/site/pages/index.md",
+                "rel": "site/pages/index.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "All labs",
+                "path": "bashos/site/pages/lpic-1/labs.md",
+                "rel": "site/pages/lpic-1/labs.md",
+                "folder": "site/pages/lpic-1"
+              },
+              {
+                "type": "page",
+                "title": "Commands",
+                "path": "bashos/site/pages/commands.md",
+                "rel": "site/pages/commands.md"
+              },
+              {
+                "type": "page",
+                "title": "Get started",
+                "path": "bashos/site/pages/start.md",
+                "rel": "site/pages/start.md"
               }
             ]
           }
