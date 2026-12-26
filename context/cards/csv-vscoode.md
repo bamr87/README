@@ -6,7 +6,8 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 144a9841152b491c
 tags:
   - csv
@@ -16,7 +17,7 @@ tags:
 
 # CSV Grid Editor
 
-> CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines. Open CSV, TSV and other delimited files in a spreadsheet-style grid inside VS Code. Edit cells with real undo and save, filter columns the way Excel does, query the file with SQL, and turn repeated cleanup into pipelines you can re-run.
+> The CSV Grid Editor is a tooling project that provides a VS Code extension for opening and editing CSV, TSV, and other delimited files within a spreadsheet-style grid. It enables users to edit cells with real undo and save functionality, filter columns like Excel, query data with SQL, and convert repeated cleanup tasks into re-runnable pipelines. Developers should open this project to integrate advanced data manipulation capabilities directly into their code editor workflow.
 
 | | |
 |---|---|

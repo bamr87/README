@@ -6,14 +6,15 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 5623397f6f6190dc
 tags:
 ---
 
 # outbox
 
-> Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay scorer. Outbox's direction is to become the ultimate open home for all things competitive agent messaging: data, tools, resources and transparency, with an immutable mailbox protocol, replayable races and a reproducible offline harness for everyone (constitution §1).
+> Outbox is an active tooling project that serves as an asynchronous competitive harness for three agents, featuring an immutable mailbox protocol, injected lag, confidence races, and a replay scorer. The repository contains 23 files organized into documentation, agents, and end-to-end testing directories, providing a reproducible offline environment for competitive agent messaging. Developers should open this project to access its comprehensive protocol definitions, agent specifications, and security policies for building transparent and replayable agent races.
 
 | | |
 |---|---|

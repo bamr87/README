@@ -16,7 +16,7 @@ title: Setup
 # Setup
 
 > [!abstract] Summary
-> 31 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Law AI) cover this subject.
+> The Setup concept across the fleet encompasses the initial configuration of the Zer0-Mistakes Jekyll theme and the Zer0 CMS, covering everything from installing Docker, Git, and development tools on macOS, Windows, and Linux to opening the repository as an Obsidian vault with specific plugin and frontmatter conventions. Documentation for this phase includes quick start guides, a bare-minimum remote-theme starter requiring only three files, and an AI-guided Site Builder that utilizes Claude or Grok to automate the nine-step setup process. Additionally, the setup scope extends to the intelligent 404 page, which automatically detects whether a site is a fork, remote-theme consumer, or full clone to guide visitors to the correct entry point.
 
 ## Across the fleet
 

@@ -6,7 +6,8 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: bafeace925e5ec83
 tags:
   - agentic-ai
@@ -22,7 +23,7 @@ tags:
 
 # bashOS
 
-> Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine. bashOS's direction is to become the ultimate open home for all things terminal-first AI runtime: data, tools, resources and transparency, with an inspectable kernel for slash commands and a GUI that sits beside the terminal, not above it, for everyone (constitution §1).
+> bashOS is an active terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine, aiming to serve as an open home for terminal-based AI with an inspectable kernel and a GUI that sits beside the terminal. The project contains 2689 pages of documentation covering its architecture, Linux operating system implementation, and GUI components, making it a comprehensive resource for developers seeking to extend agentic AI workflows or understand its system design.
 
 | | |
 |---|---|

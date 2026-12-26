@@ -16,7 +16,7 @@ title: WEB
 # WEB
 
 > [!abstract] Summary
-> 14 pages across 4 projects (Lifehacker, Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> The concept of WEB in this documentation spans from foundational development skills taught in the IT Journeyman Challenges, which cover GitHub Pages, Jekyll, Liquid, YAML, Git, and scripting, to historical milestones of major web technologies like Google Chrome, Netflix streaming, Bitcoin, and search engines such as Bing and Wolfram Alpha. Beyond technical history and learning paths, the fleet also highlights critical web security risks through Zer0 CMS and Zer0 Mistakes, specifically warning that seemingly harmless assets like favicon.ico files and trailing slash redirects can act as catastrophic liabilities leading to open redirects and cache poisoning.
 
 ## Across the fleet
 

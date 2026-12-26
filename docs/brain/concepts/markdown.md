@@ -16,7 +16,7 @@ title: Markdown
 # Markdown
 
 > [!abstract] Summary
-> 16 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
+> Markdown serves as the foundational syntax for content authoring across the IT Journey and Personal Site projects, enabling the creation of rich documentation, blog posts, and live websites via Jekyll and GitHub Pages. The fleet leverages this format for everything from basic formatting and code blocks to advanced features like tables, footnotes, and Kramdown attributes, while specific initiatives enforce a one-paragraph-per-line prose rule and provide conversion tools for HTML and Jupyter Notebooks. Projects such as Zer0 Mistakes and Zer0 CMS further integrate Markdown into a dual documentation architecture that supports technical docs, public documentation, and AI instructions.
 
 ## Across the fleet
 

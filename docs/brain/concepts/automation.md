@@ -17,7 +17,7 @@ title: Automation
 # Automation
 
 > [!abstract] Summary
-> 78 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
+> Automation across the fleet centers on the IT Journey project, which implements a self-operating website where AI agents draft content, file bugs, and manage pull requests under human oversight, supported by Bash Incantations for scripting and Bashcrawl for agent playtesting. The Zer0 Mistakes and Zer0 CMS projects contribute by providing CI/CD pipelines, schema-driven frontmatter validation, and Docker-based publishing workflows that ensure reproducible builds and governed deployment. Together, these initiatives establish a secure, audit-logged ecosystem featuring named agent personas, kill switches, and autonomous loops that verify their own output before merging.
 
 ## Across the fleet
 

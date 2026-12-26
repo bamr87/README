@@ -17,7 +17,7 @@ title: Yaml
 # Yaml
 
 > [!abstract] Summary
-> 13 pages across 4 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, Lifehacker) cover this subject.
+> YAML serves as the foundational configuration language for the Jekyll-based sites within the fleet, specifically powering the site identity, branding, and analytics settings in the Zer0 Mistakes and Zer0 CMS projects while also structuring contributor profiles and achievement badges in the IT Journey project. Documentation across these repositories details how to master YAML syntax to avoid common pitfalls like indentation and quoting errors, and explains how to utilize front matter variables to define page metadata and collections. Additionally, the IT Journey project leverages YAML within its GitHub Actions automation workflows to streamline CI/CD processes, whereas the Lifehacker project utilizes the language for an anachronism audit in a period satire piece.
 
 ## Across the fleet
 

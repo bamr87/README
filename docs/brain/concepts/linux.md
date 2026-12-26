@@ -16,7 +16,7 @@ title: Linux
 # Linux
 
 > [!abstract] Summary
-> 229 pages across 4 projects (Lifehacker, IT Journey, Personal Site, BashOS) cover this subject.
+> The fleet documentation covers Linux through practical guides on navigating file systems, scripting with Bash, and managing permissions alongside specific hardware projects like the Raspberry Pi and SteamOS. Security training is provided via the OverTheWire wargames, which range from beginner tasks like reading files and decoding data in Bandit to advanced exploitation challenges in Blacksun, while the bashOS project defines a reference architecture for an agent appliance where the kernel acts as a first-class service.
 
 ## Across the fleet
 

@@ -79,7 +79,7 @@ Two adjacent defects surfaced in the same audit:
 | F1 | Search covers cards, facts, apex and section titles only; corpus body text is not searchable via CLI or MCP, and results carry no snippets or filters | `indexer.py`, `query.search` | High |
 | F2 | No provenance: no commit SHA, commit date, or upstream URL on any document or fact | `process.py` frontmatter = `title` + `source_file` | High |
 | F3 | Three unregistered corpora (`docs/setup`, `docs/wargames`, `docs/results`) are v1 leftovers that still surface in the sidebar under "Reference" | `docs/browse/index.md` | Medium |
-| F4 | `docs/docs_index.json` (13.1 MB) is committed and published to Pages on every deploy; it is a build intermediate, not a product | `du`, `deploy-pages.yaml` | Medium |
+| F4 | `docs/docs_index.json` (13.1 MB) is committed and published to Pages on every deploy; it is a build intermediate, not a product. **Resolved by ADR 0005 R2:** it is no longer generated | `du`, `deploy-pages.yaml` | Medium |
 | F5 | Governance signals are six boolean file checks; no LICENSE, CODEOWNERS, workflow, MCP or AGENTS-section awareness; `rollups.top_tags` is empty for most projects | `extractor.py`, `context/facts/*.json` | Medium |
 | F6 | AI enrichment is uncached: every keyed build re-spends tokens on unchanged corpora; outputs are not verified against the facts they were given | `synthesizer._ai_essence`, `assembler._fleet_overview` | Medium |
 | F7 | Hook documentation lists six stages; the engine has seven (`post_navigate` is undocumented) | `hooks.d/SCHEMA.md` vs `config.HOOK_STAGES` | Low |
@@ -537,7 +537,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 | PR | Change | Exit criterion |
 |---|---|---|
 | 1.1 | `gather/` package: `git` adapter with `--filter=blob:none` partial clones, per-file last-commit dates, full file tree, license and manifest detection; `local` adapter for the monorepo checkout and tests; `aggregate.sh` becomes a thin wrapper | **Shipped (partial):** the `git` and `local` adapters and `context/sources/<name>.json` exist; per-file commit dates and the `aggregate.sh` rewrite do not |
-| 1.2 | Organize v2: provenance frontmatter, `doc_type` classifier, prune, sharded corpus index at `context/corpus/`; `docs/docs_index.json` kept for one release as a compatibility build | Every corpus page has `source_sha`, `source_date`, `source_url`; index out of `docs/` |
+| 1.2 | Organize v2: provenance frontmatter, `doc_type` classifier, prune, sharded corpus index at `context/corpus/`; `docs/docs_index.json` kept for one release as a compatibility build | Every corpus page has `source_sha`, `source_date`, `source_url`; index out of `docs/`. **Shipped (partial), ADR 0005 R2:** the index is gone rather than moved, because nothing needed it: the extractor's rollups read the corpus directly and `get_doc` serves any Markdown page inside `docs/`. Provenance front matter, `doc_type` and pruning are not done |
 | 1.3 | D4 freshness and D7 ghost checks; Q3 determinism check in CI | `freshness.json` published |
 | 1.4 | Non-markdown inputs for facts only (`.rst`, `.adoc`, `.txt` counted; manifests parsed) | `facts.manifests` populated |
 | 1.5 | **Minimum viable autonomy**: `engine gate` at stage S0 only (path allowlist, determinism, deletion provenance, non-empty answer delta) plus `auto-merge.yaml`; no reviewer, no AI | A refresh that only regenerates surfaces reaches `main` and deploys without a human; anything else waits |
@@ -556,7 +556,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 | PR | Change | Exit criterion |
 |---|---|---|
 | 3.1 | Facts v2 fields; cards v2 sections (Start here, Runs on, Health, Recent changes); apex health table; `changes.json` from the previous manifest | Rebuild over an unchanged corpus is still an empty diff |
-| 3.2 | AI cache (`context/ai/<project>.<prompt-version>.<fingerprint>.json`), claim verifier (every path or number in AI prose must exist in the facts, else heuristic fallback), per-build budget `CONTEXT_AI_MAX_CALLS`, `tests/evals/` with golden facts and the mock provider | Second keyed build over an unchanged corpus makes 0 API calls. **Shipped (partial):** `python3 -m scripts.context_engine eval` scores retrieval against `evals/questions.yml`, faithfulness of each card to its facts, and attribution of an agent trace. The cache and the build-time claim fallback are still open |
+| 3.2 | AI cache (`context/ai/<project>.<prompt-version>.<fingerprint>.json`), claim verifier (every path or number in AI prose must exist in the facts, else heuristic fallback), per-build budget `CONTEXT_AI_MAX_CALLS`, `tests/evals/` with golden facts and the mock provider | Second keyed build over an unchanged corpus makes 0 API calls. **Shipped (partial):** `python3 -m scripts.context_engine eval` scores retrieval against `evals/questions.yml`, faithfulness of each card to its facts, and attribution of an agent trace. The cache shipped with ADR 0005 P1 for card essences and the apex (`context/enrich/distill.json`, keyed by the exact prompt; concept summaries keep `context/vault/synthesis.json`), with `--ai local` against the x870e node, and the build-time claim fallback for numbers and links (`screen.unsupported_numbers`, `completion_problem`): an essence, overview or concept summary that states what its input does not carry falls back to heuristic text |
 | 3.3 | Topic syntheses and the digest; G7 stale pages | `context/topics/*.md`, `context/digest/latest.md` |
 | 3.4 | Archive `harmonize/` and the other out-of-pipeline scripts (Decision 6); update `scripts/SCHEMA.md` and `scripts/README.md` | Every row in `scripts/SCHEMA.md` maps to a stage |
 
@@ -564,7 +564,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 
 | PR | Change | Exit criterion |
 |---|---|---|
-| 4.1 | MCP v2 tools, resources and prompts; corpus search with snippets through `query.py` | MCP test suite covers every tool |
+| 4.1 | MCP v2 tools, resources and prompts; corpus search with snippets through `query.py` | MCP test suite covers every tool. **Shipped (partial), ADR 0005 P2:** corpus search by section with snippets, `search_context` `scope` (`cards`, `corpus`, `all`), `project` and `doc_type`; the other v2 tools are not done |
 | 4.2 | `llms.txt`, `llms-full.txt`, context packs, badges, feed; site reports section and home-page health table | Files served from Pages; a fleet README can embed a badge |
 | 4.3 | Retire the Wiki.js stack (Decision 3) | Root listing shrinks by five entries |
 

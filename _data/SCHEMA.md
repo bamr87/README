@@ -14,7 +14,7 @@ coverage: full
 |---|---|---|---|
 | `SCHEMA.md` | file | This file | required |
 | `fleet.yml` | file | Fleet inventory — every public repository and its kind, the input to the documentation survey | required |
-| `projects.yml` | file | Fleet registry — one entry per submodule, plus the `navigation:` contract that shapes the published sidebar | required |
+| `projects.yml` | file | Fleet registry — one entry per submodule, plus the `navigation:` contract that shapes the published sidebar, the `collect:` and `brain:` rules, and the `processing:` model roles | required |
 
 ## Placement
 

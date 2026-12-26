@@ -16,7 +16,7 @@ title: Claude
 # Claude
 
 > [!abstract] Summary
-> 14 pages across 4 projects (Zer0 Mistakes, Lifehacker, BASH Consulting, Zer0 CMS) cover this subject.
+> Claude is utilized across the fleet to build governed AI context frameworks that transform repositories into repeatable systems with skills and subagents, while also powering chat assistants configured with GitHub tool use and streaming proxies for safe GitHub Pages integration. The concept extends to AI-guided site builders that walk users through setup wizards using their own tokens and to automated Jekyll preview image generators that analyze article renders to create social media assets. Additionally, Claude supports the creation of machine-checkable irony encyclopedias by implementing schema-first curation, adversarial gates, and natural selection processes for curating paradoxes and satirical content.
 
 ## Across the fleet
 

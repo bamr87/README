@@ -16,7 +16,7 @@ title: MCP
 # MCP
 
 > [!abstract] Summary
-> 11 pages across 4 projects (IT Journey, BASH Consulting, BashOS, Fredgar AI) cover this subject.
+> The Model Context Protocol (MCP) serves as the foundational mechanism for securely connecting GitHub Copilot agents to external tools, APIs, and data sources like Google Analytics and company registries, enabling autonomous agents to execute tasks such as traffic reporting and data aggregation. Projects including the IT Journey series, BASH Consulting, and BashOS leverage MCP to wire agents into production environments, ensuring they operate with least-privilege permissions and built-in observability while adhering to the GH-600 certification standards. This protocol allows agents to transform plain-English queries into actionable operations across diverse systems, from microVM-based appliances to specific domain tools, effectively bridging the gap between AI reasoning and real-world data infrastructure.
 
 ## Across the fleet
 

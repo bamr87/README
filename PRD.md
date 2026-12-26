@@ -34,7 +34,7 @@ A README that is **built, not written**. This repo crawls the fleet, distills wh
 | L0 apex | `context/README.md` + root README `AUTO:projects` span + `docs/index.md` | humans skimming the fleet | assembler |
 | L1 cards | `context/cards/<project>.md` | humans + agents needing one project's essence | synthesizer |
 | L2 facts | `context/facts/<project>.json` | machines, diffing, enrichment prompts | extractor |
-| L3 corpus | `docs/<project>/**` + `docs/docs_index.json` | deep dives, full-text search | aggregation stages 1–4 |
+| L3 corpus | `docs/<project>/**` | deep dives, full-text search | aggregation stages 1–4 |
 | Navigation | `context/nav/<project>.json` + `nav.yml` + `docs/browse/**` | readers browsing the site, and any other frontend | navigator |
 | Query | `context/index/` + CLI + MCP server | everyone | indexer + `mcp/server.py` |
 
@@ -59,7 +59,7 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **FR6 · Index**: build a term index + manifest so queries need no rescan; navigation section titles are indexed alongside cards and facts.
 - **FR7 · Serve**: answer queries via CLI (`query/card/facts/nav/apex/status/projects/features`) and via MCP (`list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, `get_note`, `get_neighbours`, `get_hot`, `vault_lint`, `find_features` + `context://` resources).
 - **FR8 · Evolve**: scheduled CI re-crawls, rebuilds, schema-lints, and commits; hooks allow agents to extend every build.
-- **FR9 · Read a document** (shipped, README-010, #59): an MCP `get_doc` tool returns one indexed corpus page by path, confined to `docs/` and capped in size, so a client can follow a `search_context`/`get_nav` pointer without leaving MCP.
+- **FR9 · Read a document** (shipped, README-010, #59): an MCP `get_doc` tool returns one corpus page by path, confined to Markdown pages inside `docs/` and capped in size, so a client can follow a `search_context`/`get_nav` pointer without leaving MCP.
 - **FR10 · Provenance** (shipped, README-011, #60): every MCP answer carries its source (engine or upstream repo), commit, path, enrichment mode and a trust marker, with upstream text fenced as untrusted data.
 - **FR11 · Survey and docs review**: survey the documentation of every repository in the fleet inventory (`_data/fleet.yml`) on its default branch — a shallow clone each, run through the registered checks and scored — and write a manifest per repository (`context/sources/<name>.json`), the health report (`context/reports/fleet_health.{json,md}`) and the docs review (`context/reports/docs_review.{json,md}`): every repository's documents in one place, checked against the hub's documentation framework (`specs/DOCS.md`). `survey --workspace DIR` reviews the local checkouts under `DIR`, each on its current branch, and writes only the docs review; `survey --local PATH` checks one working tree and writes nothing. The survey never touches the corpus, the navigation surfaces or the pyramid.
 - **FR12 · Vault**: `docs/` opens as an Obsidian vault. Every link is resolved by one resolver, and permalink and title links that would not resolve in Obsidian or MkDocs are woven into path-qualified wikilinks at ingest.
@@ -67,15 +67,17 @@ Requirement ids are stable: features cite them in `features/features.yml` (`prd:
 - **FR14 · Obsidian on the site**: the published site shows wikilinks, callouts, backlinks, a global and a local graph, hover previews, a quick switcher, a canvas and a table of every note.
 - **FR15 · Workspace**: the published site opens the vault in one window at `/brain/workspace/`: a file explorer, tabs and split panes, a search over titles, tags, paths and summaries, backlinks, outgoing links, an outline, a local graph and a command palette, on a desktop and on a phone. It reads the graph and the pages the site already publishes, so it renders no Markdown and resolves no link itself, and it writes nothing but its layout, in the reader's own browser.
 - **FR16 · Evaluate**: score the committed pyramid with no API key. Retrieval reports whether each gold question in `evals/questions.yml` places its expected page in the top hits. Faithfulness reports whether every card states only numbers, paths and identity its fact sheet carries. An agent trace is attributed from the pages the tools returned (`retrieval_hit`, `agent_ignored`, `retrieval_miss`, `no_retrieval`), and a keyless completer that cites exactly those pages guards the rubric. A provider completion is reported and stays outside the gate unless asked.
+- **FR17 · Search the corpus by section** (README-024, ADR 0005 P2): every build cuts the registered corpora and this repository's own records into sections at H1–H3 and indexes them with SQLite FTS5 in `.cache/knowledge.db`, which is never committed. `query --scope corpus|all` and MCP `search_context` with `scope` return the section that answers, with its page, heading anchor, breadcrumb, document type, tier, crawled commit and a snippet, ranked by BM25 with heavier title and heading weights and a document-type prior. The manifest records the index's fingerprint, so a stale local index is reported, and the eval reports section hit@1 and hit@5 against the gold questions without gating on them.
 
 ## 5. Non-functional requirements
 
 - **NFR1 · Offline-first**: a full build must succeed with no network and no API keys (heuristic enrichment); AI is an enhancement, never a dependency.
 - **NFR2 · Deterministic surfaces**: generated markdown carries fingerprints, not timestamps — reruns over an unchanged corpus produce empty diffs.
 - **NFR3 · Dependency-light**: engine + MCP server run on pyyaml/requests + stdlib; the MCP server is stdlib-only.
-- **NFR4 · Provider-agnostic AI**: Anthropic and xAI supported behind one interface with a mock for tests; keys via environment only.
+- **NFR4 · Provider-agnostic AI**: Anthropic, xAI and a local OpenAI-compatible server (NFR7) supported behind one interface with a mock for tests; keys and endpoints via environment only.
 - **NFR5 · Gate-friendly**: schema lint and unit suite run in the standard CI gate; failures block merges, not the cron.
 - **NFR6 · Navigable by construction**: a page that cannot be placed in a navigation entry is a corpus defect, not a nav exception. Frontmatter that breaks nav rendering (an unresolvable `icon:`) is normalized at ingest.
+- **NFR7 · Local models, reproducible output**: an OpenAI-compatible model server (`OPENAI_BASE_URL`, the x870e node's llama-server) is a provider chosen only by name (`--ai local`), its models named by role in the registry and recorded with the revision they were served from; every model-written paragraph is cached under the hash of its input, so a build with no provider reproduces it and a changed input never serves stale prose (ADR 0005).
 
 ## 6. Interfaces
 
@@ -135,6 +137,8 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-020](features/features.yml) | Atlas and project emblems | shipped | route `/brain/atlas/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
 | [README-021](features/features.yml) | Fleet feature catalog (find_features) | shipped | [`scripts/context_engine/features.py`](scripts/context_engine/features.py) · [`scripts/README.md`](scripts/README.md) | FR1, FR7 |
 | [README-022](features/features.yml) | Context eval | shipped | [`scripts/context_engine/evaluate.py`](scripts/context_engine/evaluate.py) · [`evals/README.md`](evals/README.md) | FR16 |
+| [README-023](features/features.yml) | Local-model enrichment and the completion cache | shipped | [`scripts/context_engine/ai.py`](scripts/context_engine/ai.py) · [`scripts/README.md`](scripts/README.md) | FR4, NFR7 |
+| [README-024](features/features.yml) | Corpus search by section | shipped | [`scripts/context_engine/sections.py`](scripts/context_engine/sections.py) · [`scripts/README.md`](scripts/README.md) | FR17 |
 
 **Requirement → feature trace**
 
@@ -143,7 +147,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR1 | README-001, README-014, README-021 |
 | FR2 | README-002 |
 | FR3 | README-003, README-009 |
-| FR4 | README-004 |
+| FR4 | README-004, README-023 |
 | FR5 | README-005, README-009 |
 | FR6 | README-006 |
 | FR7 | README-007, README-018, README-021 |
@@ -157,6 +161,8 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | FR14 | README-017, README-020 |
 | FR15 | README-019 |
 | FR16 | README-022 |
+| NFR7 | README-023 |
+| FR17 | README-024 |
 <!-- features:end -->
 
 ## 7. Success criteria
@@ -171,7 +177,7 @@ clicks, and the sidebar needs no hand edits when a corpus gains or loses folders
 ## 8. Future work
 
 - Enrich facts from full clones (manifests, languages, git activity) during the aggregation window, not just the markdown mirror.
-- Embedding-based retrieval behind the same `search_context` contract.
+- Embedding-based retrieval behind the same `search_context` contract (ADR 0005 P4: the x870e embedder and a Qdrant collection).
 - Cross-project relationship graph (shared topics/links) as an L2 artifact.
 - A second frontend over `context/nav/*.json` (the trees are renderer- agnostic on purpose) — e.g. the Wiki.js stack or a static SPA.
 - Fold the harmonize (Grok) corpus-reorganization system onto the same provider-agnostic AI layer.

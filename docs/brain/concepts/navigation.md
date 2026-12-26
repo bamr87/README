@@ -16,7 +16,7 @@ title: Navigation
 # Navigation
 
 > [!abstract] Summary
-> 57 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Lifehacker) cover this subject.
+> Navigation across the fleet encompasses both the IT-Journey learning paths, which guide users through Linux fundamentals and epic quests via a world map and codex, and the technical implementation of navigation systems within the Zer0 Mistakes and Zer0 CMS projects. The Zer0 Mistakes and Zer0 CMS projects provide a modular ES6 navigation architecture featuring hover dropdowns, keyboard accessibility, and collection-aware sidebars, while also offering dynamic breadcrumbs with Schema.org data, automatic table of contents, and floating back-to-top buttons to enhance user orientation.
 
 ## Across the fleet
 

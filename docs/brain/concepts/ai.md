@@ -16,7 +16,7 @@ title: AI
 # AI
 
 > [!abstract] Summary
-> 47 pages across 6 projects (Zer0 Mistakes, Zer0 CMS, BASH Consulting, IT Journey) cover this subject.
+> Across the fleet, AI is treated as a foundational layer for development and operations, with projects like zer0-mistakes and zer0-cms integrating multi-agent frameworks such as Copilot, Codex, and Claude through a centralized AGENTS.md entry point to streamline coding and GitHub interactions. The BASH Consulting initiatives focus on governance and practical adoption, offering guides for running AI-native consulting practices, building native context frameworks with subagents, and implementing ethical machine learning pipelines for production deployment. Meanwhile, Level 1101 provides the educational backbone for mastering neural networks and MLOps, while AIEO efforts within the Zer0 ecosystem optimize content for AI search engines using Schema.org and E-E-A-T signals to ensure strong LLM grounding.
 
 ## Across the fleet
 

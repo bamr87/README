@@ -25,7 +25,9 @@ Whatever a hook prints is run through the secret screen, so a credential it echo
 
 ## Stages
 
-`pre_build` → *(sync, extract)* → `post_extract` → *(cards)* → `post_synthesize` → *(apex, README span, site index)* → `post_assemble` → *(query index)* → `post_index` → `post_build`
+`pre_build` → *(sync, extract)* → `post_extract` → *(brain)* → `post_brain` → *(navigation)* → `post_navigate` → *(cards)* → `post_synthesize` → *(apex, README span, site index)* → `post_assemble` → *(sections, `.cache/knowledge.db`)* → `post_chunk` → *(query index)* → `post_index` → `post_build`
+
+`collect` is its own command and fires `post_collect` once it has written `docs/`, with the collected projects in `CONTEXT_COLLECTED` (`collect --no-hooks` skips it). `post_collect` and `post_chunk` are the plug points for pre-processing (ADR 0005 R4): a hook there sees the corpus, or the section index, before anything is distilled from it.
 
 ## Shipped hooks
 

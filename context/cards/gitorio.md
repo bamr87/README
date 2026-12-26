@@ -6,7 +6,8 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 5083d4d8a88be4b1
 tags:
   - ai-agents
@@ -25,7 +26,7 @@ tags:
 
 # ⚙ GitFactory
 
-> Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude Code. GitFactory's direction is to become the ultimate open home for all things GitHub automation: data, tools, resources and transparency, with visual blueprints that compile to auditable Actions workflows, a confirm-gated Harness Studio, and inspectable source for everyone (constitution §1).
+> Gitorio is an active Factorio-style factory builder for GitHub automation that compiles visual blueprints into auditable Actions workflows running Claude Code. The repository contains 145 pages of documentation organized into sections like specs, packages, and examples, providing a comprehensive guide to its spec-driven development approach and governance model. Developers should open this project to explore its visual blueprint system, inspect the source for transparency, or contribute to the open home for GitHub automation tools.
 
 | | |
 |---|---|

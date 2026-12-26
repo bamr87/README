@@ -6,14 +6,15 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: e68e32b938d92812
 tags:
 ---
 
 # Sonic Pi for VS Code
 
-> VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control. VS Sonic Pi's direction is to become the ultimate open home for all things Sonic Pi in the editor: data, tools, resources and transparency, with live-coding in VS Code, OSC control of the Sonic Pi server, and open teaching tools for everyone (constitution §1).
+> The vs-sonic-pi project is an active tooling repository that serves as the ultimate open home for Sonic Pi within the VS Code editor, providing IntelliSense, hover documentation, a built-in tutorial, and OSC control for the Sonic Pi server. It contains 118 indexed documents organized into sections like documentation and media, offering transparency and open teaching tools for live-coding music. Developers should open this project to access the extension's registry description, explore its comprehensive feature set, or contribute to its ongoing development via the provided contributing guidelines and changelog.
 
 | | |
 |---|---|

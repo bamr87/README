@@ -6,7 +6,8 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 5cff892acab775ec
 tags:
   - calibration
@@ -25,7 +26,7 @@ tags:
 
 # Fredgar AI
 
-> Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. Fredgar AI's direction is to become the ultimate open home for all things financial: data, tools, resources and transparency, with queryable and auditable SEC EDGAR and FRED data, cited AI, and API-first access for everyone (constitution §1).
+> Fredgar AI is an active Django and React application designed to serve as an open repository for financial data, tools, and resources, specifically focusing on queryable SEC EDGAR and FRED information alongside AI-assisted summaries. The project contains 40 files and provides API-first access to cited data and macro series, making it a central hub for transparency and analysis in the financial domain. Developers should open this repository to explore its comprehensive documentation, understand its architecture for entity resolution and web scraping, or contribute to its mission of financial data democratization.
 
 | | |
 |---|---|

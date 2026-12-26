@@ -425,6 +425,11 @@ class TestDocsFramework(unittest.TestCase):
                                 "index.md": "---\nlayout: home\n---\n# Home\n"})
         self.assertEqual(self._checks(source, "DOC-04"), [])
 
+    def test_a_site_page_with_long_front_matter_is_not_stray(self):
+        # The check used to read 4,000 characters: a longer block lost its `layout:`.
+        long_page = "---\ntitle: Home\nblurb: " + "word " * 1000 + "\nlayout: landing\n---\n# Home\n"
+        self.assertEqual(self._checks(self._clean(**{"index.md": long_page}), "DOC-04"), [])
+
     def test_budget_counts_prose_not_generated_spans(self):
         span = "<!-- AUTO:projects:start -->\n" + "word " * 3000 + "\n<!-- AUTO:projects:end -->\n"
         self.assertEqual(self._checks(self._clean(**{"README.md": self.README + span}), "DOC-08"), [])

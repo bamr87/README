@@ -6,7 +6,8 @@ kind: game
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 7782bea89db41195
 tags:
   - bash
@@ -16,7 +17,7 @@ tags:
 
 # Bashcrawl
 
-> Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. Bashcrawl's direction is to become the ultimate open home for all things terminal learning: data, tools, resources and transparency, with a fantasy dungeon in your shell and a free browser trainer built from the same content, for everyone (constitution §1).
+> Bashcrawl is an interactive shell-scripting tutorial that invites users to learn Bash by exploring a fantasy dungeon within their terminal. The project contains 86 pages of documentation and courses, offering a browser-based trainer built from the same content to make terminal education accessible to everyone. Developers should open this repository to access its comprehensive learning materials, architecture details, and the tools required to run the game.
 
 | | |
 |---|---|

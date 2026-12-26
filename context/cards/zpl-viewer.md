@@ -6,14 +6,15 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 764db7217d4928f5
 tags:
 ---
 
 # Label Studio
 
-> Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels. Label Studio's direction is to become the ultimate open home for all things thermal labels: data, tools, resources and transparency, with offline ZPL II and EPL2 preview, authoring, analysis, merge and deploy for everyone (constitution §1).
+> The zpl-viewer project is an offline VS Code extension designed to read, preview, create, merge, and deploy ZPL II and EPL2 thermal labels as part of Label Studio's broader mission. It contains 34 files organized into documentation, source code, and tooling directories, providing developers with a dedicated environment for thermal label workflows. Someone would open this project to access its comprehensive documentation and tools for managing thermal label data without requiring an internet connection.
 
 | | |
 |---|---|

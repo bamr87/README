@@ -6,8 +6,9 @@ from pathlib import Path
 
 from scripts.context_engine.evaluate import (
     CiteContext, faithfulness_one, load_questions, load_traces, render,
-    run_eval, score_agent, score_retrieval, score_trace,
+    run_eval, score_agent, score_retrieval, score_sections, score_trace,
 )
+from scripts.context_engine.sections import fts5_available
 
 
 def _question():
@@ -158,6 +159,34 @@ class TestTraces(unittest.TestCase):
         self.assertEqual(scored["unsupported_cites"], [])
 
 
+@unittest.skipUnless(fts5_available(), "this Python's SQLite has no FTS5")
+class TestSectionScores(unittest.TestCase):
+    """Section search against the gold set: the page and the project, at 1 and k."""
+
+    def test_page_and_project_ranks_are_counted_apart(self):
+        from scripts.context_engine.chunk import Section
+        from scripts.context_engine.registry import ChunkRules
+        from scripts.context_engine import sections
+
+        def section(path, project, text):
+            return Section(path=path, anchor="", ordinal=0, project=project, title="t",
+                           heading="t", breadcrumb=("p", "t"), doc_type="page",
+                           tier="authored", commit=None, text=text)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "k.db"
+            sections.build([section("djangoerp/docs/ledger.md", "djangoerp",
+                                    "double-entry accounting ledger double-entry accounting"),
+                            section("djangoerp/README.md", "djangoerp", "accounting")],
+                           ChunkRules(), db)
+            scored = score_sections([_question()], db, 5)
+        self.assertEqual(scored["rows"], [{"id": "ledger", "page_rank": 2, "project_rank": 1,
+                                           "top": "docs/djangoerp/docs/ledger.md"}])
+        self.assertEqual((scored["page_hit_1"], scored["page_hit_k"], scored["project_hit_1"]),
+                         (0, 1, 1))
+        self.assertEqual(scored["mrr"], 0.5)
+
+
 class TestGate(unittest.TestCase):
     def test_committed_pyramid_meets_the_gate(self):
         report = run_eval(agent="cite-context")
@@ -165,6 +194,12 @@ class TestGate(unittest.TestCase):
         self.assertEqual(report["retrieval"]["recall"], 1.0)
         self.assertEqual(report["faithfulness"]["unsupported"], 0)
         self.assertEqual(report["agent"]["rate"], 1.0)
+        if fts5_available():
+            # Reported, never gated (ADR 0005 P2): the numbers are on stdout.
+            found = report["sections"]
+            self.assertFalse(found["gated"])
+            self.assertEqual(found["questions"], len(report["retrieval"]["rows"]))
+            self.assertIn("Sections (report only", render(report))
 
     def test_a_question_file_rejects_a_duplicate_id(self):
         with tempfile.TemporaryDirectory() as tmp:
