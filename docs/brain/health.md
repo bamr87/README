@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**233** unresolved link targets, **3186** orphan pages, **499** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**124** unresolved link targets, **3198** orphan pages, **501** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -20,77 +20,77 @@ title: Vault health
 | `The Agentic Codex: GH-600 Study Hub` | 27 |
 | `Bootstrap Integration` | 16 |
 | `SEO` | 14 |
-| `Level 0001 - Web Fundamentals` | 12 |
-| `Level 0101 - CI/CD & DevOps` | 9 |
-| `Level 1101 - Machine Learning & AI` | 9 |
-| `Level 0110 - Database Mastery` | 8 |
-| `Level 0111 - API Development` | 8 |
-| `Level 1110 - Architecture & Design Patterns` | 8 |
-| `CI/CD Fundamentals: Continuous Integration and Continuous Deployment Essentials` | 7 |
-| `Level 1100 - Data & Templates` | 7 |
-| `OS Selection` | 7 |
 | `article:pacing-and-time-management` | 7 |
-| `Level 1000 (8) - Cloud Computing` | 6 |
-| `Level 1010 - Monitoring & Observability` | 6 |
-| `Level 1011 - Security & Compliance` | 6 |
 | `article:conditional-logic-foundations` | 6 |
 | `article:lr-assumption-family` | 6 |
-| `Data Quality Engineering: Testing, Validation & Monitoring Frameworks` | 5 |
-| `ETL Pipeline Design: Build Scalable Data Pipelines with Python` | 5 |
-| `IT Fundamentals` | 5 |
-| `Level 1100 - Data Engineering` | 5 |
-| `Linux Fundamentals` | 5 |
-| `MLOps Engineering: CI/CD Pipelines for Machine Learning Production` | 5 |
-| `Machine Learning Fundamentals: Supervised & Unsupervised Learning with Scikit-Learn` | 5 |
-| `Security Fundamentals: CIA Triad and Defense in Depth Strategies` | 5 |
 | `article:answer-choice-elimination` | 5 |
 | `article:blind-review-method` | 5 |
 | `article:lr-inference-family` | 5 |
-| `AI Ethics and Responsible AI: Bias Detection, Fairness & Governance` | 4 |
-| `Alerting Systems: Alertmanager, Routing, and On-Call` | 4 |
-| `Apache Spark Mastery: Big Data Processing with PySpark & Scala` | 4 |
-| `GitHub Pages Basics` | 4 |
-| `Jekyll Fundamentals` | 4 |
-| `Jekyll Plugins` | 4 |
-| `Monitoring Fundamentals: Metrics, Logs, and Traces for Observability` | 4 |
-| `Secure Coding Practices: OWASP Top 10 Vulnerability Prevention` | 4 |
-| `Testing Integration: Automated Quality Assurance in CI/CD Pipelines` | 4 |
-| `Workflow Optimization: Caching Strategies and Pipeline Parallelization` | 4 |
 | `article:argument-anatomy` | 4 |
 | `article:lr-strengthen-and-weaken` | 4 |
-| `Analytics Integration` | 3 |
-| `Anchoring the Drifting Agent: State Persistence and Drift Prevention` | 3 |
-| `Begin your IT Journey` | 3 |
-| `Building Technical Communities: Growing Developer Ecosystems` | 3 |
-| `Career Advancement Strategies: Growing from Engineer to Leader` | 3 |
-| `Character Selection` | 3 |
-| `Deep Learning Frameworks: PyTorch vs TensorFlow Comparison & Implementation` | 3 |
-| `Kubernetes ConfigMaps and Secrets: Configuration Management Best Practices` | 3 |
-| `REST Principles: Constraints, Resources, and Richardson Maturity` | 3 |
-| `SEO Optimization` | 3 |
-| `SQL Mastery: Query Language Proficiency for Data Professionals` | 3 |
-| `Secrets Management: Secure Configuration and Credential Handling` | 3 |
-| `Summon the Golem` | 3 |
-| `Technical Leadership: Leading Without Authority and Setting Tech Vision` | 3 |
-| `The All-Seeing Eye: Observability & Control for Autonomous Agents` | 3 |
-| `The Cartographer` | 3 |
-| `The Chronicle` | 3 |
-| `The Content Forge` | 3 |
-| `The Mana Ledger` | 3 |
+| `Secure Coding Practices: OWASP Top 10 Vulnerability Prevention` | 3 |
+| `The Forge and the Vault: Azure Compute, Containers and Storage` | 3 |
+| `article:building-a-study-plan` | 3 |
+| `article:causal-reasoning-foundations` | 3 |
+| `article:error-log-and-diagnosis` | 3 |
+| `article:lr-flaw-family` | 3 |
+| `article:lr-main-point-and-role` | 3 |
+| `article:lr-parallel-family` | 3 |
+| `article:rc-passage-types-and-mapping` | 3 |
+| `concept:percent-vs-number` | 3 |
+| `concept:sampling-flaw` | 3 |
+| `CI/CD` | 2 |
+| `Memory, State & Execution` | 2 |
+| `Obsidian` | 2 |
+| `Quick Start` | 2 |
+| `Syntax Highlighting` | 2 |
+| `Tool Use & Environment` | 2 |
+| `VS Code Mastery Quest: Forge Your Ultimate Development Weapon` | 2 |
+| `article:formal-fallacies-catalog` | 2 |
+| `article:guessing-and-triage` | 2 |
+| `article:lg-inference-and-frames` | 2 |
+| `article:lr-numbers-and-percentages` | 2 |
+| `article:lr-paradox-and-evaluate` | 2 |
+| `article:lsat-exam-architecture` | 2 |
+| `article:lsat-scoring-and-percentiles` | 2 |
+| `concept:cannot-be-true` | 2 |
+| `concept:circular-reasoning` | 2 |
+| `concept:concession-and-scope` | 2 |
+| `concept:conditional-reasoning` | 2 |
+| `concept:counterargument-response` | 2 |
+| `concept:flaw-in-reasoning` | 2 |
+| `concept:main-conclusion` | 2 |
+| `concept:necessary-assumption` | 2 |
+| `concept:rc-inference` | 2 |
+| `concept:warrant` | 2 |
+| `Advanced Git Workflows: Master Rebase, Cherry-pick, and Stash Commands` | 1 |
+| `Agent Guardrails and Responsible Autonomy` | 1 |
+| `Agents in the SDLC` | 1 |
+| `Chapter 5 — Multi-Agent Coordination` | 1 |
+| `Custom Domains for GitHub Pages: Professional Website Setup Guide` | 1 |
+| `Evaluating and Tuning Agents with GitHub Signals` | 1 |
+| `Evaluation & Tuning` | 1 |
+| `G1-T37` | 1 |
+| `Google Analytics for Jekyll: Complete User Tracking Integration Guide` | 1 |
+| `Jekyll Documentation` | 1 |
+| `Learning Resources Library` | 1 |
+| `Level hub title` | 1 |
+| `MCP Servers and Agent Tooling in Practice` | 1 |
+| `Machine Learning Fundamentals: Supervised & Unsupervised Learning with Scikit-Learn` | 1 |
 
 ## Orphans by project
 
 | Project | Orphan pages |
 |---|---:|
 | lifehacker.dev | 1043 |
-| bashos | 632 |
-| zer0-CMS | 386 |
-| zer0-mistakes | 241 |
+| bashos | 635 |
+| zer0-CMS | 385 |
+| zer0-mistakes | 242 |
 | OverTheWire-website | 230 |
 | law-ai | 98 |
-| vs-sonic-pi | 90 |
-| it-journey | 85 |
-| bamr87 | 81 |
+| bamr87 | 90 |
+| vs-sonic-pi | 89 |
+| it-journey | 87 |
 | bamr87.github.io | 70 |
 | gitorio | 55 |
 | bash-365.com | 45 |
@@ -99,7 +99,7 @@ title: Vault health
 | githubai | 12 |
 | cv-pro | 10 |
 | rewind-arcade | 8 |
-| fredgar-ai | 7 |
+| fredgar-ai | 6 |
 | outbox | 6 |
 | godotgo | 5 |
 | bash-365-apex | 3 |
@@ -130,15 +130,15 @@ title: Vault health
 | Architecture Decision Records | 26 |
 | ADR 0001 — Record architecture decisions | 24 |
 | ADR NNNN — Title in sentence case | 23 |
+| Security Policy | 22 |
 | Terminal | 22 |
-| Security Policy | 21 |
 | People | 15 |
 | Prompt | 15 |
+| contributing | 14 |
 | GUIs | 14 |
 | 0002 — Missions | 13 |
 | Arts & Culture | 13 |
 | Branding | 13 |
-| contributing | 13 |
 | FAQ | 13 |
 | Repository DNA | 13 |
 | Getting Started | 12 |
@@ -154,10 +154,10 @@ title: Vault health
 | Troubleshooting | 8 |
 | About | 7 |
 | Navigation | 7 |
+| Code of Conduct | 6 |
 | AGENTS.md | 5 |
 | Amr Abdel-Motaleb | 5 |
 | bamr87 | 5 |
-| Code of Conduct | 5 |
 | Home | 5 |
 | NEW — Agent merge of mergeable PRs, and a review gate | 5 |
 | Omarchy na... | 5 |
@@ -167,6 +167,7 @@ title: Vault health
 | {{title}} | 5 |
 | <% tp.file.title %> | 5 |
 | Avisos | 4 |
+| bashos | 4 |
 | Categories | 4 |
 | Contact | 4 |
 | Culture & Society | 4 |
@@ -176,4 +177,3 @@ title: Vault health
 | Economy | 4 |
 | Geography | 4 |
 | Government & Politics | 4 |
-| GUI | 4 |

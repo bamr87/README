@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 33,
-    "fingerprint": "781018a4efac52f2",
+    "fingerprint": "27e1511d39446e4f",
     "path": "docs/cv-pro",
     "present": true,
-    "total_bytes": 149987
+    "total_bytes": 161486
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -29,14 +29,14 @@
     "CLAUDE.md",
     "AGENTS.md",
     "CHANGELOG.md",
+    "cv/CV.md",
     "app/README.md",
     "app/PRD.md",
-    "cv/CV.md",
     "app/AGENTS.md"
   ],
   "navigation": {
     "browse": "docs/browse/cv-pro.md",
-    "fingerprint": "2762be7149fa0b83",
+    "fingerprint": "2c4fa3ec037a1a84",
     "index": "cv-pro/README.md",
     "max_depth": 3,
     "pages": 33,
@@ -93,7 +93,7 @@
     ],
     "indexed_documents": 33,
     "top_tags": [],
-    "total_words": 20441
+    "total_words": 22069
   },
   "schema_version": "1.0",
   "signals": {

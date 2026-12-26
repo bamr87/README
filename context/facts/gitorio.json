@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 145,
-    "fingerprint": "5083d4d8a88be4b1",
+    "fingerprint": "ccc29e4e5163651f",
     "path": "docs/gitorio",
     "present": true,
-    "total_bytes": 1067632
+    "total_bytes": 1077299
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -32,7 +32,7 @@
     "CHANGELOG.md",
     "SECURITY.md",
     "docs/DECISIONS.md",
-    "docs/ARCHITECTURE.md"
+    "BACKLOG.md"
   ],
   "navigation": {
     "browse": "docs/browse/gitorio.md",
@@ -131,7 +131,7 @@
       "release-engineering",
       "prompt-injection"
     ],
-    "total_words": 154171
+    "total_words": 155609
   },
   "schema_version": "1.0",
   "signals": {

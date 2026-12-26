@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 329,
-    "fingerprint": "da2770c845f487da",
+    "file_count": 378,
+    "fingerprint": "5eb6ea234d8ad47f",
     "path": "docs/bamr87",
     "present": true,
-    "total_bytes": 4298253
+    "total_bytes": 4978217
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -35,12 +35,12 @@
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.md",
-    "fingerprint": "77535381aaac7175",
+    "fingerprint": "80029ae2309f3bd4",
     "index": "bamr87/README.md",
     "max_depth": 5,
-    "pages": 329,
+    "pages": 378,
     "present": true,
-    "sections": 47,
+    "sections": 52,
     "skipped": 0,
     "title": "Fleet Hub",
     "top_sections": [
@@ -60,21 +60,21 @@
       },
       {
         "index": "bamr87/docs/README.md",
-        "pages": 242,
+        "pages": 278,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
       },
       {
         "index": "bamr87/infra/README.md",
-        "pages": 14,
+        "pages": 16,
         "path": "infra",
         "title": "Infrastructure",
         "type": "section"
       },
       {
         "index": null,
-        "pages": 9,
+        "pages": 10,
         "path": "pages",
         "title": "Pages",
         "type": "section"
@@ -95,7 +95,7 @@
       },
       {
         "index": "bamr87/tools/README.md",
-        "pages": 42,
+        "pages": 52,
         "path": "tools",
         "title": "tools/",
         "type": "section"
@@ -116,22 +116,25 @@
   },
   "rollups": {
     "categories": {
-      "bamr87": 329
+      "bamr87": 378
     },
     "code_languages": [
       "bash",
       "text",
       "yaml",
       "plaintext",
+      "python",
       "json",
-      "console",
       "markdown",
-      "python"
+      "console"
     ],
-    "indexed_documents": 329,
+    "indexed_documents": 378,
     "top_tags": [
       "claude-code",
       "governance",
+      "monorepo",
+      "github-actions",
+      "code-review",
       "jekyll",
       "zer0-mistakes",
       "portfolio",
@@ -141,12 +144,9 @@
       "sqlite",
       "observability",
       "github-projects",
-      "issue-triage",
-      "monorepo",
-      "github-actions",
-      "code-review"
+      "issue-triage"
     ],
-    "total_words": 666796
+    "total_words": 776804
   },
   "schema_version": "1.0",
   "signals": {
@@ -170,19 +170,19 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 242,
+        "doc_count": 278,
         "name": "docs"
       },
       {
-        "doc_count": 42,
+        "doc_count": 52,
         "name": "tools"
       },
       {
-        "doc_count": 14,
+        "doc_count": 16,
         "name": "infra"
       },
       {
-        "doc_count": 9,
+        "doc_count": 10,
         "name": "pages"
       },
       {

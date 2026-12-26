@@ -6,9 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: f0c9dd26f389e35a
+enrichment: heuristic
+source_fingerprint: 30b107ba18442a2b
 tags:
   - ai
   - automation
@@ -26,7 +25,7 @@ tags:
 
 # bash-365.com
 
-> This repository serves as the source for bash-365.com, the website and organizational brain for BASH Consulting, a Denver-based IT practice focused on small and medium businesses. It contains a Jekyll site with 129 files that document services, toolkit guides, case studies, and a governed AI content pipeline alongside the Prompt Orchestrator VS Code extension. Developers open this project to access the full suite of resources for small-business IT, including automation toolkits, security policies, and migration strategies.
+> BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension. The source for bash-365.com — the site of BASH Consulting (Bourne Again Solutions Hero), a Denver-based IT consulting practice for small and medium businesses. This repository holds three things:.
 
 | | |
 |---|---|
@@ -44,7 +43,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~170,643 words across 129 indexed documents
+- ~171,508 words across 129 indexed documents
 - code samples in: bash, yaml, mermaid, plaintext, python, text, sql, liquid
 
 ## Navigation

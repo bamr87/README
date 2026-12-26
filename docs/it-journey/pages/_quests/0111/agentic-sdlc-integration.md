@@ -207,9 +207,7 @@ gh --version
 
 ---
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — What Is an Agent, Really?
+## 🧙‍♂️ Chapter 1: What Is an Agent, Really?
 
 An **agent** is a system that takes an *observation*, reasons about it, and takes an *action* — potentially repeating this loop many times to complete a complex task. Unlike a one-shot AI completion:
 
@@ -232,7 +230,7 @@ graph LR
 
 ---
 
-### Chapter 2 — Identifying Agent-Ready Steps in Your SDLC
+## 🧙‍♂️ Chapter 2: Identifying Agent-Ready Steps in Your SDLC
 
 Not every SDLC step should be handed to an agent. Use this decision grid:
 
@@ -247,7 +245,7 @@ Not every SDLC step should be handed to an agent. Use this decision grid:
 
 ---
 
-### Chapter 3 — Defining Inputs, Outputs, and Success Criteria
+## 🧙‍♂️ Chapter 3: Defining Inputs, Outputs, and Success Criteria
 
 Every agent task must have three things before it runs:
 
@@ -299,7 +297,7 @@ success_criteria:
 
 ---
 
-### Chapter 4 — Agent Anti-Patterns
+## 🧙‍♂️ Chapter 4: Agent Anti-Patterns
 
 The Guild's Hall of Shame displays the five most destructive agent anti-patterns. Learn them so you never repeat them.
 
@@ -322,7 +320,7 @@ Agent repeats work it already did because it has no memory of prior steps. *Fix:
 
 ---
 
-### Chapter 5 — The SDLC Integration Diagram
+## 🧙‍♂️ Chapter 5: The SDLC Integration Diagram
 
 Now produce a visual map of where your agent fits in the PR lifecycle.
 
@@ -350,7 +348,7 @@ sequenceDiagram
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 `work/gh-600` is your own local workspace, not a tracked part of the repo, so confirm completion with this self-check checklist instead of a script:
 
@@ -365,7 +363,7 @@ When every box is checked, you've completed Q1. 🏆
 
 ---
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -376,7 +374,7 @@ When every box is checked, you've completed Q1. 🏆
 
 ---
 
-## 🔗 Continue Your Journey
+## 🗺️ Next Steps in Your Journey
 
 - **Next quest:** [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|Q2: The Three Sigils — Plan, Reason, Act]]
 - **Domain hub:** [[it-journey/pages/_notes/gh-600/skills-measured#domain-1|Domain 1 in the GH-600 Skills Measured breakdown]]
@@ -387,5 +385,5 @@ When every box is checked, you've completed Q1. 🏆
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] · [[it-journey/pages/_notes/gh-600/exam-overview|GH-600 Exam Overview]] **Recommended:** [[REST Principles: RESTful API Design Best Practices]] **Unlocks:** [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]] **Sequel quests:** [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] · [[it-journey/pages/_notes/gh-600/exam-overview|GH-600 Exam Overview]] **Recommended:** [[it-journey/pages/_quests/0111/rest-principles|REST Principles: Resources, Statelessness, and Maturity]] **Unlocks:** [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]] **Sequel quests:** [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

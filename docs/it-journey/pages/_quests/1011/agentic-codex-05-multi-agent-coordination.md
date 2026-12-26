@@ -395,7 +395,7 @@ Domain 5 splits into four trials, each a standalone quest that drills one sub-sk
 - **[[it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery|When Familiars Fall: Multi-Agent Failure Recovery]]** — build the recovery coordinator that detects stalled versus conflicting agents and routes abort/continue/retry/escalate (Sub-skill 5.3).
 - **[[it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management|The Agent Pantheon: Multi-Agent Lifecycle Management]]** — author the `agents.yml` registry schema and the scheduled health-monitoring workflow that provisions, watches, and retires agents (Sub-skill 5.4).
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Convene a real council on your own repository and prove it can both coordinate and account for itself.
 
@@ -404,7 +404,7 @@ Domain 5 splits into four trials, each a standalone quest that drills one sub-sk
 - [ ] One sub-agent is marked `continue-on-error: true`, and a `recover` job with `if: failure()` **escalates** by opening an issue tagged with the run's correlation ID
 - [ ] A `_data/agents.yml` registry lists both agents with `status` and `review_date`, and you can describe how you would retire one without breaking the run
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🏛️ **Council Convener** — orchestrated your first multi-agent workflow with fan-out and a collector
 - 🧵 **Trace Weaver** — threaded a single correlation ID through an entire agent run
@@ -428,7 +428,7 @@ graph LR
   class This current;
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The council convenes, traces its own work, and survives a fallen familiar. But a council that can act in parallel can also do harm in parallel — many hands moving at once need many brakes. The next chapter teaches the law that binds them: autonomy levels, least-privilege scope, and the human-in-the-loop gate that keeps a fast council from becoming a runaway one.
 
@@ -436,7 +436,7 @@ The council convenes, traces its own work, and survives a fallen familiar. But a
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1010/agentic-codex-04-evaluation-and-tuning|Chapter IV — Evaluation & Tuning]]
 - 🏰 **Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GH-600 Study Guide — Skills Measured](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) — the official Domain 5 breakdown on Microsoft Learn
 - [GitHub Copilot coding agent](https://docs.github.com/en/copilot/using-github-copilot/coding-agent) — the agent each council member runs, branching and opening PRs autonomously
@@ -451,4 +451,4 @@ The council convenes, traces its own work, and survives a fallen familiar. But a
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Evaluation and Tuning: Reforging the Agent's Mind]] **Next:** [[Guardrails and Accountability: The Warden's Pact]] **Domain quests:** [[it-journey/pages/_quests/1011/agentic-multi-agent-orchestration-patterns|The Council of Many: Multi-Agent Orchestration Patterns]] · [[The Scribe's Codex: Observability in Multi-Agent Systems]] · [[it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery|When Familiars Fall: Multi-Agent Failure Recovery]] · [[it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management|The Agent Pantheon: Multi-Agent Lifecycle Management]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Evaluation and Tuning: Reforging the Agent's Mind]] **Next:** [[Guardrails and Accountability: The Warden's Pact]] **Domain quests:** [[it-journey/pages/_quests/1011/agentic-multi-agent-orchestration-patterns|The Council of Many: Multi-Agent Orchestration Patterns]] · [[The Scribe's Codex: Observability in Multi-Agent Systems]] · [[it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery|When Familiars Fall: Multi-Agent Failure Recovery]] · [[it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management|The Agent Pantheon: Multi-Agent Lifecycle Management]] **Level hub:** [[it-journey/pages/_quests/1011/README|Level 1011 - Feature Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1010/agentic-codex-04-evaluation-and-tuning|The Oracle Rubric: Evaluation & Tuning]] **Unlocks:** [[it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability|The Warden Pact: Guardrails & Accountability]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

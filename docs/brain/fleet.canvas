@@ -466,6 +466,31 @@
    "toNode": "p-zer0-mistakes"
   },
   {
+   "fromNode": "c-validation",
+   "id": "e-validation-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-fredgar-ai",
+   "toNode": "p-fredgar-ai"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
    "fromNode": "c-linux",
    "id": "e-linux-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
@@ -503,6 +528,26 @@
   {
    "fromNode": "c-navigation",
    "id": "e-navigation-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -583,46 +628,6 @@
   {
    "fromNode": "c-seo",
    "id": "e-seo-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   }
  ],
@@ -1049,13 +1054,23 @@
   },
   {
    "color": "4",
+   "file": "brain/concepts/validation.md",
+   "height": 60,
+   "id": "c-validation",
+   "type": "file",
+   "width": 220,
+   "x": -490,
+   "y": -524
+  },
+  {
+   "color": "4",
    "file": "brain/concepts/linux.md",
    "height": 60,
    "id": "c-linux",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": -524
+   "x": -219,
+   "y": -334
   },
   {
    "color": "4",
@@ -1064,7 +1079,17 @@
    "id": "c-navigation",
    "type": "file",
    "width": 220,
-   "x": -219,
+   "x": -110,
+   "y": -600
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/ci-cd.md",
+   "height": 60,
+   "id": "c-ci-cd",
+   "type": "file",
+   "width": 220,
+   "x": -1,
    "y": -334
   },
   {
@@ -1074,8 +1099,8 @@
    "id": "c-github-pages",
    "type": "file",
    "width": 220,
-   "x": -110,
-   "y": -600
+   "x": 270,
+   "y": -524
   },
   {
    "color": "4",
@@ -1084,8 +1109,8 @@
    "id": "c-bootstrap",
    "type": "file",
    "width": 220,
-   "x": -1,
-   "y": -334
+   "x": 187,
+   "y": -253
   },
   {
    "color": "4",
@@ -1094,34 +1119,14 @@
    "id": "c-setup",
    "type": "file",
    "width": 220,
-   "x": 270,
-   "y": -524
+   "x": 548,
+   "y": -315
   },
   {
    "color": "4",
    "file": "brain/concepts/seo.md",
    "height": 60,
    "id": "c-seo",
-   "type": "file",
-   "width": 220,
-   "x": 187,
-   "y": -253
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/obsidian.md",
-   "height": 60,
-   "id": "c-obsidian",
-   "type": "file",
-   "width": 220,
-   "x": 548,
-   "y": -315
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/git.md",
-   "height": 60,
-   "id": "c-git",
    "type": "file",
    "width": 220,
    "x": 296,

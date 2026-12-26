@@ -1,5 +1,5 @@
 ---
-author: Quest Master Copilot
+author: IT-Journey Team
 categories:
 - Quests
 - Development
@@ -259,7 +259,7 @@ else
 fi
 ```
 
-## 🎮 Quest Implementation Challenges
+## 🎮 Mastery Challenges
 
 ### Challenge 1: The Potion Shop (🕐 Estimated Time: 15 minutes)
 **Objective**: Build a script that acts as a shop interface.
@@ -328,7 +328,7 @@ graph TD
     I --> J
 ```
 
-## ✅ Quest Validation Checklist
+## 🤝 Quest Completion Checklist
 
 - [ ] **Front Matter**: Populated with correct dates and tags.
 - [ ] **Diagrams**: Mermaid diagrams render correctly.
@@ -336,7 +336,7 @@ graph TD
 - [ ] **Links**: Checked for broken URLs.
 - [ ] **README**: Remember to update the Quest Index in `pages/_quests/README.md`!
 
-## 🎁 Rewards and Progression
+## 🏆 Quest Rewards & Achievements
 
 ### 🏆 Achievement Badges Earned
 - **Glass Interface Artificer**: For bringing beauty to the terminal.
@@ -370,5 +370,5 @@ Now that you can build interfaces, consider:
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0010/README|Level 0010 - Terminal Enhancement & Shell Mastery]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0010/README|Level 0010 - Terminal Enhancement & Shell Mastery]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0001/terminal-mastery|Terminal Mastery: Conquering the Command-Line Realm]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

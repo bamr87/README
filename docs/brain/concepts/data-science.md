@@ -24,14 +24,14 @@ title: Data Science
 ### [[brain/projects/it-journey|IT Journey]] (9)
 
 - [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]]
-- [[it-journey/pages/_quests/1101/ml-fundamentals|Machine Learning Fundamentals with Scikit-Learn]]
 - [[it-journey/pages/_quests/1101/neural-networks|Neural Networks Deep Dive: Build One From Scratch]]
-- [[it-journey/pages/_quests/1101/python-data-science|Python for Data Science: NumPy, Pandas & Matplotlib]]
-- [[it-journey/pages/_quests/1101/ai-ethics|AI Ethics: Bias Detection, Fairness & Governance]]
 - [[it-journey/pages/_quests/1101/computer-vision|Computer Vision Mastery: CNNs and Transfer Learning]]
 - [[it-journey/pages/_quests/1101/deep-learning-frameworks|Deep Learning Frameworks: PyTorch vs TensorFlow]]
-- [[it-journey/pages/_quests/1101/mlops|MLOps Engineering: CI/CD Pipelines for ML in Production]]
 - [[it-journey/pages/_quests/1101/natural-language-processing|Natural Language Processing: Transformers & LLMs]]
+- [[it-journey/pages/_quests/1101/ml-fundamentals|Machine Learning Fundamentals with Scikit-Learn]]
+- [[it-journey/pages/_quests/1101/python-data-science|Python for Data Science: NumPy, Pandas & Matplotlib]]
+- [[it-journey/pages/_quests/1101/ai-ethics|AI Ethics: Bias Detection, Fairness & Governance]]
+- [[it-journey/pages/_quests/1101/mlops|MLOps Engineering: CI/CD Pipelines for ML in Production]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (6)
 
@@ -50,11 +50,9 @@ title: Data Science
 
 ## Related concepts
 
-- [[brain/concepts/level-1101-machine-learning-ai|Level 1101 - Machine Learning & AI]] (8 shared pages)
 - [[brain/concepts/analytics|Analytics]] (6 shared pages)
 - [[brain/concepts/machine-learning|Machine Learning]] (5 shared pages)
-- [[brain/concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production|MLOps Engineering: CI/CD Pipelines for Machine Learning Production]] (5 shared pages)
-- [[brain/concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance|AI Ethics and Responsible AI: Bias Detection, Fairness & Governance]] (4 shared pages)
-- [[brain/concepts/machine-learning-fundamentals-supervised-unsupervised-learning-with-scikit-learn|Machine Learning Fundamentals: Supervised & Unsupervised Learning with Scikit-Learn]] (4 shared pages)
 - [[brain/concepts/jupyter|Jupyter]] (3 shared pages)
 - [[brain/concepts/python|Python]] (3 shared pages)
+- [[brain/concepts/statistics|Statistics]] (3 shared pages)
+- [[brain/concepts/visualization|Visualization]] (3 shared pages)

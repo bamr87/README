@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 561,
-    "fingerprint": "d920cfa835359c76",
+    "file_count": 565,
+    "fingerprint": "c8a85a4e766edaf0",
     "path": "docs/zer0-mistakes",
     "present": true,
-    "total_bytes": 4092723
+    "total_bytes": 4121869
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -36,10 +36,10 @@
   ],
   "navigation": {
     "browse": "docs/browse/zer0-mistakes.md",
-    "fingerprint": "e9fbee46c1cbe60d",
+    "fingerprint": "d7cb7bd0bc464705",
     "index": "zer0-mistakes/README.md",
     "max_depth": 6,
-    "pages": 559,
+    "pages": 563,
     "present": true,
     "sections": 95,
     "skipped": 2,
@@ -68,7 +68,7 @@
       },
       {
         "index": "zer0-mistakes/docs/README.md",
-        "pages": 84,
+        "pages": 85,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
@@ -96,7 +96,7 @@
       },
       {
         "index": null,
-        "pages": 203,
+        "pages": 206,
         "path": "pages",
         "title": "Pages",
         "type": "section"
@@ -135,7 +135,7 @@
   },
   "rollups": {
     "categories": {
-      "zer0-mistakes": 561
+      "zer0-mistakes": 565
     },
     "code_languages": [
       "bash",
@@ -147,7 +147,7 @@
       "javascript",
       "css"
     ],
-    "indexed_documents": 561,
+    "indexed_documents": 565,
     "top_tags": [
       "jekyll",
       "docker",
@@ -163,9 +163,9 @@
       "deployment",
       "theme",
       "accessibility",
-      "installation"
+      "systems"
     ],
-    "total_words": 495177
+    "total_words": 499315
   },
   "schema_version": "1.0",
   "signals": {
@@ -188,7 +188,7 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 205,
+        "doc_count": 208,
         "name": "pages"
       },
       {
@@ -196,7 +196,7 @@
         "name": "fr"
       },
       {
-        "doc_count": 84,
+        "doc_count": 85,
         "name": "docs"
       },
       {

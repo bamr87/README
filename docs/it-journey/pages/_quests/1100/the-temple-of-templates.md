@@ -1,5 +1,5 @@
 ---
-author: Quest Master
+author: IT-Journey Team
 categories:
 - Quests
 - Development
@@ -313,7 +313,7 @@ T max_of(T a, T b) { return a < b ? b : a; }
 - Swap data models and confirm templates still render
 - Add a new block/slot without touching the base implementations
 
-## 🎮 Quest Implementation Challenges
+## 🎮 Mastery Challenges
 
 ### Challenge 1: Temple Landing (🕐 25–35 min)
 
@@ -349,7 +349,7 @@ T max_of(T a, T b) { return a < b ? b : a; }
 - [ ] Clear explanation of pattern choices and trade-offs
 - [ ] Repo/gist link with README and runnable steps
 
-## 🎁 Quest Rewards and Achievements
+## 🏆 Quest Rewards & Achievements
 
 ### 🏆 Achievement Badges Earned
 
@@ -370,13 +370,13 @@ T max_of(T a, T b) { return a < b ? b : a; }
 - Current: Level 1100 (12) Function Crafting
 - Next: Integration Spells (APIs) or Testing Trials
 
-## 🔮 Your Next Epic Adventures
+## 🗺️ Next Steps in Your Journey
 
 - Level 1100: Composition over Inheritance—A Practical Guide
 - Level 1101: Testing the Sanctum—Verification for Templates
 - Level 1110: Security Sigils—Sanitization and Safe Rendering
 
-## 📚 Quest Resource Codex
+## 📚 Resources
 
 ### 📖 Essential Documentation
 
@@ -449,5 +449,5 @@ May your blueprints be clear, your APIs stable, and your sanctums extensible. �
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 1100 - Data & Templates]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

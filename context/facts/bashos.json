@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 2689,
-    "fingerprint": "bafeace925e5ec83",
+    "file_count": 2753,
+    "fingerprint": "86857d10f8cd7292",
     "path": "docs/bashos",
     "present": true,
-    "total_bytes": 17385267
+    "total_bytes": 17573972
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -15,10 +15,10 @@
       "Commands",
       "Terminal environment (macOS) \u2014 chui",
       "The operating system (Linux) \u2014 amrchy and os",
+      "Learn Linux \u2014 the LPIC-1 course",
       "Auth \u2014 Claude Code OAuth, wired into the engine",
       "Desktop (GUI)",
-      "Architecture",
-      "Extending"
+      "Architecture"
     ],
     "readme": "README.md",
     "summary": "bashOS's direction is to become the ultimate open home for all things terminal-first AI runtime: data, tools, resources and transparency, with an inspectable kernel for slash commands and a GUI that sits beside the terminal, not above it, for everyone (constitution \u00a71).",
@@ -36,12 +36,12 @@
   ],
   "navigation": {
     "browse": "docs/browse/bashos.md",
-    "fingerprint": "9ff3bbccf73d347f",
+    "fingerprint": "a177fe58e9cecdcd",
     "index": "bashos/README.md",
     "max_depth": 6,
-    "pages": 2689,
+    "pages": 2753,
     "present": true,
-    "sections": 78,
+    "sections": 84,
     "skipped": 0,
     "title": "BashOS",
     "top_sections": [
@@ -54,9 +54,16 @@
       },
       {
         "index": "bashos/docs/README.md",
-        "pages": 31,
+        "pages": 36,
         "path": "docs",
         "title": "Documentation",
+        "type": "section"
+      },
+      {
+        "index": "bashos/lpic-1/README.md",
+        "pages": 54,
+        "path": "lpic-1",
+        "title": "LPIC-1",
         "type": "section"
       },
       {
@@ -79,6 +86,13 @@
         "path": "os",
         "title": "os \u2014 bashOS as the operating system",
         "type": "section"
+      },
+      {
+        "index": "bashos/site/README.md",
+        "pages": 5,
+        "path": "site",
+        "title": "The public site",
+        "type": "section"
       }
     ],
     "tree": "context/nav/bashos.json"
@@ -96,7 +110,7 @@
   },
   "rollups": {
     "categories": {
-      "bashos": 2689
+      "bashos": 2753
     },
     "code_languages": [
       "plaintext",
@@ -104,11 +118,11 @@
       "lua",
       "json",
       "toml",
-      "jsonc",
       "ini",
+      "jsonc",
       "text"
     ],
-    "indexed_documents": 2689,
+    "indexed_documents": 2753,
     "top_tags": [
       "ai",
       "agentic-ai",
@@ -120,7 +134,7 @@
       "open-source",
       "system-design"
     ],
-    "total_words": 2122379
+    "total_words": 2150809
   },
   "schema_version": "1.0",
   "signals": {
@@ -146,12 +160,20 @@
         "name": "amrchy"
       },
       {
+        "doc_count": 54,
+        "name": "lpic-1"
+      },
+      {
         "doc_count": 41,
         "name": "one-os"
       },
       {
-        "doc_count": 31,
+        "doc_count": 36,
         "name": "docs"
+      },
+      {
+        "doc_count": 5,
+        "name": "site"
       },
       {
         "doc_count": 4,

@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 5
-projects: 4
+pages: 8
+projects: 5
 tags:
 - brain/concept
 title: Validation
@@ -16,9 +16,15 @@ title: Validation
 # Validation
 
 > [!abstract] Summary
-> 5 pages across 4 projects (Zer0 Mistakes, BASH Consulting, Fredgar AI, Zer0 CMS) cover this subject.
+> 8 pages across 5 projects (IT Journey, Zer0 Mistakes, BASH Consulting, Fredgar AI) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/it-journey|IT Journey]] (3)
+
+- [[it-journey/pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them|Measure the quests before rewriting them]]
+- [[it-journey/pages/_notes/2026-12-18-one-definition-then-the-codemods|One definition first, then the codemods]]
+- [[it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it|Run the quest before you rewrite it]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 
@@ -39,6 +45,7 @@ title: Validation
 
 ## Related concepts
 
+- [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/ci-cd|CI CD]] (3 shared pages)
 - [[brain/concepts/frontmatter|Frontmatter]] (3 shared pages)

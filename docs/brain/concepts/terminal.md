@@ -23,6 +23,7 @@ title: Terminal
 ### [[brain/projects/it-journey|IT Journey]] (17)
 
 - [[it-journey/pages/_quests/0010/README|Level 0010 - Terminal Enhancement & Shell Mastery]]
+- [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Quest: Terminal Adventure RPG]]
 - [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]]
 - [[it-journey/pages/_quests/0000/bashcrawl/cellar|Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet]]
 - [[it-journey/pages/_quests/0000/bashcrawl/rift|Bashcrawl Rift: Pipes, Redirection, and the Final Boss]]
@@ -33,7 +34,6 @@ title: Terminal
 - [[it-journey/pages/_quests/0000/bashcrawl/scrap|Bashcrawl Scrap Heap: Symbolic Links and Portal Creation]]
 - [[it-journey/pages/_quests/0000/bashcrawl/vault|Bashcrawl Vault: Environment Variables and the Goblet Puzzle]]
 - [[it-journey/pages/_quests/0000/bashcrawl/workshop|Bashcrawl Workshop: File Management Fundamentals]]
-- [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
 - and 5 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
@@ -50,4 +50,4 @@ title: Terminal
 - [[brain/concepts/bash|Bash]] (16 shared pages)
 - [[brain/concepts/productivity|Productivity]] (5 shared pages)
 - [[brain/concepts/shortcuts|Shortcuts]] (4 shared pages)
-- [[brain/concepts/linux-fundamentals|Linux Fundamentals]] (2 shared pages)
+- [[brain/concepts/zsh|ZSH]] (4 shared pages)

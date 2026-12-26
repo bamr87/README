@@ -1,0 +1,9 @@
+---
+source_file: docs/consolidation.d/2026-10-20-aieo-and-raising-eliza.md
+source_repo: bamr87/bamr87
+source_url: https://github.com/bamr87/bamr87/blob/main/docs/consolidation.d/2026-10-20-aieo-and-raising-eliza.md
+title: 'aieo and raising-eliza retired: the originals were deleted'
+---
+# aieo and raising-eliza retired: the originals were deleted
+
+**Retire the deleted originals (2026-10-20, aieo and raising-eliza):** both upstream repositories were deleted by their owner during the alignment run — `bamr87/aieo` after zer0-CMS#44 imported it with full history as `apps/aieo` (merged 2026-10-20 22:16Z), `bamr87/raising-eliza` with no new home the hub can find. Both leave `.gitmodules` and the registry (27→25) with aieo's port allocations (`aieo`, `aieo-frontend`), compose override, container-group entry, database role, launch config, workspace folder and stack-evidence rows. The hub's checkouts were clean and in sync with the vanished remotes, so each is kept as a verified bundle — `~/bamr87-archive/aieo-2026-10-20.bundle` (98 commits) and `~/bamr87-archive/raising-eliza-2026-10-20.bundle` (12 commits) — the latter being the only copy of raising-eliza now known.

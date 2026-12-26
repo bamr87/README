@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 118
+pages: 121
 repo: bamr87/vs-sonic-pi
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: VS Sonic Pi
 > [!info] tooling: `bamr87/vs-sonic-pi`
 > VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control.
 
-**118** pages collected from commit `36ae592171c0` (2026-12-01).
+**121** pages collected from commit `1d02b21f78d7` (2026-12-24).
 
 ## Most connected pages
 
@@ -28,7 +28,7 @@ title: VS Sonic Pi
 - [[vs-sonic-pi/CONTRIBUTING|Contributing to Sonic Pi for VS Code]]
 - [[vs-sonic-pi/docs/amendments/README|Amendments — vs-sonic-pi]]
 - [[vs-sonic-pi/docs/user-manual|Sonic Pi for VS Code — User Manual]]
+- [[vs-sonic-pi/CHANGELOG|Changelog]]
+- [[vs-sonic-pi/docs/11-local-sonic-pi|Local Sonic Pi from source (Podman)]]
 - [[vs-sonic-pi/CLAUDE|vs-sonic-pi]]
-- [[vs-sonic-pi/docs/04-language-provider|Language Provider]]
-- [[vs-sonic-pi/docs/05-log-manager|Log Manager]]
-- [[vs-sonic-pi/docs/07-config-manager|Configuration Manager]]
+- [[vs-sonic-pi/docs/03-command-handler|Command Handler]]

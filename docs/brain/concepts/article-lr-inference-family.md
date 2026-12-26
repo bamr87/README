@@ -33,4 +33,6 @@ title: article:lr-inference-family
 
 ## Related concepts
 
+- [[brain/concepts/article-lr-parallel-family|article:lr-parallel-family]] (3 shared pages)
 - [[brain/concepts/article-answer-choice-elimination|article:answer-choice-elimination]] (2 shared pages)
+- [[brain/concepts/article-lr-strengthen-and-weaken|article:lr-strengthen-and-weaken]] (2 shared pages)

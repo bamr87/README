@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 561
+pages: 578
 repo: bamr87/it-journey
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: IT Journey
 > [!info] site: `bamr87/it-journey`
 > Educational IT platform with quests, blog posts, and technical documentation.
 
-**561** pages collected from commit `80da6d589391` (2026-12-13).
+**578** pages collected from commit `fbf45ef97f3d` (2026-12-25).
 
 ## Most connected pages
 
@@ -29,9 +29,9 @@ title: IT Journey
 - [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]]
 - [[it-journey/pages/_quests/0010/README|Level 0010 - Terminal Enhancement & Shell Mastery]]
 - [[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle|Epic Quest: Zer0-to-Her0 CMStyle]]
+- [[it-journey/pages/_quests/codex/sky-citadel|Epic Quest: The Sky Citadel — Azure Solutions Architect Expert]]
 - [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]]
-- [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]]
-- [[it-journey/pages/_quests/0001/README|Level 001 - Journeyman Challenges]]
+- [[it-journey/pages/_quests/1100/mastering-version-control-workflows|Mastering Version Control Workflows: The Grand Merge Ritual]]
 
 ## Concepts
 
@@ -44,25 +44,25 @@ title: IT Journey
 - [[brain/concepts/git|GIT]] (17)
 - [[brain/concepts/github-actions|Github Actions]] (17)
 - [[brain/concepts/terminal|Terminal]] (17)
+- [[brain/concepts/python|Python]] (16)
 - [[brain/concepts/beginner|Beginner]] (15)
 - [[brain/concepts/frontend|Frontend]] (15)
-- [[brain/concepts/python|Python]] (15)
-- [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (12)
+- [[brain/concepts/azure|Azure]] (13)
 - [[brain/concepts/security|Security]] (11)
 - [[brain/concepts/navigation|Navigation]] (10)
 - [[brain/concepts/data-science|Data Science]] (9)
 - [[brain/concepts/docker|Docker]] (9)
-- [[brain/concepts/level-0101-ci-cd-devops|Level 0101 - CI/CD & DevOps]] (9)
-- [[brain/concepts/level-1101-machine-learning-ai|Level 1101 - Machine Learning & AI]] (9)
 - [[brain/concepts/open-source|Open Source]] (9)
+- [[brain/concepts/reference|Reference]] (8)
+- [[brain/concepts/ai|AI]] (7)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (89)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (86)
-- [[brain/projects/bash-365.com|BASH Consulting]] (26)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (19)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (94)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (91)
+- [[brain/projects/bash-365.com|BASH Consulting]] (28)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (20)
 - [[brain/projects/bamr87.github.io|Personal Site]] (18)
-- [[brain/projects/bamr87|Fleet Hub]] (7)
+- [[brain/projects/bamr87|Fleet Hub]] (8)
 - [[brain/projects/bashos|BashOS]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)

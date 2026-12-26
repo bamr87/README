@@ -16,7 +16,7 @@ title: BASH Consulting
 > [!info] site: `bash-365/bash-365.com`
 > BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension.
 
-**129** pages collected from commit `2b8a14b0bf6f` (2026-12-14).
+**129** pages collected from commit `fdfb65024e8a` (2026-12-23).
 
 ## Most connected pages
 
@@ -44,6 +44,7 @@ title: BASH Consulting
 - [[brain/concepts/agents|Agents]] (2)
 - [[brain/concepts/architecture|Architecture]] (2)
 - [[brain/concepts/data|Data]] (2)
+- [[brain/concepts/disaster-recovery|Disaster Recovery]] (2)
 - [[brain/concepts/fintech|Fintech]] (2)
 - [[brain/concepts/mcp|MCP]] (2)
 - [[brain/concepts/python|Python]] (2)
@@ -54,14 +55,13 @@ title: BASH Consulting
 - [[brain/concepts/animation|Animation]] (1)
 - [[brain/concepts/aws|AWS]] (1)
 - [[brain/concepts/bash|Bash]] (1)
-- [[brain/concepts/ci|CI]] (1)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (33)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (30)
-- [[brain/projects/it-journey|IT Journey]] (26)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (16)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (34)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (31)
+- [[brain/projects/it-journey|IT Journey]] (28)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (17)
 - [[brain/projects/bamr87.github.io|Personal Site]] (6)
 - [[brain/projects/bashos|BashOS]] (5)
 - [[brain/projects/bamr87|Fleet Hub]] (4)

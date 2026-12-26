@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 17
+pages: 18
 projects: 3
 tags:
 - brain/concept
@@ -16,14 +16,15 @@ title: CSS
 # CSS
 
 > [!abstract] Summary
-> 17 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
+> 18 pages across 3 projects (Zer0 Mistakes, Zer0 CMS, IT Journey) cover this subject.
 
 ## Across the fleet
 
-### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (10)
+### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (11)
 
 - [[zer0-mistakes/fr/docs/bootstrap/index|Intégration de Bootstrap 5 dans Zer0-Mistakes]]
 - [[zer0-mistakes/pages/_docs/bootstrap/index|Bootstrap 5 Integration in Zer0-Mistakes]]
+- [[zer0-mistakes/pages/_docs/customization/theme-designs|Theme designs]]
 - [[zer0-mistakes/fr/docs/customization/styles|Styles]]
 - [[zer0-mistakes/fr/posts/tutorial/2025-01-23-css-grid-mastery|Maîtriser CSS Grid : construire toutes les mises en page imaginables]]
 - [[zer0-mistakes/pages/_docs/customization/styles|Styles]]
@@ -43,11 +44,12 @@ title: CSS
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
-- [[it-journey/pages/_quests/0100/side-quest-profile-themes|Profile Themes: Unleashing the Style Sorcerer]]
 - [[it-journey/pages/_quests/0001/css-styling-basics|CSS Styling Basics: Selectors, the Box Model & Layout]]
+- [[it-journey/pages/_quests/0100/side-quest-profile-themes|Profile Themes: Unleashing the Style Sorcerer]]
 
 ## Related concepts
 
 - [[brain/concepts/bootstrap|Bootstrap]] (12 shared pages)
 - [[brain/concepts/frontend|Frontend]] (4 shared pages)
+- [[brain/concepts/responsive-design|Responsive Design]] (4 shared pages)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (2 shared pages)

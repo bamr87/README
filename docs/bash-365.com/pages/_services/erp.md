@@ -15,7 +15,7 @@ keywords:
 - Enterprise Resource Planning
 - System Integration
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/erp/
 preview: /images/previews/erp-consulting.jpg
 slug: erp-consulting

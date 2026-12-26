@@ -1,10 +1,10 @@
 {
   "corpus": {
-    "file_count": 561,
-    "fingerprint": "cbb8dc4c28d33593",
+    "file_count": 578,
+    "fingerprint": "ca3cfc7c3af9d4f0",
     "path": "docs/it-journey",
     "present": true,
-    "total_bytes": 8351014
+    "total_bytes": 8926834
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -32,16 +32,16 @@
     "CHANGELOG.md",
     "SECURITY.md",
     "CODE_OF_CONDUCT.md",
-    "docs/technical-concepts-library.md"
+    "docs/quests/QUEST_OVERHAUL_PLAN.md"
   ],
   "navigation": {
     "browse": "docs/browse/it-journey.md",
-    "fingerprint": "65e430d6cd438861",
+    "fingerprint": "617cf61bcf9b8d7a",
     "index": "it-journey/README.md",
     "max_depth": 5,
-    "pages": 561,
+    "pages": 578,
     "present": true,
-    "sections": 55,
+    "sections": 54,
     "skipped": 0,
     "title": "IT Journey",
     "top_sections": [
@@ -61,14 +61,14 @@
       },
       {
         "index": "it-journey/docs/README.md",
-        "pages": 44,
+        "pages": 47,
         "path": "docs",
         "title": "Documentation",
         "type": "section"
       },
       {
         "index": "it-journey/pages/home.md",
-        "pages": 442,
+        "pages": 456,
         "path": "pages",
         "title": "IT-Journey \u2014 Home",
         "type": "section"
@@ -93,19 +93,19 @@
   },
   "rollups": {
     "categories": {
-      "it-journey": 561
+      "it-journey": 578
     },
     "code_languages": [
       "bash",
       "plaintext",
-      "yaml",
       "text",
+      "yaml",
       "markdown",
       "mermaid",
       "powershell",
       "python"
     ],
-    "indexed_documents": 561,
+    "indexed_documents": 578,
     "top_tags": [
       "gamified-learning",
       "main_quest",
@@ -123,7 +123,7 @@
       "automation",
       "game-developer"
     ],
-    "total_words": 1041939
+    "total_words": 1125794
   },
   "schema_version": "1.0",
   "signals": {
@@ -147,11 +147,11 @@
     ],
     "top_dirs": [
       {
-        "doc_count": 442,
+        "doc_count": 456,
         "name": "pages"
       },
       {
-        "doc_count": 44,
+        "doc_count": 47,
         "name": "docs"
       },
       {

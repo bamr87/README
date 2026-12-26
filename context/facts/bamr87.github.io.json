@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 99,
-    "fingerprint": "8a9a957b812450c9",
+    "fingerprint": "cd2ab6ad73496bfa",
     "path": "docs/bamr87.github.io",
     "present": true,
-    "total_bytes": 1040502
+    "total_bytes": 1045663
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -112,7 +112,7 @@
       "about",
       "principles"
     ],
-    "total_words": 143760
+    "total_words": 144453
   },
   "schema_version": "1.0",
   "signals": {

@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 747
+pages: 749
 repo: bamr87/zer0-CMS
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Zer0 CMS
 > [!info] app: `bamr87/zer0-CMS`
 > Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites.
 
-**747** pages collected from commit `af06b2f75c61` (2026-12-07).
+**749** pages collected from commit `47ec348b8966` (2026-12-24).
 
 ## Most connected pages
 
@@ -58,11 +58,11 @@ title: Zer0 CMS
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (111)
-- [[brain/projects/it-journey|IT Journey]] (86)
-- [[brain/projects/bash-365.com|BASH Consulting]] (30)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (30)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (118)
+- [[brain/projects/it-journey|IT Journey]] (91)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (32)
+- [[brain/projects/bash-365.com|BASH Consulting]] (31)
 - [[brain/projects/bamr87.github.io|Personal Site]] (19)
-- [[brain/projects/bamr87|Fleet Hub]] (6)
+- [[brain/projects/bamr87|Fleet Hub]] (7)
 - [[brain/projects/law-ai|Law AI]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)

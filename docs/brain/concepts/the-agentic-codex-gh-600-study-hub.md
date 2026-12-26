@@ -33,14 +33,13 @@ title: 'The Agentic Codex: GH-600 Study Hub'
 - [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]]
 - [[it-journey/pages/_quests/1000/agentic-mcp-server-mastery|The MCP Conclave: Mastering Model Context Protocol Servers]]
 - [[it-journey/pages/_quests/1010/agentic-success-criteria-and-signals|The Oracle's Rubric: Agent Success Signals]]
+- [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]]
+- [[it-journey/pages/_quests/1100/agentic-guardrails-and-human-in-the-loop|The Warden's Pact: Guardrails and Human-in-the-Loop Patterns]]
+- [[it-journey/pages/_quests/1000/agentic-tool-selection-and-permissions|Forging the Agent's Arsenal: Tool Selection & Permissions]]
 - [[it-journey/pages/_quests/1001/agentic-dev-environment-integration|Bind the Agent to the Realm: Dev Environment Integration]]
-- [[it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling|The Shield of Retries: Safe Execution and Error Handling]]
-- [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Anchoring the Drifting Agent: Stop Context Drift]]
-- [[it-journey/pages/_quests/1011/agentic-behavior-tuning|Reforging the Agent's Mind: Tuning Behavior by Instruction]]
 - and 15 more
 
 ## Related concepts
 
-- [[brain/concepts/level-1100-data-templates|Level 1100 - Data & Templates]] (4 shared pages)
 - [[brain/concepts/mcp|MCP]] (2 shared pages)
 - [[brain/concepts/observability|Observability]] (2 shared pages)

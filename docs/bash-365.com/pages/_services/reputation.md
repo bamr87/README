@@ -44,7 +44,7 @@ keywords:
 - online reputation management Denver
 - review response software for small business
 lastmod: 2026-11-26 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/reputation/
 preview: /images/previews/reviews-and-reputation.jpg
 slug: reputation

@@ -18,7 +18,7 @@ Every published page in [`docs/cv-pro/`](../cv-pro/) as it appears in the sideba
 - **[CV Builder Pro](../cv-pro/app/README.md)** <small>(10)</small>
   - [CV Builder Pro](../cv-pro/app/README.md)
   - [Changelog](../cv-pro/app/CHANGELOG.md)
-  - [contract/ — the two-repo CVData contract](../cv-pro/app/contract/README.md)
+  - [contract/ — the CVData contract](../cv-pro/app/contract/README.md)
   - [CV Builder - Comprehensive Features & Functions](../cv-pro/app/FEATURES.md)
   - [CV Builder - Features & Functions Documentation](../cv-pro/app/CV_BUILDER_FEATURES.md)
   - [CV Builder - Product Requirements Document](../cv-pro/app/PRD.md)

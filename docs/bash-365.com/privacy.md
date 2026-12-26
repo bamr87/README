@@ -14,11 +14,9 @@ keywords:
 - Denver IT consultant privacy
 - client data handling
 lastmod: 2026-07-09 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /privacy/
 preview: /assets/images/office.jpg
-sidebar:
-  nav: dynamic
 slug: privacy
 source_file: privacy.md
 source_repo: bash-365/bash-365.com

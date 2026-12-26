@@ -31,7 +31,7 @@
   ],
   "counts": {
     "projects": 26,
-    "pages": 8844
+    "pages": 9005
   },
   "projects": {
     "it-journey": {
@@ -40,11 +40,11 @@
       "tree": "context/nav/it-journey.json",
       "browse": "docs/browse/it-journey.md",
       "registered": true,
-      "pages": 561,
-      "sections": 55,
+      "pages": 578,
+      "sections": 54,
       "max_depth": 5,
       "skipped": 0,
-      "fingerprint": "65e430d6cd438861"
+      "fingerprint": "617cf61bcf9b8d7a"
     },
     "zer0-mistakes": {
       "title": "Zer0 Mistakes",
@@ -52,11 +52,11 @@
       "tree": "context/nav/zer0-mistakes.json",
       "browse": "docs/browse/zer0-mistakes.md",
       "registered": true,
-      "pages": 559,
+      "pages": 563,
       "sections": 95,
       "max_depth": 6,
       "skipped": 2,
-      "fingerprint": "e9fbee46c1cbe60d"
+      "fingerprint": "d7cb7bd0bc464705"
     },
     "bashcrawl": {
       "title": "Bash Crawl",
@@ -100,11 +100,11 @@
       "tree": "context/nav/bamr87.json",
       "browse": "docs/browse/bamr87.md",
       "registered": true,
-      "pages": 329,
-      "sections": 47,
+      "pages": 378,
+      "sections": 52,
       "max_depth": 5,
       "skipped": 0,
-      "fingerprint": "77535381aaac7175"
+      "fingerprint": "80029ae2309f3bd4"
     },
     "bamr87.github.io": {
       "title": "Personal Site",
@@ -124,11 +124,11 @@
       "tree": "context/nav/bashos.json",
       "browse": "docs/browse/bashos.md",
       "registered": true,
-      "pages": 2689,
-      "sections": 78,
+      "pages": 2753,
+      "sections": 84,
       "max_depth": 6,
       "skipped": 0,
-      "fingerprint": "9ff3bbccf73d347f"
+      "fingerprint": "a177fe58e9cecdcd"
     },
     "cv-pro": {
       "title": "CV Pro",
@@ -140,7 +140,7 @@
       "sections": 6,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "2762be7149fa0b83"
+      "fingerprint": "2c4fa3ec037a1a84"
     },
     "djangoerp": {
       "title": "Django ERP",
@@ -148,11 +148,11 @@
       "tree": "context/nav/djangoerp.json",
       "browse": "docs/browse/djangoerp.md",
       "registered": true,
-      "pages": 25,
-      "sections": 3,
+      "pages": 31,
+      "sections": 4,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "6aba01c8c3099022"
+      "fingerprint": "fb34b0f600a670da"
     },
     "fredgar-ai": {
       "title": "Fredgar AI",
@@ -160,11 +160,11 @@
       "tree": "context/nav/fredgar-ai.json",
       "browse": "docs/browse/fredgar-ai.md",
       "registered": true,
-      "pages": 40,
+      "pages": 41,
       "sections": 6,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "22f4688694195dbc"
+      "fingerprint": "b01b18f38ed971e0"
     },
     "githubai": {
       "title": "GitHub AI",
@@ -196,11 +196,11 @@
       "tree": "context/nav/godotgo.json",
       "browse": "docs/browse/godotgo.md",
       "registered": true,
-      "pages": 35,
-      "sections": 7,
+      "pages": 39,
+      "sections": 8,
       "max_depth": 4,
       "skipped": 0,
-      "fingerprint": "3a629d1a218f61ce"
+      "fingerprint": "38cdc13134300664"
     },
     "law-ai": {
       "title": "Law AI",
@@ -220,11 +220,11 @@
       "tree": "context/nav/lifehacker.dev.json",
       "browse": "docs/browse/lifehacker.dev.md",
       "registered": true,
-      "pages": 2187,
+      "pages": 2198,
       "sections": 231,
       "max_depth": 6,
       "skipped": 4,
-      "fingerprint": "670aff93f8d038e8"
+      "fingerprint": "76c9683f909dd290"
     },
     "ocrmd": {
       "title": "OCRmd",
@@ -280,11 +280,11 @@
       "tree": "context/nav/vs-sonic-pi.json",
       "browse": "docs/browse/vs-sonic-pi.md",
       "registered": true,
-      "pages": 118,
+      "pages": 121,
       "sections": 6,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "3b6f3f4d049a2c4d"
+      "fingerprint": "a5ae56e906af95a5"
     },
     "zer0-CMS": {
       "title": "Zer0 CMS",
@@ -292,11 +292,11 @@
       "tree": "context/nav/zer0-CMS.json",
       "browse": "docs/browse/zer0-CMS.md",
       "registered": true,
-      "pages": 744,
+      "pages": 746,
       "sections": 135,
       "max_depth": 6,
       "skipped": 3,
-      "fingerprint": "3b60391fe4011702"
+      "fingerprint": "9772db88a338f28d"
     },
     "zpl-viewer": {
       "title": "ZPL Viewer",
@@ -380,7 +380,7 @@
       "sections": 2,
       "max_depth": 2,
       "skipped": 0,
-      "fingerprint": "f66e82e273c76697"
+      "fingerprint": "902e1350b34dacb2"
     },
     "results": {
       "title": "Results",

@@ -16,7 +16,7 @@ title: Scripts
 > [!info] tooling: `bamr87/scripts`
 > Automation scripts for forking, linting, stashing, and project management across the fleet.
 
-**25** pages collected from commit `504c99c81d0c` (2026-12-07).
+**25** pages collected from commit `8da4db887553` (2026-12-18).
 
 ## Most connected pages
 

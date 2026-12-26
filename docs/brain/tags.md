@@ -11,32 +11,32 @@ title: Tags
 
 # Tags
 
-**2136** tags. A linked tag has a concept note.
+**2156** tags. A linked tag has a concept note.
 
 | Tag | Pages |
 |---|---:|
 | [[brain/concepts/security\|security]] | 255 |
 | [[brain/concepts/linux\|linux]] | 229 |
 | `cybersecurity` | 222 |
-| `ctf` | 221 |
+| [[brain/concepts/ctf\|ctf]] | 221 |
 | `wargames` | 221 |
-| `gamified-learning` | 147 |
-| `main_quest` | 147 |
+| `gamified-learning` | 155 |
+| `main_quest` | 155 |
 | `quest-perfection` | 131 |
 | `walkthrough` | 131 |
 | [[brain/concepts/jekyll\|jekyll]] | 128 |
-| `hands-on` | 122 |
-| [[brain/concepts/automation\|automation]] | 78 |
+| `hands-on` | 126 |
+| [[brain/concepts/automation\|automation]] | 79 |
 | `warn` | 73 |
 | [[brain/concepts/docker\|docker]] | 58 |
 | [[brain/concepts/navigation\|navigation]] | 57 |
 | `fail` | 54 |
+| [[brain/concepts/ai\|ai]] | 51 |
 | `level-0001` | 48 |
 | `web-fundamentals` | 48 |
-| [[brain/concepts/ai\|ai]] | 47 |
 | `sports` | 46 |
 | `documentation` | 42 |
-| [[brain/concepts/ci-cd\|ci-cd]] | 40 |
+| [[brain/concepts/ci-cd\|ci-cd]] | 41 |
 | [[brain/concepts/devops\|devops]] | 40 |
 | [[brain/concepts/github-pages\|github-pages]] | 40 |
 | `film` | 39 |
@@ -44,58 +44,60 @@ title: Tags
 | `ui` | 38 |
 | `united states` | 38 |
 | [[brain/concepts/bootstrap\|bootstrap]] | 35 |
-| `agentic-ai` | 32 |
+| `agentic-ai` | 33 |
 | `elections` | 31 |
 | `music` | 31 |
 | [[brain/concepts/setup\|setup]] | 31 |
 | [[brain/concepts/bash\|bash]] | 30 |
+| [[brain/concepts/python\|python]] | 30 |
 | [[brain/concepts/development\|development]] | 29 |
 | [[brain/concepts/obsidian\|obsidian]] | 29 |
-| [[brain/concepts/python\|python]] | 29 |
 | [[brain/concepts/deployment\|deployment]] | 28 |
 | [[brain/concepts/git\|git]] | 28 |
 | `digital-artist` | 27 |
+| [[brain/concepts/github-actions\|github-actions]] | 27 |
 | [[brain/concepts/accessibility\|accessibility]] | 26 |
 | `diplomacy` | 26 |
-| [[brain/concepts/github-actions\|github-actions]] | 26 |
 | `game-developer` | 25 |
 | `politics` | 25 |
 | `developer` | 24 |
+| `0000` | 23 |
 | `space` | 23 |
-| `0000` | 22 |
 | `0001` | 22 |
 | [[brain/concepts/analytics\|analytics]] | 22 |
+| `project-based` | 22 |
 | [[brain/concepts/seo\|seo]] | 22 |
+| `1010` | 21 |
 | [[brain/concepts/beginner\|beginner]] | 21 |
 | [[brain/concepts/frontend\|frontend]] | 21 |
-| `1010` | 20 |
 | [[brain/concepts/architecture\|architecture]] | 20 |
 | `europe` | 20 |
 | [[brain/concepts/reference\|reference]] | 20 |
 | [[brain/concepts/terminal\|terminal]] | 20 |
+| `1100` | 19 |
 | `continental army` | 19 |
 | `financial crisis` | 19 |
+| [[brain/concepts/governance\|governance]] | 19 |
 | `literature` | 19 |
 | [[brain/concepts/manufacturing\|manufacturing]] | 19 |
 | [[brain/concepts/search\|search]] | 19 |
 | `system-engineer` | 19 |
 | `theme` | 19 |
-| `1100` | 18 |
+| [[brain/concepts/css\|css]] | 18 |
 | `data-engineering` | 18 |
-| [[brain/concepts/governance\|governance]] | 18 |
 | `installation` | 18 |
+| `quests` | 18 |
 | `security-specialist` | 18 |
 | [[brain/concepts/technology\|technology]] | 18 |
 | `0101` | 17 |
 | `activism` | 17 |
-| [[brain/concepts/css\|css]] | 17 |
+| [[brain/concepts/azure\|azure]] | 17 |
 | `data-scientist` | 17 |
 | `economy` | 17 |
 | [[brain/concepts/github\|github]] | 17 |
 | `natural disaster` | 17 |
 | `olympics` | 17 |
 | [[brain/concepts/privacy\|privacy]] | 17 |
-| `project-based` | 17 |
 | [[brain/concepts/configuration\|configuration]] | 16 |
 | `frontend-containers` | 16 |
 | `internet` | 16 |
@@ -104,24 +106,23 @@ title: Tags
 | [[brain/concepts/open-source\|open-source]] | 16 |
 | `remote-theme` | 16 |
 | [[brain/concepts/science\|science]] | 16 |
+| `1110` | 15 |
 | `awards` | 15 |
 | `blockbuster` | 15 |
 | [[brain/concepts/discovery\|discovery]] | 15 |
 | `middle east` | 15 |
 | [[brain/concepts/physics\|physics]] | 15 |
-| `quests` | 15 |
 | `quickstart` | 15 |
+| `systems` | 15 |
 | `0111` | 14 |
-| `1110` | 14 |
+| `1000` | 14 |
+| `1001` | 14 |
+| `1011` | 14 |
 | [[brain/concepts/claude\|claude]] | 14 |
 | `conflict` | 14 |
 | `enlightenment` | 14 |
 | `small-business` | 14 |
-| `systems` | 14 |
 | [[brain/concepts/web\|web]] | 14 |
-| `1000` | 13 |
-| `1001` | 13 |
-| `1011` | 13 |
 | `american revolution` | 13 |
 | `astronomy` | 13 |
 | `franco-american alliance` | 13 |
@@ -132,6 +133,7 @@ title: Tags
 | [[brain/concepts/ruby\|ruby]] | 13 |
 | `workflow` | 13 |
 | [[brain/concepts/yaml\|yaml]] | 13 |
+| `1111` | 12 |
 | `british offensive` | 12 |
 | [[brain/concepts/climate\|climate]] | 12 |
 | `conceptual` | 12 |
@@ -146,26 +148,27 @@ title: Tags
 | [[brain/concepts/tutorial\|tutorial]] | 12 |
 | [[brain/concepts/version-control\|version-control]] | 12 |
 | `0110` | 11 |
+| `1101` | 11 |
 | `bashcrawl` | 11 |
+| [[brain/concepts/claude-code\|claude-code]] | 11 |
 | [[brain/concepts/collections\|collections]] | 11 |
 | `concept` | 11 |
 | [[brain/concepts/features\|features]] | 11 |
 | [[brain/concepts/finance\|finance]] | 11 |
 | `github-copilot` | 11 |
+| [[brain/concepts/javascript\|javascript]] | 11 |
 | `layouts` | 11 |
 | `level-1011` | 11 |
 | [[brain/concepts/mcp\|mcp]] | 11 |
 | `obituary` | 11 |
 | [[brain/concepts/performance\|performance]] | 11 |
+| [[brain/concepts/planning\|planning]] | 11 |
 | `security-compliance` | 11 |
 | [[brain/concepts/statistics\|statistics]] | 11 |
 | [[brain/concepts/tracking\|tracking]] | 11 |
 | `0010` | 10 |
-| `1101` | 10 |
-| `1111` | 10 |
 | `arts-culture` | 10 |
 | `bonus_quest` | 10 |
-| [[brain/concepts/claude-code\|claude-code]] | 10 |
 | `cloud-computing` | 10 |
 | `components` | 10 |
 | [[brain/concepts/customization\|customization]] | 10 |
@@ -173,11 +176,9 @@ title: Tags
 | `history-politics` | 10 |
 | [[brain/concepts/infrastructure\|infrastructure]] | 10 |
 | `international` | 10 |
-| [[brain/concepts/javascript\|javascript]] | 10 |
 | [[brain/concepts/liquid\|liquid]] | 10 |
 | `new york campaign` | 10 |
 | [[brain/concepts/operations\|operations]] | 10 |
-| [[brain/concepts/planning\|planning]] | 10 |
 | [[brain/concepts/research\|research]] | 10 |
 | `science-technology` | 10 |
 | [[brain/concepts/sitemap\|sitemap]] | 10 |
@@ -201,17 +202,20 @@ title: Tags
 | `naval warfare` | 9 |
 | [[brain/concepts/productivity\|productivity]] | 9 |
 | `responsive` | 9 |
+| [[brain/concepts/testing\|testing]] | 9 |
 | [[brain/concepts/agents\|agents]] | 8 |
 | `ai-agents` | 8 |
 | `apple` | 8 |
 | `awards season` | 8 |
 | `britain` | 8 |
 | [[brain/concepts/changelog\|changelog]] | 8 |
+| [[brain/concepts/ci\|ci]] | 8 |
 | `ci-cd-devops` | 8 |
 | [[brain/concepts/collaboration\|collaboration]] | 8 |
 | `continental congress` | 8 |
 | `database-mastery` | 8 |
 | `entity-resolution` | 8 |
+| `epic_quest` | 8 |
 | [[brain/concepts/history\|history]] | 8 |
 | `humanitarian` | 8 |
 | `innovation` | 8 |
@@ -232,7 +236,7 @@ title: Tags
 | `television` | 8 |
 | `tennis` | 8 |
 | `terrorism` | 8 |
-| [[brain/concepts/testing\|testing]] | 8 |
+| [[brain/concepts/validation\|validation]] | 8 |
 | `viral` | 8 |
 | [[brain/concepts/web-development\|web-development]] | 8 |
 | [[brain/concepts/writing\|writing]] | 8 |
@@ -242,11 +246,9 @@ title: Tags
 | `asia` | 7 |
 | [[brain/concepts/authoring\|authoring]] | 7 |
 | `aviation` | 7 |
-| [[brain/concepts/azure\|azure]] | 7 |
 | `backend` | 7 |
 | [[brain/concepts/business\|business]] | 7 |
 | [[brain/concepts/cheatsheet\|cheatsheet]] | 7 |
-| [[brain/concepts/ci\|ci]] | 7 |
 | `civil rights` | 7 |
 | `cloud-engineering` | 7 |
 | [[brain/concepts/containers\|containers]] | 7 |
@@ -254,7 +256,6 @@ title: Tags
 | `declaration signers` | 7 |
 | `drama` | 7 |
 | `emerging tech` | 7 |
-| `epic_quest` | 7 |
 | `esg` | 7 |
 | `franchises` | 7 |
 | `front-matter` | 7 |
@@ -278,6 +279,7 @@ title: Tags
 | `screen` | 7 |
 | [[brain/concepts/shortcuts\|shortcuts]] | 7 |
 | `social media` | 7 |
+| `styles` | 7 |
 | [[brain/concepts/syntax\|syntax]] | 7 |
 | `the american cause` | 7 |
 | `toolkit` | 7 |
@@ -298,6 +300,7 @@ title: Tags
 | `digital-transformation` | 6 |
 | `discoveries` | 6 |
 | `environment` | 6 |
+| `erp` | 6 |
 | [[brain/concepts/ethics\|ethics]] | 6 |
 | `foundations` | 6 |
 | `gdpr` | 6 |
@@ -324,7 +327,6 @@ title: Tags
 | `responsible-ai` | 6 |
 | `scroll` | 6 |
 | `structure` | 6 |
-| `styles` | 6 |
 | [[brain/concepts/threat-modeling\|threat modeling]] | 6 |
 | `toc` | 6 |
 | `tool-mastery` | 6 |
@@ -340,8 +342,11 @@ title: Tags
 | `athletes` | 5 |
 | `authoritarianism` | 5 |
 | [[brain/concepts/aws\|aws]] | 5 |
+| `az-104` | 5 |
+| `az-305` | 5 |
 | `ceremonies` | 5 |
 | [[brain/concepts/ci-cd\|ci/cd]] | 5 |
+| [[brain/concepts/code-review\|code-review]] | 5 |
 | `crisis` | 5 |
 | [[brain/concepts/data-visualization\|data-visualization]] | 5 |
 | `design` | 5 |
@@ -351,20 +356,19 @@ title: Tags
 | `economics` | 5 |
 | `engineering` | 5 |
 | `entertainment` | 5 |
-| `erp` | 5 |
 | `frontier tech` | 5 |
 | [[brain/concepts/frontmatter\|frontmatter]] | 5 |
 | [[brain/concepts/google\|google]] | 5 |
 | `guardrails` | 5 |
 | [[brain/concepts/html\|html]] | 5 |
 | `icons & titans` | 5 |
-| `images` | 5 |
+| [[brain/concepts/images\|images]] | 5 |
 | `implementation` | 5 |
 | `init-world` | 5 |
 | `kis` | 5 |
 | `kubernetes-orchestration` | 5 |
 | `land battle` | 5 |
-| `latex` | 5 |
+| [[brain/concepts/latex\|latex]] | 5 |
 | `law` | 5 |
 | `level-1001` | 5 |
 | `level-1100` | 5 |
@@ -379,24 +383,25 @@ title: Tags
 | `partners` | 5 |
 | `philadelphia campaign` | 5 |
 | `pop culture landmark` | 5 |
+| `postgresql` | 5 |
 | `quest-collection` | 5 |
 | `raspberry-pi` | 5 |
-| `responsive-design` | 5 |
+| [[brain/concepts/resilience\|resilience]] | 5 |
+| [[brain/concepts/responsive-design\|responsive-design]] | 5 |
 | `revolution` | 5 |
 | `revolutionary voices` | 5 |
-| `satire` | 5 |
+| [[brain/concepts/satire\|satire]] | 5 |
 | `shell` | 5 |
 | `social-media` | 5 |
 | `sport` | 5 |
 | `transparency` | 5 |
 | `us politics` | 5 |
-| [[brain/concepts/validation\|validation]] | 5 |
 | `wall street` | 5 |
 | `war` | 5 |
 | `war financing` | 5 |
 | `white-paper` | 5 |
 | `windows` | 5 |
-| `zsh` | 5 |
+| [[brain/concepts/zsh\|zsh]] | 5 |
 | `adaptation` | 4 |
 | `ai-powered` | 4 |
 | `aieo` | 4 |
@@ -417,13 +422,13 @@ title: Tags
 | `classical music` | 4 |
 | `clean energy` | 4 |
 | `climate-adaptation` | 4 |
-| [[brain/concepts/code-review\|code-review]] | 4 |
 | `comedy` | 4 |
 | `command-line` | 4 |
 | `comments` | 4 |
 | `conflict & security` | 4 |
 | `constitution` | 4 |
 | `consumer gadgets` | 4 |
+| `consumers` | 4 |
 | `continental forces` | 4 |
 | `cookies` | 4 |
 | `dashboards` | 4 |
@@ -433,6 +438,7 @@ title: Tags
 | `diagrams` | 4 |
 | `digital media` | 4 |
 | `diplomacy & statecraft` | 4 |
+| [[brain/concepts/disaster-recovery\|disaster-recovery]] | 4 |
 | `dissident` | 4 |
 | `docker-compose` | 4 |
 | `education` | 4 |
@@ -463,7 +469,6 @@ title: Tags
 | `optimization` | 4 |
 | `orchestration` | 4 |
 | `pagination` | 4 |
-| `postgresql` | 4 |
 | `preview` | 4 |
 | `profile` | 4 |
 | `prompt-engineering` | 4 |
@@ -471,9 +476,9 @@ title: Tags
 | `quality` | 4 |
 | `regime change` | 4 |
 | `release-management` | 4 |
+| `reliability` | 4 |
 | `religion` | 4 |
 | `requirements` | 4 |
-| `resilience` | 4 |
 | `revolutionary writing` | 4 |
 | `rights and liberty` | 4 |
 | `roadmap` | 4 |
@@ -481,6 +486,7 @@ title: Tags
 | `scandal & scrutiny` | 4 |
 | `scientific research` | 4 |
 | `script` | 4 |
+| `scss` | 4 |
 | `section-guide` | 4 |
 | `shell-scripting` | 4 |
 | `southern campaign` | 4 |
@@ -495,12 +501,11 @@ title: Tags
 | `terminal-mastery` | 4 |
 | `trade and commerce` | 4 |
 | `us policy` | 4 |
-| `venture-capital` | 4 |
+| [[brain/concepts/venture-capital\|venture-capital]] | 4 |
 | `versioning` | 4 |
 | `vscode` | 4 |
 | `world` | 4 |
 | `zer0-mistakes` | 4 |
-| `1` | 3 |
 | `1777 premiere` | 3 |
 | `2008-campaign` | 3 |
 | `2008-election` | 3 |
@@ -522,6 +527,7 @@ title: Tags
 | `autonomy` | 3 |
 | `award winner` | 3 |
 | `b2b` | 3 |
+| `backup` | 3 |
 | `baseball` | 3 |
 | `bayesian` | 3 |
 | `biology` | 3 |
@@ -534,6 +540,7 @@ title: Tags
 | `ccpa` | 3 |
 | `celebrity` | 3 |
 | `central banking & policy` | 3 |
+| `certification` | 3 |
 | `championship` | 3 |
 | `civic-infrastructure` | 3 |
 | `claude-obsidian` | 3 |
@@ -545,7 +552,6 @@ title: Tags
 | `colonial administration` | 3 |
 | `communities` | 3 |
 | `consent` | 3 |
-| `consumers` | 3 |
 | `contact` | 3 |
 | `containerization` | 3 |
 | `content-operations` | 3 |
@@ -638,6 +644,7 @@ title: Tags
 | `military strategy` | 3 |
 | `mobile operating system` | 3 |
 | `modal` | 3 |
+| `networking` | 3 |
 | `news-site` | 3 |
 | `nfl` | 3 |
 | `nlp` | 3 |
@@ -664,7 +671,6 @@ title: Tags
 | `reconciliation` | 3 |
 | `record-breaking` | 3 |
 | `record-breaking achievements` | 3 |
-| `reliability` | 3 |
 | `remote-work` | 3 |
 | `rest` | 3 |
 | `revenue` | 3 |
@@ -676,7 +682,6 @@ title: Tags
 | `scientific controversy` | 3 |
 | `scripts` | 3 |
 | `scroll-spy` | 3 |
-| `scss` | 3 |
 | `sec-edgar` | 3 |
 | `setbacks` | 3 |
 | `skip-link` | 3 |
@@ -720,6 +725,7 @@ title: Tags
 | `wider world` | 3 |
 | `world stage` | 3 |
 | `zero-config` | 3 |
+| `1` | 2 |
 | `1777` | 2 |
 | `4g` | 2 |
 | `adventurer` | 2 |
@@ -733,7 +739,7 @@ title: Tags
 | `artificial intelligence` | 2 |
 | `artillery` | 2 |
 | `audit` | 2 |
-| `backup` | 2 |
+| `backups` | 2 |
 | `badges` | 2 |
 | `baking` | 2 |
 | `balance of power` | 2 |
@@ -752,6 +758,7 @@ title: Tags
 | `calibration` | 2 |
 | `campaign trail` | 2 |
 | `capital-markets` | 2 |
+| `capstone` | 2 |
 | `career` | 2 |
 | `celebrity & scandal` | 2 |
 | `celebrity & tabloid` | 2 |
@@ -802,7 +809,6 @@ title: Tags
 | `digital distribution` | 2 |
 | `disaster` | 2 |
 | `disaster response` | 2 |
-| `disaster-recovery` | 2 |
 | `edr` | 2 |
 | `electricity` | 2 |
 | `empirical method` | 2 |
@@ -811,7 +817,9 @@ title: Tags
 | `environment-variables` | 2 |
 | `erp systems` | 2 |
 | `european theater` | 2 |
+| `evals` | 2 |
 | `events` | 2 |
+| `evidence` | 2 |
 | `fallacy` | 2 |
 | `fantasy` | 2 |
 | `flaw` | 2 |
@@ -856,6 +864,7 @@ title: Tags
 | `kramdown` | 2 |
 | `labor` | 2 |
 | `labor rights` | 2 |
+| `landing-zone` | 2 |
 | `leader death` | 2 |
 | `learning` | 2 |
 | `level-0000` | 2 |
@@ -878,12 +887,12 @@ title: Tags
 | `microsoft` | 2 |
 | `middle-east` | 2 |
 | `mission` | 2 |
+| `monorepo` | 2 |
 | `motorsport` | 2 |
 | `musician` | 2 |
 | `nanobar` | 2 |
 | `natural disasters` | 2 |
 | `natural phenomena` | 2 |
-| `networking` | 2 |
 | `networkmanager` | 2 |
 | `neural-networks` | 2 |
 | `nobel laureate` | 2 |
@@ -936,6 +945,7 @@ title: Tags
 | `saas` | 2 |
 | `schema-org` | 2 |
 | `science fiction` | 2 |
+| `screenshots` | 2 |
 | `scripting` | 2 |
 | `sdlc` | 2 |
 | `semver` | 2 |
@@ -1074,7 +1084,9 @@ title: Tags
 | `automotive industry` | 1 |
 | `avatar` | 1 |
 | `aviation disaster` | 1 |
-| `backups` | 1 |
+| `azure-monitor` | 1 |
+| `azure-policy` | 1 |
+| `azure-storage` | 1 |
 | `bangladesh` | 1 |
 | `barack obama` | 1 |
 | `bash consulting` | 1 |
@@ -1085,8 +1097,8 @@ title: Tags
 | `benjamin-rush` | 1 |
 | `best practices` | 1 |
 | `bff` | 1 |
+| `bicep` | 1 |
 | `bigquery` | 1 |
-| `binary` | 1 |
 | `binary-level-indicator` | 1 |
 | `bitcoin` | 1 |
 | `black sailors` | 1 |
@@ -1127,7 +1139,6 @@ title: Tags
 | `campaign-finance` | 1 |
 | `canary` | 1 |
 | `canvas` | 1 |
-| `capstone` | 1 |
 | `captain-cook` | 1 |
 | `career-development` | 1 |
 | `career-paths` | 1 |
@@ -1146,7 +1157,6 @@ title: Tags
 | `celery` | 1 |
 | `cell biology` | 1 |
 | `cern & accelerators` | 1 |
-| `certification` | 1 |
 | `certifications` | 1 |
 | `championships` | 1 |
 | `character-building` | 1 |
@@ -1179,10 +1189,12 @@ title: Tags
 | `climate change` | 1 |
 | `close` | 1 |
 | `close-automation` | 1 |
+| `cloud-architecture` | 1 |
 | `cnn` | 1 |
 | `coastal operations` | 1 |
 | [[brain/concepts/code-review\|code review]] | 1 |
 | `code-migration` | 1 |
+| `codemod` | 1 |
 | `coding-agent` | 1 |
 | `coding-tools` | 1 |
 | `cold war` | 1 |
@@ -1218,6 +1230,7 @@ title: Tags
 | `consumer electronics` | 1 |
 | `consumer-safety` | 1 |
 | `contact us` | 1 |
+| `container-apps` | 1 |
 | `content-generation` | 1 |
 | `content-metrics` | 1 |
 | `context` | 1 |
@@ -1230,6 +1243,7 @@ title: Tags
 | `contrapositive` | 1 |
 | `controversy` | 1 |
 | `conventional-commits` | 1 |
+| `conventions` | 1 |
 | `converter` | 1 |
 | `corporate accountability` | 1 |
 | `corporate betrayal` | 1 |
@@ -1264,6 +1278,7 @@ title: Tags
 | `data integration` | 1 |
 | `data warehousing` | 1 |
 | `data-analytics` | 1 |
+| `data-architecture` | 1 |
 | `data-dictionary` | 1 |
 | `data-hygiene` | 1 |
 | `data-migration` | 1 |
@@ -1291,6 +1306,7 @@ title: Tags
 | `denver` | 1 |
 | `descriptive` | 1 |
 | `design-review` | 1 |
+| `designs` | 1 |
 | `dessert` | 1 |
 | `detail` | 1 |
 | `determinism` | 1 |
@@ -1313,7 +1329,7 @@ title: Tags
 | `dimensional-modeling` | 1 |
 | `diplomatic treaties` | 1 |
 | `directors` | 1 |
-| `disaster recovery` | 1 |
+| [[brain/concepts/disaster-recovery\|disaster recovery]] | 1 |
 | `discrepancy` | 1 |
 | `disease` | 1 |
 | `disease outbreak` | 1 |
@@ -1370,6 +1386,7 @@ title: Tags
 | `epm` | 1 |
 | `equipment` | 1 |
 | `erp solutions` | 1 |
+| `erp-architecture` | 1 |
 | `error-handling` | 1 |
 | `error-log` | 1 |
 | `es-de` | 1 |
@@ -1383,12 +1400,10 @@ title: Tags
 | `european volunteers` | 1 |
 | `eurozone` | 1 |
 | `eurozone sovereign-debt fiscal-crisis greece credit-rating great-recession` | 1 |
-| `evals` | 1 |
 | `evaluate` | 1 |
 | `evangelical christianity` | 1 |
 | `event-driven` | 1 |
 | `event-sourcing` | 1 |
-| `evidence` | 1 |
 | `exam` | 1 |
 | `exam-prep` | 1 |
 | `exchange-online` | 1 |
@@ -1516,6 +1531,7 @@ title: Tags
 | `how-to` | 1 |
 | `howe's subordinates` | 1 |
 | `hpv` | 1 |
+| `hub-and-spoke` | 1 |
 | `hudson river campaign` | 1 |
 | `hudson valley` | 1 |
 | `human spaceflight` | 1 |
@@ -1592,16 +1608,17 @@ title: Tags
 | `justice department` | 1 |
 | `k8s` | 1 |
 | `kaizen` | 1 |
+| `key-vault` | 1 |
 | `kibana` | 1 |
 | `king-george-iii` | 1 |
 | `knowledge` | 1 |
 | `knowledge-graph` | 1 |
 | `kpis` | 1 |
+| `kql` | 1 |
 | `labor exploitation` | 1 |
 | `labor-market` | 1 |
 | `land cession` | 1 |
 | `land dispute` | 1 |
-| `landing-zone` | 1 |
 | `language` | 1 |
 | `language-learning` | 1 |
 | `language-models` | 1 |
@@ -1646,8 +1663,10 @@ title: Tags
 | `mac` | 1 |
 | `main` | 1 |
 | `main-point` | 1 |
+| `main-tech` | 1 |
 | `maintainership` | 1 |
 | `man-pages` | 1 |
+| `managed-identity` | 1 |
 | `mapping` | 1 |
 | `maritime labor` | 1 |
 | `maritime law` | 1 |
@@ -1694,7 +1713,6 @@ title: Tags
 | `mojang` | 1 |
 | `molecular-biology` | 1 |
 | `monitoring-observability` | 1 |
-| `monorepo` | 1 |
 | `mortgage-backed-securities` | 1 |
 | `most` | 1 |
 | `mtv` | 1 |
@@ -1829,9 +1847,9 @@ title: Tags
 | `preparation` | 1 |
 | `presidential campaign` | 1 |
 | `presidential power` | 1 |
-| `primary-technology` | 1 |
 | `principle` | 1 |
 | `printing` | 1 |
+| `private-endpoint` | 1 |
 | `process-optimization` | 1 |
 | `proctoring` | 1 |
 | `producers` | 1 |
@@ -1859,6 +1877,7 @@ title: Tags
 | `quantifier` | 1 |
 | `quantitative methods` | 1 |
 | `quantum computing` | 1 |
+| `quest-design` | 1 |
 | `quest-system` | 1 |
 | `question` | 1 |
 | `question-types` | 1 |
@@ -1872,6 +1891,7 @@ title: Tags
 | `rag` | 1 |
 | `ransomware` | 1 |
 | `rate` | 1 |
+| `rbac` | 1 |
 | `react` | 1 |
 | `reality television` | 1 |
 | `recall` | 1 |
@@ -1952,10 +1972,9 @@ title: Tags
 | `signals` | 1 |
 | `site-map` | 1 |
 | `site-statistics` | 1 |
-| `skill-area` | 1 |
-| `skill-focus` | 1 |
 | `skills` | 1 |
 | `skills-measured` | 1 |
+| `skins` | 1 |
 | `skipping` | 1 |
 | `smartphone` | 1 |
 | `smartphones` | 1 |
@@ -2047,7 +2066,6 @@ title: Tags
 | `the chemical revolution` | 1 |
 | `theatre` | 1 |
 | `theme-development` | 1 |
-| `theme-tag` | 1 |
 | `themes` | 1 |
 | `theory` | 1 |
 | [[brain/concepts/threat-modeling\|threat-modeling]] | 1 |
@@ -2087,7 +2105,8 @@ title: Tags
 | `variolation` | 1 |
 | `vendor selection` | 1 |
 | `vendor-management` | 1 |
-| `venture capital` | 1 |
+| [[brain/concepts/venture-capital\|venture capital]] | 1 |
+| `verification` | 1 |
 | `vermont statehood` | 1 |
 | `versailles` | 1 |
 | `video` | 1 |
@@ -2122,6 +2141,7 @@ title: Tags
 | `web-publishing` | 1 |
 | `web2.0` | 1 |
 | `webhooks` | 1 |
+| `well-architected` | 1 |
 | `wifi` | 1 |
 | `wiki-links` | 1 |
 | `wikipedia` | 1 |

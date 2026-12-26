@@ -17,13 +17,13 @@ To see how it all connects, open the [Second Brain](brain/index.md): the [graph]
 
 ### [README - it-journey](it-journey/README.md)
 
-Educational IT platform with quests, blog posts, and technical documentation. *(561 documents, 55 sections)*
+Educational IT platform with quests, blog posts, and technical documentation. *(578 documents, 54 sections)*
 
 [Content map](browse/it-journey.md)
 
 ### [zer0-mistakes](zer0-mistakes/README.md)
 
-Jekyll theme and software architecture patterns for GitHub Pages. *(561 documents, 95 sections)*
+Jekyll theme and software architecture patterns for GitHub Pages. *(565 documents, 95 sections)*
 
 [Content map](browse/zer0-mistakes.md)
 
@@ -47,7 +47,7 @@ OverTheWire wargame guides and security-challenge documentation (external refere
 
 ### [👋 Hi, I'm Amr Abdel-Motaleb](bamr87/README.md)
 
-Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(329 documents, 47 sections)*
+Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(378 documents, 52 sections)*
 
 [Content map](browse/bamr87.md)
 
@@ -59,7 +59,7 @@ Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built
 
 ### [bashOS](bashos/README.md)
 
-Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine. *(2689 documents, 78 sections)*
+Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine. *(2753 documents, 84 sections)*
 
 [Content map](browse/bashos.md)
 
@@ -71,13 +71,13 @@ CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract
 
 ### [DjangoERP](djangoerp/README.md)
 
-Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. *(25 documents, 3 sections)*
+Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. *(31 documents, 4 sections)*
 
 [Content map](browse/djangoerp.md)
 
 ### [Fredgar AI](fredgar-ai/README.md)
 
-Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. *(40 documents, 6 sections)*
+Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. *(41 documents, 6 sections)*
 
 [Content map](browse/fredgar-ai.md)
 
@@ -95,7 +95,7 @@ Factorio-style factory builder for GitHub automation: blueprints compile to Acti
 
 ### [GodotGo](godotgo/README.md)
 
-Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. *(35 documents, 7 sections)*
+Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. *(39 documents, 8 sections)*
 
 [Content map](browse/godotgo.md)
 
@@ -107,7 +107,7 @@ Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j kn
 
 ### [lifehacker.dev](lifehacker.dev/index.md)
 
-Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2191 documents, 231 sections)*
+Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. *(2202 documents, 231 sections)*
 
 [Content map](browse/lifehacker.dev.md)
 
@@ -137,13 +137,13 @@ Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up rep
 
 ### [Sonic Pi for VS Code](vs-sonic-pi/README.md)
 
-VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control. *(118 documents, 6 sections)*
+VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control. *(121 documents, 6 sections)*
 
 [Content map](browse/vs-sonic-pi.md)
 
 ### [zer0-CMS](zer0-CMS/README.md)
 
-Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. *(747 documents, 135 sections)*
+Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown sites. *(749 documents, 135 sections)*
 
 [Content map](browse/zer0-CMS.md)
 

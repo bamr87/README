@@ -10,8 +10,8 @@
   },
   "SCHEMA": {
     "branch": "main",
-    "commit": "81b84ce7ce5e9ab94965cca5be3c752092ebaec3",
-    "commit_date": "2026-11-27",
+    "commit": "be3037ac532df2c28fc15b2a6c0a71eabaf88097",
+    "commit_date": "2026-12-18",
     "pages": 37,
     "repo": "bamr87/SCHEMA",
     "status": "live",
@@ -19,17 +19,17 @@
   },
   "bamr87": {
     "branch": "main",
-    "commit": "ae88c539ec40e3801a8251e1308221baf76d6285",
-    "commit_date": "2026-12-14",
-    "pages": 329,
+    "commit": "6a7269f10411a20cd00861c0b00678bd97178958",
+    "commit_date": "2026-12-26",
+    "pages": 378,
     "repo": "bamr87/bamr87",
     "status": "live",
-    "tracked_markdown": 748
+    "tracked_markdown": 822
   },
   "bamr87.github.io": {
     "branch": "main",
-    "commit": "5c9d3d29ec98eff12deab7879da3f0644590b26c",
-    "commit_date": "2026-12-14",
+    "commit": "ea0dd54017b2e71e4cf8f947ab4300c325400fd9",
+    "commit_date": "2026-12-19",
     "pages": 99,
     "repo": "bamr87/bamr87.github.io",
     "status": "live",
@@ -37,8 +37,8 @@
   },
   "bash-365-apex": {
     "branch": "main",
-    "commit": "3dc5fb6fcf06933d1ab975440725eb96fe501781",
-    "commit_date": "2026-11-27",
+    "commit": "d7ad06eda431b5b42052361507a876d549811769",
+    "commit_date": "2026-12-24",
     "pages": 16,
     "repo": "bash-365/bash-365-apex",
     "status": "live",
@@ -46,17 +46,17 @@
   },
   "bash-365.com": {
     "branch": "main",
-    "commit": "2b8a14b0bf6f6dfaf648382c5b53ccf255a45768",
-    "commit_date": "2026-12-14",
+    "commit": "fdfb65024e8a4cca528300f2c7b45937b9dcb0aa",
+    "commit_date": "2026-12-23",
     "pages": 129,
     "repo": "bash-365/bash-365.com",
     "status": "live",
-    "tracked_markdown": 303
+    "tracked_markdown": 321
   },
   "bashcrawl": {
     "branch": "main",
-    "commit": "9e3667be20204559ca70270076908e9b2cf95d31",
-    "commit_date": "2026-12-11",
+    "commit": "f212a1e3cce80293df74097ccfa89ee4d91c176a",
+    "commit_date": "2026-12-19",
     "pages": 86,
     "repo": "bamr87/bashcrawl",
     "status": "live",
@@ -64,12 +64,12 @@
   },
   "bashos": {
     "branch": "main",
-    "commit": "3abd38c71431c06e146ea24b079ec7204491bde7",
-    "commit_date": "2026-12-11",
-    "pages": 2689,
+    "commit": "132cbb75fc3c29960bfdd8ab53ac00dd5925ab90",
+    "commit_date": "2026-12-25",
+    "pages": 2753,
     "repo": "bamr87/bashos",
     "status": "live",
-    "tracked_markdown": 2705
+    "tracked_markdown": 2770
   },
   "csv-vscoode": {
     "branch": "main",
@@ -82,8 +82,8 @@
   },
   "cv-pro": {
     "branch": "main",
-    "commit": "5317931c184d0f286ffa4c8219ea2a0ae734c6af",
-    "commit_date": "2026-12-09",
+    "commit": "c8c361660016496c30fe3828113aed69090c4200",
+    "commit_date": "2026-12-20",
     "pages": 33,
     "repo": "bamr87/cv-pro",
     "status": "live",
@@ -91,26 +91,26 @@
   },
   "djangoerp": {
     "branch": "main",
-    "commit": "ab8e3c7c15684080f6d3bbc87715a3c712759d1f",
-    "commit_date": "2026-12-07",
-    "pages": 25,
+    "commit": "a7091603302d9008758bd6399c8ad38f48860149",
+    "commit_date": "2026-12-15",
+    "pages": 31,
     "repo": "bamr87/djangoerp",
     "status": "live",
-    "tracked_markdown": 30
+    "tracked_markdown": 37
   },
   "fredgar-ai": {
     "branch": "main",
-    "commit": "107ef1ea2a9feea16cbff15748271996710f91a9",
-    "commit_date": "2026-12-13",
-    "pages": 40,
+    "commit": "a82ab6b7b5bdf630623eda5b1c5a7836ae8f4f03",
+    "commit_date": "2026-12-24",
+    "pages": 41,
     "repo": "bamr87/fredgar-ai",
     "status": "live",
-    "tracked_markdown": 96
+    "tracked_markdown": 97
   },
   "githubai": {
     "branch": "main",
-    "commit": "bb31bb2776167d078d50fab927bd244c158cb45c",
-    "commit_date": "2026-12-09",
+    "commit": "b27ad3caee8e406844f17ba8faa15cd2a36fd6d0",
+    "commit_date": "2026-12-24",
     "pages": 56,
     "repo": "bamr87/githubai",
     "status": "live",
@@ -118,35 +118,35 @@
   },
   "gitorio": {
     "branch": "main",
-    "commit": "1627caaaff0e668d5ee403f7a8b55166cb14a172",
-    "commit_date": "2026-12-11",
+    "commit": "d1a11422ae4dfbc076a163257322c4c82808a325",
+    "commit_date": "2026-12-24",
     "pages": 145,
     "repo": "bamr87/gitorio",
     "status": "live",
-    "tracked_markdown": 276
+    "tracked_markdown": 277
   },
   "godotgo": {
     "branch": "main",
-    "commit": "58987cbe46ef27765fe9ed3d566d58b50b3a3e91",
-    "commit_date": "2026-12-11",
-    "pages": 35,
+    "commit": "d921624cdbe9b85b40a02d6408f6c6a398eab3b7",
+    "commit_date": "2026-12-20",
+    "pages": 39,
     "repo": "bamr87/godotgo",
     "status": "live",
-    "tracked_markdown": 47
+    "tracked_markdown": 51
   },
   "it-journey": {
     "branch": "main",
-    "commit": "80da6d589391c2321f2b52b3ddd319aad65038dc",
-    "commit_date": "2026-12-13",
-    "pages": 561,
+    "commit": "fbf45ef97f3d58553214ca19586851681c4af706",
+    "commit_date": "2026-12-25",
+    "pages": 578,
     "repo": "bamr87/it-journey",
     "status": "live",
-    "tracked_markdown": 1117
+    "tracked_markdown": 1136
   },
   "law-ai": {
     "branch": "main",
-    "commit": "b02a47893cd7dc0ad08a3f10f633dcf49540d728",
-    "commit_date": "2026-12-11",
+    "commit": "6c62e2fff014f55c107f1bb5db5190d6a15903f0",
+    "commit_date": "2026-12-22",
     "pages": 309,
     "repo": "bamr87/law-ai",
     "status": "live",
@@ -154,17 +154,17 @@
   },
   "lifehacker.dev": {
     "branch": "main",
-    "commit": "b8201f8147456e9acee9b2a6d5de34e149ea3e2c",
-    "commit_date": "2026-12-13",
-    "pages": 2191,
+    "commit": "1c714db9dcefe2731b98a49e76b4dd8183eb193f",
+    "commit_date": "2026-12-23",
+    "pages": 2202,
     "repo": "bamr87/lifehacker.dev",
     "status": "live",
-    "tracked_markdown": 3123
+    "tracked_markdown": 3156
   },
   "ocrmd": {
     "branch": "main",
-    "commit": "d865d448d053c116abbdd547411816bbd63256aa",
-    "commit_date": "2026-11-28",
+    "commit": "79057ce0221cdbb8cc2d7b70194bb75eb3c11804",
+    "commit_date": "2026-12-20",
     "pages": 31,
     "repo": "bamr87/ocrmd",
     "status": "live",
@@ -172,8 +172,8 @@
   },
   "outbox": {
     "branch": "main",
-    "commit": "33bbcd07005e5bc3ea180487803b76077a5e05b5",
-    "commit_date": "2026-11-18",
+    "commit": "d1535feda5bc95b5657fad56b3664f4821f30312",
+    "commit_date": "2026-12-25",
     "pages": 23,
     "repo": "bamr87/outbox",
     "status": "live",
@@ -181,8 +181,8 @@
   },
   "rewind-arcade": {
     "branch": "main",
-    "commit": "99a3dffbd73fd3c6466bfd7930dac370d24fe702",
-    "commit_date": "2026-12-07",
+    "commit": "56df511cab94d8df5fe4e321edd1d96c73dc7541",
+    "commit_date": "2026-12-24",
     "pages": 81,
     "repo": "bamr87/rewind-arcade",
     "status": "live",
@@ -190,8 +190,8 @@
   },
   "scripts": {
     "branch": "main",
-    "commit": "504c99c81d0cca7b4a608d9cbdaed5cb04768d50",
-    "commit_date": "2026-12-07",
+    "commit": "8da4db887553de69de11f9d834b76c88ee3f61ba",
+    "commit_date": "2026-12-18",
     "pages": 25,
     "repo": "bamr87/scripts",
     "status": "live",
@@ -199,30 +199,30 @@
   },
   "vs-sonic-pi": {
     "branch": "main",
-    "commit": "36ae592171c072a891eba5322bbc8293b7b1362e",
-    "commit_date": "2026-12-01",
-    "pages": 118,
+    "commit": "1d02b21f78d73d0bc236fe777c7edb5a1a5f56ea",
+    "commit_date": "2026-12-24",
+    "pages": 121,
     "repo": "bamr87/vs-sonic-pi",
     "status": "live",
-    "tracked_markdown": 131
+    "tracked_markdown": 134
   },
   "zer0-CMS": {
     "branch": "main",
-    "commit": "af06b2f75c61394b6385a96c05011fc2749a0b2f",
-    "commit_date": "2026-12-07",
-    "pages": 747,
+    "commit": "47ec348b8966e4c94ef16b9204b9efe7594ae8f5",
+    "commit_date": "2026-12-24",
+    "pages": 749,
     "repo": "bamr87/zer0-CMS",
     "status": "live",
-    "tracked_markdown": 981
+    "tracked_markdown": 990
   },
   "zer0-mistakes": {
     "branch": "main",
-    "commit": "745e6a2d71e2812cbd84a15efd8c262d9aea61b0",
-    "commit_date": "2026-12-07",
-    "pages": 561,
+    "commit": "22748cfd24abc4c93917c9c9046865616493c983",
+    "commit_date": "2026-12-23",
+    "pages": 565,
     "repo": "bamr87/zer0-mistakes",
     "status": "live",
-    "tracked_markdown": 730
+    "tracked_markdown": 740
   },
   "zpl-viewer": {
     "branch": "main",

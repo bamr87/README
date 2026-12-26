@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 18
+pages: 19
 projects: 7
 tags:
 - brain/concept
@@ -35,6 +35,12 @@ title: Governance
 - [[bash-365.com/pages/_toolkit/cloud-charter|The cloud charter: governance before workloads]]
 - [[bash-365.com/pages/_toolkit/adopting-ai|Adopting AI in your business without losing control]]
 
+### [[brain/projects/it-journey|IT Journey]] (3)
+
+- [[it-journey/pages/_quests/1000/sky-citadel-01-the-charter-of-the-realm|The Charter of the Realm: Azure Identity and Governance]]
+- [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]]
+- [[it-journey/pages/_quests/1111/building-technical-communities|Building Technical Communities: Govern and Include]]
+
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
 
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/politics/1776-09-17-albany-plan-legacy-1776|The Albany Plan of Union and Its 1776 Constitutional Legacy]]
@@ -45,11 +51,6 @@ title: Governance
 
 - [[bamr87/pages/posts/2026-11-04-triaging-a-fleet-backlog-through-a-governed-write-path|Triaging a fleet backlog through a governed write path]]
 - [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
-
-### [[brain/projects/it-journey|IT Journey]] (2)
-
-- [[it-journey/pages/_quests/1111/building-technical-communities|Building Technical Communities: Govern and Include]]
-- [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]]
 
 ### [[brain/projects/gitorio|Gitorio]] (1)
 
@@ -64,4 +65,5 @@ title: Governance
 - [[brain/concepts/ai|AI]] (3 shared pages)
 - [[brain/concepts/agents|Agents]] (2 shared pages)
 - [[brain/concepts/automation|Automation]] (2 shared pages)
+- [[brain/concepts/azure|Azure]] (2 shared pages)
 - [[brain/concepts/claude-code|Claude Code]] (2 shared pages)

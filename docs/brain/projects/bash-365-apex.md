@@ -16,7 +16,7 @@ title: Apex redirect
 > [!info] site: `bash-365/bash-365-apex`
 > Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 365 DNS host has no ALIAS records.
 
-**16** pages collected from commit `3dc5fb6fcf06` (2026-11-27).
+**16** pages collected from commit `d7ad06eda431` (2026-12-24).
 
 ## Most connected pages
 

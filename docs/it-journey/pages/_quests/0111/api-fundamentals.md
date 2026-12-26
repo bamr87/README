@@ -473,4 +473,4 @@ curl -s https://jsonplaceholder.typicode.com/posts/1 | jq '.title'
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 0111 - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Unlocks:** [[REST Principles: Constraints, Resources, and Richardson Maturity]] · [[it-journey/pages/_quests/0111/api-authentication|API Authentication: Keys, Tokens, OAuth2, and JWT]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Unlocks:** [[it-journey/pages/_quests/0111/rest-principles|REST Principles: Resources, Statelessness, and Maturity]] · [[it-journey/pages/_quests/0111/api-authentication|API Authentication: Keys, Tokens, OAuth2, and JWT]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

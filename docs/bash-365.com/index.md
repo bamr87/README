@@ -11,6 +11,15 @@ ai_practice:
     url: /tools/
   - label: AI and intelligent automation services
     url: /services/ai/
+  pillars:
+  - icon: bi-git
+    text: Version-controlled prompts
+  - icon: bi-terminal
+    text: Deterministic scripts underneath
+  - icon: bi-person-check
+    text: A person reviews anything that ships
+  - icon: bi-journal-check
+    text: An audit trail on every step
   title: An AI-augmented practice
 categories:
 - it consulting
@@ -72,34 +81,40 @@ hero_tagline: BASH Consulting brings the systems large companies run — cloud i
   to 200 employees. Every step is written down, tested like a reconciliation, and
   yours to inspect, with artificial intelligence (AI) drafting and a person approving.
 industries:
-- link_label: Connect your systems
+- icon: bi-briefcase
+  link_label: Connect your systems
   name: Professional services
   pain: Law, accounting, and design firms juggle time tracking, billing, and document
     management across tools that don't talk to each other — so billable hours leak
     between systems.
   url: /services/dev/
-- link_label: Get a vendor-neutral roadmap
+- icon: bi-hammer
+  link_label: Get a vendor-neutral roadmap
   name: Construction and trades
   pain: Field data reaches the office days late, project costing runs on guesswork,
     and the next software purchase is a five-figure bet nobody wants to make alone.
   url: /services/strat/
-- link_label: Plan the move to ERP
+- icon: bi-box-seam
+  link_label: Plan the move to ERP
   name: Light manufacturing and distribution
   pain: QuickBooks has run out of road — inventory lives in spreadsheets, and orders,
     stock, and the general ledger no longer agree with each other.
   url: /services/erp/
-- link_label: Automate the paperwork safely
+- icon: bi-heart-pulse
+  link_label: Automate the paperwork safely
   name: Healthcare clinics and dental
   pain: Intake forms, referrals, and records eat staff hours, and every workflow has
     to respect what the Health Insurance Portability and Accountability Act (HIPAA)
     requires.
   url: /services/ai/
-- link_label: Reconcile automatically in the cloud
+- icon: bi-shop
+  link_label: Reconcile automatically in the cloud
   name: Multi-location retail
   pain: Point-of-sale (POS), eCommerce, and accounting never reconcile without a manual
     pass, and seasonal traffic strains systems sized for a quiet month.
   url: /services/cloud/
-- link_label: Put reporting on autopilot
+- icon: bi-people
+  link_label: Put reporting on autopilot
   name: Nonprofits
   pain: Donor data is scattered across spreadsheets and inboxes, and every grant report
     takes a week of copy-paste that the program budget can't spare.
@@ -112,7 +127,7 @@ keywords:
 - AI automation for small business
 - accounting information systems
 - managed IT services Denver
-lastmod: 2026-11-04 12:00:00+00:00
+lastmod: 2026-11-19 12:00:00+00:00
 layout: landing
 permalink: /
 preview: /assets/images/wizard-on-journey.png

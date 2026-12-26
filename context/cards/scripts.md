@@ -6,9 +6,8 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: 686b720d1487fcd0
+enrichment: heuristic
+source_fingerprint: 46501ffd4aeb7b72
 tags:
   - automation
   - bash
@@ -17,7 +16,7 @@ tags:
 
 # 🛠️ scripts
 
-> The scripts project serves as the ultimate open home for repository automation, providing standalone Bash utilities for scaffolding, GitHub management, and multi-repo maintenance. It contains 25 files organized into sections like ForkMe for advanced forking and StashMe for cloud stashing, alongside documentation and security policies. Developers should open this repository to access tools that streamline project workflows and ensure transparency across the fleet.
+> Automation scripts for forking, linting, stashing, and project management across the fleet. scripts' direction is to become the ultimate open home for all things project and repository automation: data, tools, resources and transparency, with standalone Bash utilities for scaffolding, GitHub management and multi-repo maintenance, for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -34,7 +33,7 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~17,526 words across 25 indexed documents
+- ~17,541 words across 25 indexed documents
 - code samples in: bash, plaintext, yaml
 
 ## Navigation

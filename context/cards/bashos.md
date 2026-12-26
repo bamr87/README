@@ -6,9 +6,8 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: bafeace925e5ec83
+enrichment: heuristic
+source_fingerprint: 86857d10f8cd7292
 tags:
   - agentic-ai
   - ai
@@ -23,7 +22,7 @@ tags:
 
 # bashOS
 
-> bashOS is an active terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine, aiming to serve as an open home for terminal-based AI with an inspectable kernel and a GUI that sits beside the terminal. The project contains 2689 pages of documentation covering its architecture, Linux operating system implementation, and GUI components, making it a comprehensive resource for developers seeking to extend agentic AI workflows or understand its system design.
+> Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine. bashOS's direction is to become the ultimate open home for all things terminal-first AI runtime: data, tools, resources and transparency, with an inspectable kernel for slash commands and a GUI that sits beside the terminal, not above it, for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -31,7 +30,7 @@ tags:
 | Kind | tooling |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bashos` - 2689 docs |
+| Corpus | `docs/bashos` - 2753 docs |
 | External | no |
 
 ## Signals
@@ -41,18 +40,20 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~2,122,379 words across 2689 indexed documents
-- code samples in: plaintext, bash, lua, json, toml, jsonc, ini, text
+- ~2,150,809 words across 2753 indexed documents
+- code samples in: plaintext, bash, lua, json, toml, ini, jsonc, text
 
 ## Navigation
 
-2689 published pages in 78 sections (max depth 6) — [browse the full map](../../docs/browse/bashos.md) · [tree as JSON](../nav/bashos.json)
+2753 published pages in 84 sections (max depth 6) — [browse the full map](../../docs/browse/bashos.md) · [tree as JSON](../nav/bashos.json)
 
 - **chui** (3 pages)
-- **Documentation** (31 pages)
+- **Documentation** (36 pages)
+- **LPIC-1** (54 pages)
 - **Omarchy** (2603 pages)
 - **one-os** (41 pages)
 - **os — bashOS as the operating system** (4 pages)
+- **The public site** (5 pages)
 
 ## Key documents
 

@@ -62,7 +62,7 @@ One line per repository that was listed under the owners above on 2026-11-16, pl
 
 The about column is the one-line description a visitor should see in GitHub About and in the README tagline. Prefer the registry wording when both exist.
 
-### bamr87 (44)
+### bamr87 (45)
 
 | Repo | About | Category | Submodule | Notes |
 | --- | --- | --- | --- | --- |
@@ -76,13 +76,13 @@ The about column is the one-line description a visitor should see in GitHub Abou
 | [djangoerp](https://github.com/bamr87/djangoerp) | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. | full-stack-ai | yes | — |
 | [fleet-infra](https://github.com/bamr87/fleet-infra) | GitOps infrastructure for the bamr87 fleet: Terraform/HCL provisioning, a k3s cluster, and Helm charts reconciled from git. | dev-tools | yes | — |
 | [fleet-mobile](https://github.com/bamr87/fleet-mobile) | Kotlin Multiplatform app to monitor the bamr87 fleet's bots, CI and PRs from a phone. | dev-tools | yes | — |
-| [fleet-observe](https://github.com/bamr87/fleet-observe) | Observability stack for the bamr87 fleet: OpenTelemetry Collector, Prometheus and Grafana, wired for every fleet service. | dev-tools | yes | — |
+| [fleet-observe](https://github.com/bamr87/fleet-observe) | Observability stack for the bamr87 fleet: OpenTelemetry Collector, Prometheus and Grafana, wired for every fleet service. | not in registry | no | absorbed into the hub and deleted 2026-12-23: `tools/dash observe smoke` and `tools/check_compose_ports.py` ([CONSOLIDATION.md](CONSOLIDATION.md)) |
 | [fredgar-ai](https://github.com/bamr87/fredgar-ai) | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. | full-stack-ai | yes | — |
 | [githubai](https://github.com/bamr87/githubai) | Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases. | full-stack-ai | yes | — |
 | [gitorio](https://github.com/bamr87/gitorio) | Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude Code. | dev-tools | yes | — |
 | [godotgo](https://github.com/bamr87/godotgo) | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. | dev-tools | yes | — |
 | [it-journey](https://github.com/bamr87/it-journey) | Gamified, open-source platform for learning IT and software development through hands-on quests, zer0 to her0. | docs | yes | — |
-| [kvlite](https://github.com/bamr87/kvlite) | A small LSM-tree key-value store in Rust, growing into a Raft-replicated cluster. | dev-tools | yes | — |
+| [kvlite](https://github.com/bamr87/kvlite) | A small LSM-tree key-value store in Rust, growing into a Raft-replicated cluster. | dev-tools | yes | archived on GitHub 2026-12-24 (a learning project no fleet repo uses) |
 | [law-ai](https://github.com/bamr87/law-ai) | Open legal-intelligence platform for prospective law students (LSAT lab), law students and practicing lawyers: Django + CrewAI/LangGraph agents over a Neo4j knowledge graph, Claude-first provider chain with a local Ollama tier. Runs the fleet's spec-driven loop by reference. | full-stack-ai | yes | — |
 | [lifehacker.dev](https://github.com/bamr87/lifehacker.dev) | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code. | docs | yes | — |
 | [netprobe](https://github.com/bamr87/netprobe) | A Go network diagnostics toolkit with a terminal UI: ping, port scan, DNS, traceroute and HTTP probes. | dev-tools | yes | — |
@@ -92,24 +92,25 @@ The about column is the one-line description a visitor should see in GitHub Abou
 | [README](https://github.com/bamr87/README) | Context engine for the bamr87 fleet: crawlers and distillers that build queryable docs for every project, incl. MCP. | docs | yes | — |
 | [recon-engine](https://github.com/bamr87/recon-engine) | Recon Engine: operational events reconciled against the general ledger — one monthly residual, six gross-not-net buckets, a statistical layer scoring where interpretation drifts from fact. Spec stage; Django ERP adapter first. | full-stack-ai | yes | — |
 | [rewind-arcade](https://github.com/bamr87/rewind-arcade) | Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. | dev-tools | yes | — |
+| [ryuoctl](https://github.com/bamr87/ryuoctl) | Linux control for the ASUS ROG Ryuo IV cooler screen (live telemetry, a desktop app, Prometheus metrics), with ESP32 sensor firmware that publishes readings over MQTT. | dev-tools | yes | created 2026-11-30; absorbed sensor-mesh as `firmware/` on 2026-12-03 |
 | [SCHEMA](https://github.com/bamr87/SCHEMA) | Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up repo structure instead of guessing it. | dev-tools | no | — |
-| [schema-lang](https://github.com/bamr87/schema-lang) | A Rust DSL and compiler for gitorio/SCHEMA blueprints: parse, type-check and emit SCHEMA.md contracts. | dev-tools | yes | — |
+| [schema-lang](https://github.com/bamr87/schema-lang) | A Rust DSL and compiler for gitorio/SCHEMA blueprints: parse, type-check and emit SCHEMA.md contracts. | not in registry | no | original deleted by 2026-12-18, no new home; retired 2026-12-23 ([CONSOLIDATION.md](CONSOLIDATION.md)) |
 | [scripts](https://github.com/bamr87/scripts) | Standalone Bash utilities for project scaffolding, GitHub repository management and multi-repo maintenance. | dev-tools | yes | — |
 | [sec-lab](https://github.com/bamr87/sec-lab) | A deliberately vulnerable practice app with SAST/DAST pipelines and CTF-style challenges. Local use only. | dev-tools | yes | — |
-| [sensor-mesh](https://github.com/bamr87/sensor-mesh) | ESP32 sensor firmware that publishes readings over MQTT, with a host-testable core. | dev-tools | yes | — |
+| [sensor-mesh](https://github.com/bamr87/sensor-mesh) | ESP32 sensor firmware that publishes readings over MQTT, with a host-testable core. | not in registry | no | merged into ryuoctl `firmware/` ([ryuoctl#2](https://github.com/bamr87/ryuoctl/pull/2), merge commit, 2026-12-14; [CONSOLIDATION.md](CONSOLIDATION.md)); the original was deleted, not archived |
 | [vs-sonic-pi](https://github.com/bamr87/vs-sonic-pi) | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC control. | dev-tools | yes | — |
 | [zer0-CMS](https://github.com/bamr87/zer0-CMS) | The zer0 stack in one repository: an agent-native headless CMS (Django/Wagtail content plane, Rails experience plane, VS Code extension) plus the image generator, books app, barodybroject and the zer0 sites, each imported with its history; the theme is developed in bamr87/zer0-mistakes again (ADR 0005). | dev-tools | yes | — |
 | [zer0-id](https://github.com/bamr87/zer0-id) | A small OpenID Connect identity provider in Go with passkey (WebAuthn) login. | dev-tools | yes | — |
-| [zer0-kernel](https://github.com/bamr87/zer0-kernel) | A hobby operating-system kernel in C, booted with Multiboot2 on QEMU. | dev-tools | yes | — |
+| [zer0-kernel](https://github.com/bamr87/zer0-kernel) | A hobby operating-system kernel in C, booted with Multiboot2 on QEMU. | not in registry | no | moved to amrchy [`zer0-kernel/`](https://github.com/bamr87/amrchy/tree/main/zer0-kernel) ([amrchy#42](https://github.com/bamr87/amrchy/pull/42), merge commit, history complete); original archived 2026-12-03, deleted 2026-12-17 ([CONSOLIDATION.md](CONSOLIDATION.md)) |
 | [zer0-mistakes](https://github.com/bamr87/zer0-mistakes) | AI-native, Docker-first Jekyll theme for GitHub Pages sites, built on Bootstrap 5 and published as a Ruby gem, with zer0 studio — the Rails workbench that designs, customizes and updates it. | docs | yes | — |
 | [zpl-viewer](https://github.com/bamr87/zpl-viewer) | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels. | dev-tools | yes | — |
 | [rsa-challenge](https://github.com/bamr87/rsa-challenge) | Generate RSA factoring/decryption challenges and self-check solutions on GitHub Pages | not in registry | no | — |
 | [one-usb](https://github.com/bamr87/one-usb) | one-USB: multi-boot USB stick builder (folded into bashOS) | not in registry | no | private |
-| [edgar-pipeline](https://github.com/bamr87/edgar-pipeline) | Data pipeline for SEC EDGAR filings: Dagster orchestration, dbt models on DuckDB, MLflow experiments (absorbed into fredgar-ai `edgar-pipeline/`) | not in registry | no | absorbed 2026-12-03 (fredgar-ai#168); to be archived |
-| [ai-seed](https://github.com/bamr87/ai-seed) | Self-evolving project template: plant a kernel in any repo and let Claude Code Actions germinate and grow it. | dev-tools | no | archived |
-| [chui](https://github.com/bamr87/chui) | Rebuildable macOS terminal setup: Oh My Zsh, Powerlevel10k, Zellij and modern CLI tools, with backup and restore. | not in registry | no | archived |
-| [cv](https://github.com/bamr87/cv) | Amr's CV as code: one cv.json rendered to Markdown, LaTeX, HTML and PDF, with automated publishing and releases. | not in registry | no | archived |
-| [wtd](https://github.com/bamr87/wtd) | WTD (What To Do): turns TODOs, issues and failing workflows into queued work for a fleet of Claude agents. | not in registry | no | archived |
+| [edgar-pipeline](https://github.com/bamr87/edgar-pipeline) | Data pipeline for SEC EDGAR filings: Dagster orchestration, dbt models on DuckDB, MLflow experiments (absorbed into fredgar-ai `edgar-pipeline/`) | not in registry | no | absorbed 2026-12-03 ([fredgar-ai#168](https://github.com/bamr87/fredgar-ai/pull/168), merge commit); the original was deleted, not archived |
+| [ai-seed](https://github.com/bamr87/ai-seed) | Self-evolving project template: plant a kernel in any repo and let Claude Code Actions germinate and grow it. | not in registry | no | moved to githubai [`ai-seed/`](https://github.com/bamr87/githubai/tree/main/ai-seed) ([githubai#123](https://github.com/bamr87/githubai/pull/123)); original archived 2026-10-20, deleted 2026-12-17 ([CONSOLIDATION.md](CONSOLIDATION.md)) |
+| [chui](https://github.com/bamr87/chui) | Rebuildable macOS terminal setup: Oh My Zsh, Powerlevel10k, Zellij and modern CLI tools, with backup and restore. | not in registry | no | moved to bash-365/bashos [`chui/`](https://github.com/bash-365/bashos/tree/main/chui) ([bashos#31](https://github.com/bash-365/bashos/pull/31)); original archived 2026-10-20, deleted 2026-12-17 ([CONSOLIDATION.md](CONSOLIDATION.md)) |
+| [cv](https://github.com/bamr87/cv) | Amr's CV as code: one cv.json rendered to Markdown, LaTeX, HTML and PDF, with automated publishing and releases. | not in registry | no | moved to cv-pro [`cv/`](https://github.com/bamr87/cv-pro/tree/main/cv) (history complete); original archived 2026-10-19, deleted 2026-12-17 ([CONSOLIDATION.md](CONSOLIDATION.md)) |
+| [wtd](https://github.com/bamr87/wtd) | WTD (What To Do): turns TODOs, issues and failing workflows into queued work for a fleet of Claude agents. | not in registry | no | moved to gitorio [`packages/wtd/`](https://github.com/bamr87/gitorio/tree/main/packages/wtd) ([gitorio#141](https://github.com/bamr87/gitorio/pull/141)); original archived 2026-10-20, deleted 2026-12-17 ([CONSOLIDATION.md](CONSOLIDATION.md)) |
 
 ### year-of-ai (14)
 

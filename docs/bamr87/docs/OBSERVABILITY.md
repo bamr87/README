@@ -10,6 +10,8 @@ title: Observability — the three local planes and the one front door
 
 > **`docs/HARNESS-OPS.md` is how the fleet's harnesses are operated; this is how you see what they did.** Phoenix already held traces. This document is the plane that was missing — logs — and the portal that puts all three in one place.
 
+> **This is the fleet's one observability home** (constitution § 36.6). bamr87/fleet-observe, a phase-1 OTel/Prometheus/Grafana skeleton of part of this plane, was retired on 2026-12-18 and absorbed here on 2026-12-23: its smoke test is `tools/dash observe smoke`, its port guard is `tools/check_compose_ports.py` ([CONSOLIDATION.md](CONSOLIDATION.md)).
+
 ## The model in one paragraph
 
 Three planes run on the bench and each answers a different question. **Logs** (Elasticsearch, searched in Kibana) answer *what exactly did it say* — the raw text of every line the fleet's CI and this machine's containers produced. **Metrics** (Grafana, over the same indices) answer *how much, over time* — volume, error rate, agent spend, index growth against a budget. **Traces** (Phoenix) answer *what shape did this agent run have* — the tree of workflow → job → step → Claude turns → tool calls, with cost and latency per span. They are one system rather than three because every Actions document carries the **same `trace.id`** the Phoenix exporter stamps on the same run, so one id addresses the same work in all three. The Harness Console's **Observe** tab is the front door: three panes, embedded, with the full apps a click away.
@@ -49,6 +51,7 @@ trace.id is the SAME sha256 in Elasticsearch and in Phoenix — one id, three pl
 ```bash
 tools/dash observe up                     # start the elk profile + install ILM and dashboards
 tools/dash observe status                 # every plane's health, dataset sizes vs the disk budget
+tools/dash observe smoke                  # prove a metric gets through, in a throwaway stack (--no-up: the running one)
 tools/dash lake sync --days 7             # extract the CI plane (needs gh auth, or GH_TOKEN)
 tools/dash observe ship --days 7          # replay those runs into Logstash as ECS documents
 tools/dash observe ship --dry-run         # build everything, write observe-preview.json, send nothing
@@ -88,6 +91,8 @@ A Linux node on rootless Podman has neither Docker path, and before this section
 
 A container started outside compose, such as the node's Ollama Quadlet (`infra/ollama/`), needs both halves itself: the `com.bamr87.fleet.*` labels and `LogDriver=k8s-file`. A Quadlet logs to journald by default, so with the labels alone there is no `ctr.log` for Filebeat to read and the container stays absent from the log plane.
 
+Two of the shipper's failure modes on a Podman node are quiet by construction, and both were found on XE in December 2026. **A missing socket is an empty directory.** Podman creates an absent bind-mount source as a directory, so a `.env` that leaves `DOCKER_SOCK` on Docker's path gives Filebeat `/var/run/docker.sock` as an empty folder: autodiscover starts no input, nothing ships, and the plane looks healthy because nothing errors loudly except the shipper's own log. `tools/dash observe up` now refuses to start the shipper when `DOCKER_SOCK` is not a socket or `CONTAINER_LOG_ROOT` is not a directory, and names the two lines (`systemctl --user enable --now podman.socket` first). **Two clients on one socket.** The payload carried a top-level `add_docker_metadata` processor beside the autodiscover provider; autodiscover already attaches a container's id, name, image and dedotted labels to every event of the inputs it starts (that is where `container.labels.com_bamr87_fleet_repo` comes from), so the processor only opened a second Docker API client, and on Podman that client failed on every retry (the socket-activated API service closes an idle events stream) and wrote the same `add_docker_metadata` error line until the log was nothing else. The processor is gone (elk kit 0.3.0), and `enrich` also reads the legacy `docker.container.labels` shape as a fallback, so attribution does not depend on which Beats field a version fills. To check after a restart: `podman logs --since 2m fleet-filebeat-1 2>&1 | grep -ci add_docker_metadata` prints `0`, and a recent `logs-fleet.container-*` hit still carries `fleet.repo`.
+
 ### A node's systemd journal, and its triage
 
 Containers are half of what a fleet node logs. The host itself — kernel, systemd, sshd, sudo, the GPU driver, the desktop session — writes to the systemd journal, which no container label reaches. A node agent posts it to Logstash's `journal-in` (`observability.logs.logstash_journal`, `127.0.0.1:8090`, loopback only) as JSON arrays, one event per element, and `journal-in` routes each document on its `dataset` field before handing it to `enrich` like every other input:
@@ -101,7 +106,7 @@ Each document also carries its own time, as `@timestamp` or `ts` (ISO 8601): wit
 
 `journal.template` is the line with its numbers, ids, addresses and times folded, and `journal.fingerprint` hashes it with the identifier, so every occurrence of one problem is a single term query; `triage.fp` is the same hash, which joins a verdict to the lines it is about. Kibana's **Hosts** dashboard (`fleet-hosts`) shows the two together: triage first, then the journal's errors and warnings. They are for people: the console's `logs_search`, which Claude sessions and MCP clients call, leaves both data streams out, because they hold the host's sshd, sudo and kernel lines, text an outsider can write and command lines nobody masked (the maintainer's ruling of 2026-12-10).
 
-The agent on x870e is `twindash triage`, a systemd user unit. It follows the journal from a saved cursor, counts patterns per minute in its own SQLite file, alerts on deterministic rules (hardware and kernel errors, OOM kills, ssh brute force and new login sources, sudo failures, crash and restart loops, dead tunnels, journal floods) and asks a local model on Ollama for a verdict on every new or alerting pattern. It does not depend on this stack: it alerts on its own, and while Logstash is down it buffers what it would ship and drops the oldest beyond its buffer — the journal is what explains an outage of this stack, so it cannot be the only place the journal goes. Shipping is turned on in the node's machine file with `[triage.elk] url = "http://127.0.0.1:8090"`.
+The agent on x870e is `twindash triage` ([tools/twindash](../tools/twindash/README.md)), a systemd user unit. It follows the journal from a saved cursor, counts patterns per minute in its own SQLite file, alerts on deterministic rules (hardware and kernel errors, OOM kills, ssh brute force and new login sources, sudo failures, crash and restart loops, dead tunnels, journal floods) and asks a local model on Ollama for a verdict on every new or alerting pattern. It does not depend on this stack: it alerts on its own, and while Logstash is down it buffers what it would ship and drops the oldest beyond its buffer — the journal is what explains an outage of this stack, so it cannot be the only place the journal goes. Shipping is turned on in the node's machine file with `[triage.elk] url = "http://127.0.0.1:8090"`.
 
 ### One dataset per source, the repo as a field
 
@@ -185,6 +190,29 @@ Worked example: $92.91 API-equivalent in 24 h against a $6.45 subscription share
 **Metered API spend** — runs authenticated with an `ANTHROPIC_API_KEY` (`claude-auth` method `api_key`) — is real per-token billing and is a separate row with its own optional cap, `harnesses.budget.monthly_metered_api_usd` (unset by default). No ledger records the auth method per run yet, so it reads **N/A — not tracked** rather than a guess.
 
 **The two capture paths reconcile.** Validated 2026-10-17 with sessions configured only by `~/.claude/settings.json` (no `OTEL_*` in the environment): Prometheus, the Elasticsearch event sum and Claude Code's own `total_cost_usd` agree to the last digit; Phoenix's LLM token counts equal Prometheus' token counter; each session's events carry the `trace.id` of its trace in Phoenix. The lake's transcript-derived totals equal OTel's `query_source="main"` exactly and are short by the **`auxiliary`** requests (session titles and summaries, ~900 tokens, ~1.5% of a short session's cost), which Claude Code meters but never writes to a transcript. So the lake slightly undercounts; OTel is the complete figure from the day it was enabled.
+
+## Local-model callers, observed — JEV, Kilo, the GenAI conventions
+
+Four things on the node call the local model, and the planes see each differently (bamr87/bamr87#1200 scope 2):
+
+| Caller | What reaches the planes | Through |
+| --- | --- | --- |
+| **JEV `tier1_local`** (and every Claude Code session) | metrics, events and spans, labelled `fleet.source=jev-conflicts`, `fleet.tier=<tier>`, `fleet.cost_source=local` | Claude Code's native OTel: the exporter settings come from `~/.claude/settings.json` (`dash observe claude enable`), which the tier's from-scratch environment cannot drop; the labels are the one `OTEL_*` variable `local_env` builds itself (`OTEL_RESOURCE_ATTRIBUTES`, `tools/jev/conflicts.py`), the same keys `ai-run` gives the loop runner's sessions |
+| **The LangChain agent / LangGraph server** (`fleet-langchain`) | GenAI-convention spans (`gen_ai.*`), rendered as LLM / TOOL / AGENT spans in a Phoenix project named after the emitter | the collector's `transform/openinference` second block maps `gen_ai.operation.name`, the model, the tokens, the tool and the conversation id onto OpenInference (every row `genai-openinference.yml` marks `collector_genai: applied`; `tools/test_activity_contract.py` holds the two equal); `transform/project` files a non-Claude `service.name` under its own project so it never mixes with `claude-code-otel` |
+| **Kilo Code** (`kilo.jsonc`: the Opus orchestrator, the local worker) | nothing native yet: Kilo 7.8.x's engine exports no OTLP the hub has seen. What is visible: Ollama's request log (`logs-fleet.container-*`, `fleet.stack: ollama`, through the Quadlet's labels), the GPU and host panels while it runs, and `kilo stats` for its own spend | set the standard OTel environment on the process that starts Kilo so a future build or plugin that exports lands in the right place: `OTEL_EXPORTER_OTLP_ENDPOINT=http://127.0.0.1:4318`, `OTEL_EXPORTER_OTLP_PROTOCOL=http/protobuf`, `OTEL_SERVICE_NAME=kilo`, `OTEL_RESOURCE_ATTRIBUTES=fleet.source=kilo,fleet.call_site=local,fleet.cost_source=local` ([KILO.md](KILO.md#observing-kilo)) |
+| **The eval runner** (`tools/evals.py`) | its runs as Phoenix experiments and `_data/eval_runs.yml` rows | unchanged ([Evaluators in Phoenix](#evaluators-in-phoenix)) |
+
+The cost rule holds for all four: a span or datapoint whose model is not a `claude-` id, or whose `gen_ai.provider.name` is `ollama`, is `llm.provider: local` with its estimate zeroed at the collector, never summed with API spend (constitution § 30.4). The labels are names, never values: nothing in `OTEL_RESOURCE_ATTRIBUTES` is a secret, and the exporter endpoint itself is never passed into a tier's environment.
+
+### The pipelines that stalled, and why (2026-11-29 to 2026-12-10)
+
+Three streams went quiet on XE within two weeks of the planes moving there, and none of them errored where anyone looked:
+
+- **`logs-fleet.actions-*` and the console's `/api/lake` (Nov 29).** Both are `lake sync` and `observe ship`, in that order, and nothing on the node ran either: the only scheduled caller was a macOS LaunchAgent (`install-harness-review.sh` refused Linux outright), and the console's `lake-sync` operation needs a GitHub token the node's `.env` did not hold. Nov 29 is the day the planes moved to XE (#1020). Fix: the installer's `--systemd` mode (a user timer, `Persistent=true`), the `observe ship` step added to its job so what the sync pulls is shipped the same run, and the runbook's token step. The ship step is harmless when Logstash is down (it reports and the next step runs).
+- **`logs-fleet.app-*` (Dec 3) and the repeated `add_docker_metadata` errors.** The two halves above: Filebeat on Podman paths it did not have, and a second Docker client that failed on every retry. `app` is the dataset of labelled containers' JSON lines, so it stops the moment the shipper starts no input; the console prints such a line on every request, which is why its silence dated the stall.
+- **`/api/live` `collector: missing`.** The host-side process lister had only ever been started by hand (`nohup`), on the Mac. `tools/install-live-collector.sh` makes it a service on either machine (a LaunchAgent with `KeepAlive`, or `--systemd` with `Restart=always`), registered in `_data/agents.yml` like every other installer, and `live_collector.py` reads a Linux process's working directory from `/proc` rather than `lsof`.
+
+Each is a step of [docs/XE-RUNBOOK.md](XE-RUNBOOK.md) with the query that proves it came back.
 
 ## A node's metrics — one Prometheus, one Grafana
 
@@ -317,6 +345,12 @@ It seeds the vendored shipper config, the label fragment, a standalone single-no
 
 Standalone mode (`compose.elk.yml`) is deliberately simpler than the hub's — no Logstash, no Grafana. One repo's logs need to be searchable, not normalised across a fleet. It switches Filebeat's output with `-E` flags rather than editing the vendored payload, and the emission-side redaction in the adapters is what protects it, since the hub's central filter is not in its path.
 
+## xe, metered like a cloud
+
+The x870e node writes an hourly report of itself: the host, every container, and the tokens Ollama evaluated. Each resource is named as an AWS, Azure, and GCP product with a list price. The same tokens are priced as electricity and as Anthropic, OpenAI, and xAI list rates. The code is [`tools/xe_meter/`](../tools/xe_meter/meter.py). A user timer runs `python3 tools/xe_meter/meter.py` on the hour and writes the checkout's gitignored `.fleet/xe-meter/`, so the host timer and the console container read the same hour. The console shows the latest report at **Observe → xe** (`GET /api/xe/meter`; `?refresh=1` measures again). The published site does not carry it.
+
+It reads the node's own Prometheus on :9091, the old pair the section above retires, and twindash's live feed, so **Measure now** works only from a console running on the host: from the console container both are out of reach. [`tools/xe_meter/README.md`](../tools/xe_meter/README.md) lists its inputs and limits.
+
 ## Where its output shows up
 
 | Surface | What it shows |
@@ -329,6 +363,7 @@ Standalone mode (`compose.elk.yml`) is deliberately simpler than the hub's — n
 | `tools/dash observe status` | The same numbers without a browser, plus whether Qdrant is up and which submodules are checked out |
 | `tools/dash index harmonize` | Which submodules share a pattern, and which do not — the harness gap list |
 | Harness Console `:4001` → **Observe** → **Index** | Store health, coverage bars, semantic search, and the harmonize gap list |
+| Harness Console `:4001` → **Observe** → **xe** | This machine's hourly cloud-equivalent bill, containers, and local tokens against Anthropic, OpenAI, and xAI |
 
 Nothing appears on the Pages dash. The committed `_data/*.yml` aggregates stay the published surface; raw logs stay here.
 
@@ -345,7 +380,9 @@ Nothing appears on the Pages dash. The committed `_data/*.yml` aggregates stay t
 | [`.github/scripts/dash-gen/fleet_observe.py`](../dot-github/scripts/dash-gen/fleet_observe.py) | Shipper, ECS mappers, renderers, status |
 | [`.github/scripts/dash-gen/fleet_lake.py`](../dot-github/scripts/dash-gen/fleet_lake.py) | `iter_log_entries()` and the `shipments` ledger |
 | [`templates/elk/`](../templates/elk/README.md) | The per-repo kit |
+| [`tools/install-harness-review.sh`](../tools/install-harness-review.sh), [`tools/install-live-collector.sh`](../tools/install-live-collector.sh) | The two local jobs that feed this plane and the console's `/live` page: a LaunchAgent on the Mac, a systemd user unit with `--systemd` on a node ([The pipelines that stalled](#the-pipelines-that-stalled-and-why-2026-11-29-to-2026-12-10)) |
 | `docker-compose.yml` profiles `elk` + `metrics` | The log stack, plus `otel-collector` and `prometheus` (Claude Code's native telemetry) |
 | [`tools/console/claude_telemetry.py`](../tools/console/claude_telemetry.py), [`tools/console/telemetry_query.py`](../tools/console/telemetry_query.py) | The console's read side: the fixed `/api/claude-telemetry` document, and the `prom_query` / `logs_search` / `traces_query` query surfaces |
+| [`tools/xe_meter/`](../tools/xe_meter/meter.py) | The hourly xe report and `GET /api/xe/meter` |
 
-Tests: `test_fleet_observe.py` (the mappers), `test_observe_contract.py` (compose ↔ `fleet.yml` ↔ saved objects, both directions; the node overlay, scrape files and `nodes:` block), `test_fleet_compose.py` (the `nodes:` block's rules), `tools/test_activity_contract.py` (the activity envelope and the attribute map ↔ the collector's transform), `templates/elk/tests/` (the kit), `tools/console/test_claude_telemetry.py` and `tools/console/test_telemetry_query.py` (the console's read side). All offline, all in `tools/run-all-tests.sh`.
+Tests: `test_fleet_observe.py` (the mappers), `test_observe_contract.py` (compose ↔ `fleet.yml` ↔ saved objects, both directions; the node overlay, scrape files and `nodes:` block), `test_fleet_compose.py` (the `nodes:` block's rules), `tools/test_activity_contract.py` (the activity envelope and the attribute map ↔ the collector's transform), `templates/elk/tests/` (the kit), `tools/console/test_claude_telemetry.py` and `tools/console/test_telemetry_query.py` (the console's read side), `tools/xe_meter/test_meter.py` (the xe meter's token window and prices). All offline, all in `tools/run-all-tests.sh`.

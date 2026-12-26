@@ -1,5 +1,5 @@
 ---
-author: Quest Master IT-Journey Team
+author: IT-Journey Team
 categories:
 - Quests
 - Process-Improvement
@@ -974,7 +974,7 @@ Before completing this quest, ensure you can:
 - [ ] Describe practices that sustain continuous improvement
 - [ ] Articulate the difference between trying Kaizen and living Kaizen
 
-## 🎁 Quest Rewards and Achievements
+## 🏆 Quest Rewards & Achievements
 
 Congratulations, Code Alchemist! Upon completing this epic journey, you have earned:
 
@@ -1002,7 +1002,7 @@ Congratulations, Code Alchemist! Upon completing this epic journey, you have ear
 ### 📈 Your Journey Progress
 **Previous Skills**: Understanding of software development processes **Current Mastery**: Ability to continuously improve any process, team, or system **Next Adventures**: Lean Software Development, Six Sigma for Tech, Organizational Change Management
 
-## 🔮 Your Next Epic Adventures
+## 🗺️ Next Steps in Your Journey
 
 ### 🎯 Recommended Follow-Up Quests
 - **Lean Software Development** - Planned quest (see Quest Build Plan)

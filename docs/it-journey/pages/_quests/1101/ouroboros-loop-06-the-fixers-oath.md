@@ -201,7 +201,7 @@ The first autonomous repair, and the oath it obeyed:
 - The oath at scale: `.claude/skills/quest-fix/SKILL.md` (the abort-on-unverified rules) and the M1 no-regression gate inside `.github/workflows/quest-fix.yml`
 - The honest no-ops from the same morning: two sibling fix lanes in run `28791022929` consumed partial evidence and recorded "clean no-op — aborted at the honest-run gate" instead of guessing
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** one kept repair, one forced revert, one honest no-op — the fixer's full behavioral triangle.
 
@@ -211,7 +211,7 @@ The first autonomous repair, and the oath it obeyed:
 - [ ] **No-op:** hand the fixer truncated evidence (delete half of evidence.txt after sealing — from a workflow step, not the golem) and verify it changes nothing and writes fix-notes.md
 - [ ] **Breaker:** simulate three fully-covered failing rounds and confirm `needs_human: true` stops the fix lane from selecting that potion
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - ⚖️ **The Honest Fixer** — earned on your first gate-kept repair *or* your first principled no-op; mastered when you have both
 - ⚡ Skills unlocked: keep/revert gates · verified-only scope · circuit breakers · no-op discipline
@@ -227,12 +227,12 @@ graph LR
     click Next "/quests/1110/ouroboros-loop-07-weaving-the-whole/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - ♾️ [[it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole|Chapter VII — Weaving the Whole]]: the capstone — the serpent closes its own circle with self-merging gates
 - 👑 Campaign hub: [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) — a ready-made deterministic style gate
 - [`gh pr create`](https://cli.github.com/manual/gh_pr_create) — the workflow's verb, never the golem's
@@ -242,4 +242,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[The Mana Ledger]] · **Next:** [[Weaving the Whole]] **Level home:** [[Level 1101 - Machine Learning & AI]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger|The Mana Ledger: Budgets, Windows, and Coverage]] · **Next:** [[it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole|Weaving the Whole: The Serpent Closes the Circle]] **Level hub:** [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger|The Mana Ledger: Budgets, Windows, and Coverage]] **Unlocks:** [[it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole|Weaving the Whole: The Serpent Closes the Circle]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

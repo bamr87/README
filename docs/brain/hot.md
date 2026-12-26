@@ -15,48 +15,46 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
-- 2026-12-14 [[brain/projects/bash-365.com|BASH Consulting]]: +10 ~8 -0
-    - [[bash-365.com/docs/google-reviews|Google reviews: BASH's Business Profile through zer0-CMS]]
-    - [[bash-365.com/docs/sign-in|The sign-in page]]
-    - [[bash-365.com/dot-claude/skills/google-review-reply/SKILL|Google review replies]]
-- 2026-12-07 [[brain/projects/zer0-CMS|Zer0 CMS]]: +0 ~4 -0
+- 2026-12-24 [[brain/projects/bash-365-apex|Apex redirect]]: +0 ~1 -0
+    - [[bash-365-apex/AGENTS|bash-365-apex]]
+- 2026-12-23 [[brain/projects/bash-365.com|BASH Consulting]]: +0 ~23 -0
+    - [[bash-365.com/AGENTS|AGENTS.md — AI Agent Guide for bash-365.com]]
+    - [[bash-365.com/CHANGELOG|Change Log]]
+    - [[bash-365.com/PRD|PRD — bash-365.com]]
+- 2026-12-24 [[brain/projects/zer0-CMS|Zer0 CMS]]: +2 ~9 -0
+    - [[zer0-CMS/docs/PIPELINES|Content pipelines]]
+    - [[zer0-CMS/docs/adr/0015-content-pipelines|ADR 0015 — Content pipelines: every site's generate, review and lineage lanes are declared in its `zer0.json` and run by zer0-CMS's reusable workflows]]
     - [[zer0-CMS/AGENTS|zer0-CMS]]
-    - [[zer0-CMS/CHANGELOG|Changelog]]
-    - [[zer0-CMS/content/README|`content/` — the platform]]
-- 2026-12-07 [[brain/projects/rewind-arcade|Rewind Arcade]]: +0 ~2 -0
+- 2026-12-24 [[brain/projects/vs-sonic-pi|VS Sonic Pi]]: +3 ~15 -0
+    - [[vs-sonic-pi/docs/11-local-sonic-pi|Local Sonic Pi from source (Podman)]]
+    - [[vs-sonic-pi/docs/12-run-effects|Run Effects]]
+    - [[vs-sonic-pi/docs/13-visuals-panel|Visuals Panel]]
+- 2026-12-18 [[brain/projects/SCHEMA|SCHEMA Protocol]]: +0 ~2 -0
+    - [[SCHEMA/CHANGELOG|Changelog]]
+    - [[SCHEMA/README|Pyramid Schema (SCHEMA.md)]]
+- 2026-12-24 [[brain/projects/rewind-arcade|Rewind Arcade]]: +0 ~4 -0
+    - [[rewind-arcade/AGENTS|rewind-arcade]]
     - [[rewind-arcade/CHANGELOG|Changelog]]
-    - [[rewind-arcade/PRD|PRD — Rewind Arcade]]
-- 2026-12-13 [[brain/projects/lifehacker.dev|Lifehacker]]: +1 ~10 -0
-    - [[lifehacker.dev/pages/_docs/the-safety-net-under-an-empty-trapeze|The Safety Net Under an Empty Trapeze]]
-    - [[lifehacker.dev/AGENTS|lifehacker.dev]]
-    - [[lifehacker.dev/CHANGELOG|Changelog]]
-- 2026-12-11 [[brain/projects/law-ai|Law AI]]: +0 ~3 -0
-    - [[law-ai/AGENTS|Law AI — Agent Coding Instructions]]
+    - [[rewind-arcade/arcade/AGENTS|arcade]]
+- 2026-12-20 [[brain/projects/ocrmd|OCRmd]]: +0 ~1 -0
+    - [[ocrmd/CHANGELOG|Changelog]]
+- 2026-12-23 [[brain/projects/lifehacker.dev|Lifehacker]]: +11 ~5 -0
+    - [[lifehacker.dev/pages/_docs/the-illustrator-that-paints-whichever-pr-i-name|The Illustrator That Paints Whichever PR I Name]]
+    - [[lifehacker.dev/pages/_docs/the-import-scanner-that-trusts-strangers-yaml|The Import Scanner That Trusts a Stranger's YAML]]
+    - [[lifehacker.dev/pages/_docs/the-ledger-that-forgets-on-one-bad-date|The Ledger That Forgets Everything Over One Unquoted Date]]
+- 2026-12-22 [[brain/projects/law-ai|Law AI]]: +0 ~2 -0
     - [[law-ai/CHANGELOG|Changelog]]
-    - [[law-ai/docs/ui-ux-review|The UI/UX review loop]]
-- 2026-12-11 [[brain/projects/godotgo|GodotGo]]: +0 ~10 -0
-    - [[godotgo/AGENTS|godotgo]]
-    - [[godotgo/CHANGELOG|Changelog]]
-    - [[godotgo/PRD|PRD — GodotGo]]
-- 2026-12-11 [[brain/projects/gitorio|Gitorio]]: +0 ~1 -0
-    - [[gitorio/CHANGELOG|Changelog]]
-- 2026-12-09 [[brain/projects/githubai|GitHub AI]]: +0 ~2 -0
-    - [[githubai/CHANGELOG|Changelog]]
-    - [[githubai/docs/workflows|Workflow reference]]
-- 2026-12-07 [[brain/projects/djangoerp|Django ERP]]: +2 ~3 -0
-    - [[djangoerp/docs/adr/0005-billing-keeps-the-record|ADR 0005 — Billing keeps the record; payment processors only move money]]
-    - [[djangoerp/docs/plan/billing-platform|Billing platform: invoicing, payments, subscriptions and the books]]
-    - [[djangoerp/CHANGELOG|Changelog]]
-- 2026-12-09 [[brain/projects/cv-pro|CV Pro]]: +0 ~11 -0
-    - [[cv-pro/AGENTS|cv-pro]]
-    - [[cv-pro/CHANGELOG|Changelog]]
-    - [[cv-pro/README|cv-pro — the CV machine and its builder, in one repository]]
+    - [[law-ai/backend/README|Law AI — Backend]]
+- 2026-12-20 [[brain/projects/godotgo|GodotGo]]: +4 ~10 -0
+    - [[godotgo/docs/adr/0003-retro-studio-toolkit|ADR 0003 — A pinned retro studio toolkit installed into the workspace]]
+    - [[godotgo/docs/amendments/0003-authored-and-ai-assets|0003 — Allow authored and AI-generated art in games]]
+    - [[godotgo/docs/retro-studio|Retro studio toolkit]]
 
 ## Most linked pages
 
-- [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View — Wiki Link Navigation]] (222 links in)
-- [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]] (218 links in)
-- [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] (187 links in)
+- [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] (246 links in)
+- [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]] (242 links in)
+- [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View — Wiki Link Navigation]] (236 links in)
 - [[it-journey/pages/_quest-reports/index|Quest Perfection Dashboard]] (130 links in)
 - [[law-ai/docs/constitution|Law AI — Constitution]] (99 links in)
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/sources/_index|Sources]] (85 links in)
@@ -64,11 +62,11 @@ Read this first. It holds what moved lately and what everything else connects th
 - [[zer0-mistakes/features/README|Features Directory]] (60 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/economy/chaebol|Chaebol (Korean Conglomerates)]] (52 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/people/park-chung-hee|Park Chung-hee]] (49 links in)
+- [[bamr87/docs/JEV|JEV — the agent logic engine]] (48 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/culture-society/hallyu|Hallyu (Korean Wave)]] (45 links in)
+- [[bash-365.com/contact|Contact Us]] (42 links in)
 - [[lifehacker.dev/agencies/ai-world-view/china/culture-society/confucianism|Confucianism]] (40 links in)
-- [[bash-365.com/contact|Contact Us]] (39 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/geography/seoul|Seoul]] (39 links in)
-- [[lifehacker.dev/agencies/ai-world-view/south-korea/government-politics/government-structure|Government Structure of South Korea]] (39 links in)
 
 ## Cross-repository concepts
 

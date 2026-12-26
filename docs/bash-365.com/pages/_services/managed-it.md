@@ -40,7 +40,7 @@ keywords:
 - backup verification
 - HIPAA IT support
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/managed-it/
 preview: /images/previews/managed-it-services.jpg
 slug: managed-it

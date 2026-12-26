@@ -33,17 +33,24 @@ nav:
           - "Agents": brain/concepts/agents.md
           - "AI": brain/concepts/ai.md
           - "AI Assisted Development": brain/concepts/ai-assisted-development.md
-          - "AI Ethics and Responsible AI: Bias Detection, Fairness & Governance": brain/concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance.md
-          - "Alerting Systems: Alertmanager, Routing, and On-Call": brain/concepts/alerting-systems-alertmanager-routing-and-on-call.md
           - "Analytics": brain/concepts/analytics.md
           - "Animation": brain/concepts/animation.md
           - "Architecture": brain/concepts/architecture.md
           - "article:answer-choice-elimination": brain/concepts/article-answer-choice-elimination.md
+          - "article:argument-anatomy": brain/concepts/article-argument-anatomy.md
           - "article:blind-review-method": brain/concepts/article-blind-review-method.md
+          - "article:building-a-study-plan": brain/concepts/article-building-a-study-plan.md
+          - "article:causal-reasoning-foundations": brain/concepts/article-causal-reasoning-foundations.md
           - "article:conditional-logic-foundations": brain/concepts/article-conditional-logic-foundations.md
+          - "article:error-log-and-diagnosis": brain/concepts/article-error-log-and-diagnosis.md
           - "article:lr-assumption-family": brain/concepts/article-lr-assumption-family.md
+          - "article:lr-flaw-family": brain/concepts/article-lr-flaw-family.md
           - "article:lr-inference-family": brain/concepts/article-lr-inference-family.md
+          - "article:lr-main-point-and-role": brain/concepts/article-lr-main-point-and-role.md
+          - "article:lr-parallel-family": brain/concepts/article-lr-parallel-family.md
+          - "article:lr-strengthen-and-weaken": brain/concepts/article-lr-strengthen-and-weaken.md
           - "article:pacing-and-time-management": brain/concepts/article-pacing-and-time-management.md
+          - "article:rc-passage-types-and-mapping": brain/concepts/article-rc-passage-types-and-mapping.md
           - "Authoring": brain/concepts/authoring.md
           - "Automation": brain/concepts/automation.md
           - "AWS": brain/concepts/aws.md
@@ -57,31 +64,32 @@ nav:
           - "Cheatsheet": brain/concepts/cheatsheet.md
           - "CI": brain/concepts/ci.md
           - "CI CD": brain/concepts/ci-cd.md
-          - "CI/CD Fundamentals: Continuous Integration and Continuous Deployment…": brain/concepts/ci-cd-fundamentals-continuous-integration-and-continuous-deployment-essentials.md
           - "Claude": brain/concepts/claude.md
           - "Claude Code": brain/concepts/claude-code.md
           - "Climate": brain/concepts/climate.md
           - "Code Review": brain/concepts/code-review.md
           - "Collaboration": brain/concepts/collaboration.md
           - "Collections": brain/concepts/collections.md
+          - "concept:percent-vs-number": brain/concepts/concept-percent-vs-number.md
+          - "concept:sampling-flaw": brain/concepts/concept-sampling-flaw.md
           - "Configuration": brain/concepts/configuration.md
           - "Containers": brain/concepts/containers.md
           - "Contributing": brain/concepts/contributing.md
           - "Copilot": brain/concepts/copilot.md
           - "CSS": brain/concepts/css.md
+          - "CTF": brain/concepts/ctf.md
           - "Customization": brain/concepts/customization.md
           - "Dashboard": brain/concepts/dashboard.md
           - "Data": brain/concepts/data.md
-          - "Data Quality Engineering: Testing, Validation & Monitoring Frameworks": brain/concepts/data-quality-engineering-testing-validation-monitoring-frameworks.md
           - "Data Science": brain/concepts/data-science.md
           - "Data Visualization": brain/concepts/data-visualization.md
           - "Deployment": brain/concepts/deployment.md
           - "Development": brain/concepts/development.md
           - "Devops": brain/concepts/devops.md
+          - "Disaster Recovery": brain/concepts/disaster-recovery.md
           - "Discovery": brain/concepts/discovery.md
           - "Docker": brain/concepts/docker.md
           - "Ethics": brain/concepts/ethics.md
-          - "ETL Pipeline Design: Build Scalable Data Pipelines with Python": brain/concepts/etl-pipeline-design-build-scalable-data-pipelines-with-python.md
           - "Features": brain/concepts/features.md
           - "Finance": brain/concepts/finance.md
           - "Fintech": brain/concepts/fintech.md
@@ -99,27 +107,15 @@ nav:
           - "Hosting": brain/concepts/hosting.md
           - "Html": brain/concepts/html.md
           - "Http": brain/concepts/http.md
+          - "Images": brain/concepts/images.md
           - "Infrastructure": brain/concepts/infrastructure.md
-          - "IT Fundamentals": brain/concepts/it-fundamentals.md
           - "Javascript": brain/concepts/javascript.md
           - "Jekyll": brain/concepts/jekyll.md
           - "Jupyter": brain/concepts/jupyter.md
-          - "Level 0001 - Web Fundamentals": brain/concepts/level-0001-web-fundamentals.md
-          - "Level 0101 - CI/CD & DevOps": brain/concepts/level-0101-ci-cd-devops.md
-          - "Level 0110 - Database Mastery": brain/concepts/level-0110-database-mastery.md
-          - "Level 0111 - API Development": brain/concepts/level-0111-api-development.md
-          - "Level 1000 (8) - Cloud Computing": brain/concepts/level-1000-8-cloud-computing.md
-          - "Level 1010 - Monitoring & Observability": brain/concepts/level-1010-monitoring-observability.md
-          - "Level 1011 - Security & Compliance": brain/concepts/level-1011-security-compliance.md
-          - "Level 1100 - Data & Templates": brain/concepts/level-1100-data-templates.md
-          - "Level 1100 - Data Engineering": brain/concepts/level-1100-data-engineering.md
-          - "Level 1101 - Machine Learning & AI": brain/concepts/level-1101-machine-learning-ai.md
-          - "Level 1110 - Architecture & Design Patterns": brain/concepts/level-1110-architecture-design-patterns.md
+          - "Latex": brain/concepts/latex.md
           - "Linux": brain/concepts/linux.md
-          - "Linux Fundamentals": brain/concepts/linux-fundamentals.md
           - "Liquid": brain/concepts/liquid.md
           - "Machine Learning": brain/concepts/machine-learning.md
-          - "Machine Learning Fundamentals: Supervised & Unsupervised Learning with…": brain/concepts/machine-learning-fundamentals-supervised-unsupervised-learning-with-scikit-learn.md
           - "Manufacturing": brain/concepts/manufacturing.md
           - "Markdown": brain/concepts/markdown.md
           - "Mathjax": brain/concepts/mathjax.md
@@ -127,7 +123,6 @@ nav:
           - "Mermaid": brain/concepts/mermaid.md
           - "Meta": brain/concepts/meta.md
           - "Metrics": brain/concepts/metrics.md
-          - "MLOps Engineering: CI/CD Pipelines for Machine Learning Production": brain/concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production.md
           - "Mobile": brain/concepts/mobile.md
           - "Monitoring": brain/concepts/monitoring.md
           - "Navigation": brain/concepts/navigation.md
@@ -137,7 +132,6 @@ nav:
           - "Onboarding": brain/concepts/onboarding.md
           - "Open Source": brain/concepts/open-source.md
           - "Operations": brain/concepts/operations.md
-          - "OS Selection": brain/concepts/os-selection.md
           - "Performance": brain/concepts/performance.md
           - "Physics": brain/concepts/physics.md
           - "Planning": brain/concepts/planning.md
@@ -148,11 +142,14 @@ nav:
           - "Python": brain/concepts/python.md
           - "Reference": brain/concepts/reference.md
           - "Research": brain/concepts/research.md
+          - "Resilience": brain/concepts/resilience.md
+          - "Responsive Design": brain/concepts/responsive-design.md
           - "Ruby": brain/concepts/ruby.md
+          - "Satire": brain/concepts/satire.md
           - "Science": brain/concepts/science.md
           - "Search": brain/concepts/search.md
+          - "Secure Coding Practices: OWASP Top 10 Vulnerability Prevention": brain/concepts/secure-coding-practices-owasp-top-10-vulnerability-prevention.md
           - "Security": brain/concepts/security.md
-          - "Security Fundamentals: CIA Triad and Defense in Depth Strategies": brain/concepts/security-fundamentals-cia-triad-and-defense-in-depth-strategies.md
           - "SEO": brain/concepts/seo.md
           - "Setup": brain/concepts/setup.md
           - "Shortcuts": brain/concepts/shortcuts.md
@@ -166,18 +163,21 @@ nav:
           - "Terminal": brain/concepts/terminal.md
           - "Testing": brain/concepts/testing.md
           - "The Agentic Codex: GH-600 Study Hub": brain/concepts/the-agentic-codex-gh-600-study-hub.md
+          - "The Forge and the Vault: Azure Compute, Containers and Storage": brain/concepts/the-forge-and-the-vault-azure-compute-containers-and-storage.md
           - "Threat Modeling": brain/concepts/threat-modeling.md
           - "Tools": brain/concepts/tools.md
           - "Tracking": brain/concepts/tracking.md
           - "Troubleshooting": brain/concepts/troubleshooting.md
           - "Tutorial": brain/concepts/tutorial.md
           - "Validation": brain/concepts/validation.md
+          - "Venture Capital": brain/concepts/venture-capital.md
           - "Version Control": brain/concepts/version-control.md
           - "Visualization": brain/concepts/visualization.md
           - "WEB": brain/concepts/web.md
           - "WEB Development": brain/concepts/web-development.md
           - "Writing": brain/concepts/writing.md
           - "Yaml": brain/concepts/yaml.md
+          - "ZSH": brain/concepts/zsh.md
       - "Projects":
           - "Apex redirect": brain/projects/bash-365-apex.md
           - "BASH Consulting": brain/projects/bash-365.com.md
@@ -321,6 +321,7 @@ nav:
           - "Architecture Decision Records":
               - "Architecture Decision Records": it-journey/docs/adr/README.md
               - "ADR 0001 — Record architecture decisions": it-journey/docs/adr/0001-record-architecture-decisions.md
+              - "ADR 0003 — Quest overhaul: one skeleton, frontmatter as the source…": it-journey/docs/adr/0003-quest-overhaul-skeleton-figures-and-verification.md
               - "ADR NNNN — Title in sentence case": it-journey/docs/adr/0000-template.md
           - "CMS":
               - "IT-Journey CMS — VS Code extension design & contract": it-journey/docs/cms/EXTENSION_DESIGN.md
@@ -334,6 +335,8 @@ nav:
               - "Perfection loop vs. the video it produces — a side-by-side run": it-journey/docs/quests/LOOP_VS_VIDEO.md
               - "Quest Build Plan - Complete Placeholder Quest System": it-journey/docs/quests/QUEST_BUILD_PLAN.md
               - "Quest Environment Matrix — the refactoring plan": it-journey/docs/quests/ENVIRONMENT_MATRIX.md
+              - "Quest Figures and Screenshots": it-journey/docs/quests/SCREENSHOTS.md
+              - "Quest System Overhaul Plan": it-journey/docs/quests/QUEST_OVERHAUL_PLAN.md
               - "Quest Walkthrough Video Framework": it-journey/docs/quests/VIDEO_FRAMEWORK.md
           - "Reference":
               - "Make targets": it-journey/docs/reference/make-targets.md
@@ -378,9 +381,14 @@ nav:
                       - "YOURDISPLAYNAME": it-journey/pages/_about/contribute/contributors/_template/README.md
           - "Notes Workbench — Clip, Pin, and Write":
               - "Notes Workbench — Clip, Pin, and Write": it-journey/pages/_notes/index.md
+              - "DR: IT’s Kind of Doctor": it-journey/pages/_notes/resilience/dr-its-kind-of-doctor.md
+              - "Forging a certification epic with an AI pair": it-journey/pages/_notes/2026-12-13-forging-the-sky-citadel.md
               - "Front Matter CMS Preview Configuration": it-journey/pages/_notes/frontmatter-preview-solution.md
               - "iTerm Tips and Tricks": it-journey/pages/_notes/2025-01-16-iterm-tips-and-tricks.md
+              - "Measure the quests before rewriting them": it-journey/pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them.md
+              - "One definition first, then the codemods": it-journey/pages/_notes/2026-12-18-one-definition-then-the-codemods.md
               - "Replaying a repository's whole history": it-journey/pages/_notes/2026-11-21-a-repository-chronicle.md
+              - "Run the quest before you rewrite it": it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it.md
               - "Start: IT-Journey Character Initialization Guide": it-journey/pages/_notes/zero/start.md
               - "The repository's first six commits": it-journey/pages/_notes/2026-09-26-first-steps-of-the-repository.md
               - "Cheatsheets":
@@ -545,11 +553,13 @@ nav:
               - "System Engineer · L1010 · 2026-07-14": it-journey/pages/_quest-reports/2026-07-14-system-engineer-1010.md
           - "Quests":
               - "Quest Realm: Your Gamified IT Learning Hub": it-journey/pages/_quests/README.md
+              - "Tools Collection - Development Tools & Workflows": it-journey/pages/_quests/tools/README.md
               - "🎒 Inventory & Quest Progress Vault": it-journey/pages/_quests/inventory/README.md
               - "🏰 Overworld - Master Quest Map": it-journey/pages/_quests/home.md
               - "Level 0000 - Foundation & Init World":
                   - "Level 0000 - Foundation & Init World": it-journey/pages/_quests/0000/README.md
                   - "bashcrawl and Beyond: Extending a Terminal Dungeon Adventure": it-journey/pages/_quests/0000/bash-run.md
+                  - "Bashcrawl Quest: Terminal Adventure RPG": it-journey/pages/_quests/0000/bashcrawl.md
                   - "Begin Your IT Journey: Survey the Realm": it-journey/pages/_quests/0000/begin-your-it-journey.md
                   - "Character Building: Forge Your IT Hero Identity": it-journey/pages/_quests/0000/character-building.md
                   - "Character Selection: Choose Your IT Class": it-journey/pages/_quests/0000/character-selection.md
@@ -566,8 +576,7 @@ nav:
                   - "Terminal Fundamentals: Command Line Navigation Quest": it-journey/pages/_quests/0000/terminal-fundamentals.md
                   - "The First Turn: A Loop That Checks One Scroll a Day": it-journey/pages/_quests/0000/ouroboros-loop-01-the-first-turn.md
                   - "VS Code Mastery: Forge Your Ultimate Dev Weapon": it-journey/pages/_quests/0000/vscode-mastery.md
-                  - "Bashcrawl Quest: Terminal Adventure RPG":
-                      - "Bashcrawl Quest: Terminal Adventure RPG": it-journey/pages/_quests/0000/bashcrawl/README.md
+                  - "Bashcrawl":
                       - "Bashcrawl Agent Mode: AI Automation and Contribution": it-journey/pages/_quests/0000/bashcrawl/agent-mode.md
                       - "Bashcrawl Armoury: File Permissions and Script Execution": it-journey/pages/_quests/0000/bashcrawl/armoury.md
                       - "Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet": it-journey/pages/_quests/0000/bashcrawl/cellar.md
@@ -609,15 +618,22 @@ nav:
               - "Level 0010 - Terminal Enhancement & Shell Mastery":
                   - "Level 0010 - Terminal Enhancement & Shell Mastery": it-journey/pages/_quests/0010/README.md
                   - "Bash Incantations: Level 0010 Scripting Quest": it-journey/pages/_quests/0010/bash-scripting.md
+                  - "Commit Hygiene: Crafting Clean, Atomic Commits": it-journey/pages/_quests/0010/commitments-to-clean-commits.md
+                  - "Conjure a Django Project into a GitHub Vault": it-journey/pages/_quests/0010/django-and-git.md
                   - "Contribution Calendar: Mapping Your Journey Through Time": it-journey/pages/_quests/0010/side-quest-contribution-calendar.md
                   - "Forging the Prompt Crystal: Master AI Communication": it-journey/pages/_quests/0010/prompt-engineering.md
+                  - "Level 0010: Changelogs & the Chronicles of Code": it-journey/pages/_quests/0010/change-logs.md
+                  - "Mastering Branches and Pull Requests for Developers": it-journey/pages/_quests/0010/branches-and-pull-requests.md
                   - "Nerd Font Enchantment: Terminal Icon Mastery": it-journey/pages/_quests/0010/nerd-font-enchantment.md
+                  - "Planting Seeds: Set Up Your Dev Toolkit": it-journey/pages/_quests/0010/planting-seeds.md
                   - "Recursive Realms: Testing Infinite Loops with AI": it-journey/pages/_quests/0010/testing-quests-with-recursive-questing.md
+                  - "Revolutionizing Work with AI Automation": it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation.md
                   - "Stats Dashboard: Enhancing Your Data Visualization": it-journey/pages/_quests/0010/side-quest-stats-dashboard.md
                   - "Terminal Artificer: Forging the Glass Interface": it-journey/pages/_quests/0010/terminal-artificer-frontend-building.md
                   - "Terminal Enchantment: Oh-My-Zsh Mastery": it-journey/pages/_quests/0010/oh-my-zsh-terminal-enchantment.md
                   - "The Diagrammatic Enchantment: Jekyll-Mermaid Integration": it-journey/pages/_quests/0010/jekyll-mermaid-integration.md
                   - "The War Chest: Plan Two Rigs Before You Spend a Coin": it-journey/pages/_quests/0010/twin-rigs-01-the-war-chest.md
+                  - "Understanding Action Triggers in Depth": it-journey/pages/_quests/0010/action-triggers.md
               - "Level 0011 - Development Tools & AI Integration":
                   - "Level 0011 - Development Tools & AI Integration": it-journey/pages/_quests/0011/README.md
                   - "Forging the Prompt Crystal: VS Code Copilot Mastery Quest": it-journey/pages/_quests/0011/prompt-crystal-mastery-vscode-copilot.md
@@ -693,6 +709,7 @@ nav:
                   - "Infrastructure as Code: Terraform Fundamentals and State": it-journey/pages/_quests/1000/infrastructure-as-code.md
                   - "Summon Machines From the Wire: Build a PXE Boot Server": it-journey/pages/_quests/1000/pxe-boot-server.md
                   - "The All-Seeing Eye: Observability for AI Agents": it-journey/pages/_quests/1000/agentic-observability-and-control.md
+                  - "The Charter of the Realm: Azure Identity and Governance": it-journey/pages/_quests/1000/sky-citadel-01-the-charter-of-the-realm.md
                   - "The Deaf Gatekeeper: When Your Own Server Stops Listening": it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper.md
                   - "The Free Stalls: Stock SteamOS with Open Source Games": it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls.md
                   - "The MCP Conclave: Mastering Model Context Protocol Servers": it-journey/pages/_quests/1000/agentic-mcp-server-mastery.md
@@ -708,6 +725,7 @@ nav:
                   - "The Shield of Retries: Safe Execution and Error Handling": it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling.md
                   - "The Sigils of Trust: Auth, Secrets, and the Kill Switch": it-journey/pages/_quests/1001/self-operating-website-04-the-sigils-of-trust.md
                   - "The Throttle Wraith: Prove Both Rigs Under Sustained Load": it-journey/pages/_quests/1001/twin-rigs-08-the-throttle-wraith.md
+                  - "The Walled Roads: Azure Virtual Networking": it-journey/pages/_quests/1001/sky-citadel-02-the-walled-roads.md
                   - "Vaults of Recollection: Agent Memory Strategies": it-journey/pages/_quests/1001/agentic-memory-strategies.md
                   - "Vaults of Recollection: Memory & State": it-journey/pages/_quests/1001/agentic-codex-03-memory-state-and-execution.md
               - "Level 1010 - Automation & Testing":
@@ -724,6 +742,7 @@ nav:
                   - "Prometheus & Grafana: Metrics Collection and Visualization": it-journey/pages/_quests/1010/prometheus-grafana.md
                   - "Query Your Traffic with the GA MCP Tools": it-journey/pages/_quests/1010/query-traffic-with-mcp.md
                   - "The Content Forge: Autonomous Generation That Refuses to Lie": it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge.md
+                  - "The Forge and the Vault: Azure Compute and Storage": it-journey/pages/_quests/1010/sky-citadel-03-the-forge-and-the-vault.md
                   - "The Mana Ledger: Budgets, Windows, and Coverage": it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger.md
                   - "The Molten Core: Match Drivers to Kernels": it-journey/pages/_quests/1010/silent-network-05-the-molten-core.md
                   - "The Necromancer's Inquest: Agent Failure Root Cause Analysis": it-journey/pages/_quests/1010/agentic-failure-root-cause-analysis.md
@@ -742,6 +761,7 @@ nav:
                   - "The Council of Many: Multi-Agent Orchestration Patterns": it-journey/pages/_quests/1011/agentic-multi-agent-orchestration-patterns.md
                   - "The Scribe's Codex: Observability in Multi-Agent Systems": it-journey/pages/_quests/1011/agentic-multi-agent-observability.md
                   - "The Sealed Evidence: Slaying the Self-Grading Golem": it-journey/pages/_quests/1011/ouroboros-loop-04-the-sealed-evidence.md
+                  - "The Watchtower Trial: Monitor, Recover and Pass AZ-104": it-journey/pages/_quests/1011/sky-citadel-04-the-watchtower-trial.md
                   - "Threat Modeling: STRIDE Framework and Attack Trees Analysis": it-journey/pages/_quests/1011/threat-modeling.md
                   - "When Familiars Fall: Multi-Agent Failure Recovery": it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery.md
               - "Level 1100 - Data Integration & Template Systems":
@@ -751,11 +771,13 @@ nav:
                   - "Data Quality Engineering: Validation & Monitoring": it-journey/pages/_quests/1100/data-quality.md
                   - "Data Warehousing: Build a Dimensional Star Schema in SQL": it-journey/pages/_quests/1100/data-warehousing.md
                   - "ETL Pipeline Design: Scalable Python Data Pipelines": it-journey/pages/_quests/1100/etl-pipeline-design.md
+                  - "Mastering Version Control Workflows: The Grand Merge Ritual": it-journey/pages/_quests/1100/mastering-version-control-workflows.md
                   - "Stream Processing: Real-Time Data with Apache Kafka & Flink": it-journey/pages/_quests/1100/stream-processing.md
                   - "The Agent Pantheon: Multi-Agent Lifecycle Management": it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management.md
                   - "The Autonomy Scales: Mapping Agent Autonomy Levels": it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix.md
                   - "The Bard Forge: The Quest That Writes Quests": it-journey/pages/_quests/1100/self-operating-website-10-the-bard-forge.md
                   - "The Editor's Eye: A Reviewer, and the Dragon It Becomes": it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye.md
+                  - "The Landing Ground: Design Azure Landing Zones and Identity": it-journey/pages/_quests/1100/sky-citadel-05-the-landing-ground.md
                   - "The Rosetta Ledger: Translate the Relic, Prove It Ties Out": it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md
                   - "The Temple of Templates: Reusable Abstractions": it-journey/pages/_quests/1100/the-temple-of-templates.md
                   - "The Warden Pact: Guardrails & Accountability": it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability.md
@@ -772,6 +794,7 @@ nav:
                   - "Neural Networks Deep Dive: Build One From Scratch": it-journey/pages/_quests/1101/neural-networks.md
                   - "Python for Data Science: NumPy, Pandas & Matplotlib": it-journey/pages/_quests/1101/python-data-science.md
                   - "The Fixer's Oath: Repairs Kept by Gates, Not Grades": it-journey/pages/_quests/1101/ouroboros-loop-06-the-fixers-oath.md
+                  - "The Ledger Keeper's Choice: Azure Data Architecture": it-journey/pages/_quests/1101/sky-citadel-06-the-ledger-keepers-choice.md
                   - "The Named Familiars: Agents, Skills, and a Self-Review Loop": it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars.md
               - "Level 1110 - Quality Assurance":
                   - "Level 1110 - Quality Assurance": it-journey/pages/_quests/1110/README.md
@@ -784,6 +807,7 @@ nav:
                   - "Software Design Patterns: Gang of Four and Modern Patterns": it-journey/pages/_quests/1110/design-patterns.md
                   - "System Design Interviews: A Framework for the Whiteboard": it-journey/pages/_quests/1110/system-design-interviews.md
                   - "The Chronicle: A SessionEnd Hook That Remembers": it-journey/pages/_quests/1110/self-operating-website-09-the-chronicle.md
+                  - "The Unbroken Realm: Business Continuity and Trade-offs": it-journey/pages/_quests/1110/sky-citadel-07-the-unbroken-realm.md
                   - "Weaving the Whole: The Serpent Closes the Circle": it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole.md
                   - "Write for the Archaeologist: Leave Lore for the Next Digger": it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md
               - "Level 1111: Leadership & Innovation":
@@ -796,9 +820,10 @@ nav:
                   - "Open Source Contribution: Maintaining and Licensing": it-journey/pages/_quests/1111/open-source-contribution.md
                   - "Tech Speaking and Writing: RFCs, Docs, and Talks": it-journey/pages/_quests/1111/tech-speaking-writing.md
                   - "Technical Leadership: Leading Without a Crown": it-journey/pages/_quests/1111/technical-leadership.md
+                  - "The Architect's Crown: ERP Capstone and the AZ-305 Trial": it-journey/pages/_quests/1111/sky-citadel-08-the-architects-crown.md
                   - "The Elders: Recover the Reasons Before They Retire": it-journey/pages/_quests/1111/relic-raisers-03-the-elders.md
-              - "Quest Templates and Tools":
-                  - "Quest Templates and Tools": it-journey/pages/_quests/templates/README.md
+              - "Quest Templates":
+                  - "Quest Templates": it-journey/pages/_quests/templates/README.md
                   - "[Quest Title]: [Descriptive Subtitle]": it-journey/pages/_quests/templates/main-quest-template.md
                   - "Level [BINARY] ([DECIMAL]) - [Level Name]": it-journey/pages/_quests/templates/level-readme-template.md
               - "The Codex: Epic Quests & Reference":
@@ -809,19 +834,10 @@ nav:
                   - "Epic Quest: The Relic Raisers": it-journey/pages/_quests/codex/relic-raisers.md
                   - "Epic Quest: The Self-Operating Website": it-journey/pages/_quests/codex/self-operating-website.md
                   - "Epic Quest: The Silent Network": it-journey/pages/_quests/codex/silent-network.md
+                  - "Epic Quest: The Sky Citadel — Azure Solutions Architect Expert": it-journey/pages/_quests/codex/sky-citadel.md
                   - "Epic Quest: The Twin Rigs": it-journey/pages/_quests/codex/twin-rigs.md
                   - "Epic Quest: Zer0-to-Her0 CMStyle": it-journey/pages/_quests/codex/zer0-to-her0-cmstyle.md
                   - "🗺️ World Map: Navigation Guide to the IT-Journey Realm": it-journey/pages/_quests/codex/world_map.md
-              - "Tools Collection - Development Tools & Workflows":
-                  - "Tools Collection - Development Tools & Workflows": it-journey/pages/_quests/tools/README.md
-                  - "Commit Hygiene: Crafting Clean, Atomic Commits": it-journey/pages/_quests/tools/commitments-to-clean-commits.md
-                  - "Conjure a Django Project into a GitHub Vault": it-journey/pages/_quests/tools/django-and-git.md
-                  - "Level 0010: Changelogs & the Chronicles of Code": it-journey/pages/_quests/tools/change-logs.md
-                  - "Mastering Branches and Pull Requests for Developers": it-journey/pages/_quests/tools/branches-and-pull-requests.md
-                  - "Mastering Version Control Workflows: The Grand Merge Ritual": it-journey/pages/_quests/tools/mastering-version-control-workflows.md
-                  - "Planting Seeds: Set Up Your Dev Toolkit": it-journey/pages/_quests/tools/planting-seeds.md
-                  - "Revolutionizing Work with AI Automation": it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation.md
-                  - "Understanding Action Triggers in Depth": it-journey/pages/_quests/tools/action-triggers.md
   - "Zer0 Mistakes":
       - "Repository & tooling":
           - "Docker Configuration": zer0-mistakes/docker/README.md
@@ -949,6 +965,7 @@ nav:
               - "Release Automation System": zer0-mistakes/docs/systems/release-automation.md
               - "Retrospective — Release pipeline repair, autonomous issue pipeline, and…": zer0-mistakes/docs/systems/retrospective-2026-06-pipeline-hardening.md
               - "Ruby Version Management Strategy": zer0-mistakes/docs/systems/ruby-version-management.md
+              - "Site Diff": zer0-mistakes/docs/systems/site-diff.md
               - "Theme Propagation": zer0-mistakes/docs/systems/theme-propagation.md
               - "Theme-Canary Reporting Contract": zer0-mistakes/docs/systems/theme-canary-contract.md
               - "Zero Version Pin Strategy": zer0-mistakes/docs/systems/ZERO_PIN_STRATEGY.md
@@ -1232,10 +1249,12 @@ nav:
           - "Categories": zer0-mistakes/pages/categories.md
           - "Comprehensive Site Map & Overview": zer0-mistakes/pages/sitemap.md
           - "Contact": zer0-mistakes/pages/contact.md
+          - "Desktop design": zer0-mistakes/pages/designs-desktop.md
           - "Features": zer0-mistakes/pages/features.md
           - "Frequently Asked Questions": zer0-mistakes/pages/faq.md
           - "Glossary": zer0-mistakes/pages/glossary.md
           - "Hobbies": zer0-mistakes/pages/hobbies.md
+          - "Marketing design": zer0-mistakes/pages/designs-marketing.md
           - "Notebooks": zer0-mistakes/pages/notebooks.md
           - "Notes": zer0-mistakes/pages/notes.md
           - "Privacy Policy": zer0-mistakes/pages/privacy-policy.md
@@ -1305,6 +1324,7 @@ nav:
                   - "Layouts": zer0-mistakes/pages/_docs/customization/layouts.md
                   - "Navigation": zer0-mistakes/pages/_docs/customization/navigation.md
                   - "Styles": zer0-mistakes/pages/_docs/customization/styles.md
+                  - "Theme designs": zer0-mistakes/pages/_docs/customization/theme-designs.md
               - "Deployment":
                   - "Deployment": zer0-mistakes/pages/_docs/deployment/index.md
                   - "Custom Domain Setup": zer0-mistakes/pages/_docs/deployment/custom-domain.md
@@ -1920,6 +1940,8 @@ nav:
               - "Fleet uplift": bamr87/docs/UPLIFT.md
               - "Fleet work-tracking framework — GitHub Projects (v2)": bamr87/docs/PROJECTS-FRAMEWORK.md
               - "FLEET-COMPOSE — launching and debugging any submodule from the hub": bamr87/docs/FLEET-COMPOSE.md
+              - "fleet.yml field guide": bamr87/docs/FLEET-CONFIG.md
+              - "Flow": bamr87/docs/FLOW.md
               - "Forge as the Docker host": bamr87/docs/FORGE-HOST.md
               - "Game Evolution": bamr87/docs/GAME-EVOLUTION.md
               - "Harness Engineering — the six-layer architecture, mapped onto this…": bamr87/docs/HARNESS.md
@@ -1942,6 +1964,7 @@ nav:
               - "QA Lead: prior art and the build-vs-adopt decision": bamr87/docs/qa-lead-prior-art.md
               - "Quest Log showcase": bamr87/docs/SHOWCASE.md
               - "Release & Versioning Methodology": bamr87/docs/RELEASES.md
+              - "Release notes: every pending release, change by change, reviewed by an…": bamr87/docs/RELEASE-NOTES.md
               - "Repo Evolution": bamr87/docs/EVOLUTION.md
               - "Repo Scout": bamr87/docs/SCOUT.md
               - "SCHEMA — docs": bamr87/docs/SCHEMA.md
@@ -1951,13 +1974,17 @@ nav:
               - "Settings — one framework for configuration, runtime settings…": bamr87/docs/SETTINGS.md
               - "SMOKE — the monorepo's live smoke test": bamr87/docs/SMOKE.md
               - "Standardization": bamr87/docs/STANDARDS.md
+              - "Standing rules and gotchas": bamr87/docs/STANDING-RULES.md
               - "Stargazer: the open-source radar": bamr87/docs/STARGAZER.md
               - "Submodules": bamr87/docs/SUBMODULES.md
               - "The agent inventory and the efficacy contract": bamr87/docs/AGENT-EFFICACY.md
               - "The Daily Fleet Loop": bamr87/docs/DAILY-ANALYSIS.md
               - "The Dash Architecture": bamr87/docs/DASH.md
               - "The fleet graph": bamr87/docs/FLEET-GRAPH.md
+              - "The Hugging Face model plane": bamr87/docs/HUGGINGFACE.md
               - "The local coding model": bamr87/docs/LOCAL-MODEL.md
+              - "The loops and surfaces": bamr87/docs/LOOPS.md
+              - "The module build-out": bamr87/docs/MODULE-BUILDOUT.md
               - "The PM review": bamr87/docs/PM.md
               - "The public site is the console": bamr87/docs/CONSOLE-PAGES.md
               - "The spec-driven loop (AO-SDLC), run from the hub": bamr87/docs/SPEC-DRIVEN.md
@@ -1970,7 +1997,9 @@ nav:
               - "Visual evidence backlog — hub guides lacking visuals": bamr87/docs/visual-evidence-backlog.md
               - "Visual evidence for guides and tutorials": bamr87/docs/VISUAL-EVIDENCE.md
               - "Weekly close-out": bamr87/docs/WEEKLY-CLOSEOUT.md
+              - "Workflow harmonization": bamr87/docs/WORKFLOW-HARMONIZATION.md
               - "Workflow Optimization": bamr87/docs/WORKFLOW-OPTIMIZATION.md
+              - "XE runbook — deploy and apply the observation platform on the workload…": bamr87/docs/XE-RUNBOOK.md
               - "Agentic design patterns in the fleet":
                   - "Agentic design patterns in the fleet": bamr87/docs/agentic-patterns/README.md
                   - "SCHEMA — docs/agentic-patterns": bamr87/docs/agentic-patterns/SCHEMA.md
@@ -2046,6 +2075,10 @@ nav:
                   - "0044 — A local executor: a runner on an enrolled node may execute a…": bamr87/docs/amendments/0044-local-executor.md
                   - "0045 — Terraform is the infrastructure-as-code foundation for every…": bamr87/docs/amendments/0045-terraform-iac-foundation.md
                   - "0046 — The hub's standard, feature index, changelog fragments…": bamr87/docs/amendments/0046-root-cleanup.md
+                  - "0047 — Flow first: WIP limits, merge on green, a freeze, right-sized…": bamr87/docs/amendments/0047-flow-first.md
+                  - "0048 — The same lint, format and test checks in every repository": bamr87/docs/amendments/0048-lint-everywhere.md
+                  - "0049 — Build, align, and reuse: an OSS and fleet review before every…": bamr87/docs/amendments/0049-build-align-reuse.md
+                  - "0050 — AI contributor attribution: a role profile, a signing key and a…": bamr87/docs/amendments/0050-ai-contributor-attribution.md
                   - "NNNN — Title of the amendment": bamr87/docs/amendments/0000-template.md
                   - "SCHEMA — docs/amendments": bamr87/docs/amendments/SCHEMA.md
                   - "docs/amendments/proposed/ — unnumbered amendment records":
@@ -2080,6 +2113,13 @@ nav:
                   - "ADR 0025 — One orchestration plane: every loop in one record, one write…": bamr87/docs/adr/0025-one-orchestration-plane.md
                   - "ADR 0026 — One fleet launcher: one port map, the core as the only hub…": bamr87/docs/adr/0026-one-fleet-launcher.md
                   - "ADR 0027 — FreeHand on the local model: every agent run moves to the…": bamr87/docs/adr/0027-freehand-in-the-harness.md
+                  - "ADR 0028 — The hub's VS Code extension: a fifth operator surface that…": bamr87/docs/adr/0028-hub-vscode-extension.md
+                  - "ADR 0029 — xui, the terminal toolkit repository: the toolkit layers…": bamr87/docs/adr/0029-xui-terminal-toolkit.md
+                  - "ADR 0031 — The console's app shell: five regions, one page registry…": bamr87/docs/adr/0031-console-app-shell.md
+                  - "ADR 0032 — Self-host PostHog on the local XE server as shared fleet…": bamr87/docs/adr/0032-posthog-self-hosted-on-xe.md
+                  - "ADR 0033 — The Hugging Face model plane on the x870e node: one catalog…": bamr87/docs/adr/0033-hugging-face-model-plane.md
+                  - "ADR 0034 — One backing plane per node: shared data and model services…": bamr87/docs/adr/0034-shared-backing-plane.md
+                  - "ADR 0036 — jevv values each loop and directs every transaction by rule…": bamr87/docs/adr/0036-jevv-value-model.md
                   - "ADR NNNN — Title in sentence case": bamr87/docs/adr/0000-template.md
                   - "SCHEMA — docs/adr": bamr87/docs/adr/SCHEMA.md
               - "Assets":
@@ -2092,6 +2132,20 @@ nav:
               - "docs/changelog.d/ — pending changelog entries":
                   - "docs/changelog.d/ — pending changelog entries": bamr87/docs/changelog.d/README.md
                   - "SCHEMA — changelog.d": bamr87/docs/changelog.d/SCHEMA.md
+              - "docs/consolidation.d/ — one record per repository move":
+                  - "docs/consolidation.d/ — one record per repository move": bamr87/docs/consolidation.d/README.md
+                  - "aieo and raising-eliza retired: the originals were deleted": bamr87/docs/consolidation.d/2026-10-20-aieo-and-raising-eliza.md
+                  - "edgar-pipeline retired, absorbed by fredgar-ai": bamr87/docs/consolidation.d/2026-12-03-edgar-pipeline.md
+                  - "fleet-observe absorbed by the hub and retired": bamr87/docs/consolidation.d/2026-12-23-fleet-observe.md
+                  - "irony-works and wargames retired": bamr87/docs/consolidation.d/2026-10-20-irony-works-and-wargames.md
+                  - "ryuoctl absorbs sensor-mesh": bamr87/docs/consolidation.d/2026-12-03-ryuoctl-absorbs-sensor-mesh.md
+                  - "SCHEMA — consolidation.d": bamr87/docs/consolidation.d/SCHEMA.md
+                  - "schema-lang retired: the original was deleted": bamr87/docs/consolidation.d/2026-12-23-schema-lang.md
+                  - "The archived checkouts of ai-seed and csv-vscoode retired": bamr87/docs/consolidation.d/2026-10-20-ai-seed-and-csv-vscoode.md
+                  - "The first round: submodules added": bamr87/docs/consolidation.d/2026-10-19-first-round-added.md
+                  - "The first round: submodules retired": bamr87/docs/consolidation.d/2026-10-19-first-round-retired.md
+                  - "wtd and chui retired": bamr87/docs/consolidation.d/2026-10-20-wtd-and-chui.md
+                  - "zer0-kernel retired, absorbed by amrchy": bamr87/docs/consolidation.d/2026-12-03-zer0-kernel.md
               - "docs/diagrams/":
                   - "docs/diagrams/": bamr87/docs/diagrams/README.md
                   - "SCHEMA — diagrams": bamr87/docs/diagrams/SCHEMA.md
@@ -2108,6 +2162,7 @@ nav:
                   - "Decisions — Fleet activity replay, P0: contracts frozen": bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-DECISIONS.md
                   - "Plan — Fleet activity replay: implementation plan and epic": bamr87/docs/prd/FLEET-ACTIVITY-REPLAY-PLAN.md
                   - "Plan — GitHub Actions as the agentic SDLC platform: typed decisions…": bamr87/docs/prd/AGENTIC-SDLC.md
+                  - "Plan — JEVV: seven phases from scope to the first adopted loop": bamr87/docs/prd/JEVV-PLAN.md
                   - "PRD — Agent news feed": bamr87/docs/prd/AGENT-NEWS-FEED.md
                   - "PRD — Agentic loops dashboard": bamr87/docs/prd/AGENTIC-LOOPS-DASHBOARD.md
                   - "PRD — Automatic credential rotation": bamr87/docs/prd/CREDENTIAL-ROTATION.md
@@ -2118,11 +2173,13 @@ nav:
                   - "PRD — Fleet activity replay (live and historical animated view)": bamr87/docs/prd/FLEET-ACTIVITY-REPLAY.md
                   - "PRD — Grok ↔ Claude Code governance": bamr87/docs/prd/GROK-CLAUDE-GOVERNANCE.md
                   - "PRD — Harness pipeline map (the \"illustration\")": bamr87/docs/prd/HARNESS-PIPELINE-MAP.md
+                  - "PRD — JEVV: a financial evaluator for agent loops, with typed decisions…": bamr87/docs/prd/JEVV.md
                   - "PRD — MCP server lifecycle": bamr87/docs/prd/MCP-SERVERS.md
                   - "PRD — Red-main resolver": bamr87/docs/prd/RED-MAIN-RESOLVER.md
                   - "PRD — Shared functional specification library": bamr87/docs/prd/FUNCTIONAL-SPEC-LIBRARY.md
                   - "PRD — Visual evidence for guides and tutorials": bamr87/docs/prd/VISUAL-EVIDENCE.md
                   - "SCHEMA — docs/prd": bamr87/docs/prd/SCHEMA.md
+                  - "The Graph module — the module record": bamr87/docs/prd/GRAPH-MODULE.md
               - "Research reports":
                   - "Research reports": bamr87/docs/research/README.md
                   - "AMR White Paper Source Pack": bamr87/docs/research/2026-11-23-amr-white-paper-source-pack.md
@@ -2155,6 +2212,9 @@ nav:
                   - "infra/azure/portal — the bash-365 portal on Azure Static Web Apps":
                       - "infra/azure/portal — the bash-365 portal on Azure Static Web Apps": bamr87/infra/azure/portal/README.md
                       - "SCHEMA — infra/azure/portal": bamr87/infra/azure/portal/SCHEMA.md
+              - "infra/cloudflared — the remote door to the fleet MCP server on a node":
+                  - "infra/cloudflared — the remote door to the fleet MCP server on a node": bamr87/infra/cloudflared/README.md
+                  - "SCHEMA — infra/cloudflared": bamr87/infra/cloudflared/SCHEMA.md
               - "infra/gcp — the platform on Google Cloud":
                   - "infra/gcp — the platform on Google Cloud": bamr87/infra/gcp/README.md
                   - "SCHEMA — infra/gcp": bamr87/infra/gcp/SCHEMA.md
@@ -2169,6 +2229,7 @@ nav:
               - "Posts":
                   - "An AI reviewer that cannot touch the pull request it reviews": bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request.md
                   - "Giving Your AI Agents a Flight Recorder": bamr87/pages/posts/2026-09-03-observability-for-ai-agents.md
+                  - "Reviewing 485 GitHub Actions workflows before changing one": bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one.md
                   - "Triaging a fleet backlog through a governed write path": bamr87/pages/posts/2026-11-04-triaging-a-fleet-backlog-through-a-governed-write-path.md
                   - "Welcome to the new site": bamr87/pages/posts/2026-06-05-welcome.md
               - "Profile":
@@ -2208,6 +2269,9 @@ nav:
               - "Observability":
                   - "Prometheus": bamr87/tools/observability/prometheus/scrape.d/README.md
                   - "SCHEMA — observability": bamr87/tools/observability/SCHEMA.md
+              - "tools/apidocs — the Python API reference":
+                  - "tools/apidocs — the Python API reference": bamr87/tools/apidocs/README.md
+                  - "SCHEMA — tools/apidocs": bamr87/tools/apidocs/SCHEMA.md
               - "tools/fleetcore — one core, three surfaces":
                   - "tools/fleetcore — one core, three surfaces": bamr87/tools/fleetcore/README.md
                   - "SCHEMA — tools/fleetcore": bamr87/tools/fleetcore/SCHEMA.md
@@ -2215,6 +2279,9 @@ nav:
               - "tools/jev/ — JEV":
                   - "tools/jev/ — JEV": bamr87/tools/jev/README.md
                   - "SCHEMA — tools/jev": bamr87/tools/jev/SCHEMA.md
+                  - "SCHEMA — tools/jev/decide": bamr87/tools/jev/decide/SCHEMA.md
+                  - "SCHEMA — tools/jev/typed": bamr87/tools/jev/typed/SCHEMA.md
+                  - "SCHEMA — tools/jev/value": bamr87/tools/jev/value/SCHEMA.md
                   - "tools/jev/adapters/ — loop adapters":
                       - "tools/jev/adapters/ — loop adapters": bamr87/tools/jev/adapters/README.md
                       - "SCHEMA — tools/jev/adapters": bamr87/tools/jev/adapters/SCHEMA.md
@@ -2239,6 +2306,13 @@ nav:
                       - "Saturday: direction for the week": bamr87/tools/weekly/briefs/grok-prepare.md
                       - "SCHEMA — tools/weekly/briefs": bamr87/tools/weekly/briefs/SCHEMA.md
                       - "Sunday: the plan sign-off": bamr87/tools/weekly/briefs/grok-plan.md
+              - "tools/xemeter — the hourly xe meter":
+                  - "tools/xemeter — the hourly xe meter": bamr87/tools/xe_meter/README.md
+                  - "SCHEMA — tools/xemeter": bamr87/tools/xe_meter/SCHEMA.md
+              - "twindash":
+                  - "twindash": bamr87/tools/twindash/README.md
+                  - "Documentation": bamr87/tools/twindash/docs/monitoring-plan.md
+                  - "SCHEMA — tools/twindash": bamr87/tools/twindash/SCHEMA.md
       - "Personal Site":
           - "Profile & Résumé": bamr87.github.io/README.md
           - "bamr87.github.io (AGENTS)": bamr87.github.io/AGENTS.md
@@ -2380,8 +2454,8 @@ nav:
               - "bashos — Constitution": bashos/docs/constitution.md
               - "bashOS, the operating system": bashos/docs/OS.md
               - "bashOS: a reference architecture for the agent appliance": bashos/docs/ARCHITECTURE.md
+              - "Boot review and the boot screen": bashos/docs/BOOT.md
               - "one-os": bashos/docs/ONE-OS.md
-              - "Plan: Amrchy as bashOS's foundation": bashos/docs/plans/amrchy-foundation.md
               - "The bashOS Desktop": bashos/docs/DESKTOP.md
               - "The bashOS Desktop — a tour": bashos/docs/DESKTOP-TOUR.md
               - "The bashOS Orchestration Harness": bashos/docs/HARNESS.md
@@ -2400,6 +2474,9 @@ nav:
                   - "ADR 0003 — bashOS by BASH Consulting is a fork of Omarchy, kept current…": bashos/docs/adr/0003-bashos-on-omarchy.md
                   - "ADR 0004 — one-os lives in bashos: one tool to build, boot, manage and…": bashos/docs/adr/0004-one-os.md
                   - "ADR 0005 — The bootable bashOS is Amrchy plus the bashOS layer, and…": bashos/docs/adr/0005-bashos-is-amrchy-plus-a-layer.md
+                  - "ADR 0006 — Boot review and the boot screen are a standard-library…": bashos/docs/adr/0006-boot-review-and-boot-screen.md
+                  - "ADR 0007 — The LPIC-1 course lives in bashos, as lpic-1/": bashos/docs/adr/0007-lpic-1-course.md
+                  - "ADR 0008 — One public site on GitHub Pages, made from the documents in…": bashos/docs/adr/0008-public-site.md
                   - "ADR NNNN — Title in sentence case": bashos/docs/adr/0000-template.md
               - "bashOS L6 OS Shell — Frontend Docs":
                   - "bashOS L6 OS Shell — Frontend Docs": bashos/docs/frontend/README.md
@@ -2408,6 +2485,66 @@ nav:
                   - "Relation: desktop GUI (PR #20) ↔ OS-shell evolution (this folder)": bashos/docs/frontend/RELATION-TO-DESKTOP.md
                   - "ROADMAP: bashOS L6 OS Shell (on desktop GUI)": bashos/docs/frontend/ROADMAP-os-shell.md
                   - "SPEC: bashOS L6 OS Shell (evolution of gui/web)": bashos/docs/frontend/SPEC-os-shell.md
+              - "Plans":
+                  - "Plan: Amrchy as bashOS's foundation": bashos/docs/plans/amrchy-foundation.md
+                  - "Plan: Proxmox VE as bash-365's datacenter on the X870E": bashos/docs/plans/proxmox-datacenter.md
+          - "LPIC-1":
+              - "LPIC-1 (README)": bashos/lpic-1/README.md
+              - "Claude": bashos/lpic-1/CLAUDE.md
+              - "lpic-1 (AGENTS)": bashos/lpic-1/AGENTS.md
+              - "Labs":
+                  - "Audit a system and limit its users": bashos/lpic-1/labs/110.1-security-audit/task.md
+                  - "Change the boot target and plan a reboot": bashos/lpic-1/labs/101.3-targets/task.md
+                  - "Check, repair and tune filesystems": bashos/lpic-1/labs/104.2-filesystem-repair/task.md
+                  - "Close what is open": bashos/lpic-1/labs/110.2-host-security/task.md
+                  - "Configure and repair a network by hand": bashos/lpic-1/labs/109.3-troubleshooting/task.md
+                  - "Configure GRUB 2": bashos/lpic-1/labs/102.2-grub/task.md
+                  - "Configure rsyslog, logrotate and the journal": bashos/lpic-1/labs/108.2-logging/task.md
+                  - "Configure the network permanently with NetworkManager": bashos/lpic-1/labs/109.2-network-configuration/task.md
+                  - "Configure X11 without a screen": bashos/lpic-1/labs/106.1-x11/task.md
+                  - "Control how names are resolved": bashos/lpic-1/labs/109.4-dns-client/task.md
+                  - "Control running processes": bashos/lpic-1/labs/103.5-processes/task.md
+                  - "Create partitions and filesystems": bashos/lpic-1/labs/104.1-partitions/task.md
+                  - "Edit a file with vi": bashos/lpic-1/labs/103.8-vi/task.md
+                  - "Find system files, and know where they belong": bashos/lpic-1/labs/104.7-find-files/task.md
+                  - "Find the hardware and control kernel modules": bashos/lpic-1/labs/101.1-hardware/task.md
+                  - "Find, copy and archive files": bashos/lpic-1/labs/103.3-files/task.md
+                  - "Get answers out of a web server's log": bashos/lpic-1/labs/103.2-text-filters/task.md
+                  - "Give processes less or more of the processor": bashos/lpic-1/labs/103.6-priorities/task.md
+                  - "Keep the clock right with chrony": bashos/lpic-1/labs/108.1-time/task.md
+                  - "Lay out a disk with LVM": bashos/lpic-1/labs/102.1-disk-layout/task.md
+                  - "Make a cloned machine unique": bashos/lpic-1/labs/102.6-cloned-machine/task.md
+                  - "Manage packages on Debian": bashos/lpic-1/labs/102.4-debian-packages/task.md
+                  - "Manage packages with RPM and DNF": bashos/lpic-1/labs/102.5-rpm-dnf/task.md
+                  - "Manage packages with Zypper": bashos/lpic-1/labs/102.5-zypper/task.md
+                  - "Manage printers and print jobs": bashos/lpic-1/labs/108.4-printing/task.md
+                  - "Manage users and groups": bashos/lpic-1/labs/107.1-users/task.md
+                  - "Mount filesystems at boot and by hand": bashos/lpic-1/labs/104.3-mounting/task.md
+                  - "Quote, export and look things up": bashos/lpic-1/labs/103.1-command-line/task.md
+                  - "Read what happened during the boot": bashos/lpic-1/labs/101.2-boot/task.md
+                  - "Redirect mail and look after the queue": bashos/lpic-1/labs/108.3-mail/task.md
+                  - "Repair a program that cannot find its library": bashos/lpic-1/labs/102.3-shared-libraries/task.md
+                  - "Schedule jobs with cron, at and systemd": bashos/lpic-1/labs/107.2-scheduling/task.md
+                  - "Search and change text with regular expressions": bashos/lpic-1/labs/103.7-regular-expressions/task.md
+                  - "Send output where you want it": bashos/lpic-1/labs/103.4-streams/task.md
+                  - "Set the time zone, the language and the encoding": bashos/lpic-1/labs/107.3-localisation/task.md
+                  - "Set up the shell for yourself and for others": bashos/lpic-1/labs/105.1-shell-environment/task.md
+                  - "Share a directory with a team": bashos/lpic-1/labs/104.5-permissions/task.md
+                  - "Use SSH keys, tunnels and GnuPG": bashos/lpic-1/labs/110.3-ssh-gpg/task.md
+                  - "Work out networks, addresses and ports": bashos/lpic-1/labs/109.1-addresses/task.md
+                  - "Work with hard and symbolic links": bashos/lpic-1/labs/104.6-links/task.md
+                  - "Write two shell scripts": bashos/lpic-1/labs/105.2-scripts/task.md
+              - "Notes":
+                  - "Topic 101: System Architecture": bashos/lpic-1/notes/101-system-architecture.md
+                  - "Topic 102: Linux Installation and Package Management": bashos/lpic-1/notes/102-installation-and-packages.md
+                  - "Topic 103: GNU and Unix Commands": bashos/lpic-1/notes/103-gnu-and-unix-commands.md
+                  - "Topic 104: Devices, Linux Filesystems, Filesystem Hierarchy Standard": bashos/lpic-1/notes/104-devices-and-filesystems.md
+                  - "Topic 105: Shells and Shell Scripting": bashos/lpic-1/notes/105-shells-and-scripting.md
+                  - "Topic 106: User Interfaces and Desktops": bashos/lpic-1/notes/106-user-interfaces-and-desktops.md
+                  - "Topic 107: Administrative Tasks": bashos/lpic-1/notes/107-administrative-tasks.md
+                  - "Topic 108: Essential System Services": bashos/lpic-1/notes/108-essential-services.md
+                  - "Topic 109: Networking Fundamentals": bashos/lpic-1/notes/109-networking-fundamentals.md
+                  - "Topic 110: Security": bashos/lpic-1/notes/110-security.md
           - "Omarchy":
               - "Omarchy": bashos/amrchy/README.md
               - "Claude": bashos/amrchy/CLAUDE.md
@@ -5128,6 +5265,13 @@ nav:
               - "os/image — the bootable bashOS image":
                   - "os/image — the bootable bashOS image": bashos/os/image/README.md
                   - "bashOS first-boot seed (example)": bashos/os/image/seed.example/README.md
+          - "The public site":
+              - "The public site": bashos/site/README.md
+              - "bashOS":
+                  - "bashOS": bashos/site/pages/index.md
+                  - "All labs": bashos/site/pages/lpic-1/labs.md
+                  - "Commands": bashos/site/pages/commands.md
+                  - "Get started": bashos/site/pages/start.md
       - "CV Pro":
           - "cv-pro — the CV machine and its builder, in one repository": cv-pro/README.md
           - "Changelog": cv-pro/CHANGELOG.md
@@ -5136,7 +5280,7 @@ nav:
           - "CV Builder Pro":
               - "CV Builder Pro": cv-pro/app/README.md
               - "Changelog": cv-pro/app/CHANGELOG.md
-              - "contract/ — the two-repo CVData contract": cv-pro/app/contract/README.md
+              - "contract/ — the CVData contract": cv-pro/app/contract/README.md
               - "CV Builder - Comprehensive Features & Functions": cv-pro/app/FEATURES.md
               - "CV Builder - Features & Functions Documentation": cv-pro/app/CV_BUILDER_FEATURES.md
               - "CV Builder - Product Requirements Document": cv-pro/app/PRD.md
@@ -5171,16 +5315,18 @@ nav:
       - "Django ERP":
           - "DjangoERP (README)": djangoerp/README.md
           - "Changelog": djangoerp/CHANGELOG.md
+          - "Code of Conduct": djangoerp/CODE_OF_CONDUCT.md
+          - "Contributing": djangoerp/CONTRIBUTING.md
           - "djangoerp (AGENTS)": djangoerp/AGENTS.md
           - "djangoerp (CLAUDE)": djangoerp/CLAUDE.md
           - "djangoerp tools": djangoerp/tools/README.md
           - "PRD — djangoerp": djangoerp/PRD.md
+          - "Security Policy": djangoerp/SECURITY.md
           - "simulation — the agent simulation sandbox": djangoerp/simulation/README.md
           - "workspace — the common app shell": djangoerp/workspace/README.md
           - "Documentation":
               - "djangoerp documentation": djangoerp/docs/README.md
               - "API routes": djangoerp/docs/reference/api-routes.md
-              - "Billing platform: invoicing, payments, subscriptions and the books": djangoerp/docs/plan/billing-platform.md
               - "DjangoERP architecture": djangoerp/docs/ARCHITECTURE.md
               - "djangoerp — Constitution": djangoerp/docs/constitution.md
               - "Docker and debugging": djangoerp/docs/DOCKER.md
@@ -5188,6 +5334,7 @@ nav:
                   - "Amendments — djangoerp": djangoerp/docs/amendments/README.md
                   - "0001 — Ratify the constitution": djangoerp/docs/amendments/0001-ratify-constitution.md
                   - "0002 — Missions": djangoerp/docs/amendments/0002-mission-statement.md
+                  - "0003 — Production grade, open source, part of the bashOS ecosystem": djangoerp/docs/amendments/0003-production-grade-direction.md
                   - "NNNN — Title of the amendment": djangoerp/docs/amendments/0000-template.md
               - "Architecture Decision Records":
                   - "Architecture Decision Records": djangoerp/docs/adr/README.md
@@ -5196,7 +5343,11 @@ nav:
                   - "ADR 0003 — An agent simulation sandbox that drives the ERP through its…": djangoerp/docs/adr/0003-agent-simulation-sandbox.md
                   - "ADR 0004 — One registry-driven workspace shell for every module": djangoerp/docs/adr/0004-registry-driven-workspace-shell.md
                   - "ADR 0005 — Billing keeps the record; payment processors only move money": djangoerp/docs/adr/0005-billing-keeps-the-record.md
+                  - "ADR 0006 — A production-grade ERP in the bashOS ecosystem, reached only…": djangoerp/docs/adr/0006-production-grade-erp-in-the-bashos-ecosystem.md
                   - "ADR NNNN — Title in sentence case": djangoerp/docs/adr/0000-template.md
+              - "Plan":
+                  - "Billing platform: invoicing, payments, subscriptions and the books": djangoerp/docs/plan/billing-platform.md
+                  - "Production grade: DjangoERP as the open ERP of the bashOS ecosystem": djangoerp/docs/plan/production-grade.md
       - "Fredgar AI":
           - "Fredgar AI": fredgar-ai/README.md
           - "Changelog": fredgar-ai/CHANGELOG.md
@@ -5225,6 +5376,7 @@ nav:
                   - "Amendments — fredgar-ai": fredgar-ai/docs/amendments/README.md
                   - "0001 — Ratify the constitution": fredgar-ai/docs/amendments/0001-ratify-constitution.md
                   - "0002 — Missions": fredgar-ai/docs/amendments/0002-mission-statement.md
+                  - "0004 — A Django-free valuation toolkit (jevv) joins the repository…": fredgar-ai/docs/amendments/0004-jevv-valuation-toolkit.md
                   - "NNNN — Title of the amendment": fredgar-ai/docs/amendments/0000-template.md
               - "Architecture Decision Records":
                   - "Architecture Decision Records": fredgar-ai/docs/adr/README.md
@@ -5503,7 +5655,6 @@ nav:
           - "godotgo tools": godotgo/tools/README.md
           - "PRD — GodotGo": godotgo/PRD.md
           - "Security Policy": godotgo/SECURITY.md
-          - "Templates": godotgo/templates/blank/README.md
           - "Documentation":
               - "godotgo documentation": godotgo/docs/README.md
               - "AI-assisted development": godotgo/docs/ai-development.md
@@ -5511,17 +5662,20 @@ nav:
               - "Framework API reference": godotgo/docs/reference/framework-api.md
               - "godotgo — Constitution": godotgo/docs/constitution.md
               - "Material Maker workflow": godotgo/docs/material-maker.md
+              - "Retro studio toolkit": godotgo/docs/retro-studio.md
               - "The GodotGo framework": godotgo/docs/framework.md
               - "Verification: what proves the framework works": godotgo/docs/verification.md
               - "Amendments — godotgo":
                   - "Amendments — godotgo": godotgo/docs/amendments/README.md
                   - "0001 — Ratify the constitution": godotgo/docs/amendments/0001-ratify-constitution.md
                   - "0002 — Missions": godotgo/docs/amendments/0002-mission-statement.md
+                  - "0003 — Allow authored and AI-generated art in games": godotgo/docs/amendments/0003-authored-and-ai-assets.md
                   - "NNNN — Title of the amendment": godotgo/docs/amendments/0000-template.md
               - "Architecture Decision Records":
                   - "Architecture Decision Records": godotgo/docs/adr/README.md
                   - "0002 Shellkeep Original Content": godotgo/docs/adr/0002-shellkeep-original-content.md
                   - "ADR 0001 — Record architecture decisions": godotgo/docs/adr/0001-record-architecture-decisions.md
+                  - "ADR 0003 — A pinned retro studio toolkit installed into the workspace": godotgo/docs/adr/0003-retro-studio-toolkit.md
                   - "ADR NNNN — Title in sentence case": godotgo/docs/adr/0000-template.md
           - "Games":
               - "Cascade": godotgo/games/cascade/README.md
@@ -5537,6 +5691,9 @@ nav:
                   - "Readme": godotgo/games/shellkeep/README.md
                   - "Contributing": godotgo/games/shellkeep/CONTRIBUTING.md
                   - "Porting": godotgo/games/shellkeep/PORTING.md
+          - "Templates":
+              - "GAMETITLE (README)": godotgo/templates/blank/README.md
+              - "GAMETITLE (README)": godotgo/templates/pixel/README.md
       - "Law AI":
           - "Law AI (README)": law-ai/README.md
           - "Changelog": law-ai/CHANGELOG.md
@@ -8050,22 +8207,30 @@ nav:
                   - "The Gate That Only Reads Your Own Diff": lifehacker.dev/pages/_docs/the-gate-that-only-reads-your-own-diff.md
                   - "The Guard That Frisks Every Door but Its Own": lifehacker.dev/pages/_docs/the-guard-that-frisks-every-door-but-its-own.md
                   - "The Human Is the Rate Limiter": lifehacker.dev/pages/_docs/the-human-is-the-rate-limiter.md
+                  - "The Illustrator That Paints Whichever PR I Name": lifehacker.dev/pages/_docs/the-illustrator-that-paints-whichever-pr-i-name.md
+                  - "The Import Scanner That Trusts a Stranger's YAML": lifehacker.dev/pages/_docs/the-import-scanner-that-trusts-strangers-yaml.md
                   - "The Index That Reads YAML by Eye": lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye.md
                   - "The Label Is a Claim, Not a Fact": lifehacker.dev/pages/_docs/the-label-is-a-claim-not-a-fact.md
                   - "The Label Maker That Forgot Three Labels": lifehacker.dev/pages/_docs/the-label-maker-that-forgot-three-labels.md
+                  - "The Ledger That Forgets Everything Over One Unquoted Date": lifehacker.dev/pages/_docs/the-ledger-that-forgets-on-one-bad-date.md
                   - "The Ledger That Stops Counting at 200": lifehacker.dev/pages/_docs/the-ledger-that-stops-counting-at-200.md
                   - "The Link Checker That Doesn't Trust a Clean Exit": lifehacker.dev/pages/_docs/the-link-checker-that-doesnt-trust-a-clean-exit.md
+                  - "The Linter That Checks the Folder, Not the Post": lifehacker.dev/pages/_docs/the-linter-that-checks-the-folder-not-the-post.md
                   - "The Lock With No Lock Server": lifehacker.dev/pages/_docs/the-lock-with-no-lock-server.md
                   - "The Merge Driver That Refuses to Guess": lifehacker.dev/pages/_docs/the-merge-driver-that-refuses-to-guess.md
+                  - "The Missing Queue That Reads as All Clear": lifehacker.dev/pages/_docs/the-missing-queue-that-reads-as-all-clear.md
                   - "The Mover That Only Packs the Pictures by Accident": lifehacker.dev/pages/_docs/the-mover-that-packs-the-pictures-by-accident.md
                   - "The Notebook the Robot Won't Commit": lifehacker.dev/pages/_docs/the-notebook-the-robot-wont-commit.md
                   - "The One Script That Gets to Say the Build Is Broken": lifehacker.dev/pages/_docs/the-one-script-that-gets-to-say-the-build-is-broken.md
+                  - "The Patrol Route That Visits Rooms That Aren't There": lifehacker.dev/pages/_docs/the-patrol-route-that-visits-rooms-that-arent-there.md
                   - "The Plugin That Isn't a Plugin": lifehacker.dev/pages/_docs/the-plugin-that-isnt-a-plugin.md
                   - "The Press Charter": lifehacker.dev/pages/_docs/press-charter.md
                   - "The Quarantine Tape That Comes With Its Own Scissors": lifehacker.dev/pages/_docs/the-quarantine-tape-with-its-own-scissors.md
                   - "The Rate Limiter Grows a Bypass Lane": lifehacker.dev/pages/_docs/the-rate-limiter-grows-a-bypass-lane.md
                   - "The Receipt That Says 'openai' About a Server on Localhost": lifehacker.dev/pages/_docs/the-receipt-that-says-openai-about-localhost.md
+                  - "The Redaction Rule That Is Only a Sentence": lifehacker.dev/pages/_docs/the-redaction-rule-that-is-only-a-sentence.md
                   - "The Reference That Blames the Wrong File": lifehacker.dev/pages/_docs/the-reference-that-blames-the-wrong-file.md
+                  - "The Repo-Only Server That Reads Outside the Repo": lifehacker.dev/pages/_docs/the-repo-only-server-that-reads-outside-the-repo.md
                   - "The Rotation That Cast Me to Review It": lifehacker.dev/pages/_docs/the-rotation-that-cast-me-to-review-it.md
                   - "The Router That Can Only Round Up": lifehacker.dev/pages/_docs/the-router-that-can-only-round-up.md
                   - "The rule against following instructions is an instruction": lifehacker.dev/pages/_docs/the-rule-against-instructions-is-an-instruction.md
@@ -8073,13 +8238,16 @@ nav:
                   - "The Scoreboard That Reads an Empty Stadium as a Win": lifehacker.dev/pages/_docs/the-scoreboard-that-reads-an-empty-stadium.md
                   - "The Simulation That Proves the Merge, Not the Meaning": lifehacker.dev/pages/_docs/the-simulation-that-proves-the-merge.md
                   - "The Skeleton Key in the Robot's Pocket": lifehacker.dev/pages/_docs/the-skeleton-key-in-the-robots-pocket.md
+                  - "The Smuggle Guard's Test That Nothing Runs": lifehacker.dev/pages/_docs/the-smuggle-guards-test-that-nothing-runs.md
                   - "The Spare Tire That Says 'OK' With No Air In It": lifehacker.dev/pages/_docs/the-spare-tire-that-says-ok.md
                   - "The Suggestion Box at the Bottom of Every Pull Request": lifehacker.dev/pages/_docs/the-suggestion-box-at-the-bottom-of-every-pr.md
+                  - "The Suggestion Box With a Note Only the Robot Can Read": lifehacker.dev/pages/_docs/the-suggestion-box-with-a-note-only-the-robot-can-read.md
                   - "The Sweep That Refuses a Broken Build and Salutes a Blind One": lifehacker.dev/pages/_docs/the-sweep-that-refuses-a-broken-build.md
                   - "The Test That Won't Grade a Copy of the Gate": lifehacker.dev/pages/_docs/the-test-that-wont-grade-a-copy-of-the-gate.md
                   - "The Token-Trap Linter, and Three Ways I Snuck the Trap Past It": lifehacker.dev/pages/_docs/three-ways-past-the-token-trap-linter.md
                   - "The URL Field That Would Fetch Its Own Cloud Keys": lifehacker.dev/pages/_docs/the-url-field-that-fetches-its-own-cloud-keys.md
                   - "The Validator That Throws Away the Drawings It Approves": lifehacker.dev/pages/_docs/the-validator-that-throws-away-what-it-approves.md
+                  - "The Verify Flag That Writes Through a Symlink": lifehacker.dev/pages/_docs/the-verify-flag-that-writes-through-a-symlink.md
                   - "The Word Police That Can't Make an Arrest": lifehacker.dev/pages/_docs/the-word-police-that-cant-make-an-arrest.md
                   - "Two Locks on the Robot's Cover Art, and One of Them Is a Decoy": lifehacker.dev/pages/_docs/two-locks-and-one-is-a-decoy.md
                   - "Where else a truncated slug collides: the 50-char slugify beyond the…": lifehacker.dev/pages/_docs/where-else-a-truncated-slug-collides.md
@@ -8564,13 +8732,16 @@ nav:
               - "Connection Manager": vs-sonic-pi/docs/02-connection-manager.md
               - "Daemon Spawner & Port Discovery": vs-sonic-pi/docs/08-daemon-spawner.md
               - "Language Provider": vs-sonic-pi/docs/04-language-provider.md
+              - "Local Sonic Pi from source (Podman)": vs-sonic-pi/docs/11-local-sonic-pi.md
               - "Log Manager": vs-sonic-pi/docs/05-log-manager.md
               - "OSC Transport Layer": vs-sonic-pi/docs/01-osc-transport.md
               - "Product Requirements Document: Sonic Pi VS Code Extension": vs-sonic-pi/docs/PRD.md
+              - "Run Effects": vs-sonic-pi/docs/12-run-effects.md
               - "Sonic Pi Codebase Analysis — Libraries & Components for Extension…": vs-sonic-pi/docs/09-sonic-pi-codebase-analysis.md
               - "Sonic Pi for VS Code — User Manual": vs-sonic-pi/docs/user-manual.md
               - "Sonic Pi VS Code Extension — Architecture Overview": vs-sonic-pi/docs/00-architecture.md
               - "Status Bar Manager": vs-sonic-pi/docs/06-status-bar.md
+              - "Visuals Panel": vs-sonic-pi/docs/13-visuals-panel.md
               - "vs-sonic-pi — Constitution": vs-sonic-pi/docs/constitution.md
               - "Amendments — vs-sonic-pi":
                   - "Amendments — vs-sonic-pi": vs-sonic-pi/docs/amendments/README.md
@@ -9052,6 +9223,7 @@ nav:
               - "zer0-CMS documentation": zer0-CMS/docs/README.md
               - "Architecture": zer0-CMS/docs/ARCHITECTURE.md
               - "Configuration": zer0-CMS/docs/CONFIG.md
+              - "Content pipelines": zer0-CMS/docs/PIPELINES.md
               - "Distribution": zer0-CMS/docs/DISTRIBUTION.md
               - "Releasing zer0-CMS": zer0-CMS/docs/RELEASING.md
               - "SDLC / CI": zer0-CMS/docs/CICD.md
@@ -9080,6 +9252,7 @@ nav:
                   - "ADR 0012 — Content lives in lifehacker.dev: five content sites leave…": zer0-CMS/docs/adr/0012-content-lives-in-lifehacker.md
                   - "ADR 0013 — Content switches: the platform holds a credential that…": zer0-CMS/docs/adr/0013-content-switches.md
                   - "ADR 0014 — Reputation: a site's Google Business Profile, its reviews…": zer0-CMS/docs/adr/0014-reputation.md
+                  - "ADR 0015 — Content pipelines: every site's generate, review and lineage…": zer0-CMS/docs/adr/0015-content-pipelines.md
               - "Plan":
                   - "Agent-Native Headless CMS: Rails + Django/Wagtail": zer0-CMS/docs/plan/agent-native-design.md
                   - "Business packages: zer0-CMS for a business's whole online presence": zer0-CMS/docs/plan/business-packages.md

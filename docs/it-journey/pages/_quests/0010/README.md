@@ -44,20 +44,20 @@ Level 0010 quests focus on:
 | [[it-journey/pages/_quests/0010/bash-scripting\|Mastering the Bash Incantations: Binary Level 0010 (2) Command Line Sorcery Quest]] | 🟡 Medium | 90-120 minutes | main_quest | ✅ Complete |
 | [[it-journey/pages/_quests/0010/oh-my-zsh-terminal-enchantment\|Terminal Enchantment: Oh-My-Zsh Mastery related_quests:]] | 🟡 Medium | 45-90 minutes | main_quest | 🔮 Placeholder |
 | [[it-journey/pages/_quests/0010/jekyll-mermaid-integration\|The Diagrammatic Enchantment: Jekyll-Mermaid Integration Quest]] | 🟡 Medium | 2-3 hours | main_quest | ✅ Complete |
-| [[it-journey/pages/_quests/tools/action-triggers\|Understanding Action Triggers in Depth]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/action-triggers\|Understanding Action Triggers in Depth]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
 | [Advanced Markdown: Tables, Footnotes & Extended Syntax](/quests/0010/advanced-markdown/) | 🟡 Medium | 45-60 minutes | main_quest | 🔮 Placeholder |
 | [Bootstrap Framework: Build Responsive Sites Fast](/quests/0010/bootstrap-framework/) | 🟡 Medium | 60-75 minutes | main_quest | 🔮 Placeholder |
-| [[it-journey/pages/_quests/tools/branches-and-pull-requests\|Mastering Branches and Pull Requests for Developers]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
-| [[it-journey/pages/_quests/tools/change-logs\|Change Logs]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
-| [[it-journey/pages/_quests/tools/commitments-to-clean-commits\|Commitments to clean commits]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/branches-and-pull-requests\|Mastering Branches and Pull Requests for Developers]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/change-logs\|Change Logs]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/commitments-to-clean-commits\|Commitments to clean commits]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
 | [CSS Styling Basics: Selectors, Layout & Responsive Design](/quests/0010/css-styling-basics/) | 🟡 Medium | 60-75 minutes | main_quest | 🔮 Placeholder |
-| [[it-journey/pages/_quests/tools/django-and-git\|Setting up Django and Git]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/django-and-git\|Setting up Django and Git]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
 | [[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle\|Epic Quest: Zer0-to-Her0 CMStyle]] | ⚔️ Epic | 15-25 hours | epic_quest | ✅ Complete |
 | [JavaScript Fundamentals: DOM Manipulation & Events](/quests/0010/javascript-fundamentals/) | 🟡 Medium | 75-90 minutes | main_quest | 🔮 Placeholder |
-| [[it-journey/pages/_quests/tools/planting-seeds\|planting seeds]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/planting-seeds\|planting seeds]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
 | [[it-journey/pages/_quests/0010/prompt-engineering\|Forging the Prompt Crystal: Master AI Communication]] | 🟡 Medium | 90-120 minutes | main_quest | 🔮 Placeholder |
 | [[it-journey/pages/_quests/0010/testing-quests-with-recursive-questing\|Recursive Realms: Testing Infinite Loops with AI]] | 🟡 Medium | 90-120 minutes | main_quest | ✅ Complete |
-| [[it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation\|Revolutionizing Work with AI Automation]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
+| [[it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation\|Revolutionizing Work with AI Automation]] | 🟢 Easy | 30-60 minutes | main_quest | 🔮 Placeholder |
 | [Terminal Artificer: Forging the Glass Interface](/quests/0010/side-quests/terminal-artificer/) | 🟢 Easy | 30-45 minutes | side_quest | 🔮 Placeholder |
 | [Nerd Font Enchantment: Terminal Icon Mastery](/quests/0010/side-quests/nerd-font-enchantment/) | 🟢 Easy | 20-30 minutes | side_quest | 🔮 Placeholder |
 

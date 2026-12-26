@@ -25,28 +25,28 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 
 | Project | Kind | Status | Docs | Sections | What it is |
 |---|---|---|---|---|---|
-| [it-journey](cards/it-journey.md) | site | active | 561 | 55 | Educational IT platform with quests, blog posts, and technical documentation. |
-| [zer0-mistakes](cards/zer0-mistakes.md) | theme | active | 561 | 95 | Jekyll theme and software architecture patterns for GitHub Pages. |
+| [it-journey](cards/it-journey.md) | site | active | 578 | 54 | Educational IT platform with quests, blog posts, and technical documentation. |
+| [zer0-mistakes](cards/zer0-mistakes.md) | theme | active | 565 | 95 | Jekyll theme and software architecture patterns for GitHub Pages. |
 | [bashcrawl](cards/bashcrawl.md) | game | active | 86 | 16 | Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. |
 | [scripts](cards/scripts.md) | tooling | active | 25 | 5 | Automation scripts for forking, linting, stashing, and project management across the fleet. |
 | [OverTheWire-website](cards/OverTheWire-website.md) | site | active | 232 | 17 | OverTheWire wargame guides and security-challenge documentation (external reference corpus). |
-| [bamr87](cards/bamr87.md) | hub | active | 329 | 47 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
+| [bamr87](cards/bamr87.md) | hub | active | 378 | 52 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
 | [bamr87.github.io](cards/bamr87.github.io.md) | site | active | 99 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
-| [bashos](cards/bashos.md) | tooling | active | 2689 | 78 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
+| [bashos](cards/bashos.md) | tooling | active | 2753 | 84 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |
 | [cv-pro](cards/cv-pro.md) | app | active | 33 | 6 | CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the R… |
-| [djangoerp](cards/djangoerp.md) | app | active | 25 | 3 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
-| [fredgar-ai](cards/fredgar-ai.md) | app | active | 40 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
+| [djangoerp](cards/djangoerp.md) | app | active | 31 | 4 | Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP plannin… |
+| [fredgar-ai](cards/fredgar-ai.md) | app | active | 41 | 6 | Django + React app for exploring SEC EDGAR company data and FRED macro series, with AI-assisted summaries. |
 | [githubai](cards/githubai.md) | tooling | active | 56 | 10 | Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut re… |
 | [gitorio](cards/gitorio.md) | app | active | 145 | 37 | Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude … |
-| [godotgo](cards/godotgo.md) | game | active | 35 | 7 | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the s… |
+| [godotgo](cards/godotgo.md) | game | active | 39 | 8 | Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the s… |
 | [law-ai](cards/law-ai.md) | app | active | 309 | 75 | Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first vi… |
-| [lifehacker.dev](cards/lifehacker.dev.md) | site | active | 2191 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
+| [lifehacker.dev](cards/lifehacker.dev.md) | site | active | 2202 | 231 | Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude C… |
 | [ocrmd](cards/ocrmd.md) | tooling | active | 31 | 4 | Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-te… |
 | [outbox](cards/outbox.md) | tooling | active | 23 | 4 | Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay… |
 | [rewind-arcade](cards/rewind-arcade.md) | game | active | 81 | 12 | Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog. |
 | [SCHEMA](cards/SCHEMA.md) | tooling | active | 37 | 10 | Pyramid Schema: the SCHEMA.md protocol and linter that let AI agents look up repo structure instead of guessi… |
-| [vs-sonic-pi](cards/vs-sonic-pi.md) | tooling | active | 118 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
-| [zer0-CMS](cards/zer0-CMS.md) | app | active | 747 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
+| [vs-sonic-pi](cards/vs-sonic-pi.md) | tooling | active | 121 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
+| [zer0-CMS](cards/zer0-CMS.md) | app | active | 749 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
 | [bash-365.com](cards/bash-365.com.md) | site | active | 129 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
 | [bash-365-apex](cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
@@ -58,8 +58,8 @@ Educational IT platform with quests, blog posts, and technical documentation.
 
 - Repository: [bamr87/it-journey](https://github.com/bamr87/it-journey)
 - Card: [context/cards/it-journey.md](cards/it-journey.md) · Facts: [context/facts/it-journey.json](facts/it-journey.json)
-- Corpus: [`docs/it-journey/`](../docs/it-journey/) (561 documents)
-- Navigation: [tree](nav/it-journey.json) · [content map](../docs/browse/it-journey.md) — 561 pages in 55 sections
+- Corpus: [`docs/it-journey/`](../docs/it-journey/) (578 documents)
+- Navigation: [tree](nav/it-journey.json) · [content map](../docs/browse/it-journey.md) — 578 pages in 54 sections
 - Topics: education, jekyll, quests
 
 ### zer0-mistakes
@@ -68,8 +68,8 @@ Jekyll theme and software architecture patterns for GitHub Pages.
 
 - Repository: [bamr87/zer0-mistakes](https://github.com/bamr87/zer0-mistakes)
 - Card: [context/cards/zer0-mistakes.md](cards/zer0-mistakes.md) · Facts: [context/facts/zer0-mistakes.json](facts/zer0-mistakes.json)
-- Corpus: [`docs/zer0-mistakes/`](../docs/zer0-mistakes/) (561 documents)
-- Navigation: [tree](nav/zer0-mistakes.json) · [content map](../docs/browse/zer0-mistakes.md) — 559 pages in 95 sections
+- Corpus: [`docs/zer0-mistakes/`](../docs/zer0-mistakes/) (565 documents)
+- Navigation: [tree](nav/zer0-mistakes.json) · [content map](../docs/browse/zer0-mistakes.md) — 563 pages in 95 sections
 - Topics: jekyll, theme, github-pages
 
 ### Bashcrawl
@@ -108,8 +108,8 @@ Amr's profile README and fleet control-plane monorepo: ~40 project submodules, s
 
 - Repository: [bamr87/bamr87](https://github.com/bamr87/bamr87)
 - Card: [context/cards/bamr87.md](cards/bamr87.md) · Facts: [context/facts/bamr87.json](facts/bamr87.json)
-- Corpus: [`docs/bamr87/`](../docs/bamr87/) (329 documents)
-- Navigation: [tree](nav/bamr87.json) · [content map](../docs/browse/bamr87.md) — 329 pages in 47 sections
+- Corpus: [`docs/bamr87/`](../docs/bamr87/) (378 documents)
+- Navigation: [tree](nav/bamr87.json) · [content map](../docs/browse/bamr87.md) — 378 pages in 52 sections
 
 ### Profile & Résumé
 
@@ -126,8 +126,8 @@ Terminal-first AI runtime that routes Claude slash commands through a LangGraph 
 
 - Repository: [bamr87/bashos](https://github.com/bamr87/bashos)
 - Card: [context/cards/bashos.md](cards/bashos.md) · Facts: [context/facts/bashos.json](facts/bashos.json)
-- Corpus: [`docs/bashos/`](../docs/bashos/) (2689 documents)
-- Navigation: [tree](nav/bashos.json) · [content map](../docs/browse/bashos.md) — 2689 pages in 78 sections
+- Corpus: [`docs/bashos/`](../docs/bashos/) (2753 documents)
+- Navigation: [tree](nav/bashos.json) · [content map](../docs/browse/bashos.md) — 2753 pages in 84 sections
 
 ### cv-pro — the CV machine and its builder, in one repository
 
@@ -144,8 +144,8 @@ Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, 
 
 - Repository: [bamr87/djangoerp](https://github.com/bamr87/djangoerp)
 - Card: [context/cards/djangoerp.md](cards/djangoerp.md) · Facts: [context/facts/djangoerp.json](facts/djangoerp.json)
-- Corpus: [`docs/djangoerp/`](../docs/djangoerp/) (25 documents)
-- Navigation: [tree](nav/djangoerp.json) · [content map](../docs/browse/djangoerp.md) — 25 pages in 3 sections
+- Corpus: [`docs/djangoerp/`](../docs/djangoerp/) (31 documents)
+- Navigation: [tree](nav/djangoerp.json) · [content map](../docs/browse/djangoerp.md) — 31 pages in 4 sections
 
 ### Fredgar AI
 
@@ -153,8 +153,8 @@ Django + React app for exploring SEC EDGAR company data and FRED macro series, w
 
 - Repository: [bamr87/fredgar-ai](https://github.com/bamr87/fredgar-ai)
 - Card: [context/cards/fredgar-ai.md](cards/fredgar-ai.md) · Facts: [context/facts/fredgar-ai.json](facts/fredgar-ai.json)
-- Corpus: [`docs/fredgar-ai/`](../docs/fredgar-ai/) (40 documents)
-- Navigation: [tree](nav/fredgar-ai.json) · [content map](../docs/browse/fredgar-ai.md) — 40 pages in 6 sections
+- Corpus: [`docs/fredgar-ai/`](../docs/fredgar-ai/) (41 documents)
+- Navigation: [tree](nav/fredgar-ai.json) · [content map](../docs/browse/fredgar-ai.md) — 41 pages in 6 sections
 
 ### GitHubAI — the Claude Code SDLC framework
 
@@ -180,8 +180,8 @@ Godot 4 game workspace: one reusable framework, five sample games and tooling th
 
 - Repository: [bamr87/godotgo](https://github.com/bamr87/godotgo)
 - Card: [context/cards/godotgo.md](cards/godotgo.md) · Facts: [context/facts/godotgo.json](facts/godotgo.json)
-- Corpus: [`docs/godotgo/`](../docs/godotgo/) (35 documents)
-- Navigation: [tree](nav/godotgo.json) · [content map](../docs/browse/godotgo.md) — 35 pages in 7 sections
+- Corpus: [`docs/godotgo/`](../docs/godotgo/) (39 documents)
+- Navigation: [tree](nav/godotgo.json) · [content map](../docs/browse/godotgo.md) — 39 pages in 8 sections
 
 ### Law AI
 
@@ -198,8 +198,8 @@ Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mi
 
 - Repository: [bamr87/lifehacker.dev](https://github.com/bamr87/lifehacker.dev)
 - Card: [context/cards/lifehacker.dev.md](cards/lifehacker.dev.md) · Facts: [context/facts/lifehacker.dev.json](facts/lifehacker.dev.json)
-- Corpus: [`docs/lifehacker.dev/`](../docs/lifehacker.dev/) (2191 documents)
-- Navigation: [tree](nav/lifehacker.dev.json) · [content map](../docs/browse/lifehacker.dev.md) — 2187 pages in 231 sections
+- Corpus: [`docs/lifehacker.dev/`](../docs/lifehacker.dev/) (2202 documents)
+- Navigation: [tree](nav/lifehacker.dev.json) · [content map](../docs/browse/lifehacker.dev.md) — 2198 pages in 231 sections
 
 ### ocrmd
 
@@ -243,8 +243,8 @@ VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover 
 
 - Repository: [bamr87/vs-sonic-pi](https://github.com/bamr87/vs-sonic-pi)
 - Card: [context/cards/vs-sonic-pi.md](cards/vs-sonic-pi.md) · Facts: [context/facts/vs-sonic-pi.json](facts/vs-sonic-pi.json)
-- Corpus: [`docs/vs-sonic-pi/`](../docs/vs-sonic-pi/) (118 documents)
-- Navigation: [tree](nav/vs-sonic-pi.json) · [content map](../docs/browse/vs-sonic-pi.md) — 118 pages in 6 sections
+- Corpus: [`docs/vs-sonic-pi/`](../docs/vs-sonic-pi/) (121 documents)
+- Navigation: [tree](nav/vs-sonic-pi.json) · [content map](../docs/browse/vs-sonic-pi.md) — 121 pages in 6 sections
 
 ### zer0-CMS
 
@@ -252,8 +252,8 @@ Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS 
 
 - Repository: [bamr87/zer0-CMS](https://github.com/bamr87/zer0-CMS)
 - Card: [context/cards/zer0-CMS.md](cards/zer0-CMS.md) · Facts: [context/facts/zer0-CMS.json](facts/zer0-CMS.json)
-- Corpus: [`docs/zer0-CMS/`](../docs/zer0-CMS/) (747 documents)
-- Navigation: [tree](nav/zer0-CMS.json) · [content map](../docs/browse/zer0-CMS.md) — 744 pages in 135 sections
+- Corpus: [`docs/zer0-CMS/`](../docs/zer0-CMS/) (749 documents)
+- Navigation: [tree](nav/zer0-CMS.json) · [content map](../docs/browse/zer0-CMS.md) — 746 pages in 135 sections
 
 ### Label Studio
 

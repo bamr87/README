@@ -35,7 +35,7 @@ title: Yaml
 - [[it-journey/pages/_quests/0001/forge-your-character|Forge Your Character: Crafting Your Contributor Identity]]
 - [[it-journey/pages/_quests/0001/yaml-configuration|YAML Configuration: Site Settings Mastery]]
 - [[it-journey/pages/_quests/0001/side-quest-badge-collector|Badge Collector: Showcasing Your Achievements]]
-- [[it-journey/pages/_quests/tools/action-triggers|Understanding Action Triggers in Depth]]
+- [[it-journey/pages/_quests/0010/action-triggers|Understanding Action Triggers in Depth]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 

@@ -2,8 +2,6 @@
 author: IT-Journey Team
 categories:
 - Quests
-- Level-[LEVEL]
-- - Theme-Category
 date: '2025-11-29T22:51:57.000Z'
 description: Reusable template for an IT-Journey level README, indexing main, side,
   and bonus quests with learning objectives, prerequisites, and progression.
@@ -12,30 +10,20 @@ draft: false
 estimated_time: 10-20 minutes
 fmContentType: template
 keywords:
-- - BINARY
-- '[''theme-tag'']'
-- '[''skill-area'']'
-- quest-collection
-lastmod: '2025-11-30T05:46:59.000Z'
+  primary:
+  - quest-collection
+  secondary:
+  - level-hub
+lastmod: '2026-12-18T00:00:00.000Z'
 layout: quest-collection
-learning_style: reading
 level: '0000'
 mermaid: true
 permalink: /quests/[LEVEL]/
-preview: /images/previews/level-binary-decimal-level-name.webp - Concise description
-  of what this level covers and its role in the learning journey
-primary_technology: template
-quest_series: Quest Templates
-quest_type: template
-skill_focus:
-- template
+preview: /images/previews/level-binary-decimal-level-name.webp
 source_file: pages/_quests/templates/level-readme-template.md
 source_repo: bamr87/it-journey
 source_url: https://github.com/bamr87/it-journey/blob/main/pages/_quests/templates/level-readme-template.md
 tags:
-- BINARY
-- theme-tag
-- skill-area
 - quest-collection
 title: Level [BINARY] ([DECIMAL]) - [Level Name]
 toc: true
@@ -47,7 +35,7 @@ toc_sticky: true
 
 ## 🎯 Level Overview
 
-**Theme**: [Theme Name] | **XP Range**: [MIN-MAX] | **Tier**: [Apprentice/Adventurer/Warrior/Master/Legend]
+**Theme**: [Theme Name] | **XP Range**: [MIN-MAX] | **Tier**: [Apprentice/Adventurer/Warrior/Master]
 
 [2-3 paragraph description of what this level covers, its importance in the IT journey, and how it connects to previous and subsequent levels. Explain the real-world applications and career relevance.]
 

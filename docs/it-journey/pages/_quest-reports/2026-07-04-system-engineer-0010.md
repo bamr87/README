@@ -56,11 +56,11 @@ I walked the **System Engineer · Level 0010 (Terminal Mastery, Apprentice 🌱)
 
 | # | Quest | Score | Verdict | One-line takeaway |
 |---|---|---|---|---|
-| 1 | [[it-journey/pages/_quests/tools/action-triggers\|Understanding Action Triggers in Depth]] | 65% | ⚠️ warn | Workflow YAML is valid & current, but no objectives and the block is fenced ` ```markdown ` not ` ```yaml `. |
-| 2 | [[it-journey/pages/_quests/tools/branches-and-pull-requests\|Mastering Branches and Pull Requests]] | 71% | ⚠️ warn | Accurate PR/branch reference; zero runnable commands despite `learning_style: hands-on`. |
-| 3 | [[it-journey/pages/_quests/tools/change-logs\|Changelogs & the Chronicles of Code]] | 68% | ⚠️ warn | Correct SemVer/Release-Drafter primer; empty `categories:[]`/`tags:[]` and a cliffhanger ending. |
-| 4 | [[it-journey/pages/_quests/tools/commitments-to-clean-commits\|Commit Hygiene: Clean, Atomic Commits]] | 69% | ⚠️ warn | Sound Conventional-Commits guidance; commit examples mis-fenced ` ```yaml `; `rebase -i` unwarned. |
-| 5 | [[it-journey/pages/_quests/tools/django-and-git\|Conjure a Django Project into a GitHub Vault]] | 61% | ⚠️ warn | Happy path RAN end-to-end; appended script has a runtime-breaking corrupted line. |
+| 1 | [[it-journey/pages/_quests/0010/action-triggers\|Understanding Action Triggers in Depth]] | 65% | ⚠️ warn | Workflow YAML is valid & current, but no objectives and the block is fenced ` ```markdown ` not ` ```yaml `. |
+| 2 | [[it-journey/pages/_quests/0010/branches-and-pull-requests\|Mastering Branches and Pull Requests]] | 71% | ⚠️ warn | Accurate PR/branch reference; zero runnable commands despite `learning_style: hands-on`. |
+| 3 | [[it-journey/pages/_quests/0010/change-logs\|Changelogs & the Chronicles of Code]] | 68% | ⚠️ warn | Correct SemVer/Release-Drafter primer; empty `categories:[]`/`tags:[]` and a cliffhanger ending. |
+| 4 | [[it-journey/pages/_quests/0010/commitments-to-clean-commits\|Commit Hygiene: Clean, Atomic Commits]] | 69% | ⚠️ warn | Sound Conventional-Commits guidance; commit examples mis-fenced ` ```yaml `; `rebase -i` unwarned. |
+| 5 | [[it-journey/pages/_quests/0010/django-and-git\|Conjure a Django Project into a GitHub Vault]] | 61% | ⚠️ warn | Happy path RAN end-to-end; appended script has a runtime-breaking corrupted line. |
 
 ## 🔬 Evidence
 

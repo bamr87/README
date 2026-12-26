@@ -25,9 +25,9 @@ title: Customization
 - [[zer0-mistakes/fr/docs/getting-started/theme-guide|Guide du thème Jekyll : configuration, personnalisation, déploiement]]
 - [[zer0-mistakes/pages/_docs/getting-started/theme-guide|Jekyll Theme Guide: Setup, Customize, Deploy]]
 - [[zer0-mistakes/fr/quickstart/personalization|Personnalisation et configuration du site]]
+- [[zer0-mistakes/pages/_docs/customization/index|Customization]]
 - [[zer0-mistakes/pages/_quickstart/personalization|Site Personalization & Configuration]]
 - [[zer0-mistakes/fr/docs/customization/index|Personnalisation]]
-- [[zer0-mistakes/pages/_docs/customization/index|Customization]]
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
