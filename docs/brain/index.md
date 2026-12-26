@@ -31,7 +31,6 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]]
 - [[brain/projects/bashcrawl|Bash Crawl]]
 - [[brain/projects/scripts|Scripts]]
-- [[brain/projects/OverTheWire-website|OverTheWire]]
 - [[brain/projects/bamr87|Fleet Hub]]
 - [[brain/projects/bamr87.github.io|Personal Site]]
 - [[brain/projects/bashos|BashOS]]

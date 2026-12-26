@@ -334,12 +334,16 @@ def collect_project(project: Project, registry: Registry,
 
 
 def _record(entries: Dict[str, Dict], log_lines: List[Dict],
-            manifest_path: Path, log_path: Path) -> None:
+            manifest_path: Path, log_path: Path,
+            keep: Optional[List[str]] = None) -> None:
+    """Merge a crawl into the manifest; `keep` drops the projects the registry no longer has."""
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     merged: Dict[str, Dict] = {}
     if manifest_path.is_file():
         merged = json.loads(manifest_path.read_text(encoding="utf-8"))
     merged.update(entries)
+    if keep is not None:
+        merged = {name: entry for name, entry in merged.items() if name in keep}
     manifest_path.write_text(json.dumps(merged, indent=2, sort_keys=True) + "\n",
                              encoding="utf-8")
     if log_lines:
@@ -423,11 +427,11 @@ def collect(registry: Registry, names: Optional[List[str]] = None,
         print(f"[collect] {project.name}: {len(pages)} of {result['tracked']} "
               f"Markdown files (+{len(changes['added'])} "
               f"~{len(changes['changed'])} -{len(changes['removed'])})")
-    _record(entries, log_lines, manifest_path, log_path)
+    keep = None if names else [p.name for p in registry.active() if p.aggregate]
+    _record(entries, log_lines, manifest_path, log_path, keep=keep)
     # The feature catalog: a frozen project keeps its last rows (it has no "features" here).
     found = {name: result["features"] for name, result in results.items() if result.get("features")}
-    update_catalog(features_path, found,
-                   keep=None if names else [p.name for p in registry.active() if p.aggregate])
+    update_catalog(features_path, found, keep=keep)
     secrets = [hit for result in results.values() for hit in result.get("secrets", [])]
     write_secret_screen(secrets, sum(len(r["pages"]) for r in results.values()),
                         docs_dir / SECRET_SCREEN_NAME)

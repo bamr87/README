@@ -562,6 +562,19 @@ def _bare(root, name, files, symlinks=None):
     return remote, source, run
 
 
+class TestCrawlManifest(unittest.TestCase):
+    def test_a_full_crawl_drops_projects_the_registry_lost(self):
+        from scripts.context_engine.collect import _record
+        with tempfile.TemporaryDirectory() as temp:
+            manifest, log = Path(temp) / "m.json", Path(temp) / "l.jsonl"
+            _record({"gone": {"pages": 1}, "kept": {"pages": 2}}, [], manifest, log)
+            # Crawling one project by name leaves the others' entries alone.
+            _record({"kept": {"pages": 3}}, [], manifest, log)
+            self.assertEqual(set(json.loads(manifest.read_text())), {"gone", "kept"})
+            _record({"kept": {"pages": 3}}, [], manifest, log, keep=["kept"])
+            self.assertEqual(json.loads(manifest.read_text()), {"kept": {"pages": 3}})
+
+
 class TestCollectCrawl(unittest.TestCase):
     """The collect stage end to end against local repositories, offline (#55)."""
 

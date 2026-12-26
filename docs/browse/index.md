@@ -9,7 +9,7 @@ generated: true
 
 # Content map
 
-**9,005** published pages across **26** fleet corpora. The left sidebar mirrors this structure; each map below expands one corpus in full.
+**8,772** published pages across **25** fleet corpora. The left sidebar mirrors this structure; each map below expands one corpus in full.
 
 | Corpus | Pages | Sections | Top-level sections |
 |---|---:|---:|---|
@@ -17,7 +17,6 @@ generated: true
 | [Zer0 Mistakes](zer0-mistakes.md) | 563 | 95 | Repository & tooling, Data, Design System, Documentation, Examples, Français, Includes, Pages, Templates Directory, zer0 |
 | [Bash Crawl](bashcrawl.md) | 86 | 16 | Repository & tooling, Courses, Documentation, 🚪 Welcome to the Entrance - Your Terminal Adventure Begins Here |
 | [Scripts](scripts.md) | 25 | 5 | Documentation, 🍴 ForkMe - Advanced GitHub Repository Forking Utility, 💾 StashMe - Multi-Repository Cloud Stash Utility |
-| [OverTheWire](OverTheWire-website.md) | 232 | 17 | Includes, Information, Wargames |
 | [Fleet Hub](bamr87.md) | 378 | 52 | compose/ — the hub's half of the fleet dev stack, Data, Documentation, Infrastructure, Pages, projects/ — submodule cont |
 | [Personal Site](bamr87.github.io.md) | 99 | 21 | Documentation, Home, Source |
 | [BashOS](bashos.md) | 2,753 | 84 | chui, Documentation, LPIC-1, Omarchy, one-os, os — bashOS as the operating system, The public site |
@@ -46,7 +45,7 @@ Corpora published from `docs/` that no registry entry claims — they navigate u
 
 - **Adr** — 7 pages (`docs/adr/`)
 - **Amendments** — 4 pages (`docs/amendments/`)
-- **Brain** — 187 pages (`docs/brain/`)
+- **Brain** — 186 pages (`docs/brain/`)
 - **Results** — 1 page (`docs/results/`)
 - **Setup** — 1 page (`docs/setup/`)
 - **Wargames** — 1 page (`docs/wargames/`)

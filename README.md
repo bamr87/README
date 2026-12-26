@@ -44,7 +44,6 @@ Every governed directory carries a `SCHEMA.md` (structure table + rules), mirror
 | [zer0-mistakes](context/cards/zer0-mistakes.md) | theme | active | 565 | 95 | Jekyll theme and software architecture patterns for GitHub Pages. |
 | [bashcrawl](context/cards/bashcrawl.md) | game | active | 86 | 16 | Interactive shell-scripting tutorial — learn Bash by exploring a dungeon. |
 | [scripts](context/cards/scripts.md) | tooling | active | 25 | 5 | Automation scripts for forking, linting, stashing, and project management across the fleet. |
-| [OverTheWire-website](context/cards/OverTheWire-website.md) | site | active | 232 | 17 | OverTheWire wargame guides and security-challenge documentation (external reference corpus). |
 | [bamr87](context/cards/bamr87.md) | hub | active | 378 | 52 | Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashb… |
 | [bamr87.github.io](context/cards/bamr87.github.io.md) | site | active | 99 | 21 | Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. |
 | [bashos](context/cards/bashos.md) | tooling | active | 2753 | 84 | Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engi… |

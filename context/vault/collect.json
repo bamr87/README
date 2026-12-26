@@ -1,13 +1,4 @@
 {
-  "OverTheWire-website": {
-    "branch": "gh-pages",
-    "commit": "828d6bc8576a529598628c35c3ea0156c1730edb",
-    "commit_date": "2026-11-10",
-    "pages": 232,
-    "repo": "OverTheWireOrg/OverTheWire-website",
-    "status": "live",
-    "tracked_markdown": 232
-  },
   "SCHEMA": {
     "branch": "main",
     "commit": "be3037ac532df2c28fc15b2a6c0a71eabaf88097",

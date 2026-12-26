@@ -6,7 +6,6 @@
     "zer0-mistakes",
     "bashcrawl",
     "scripts",
-    "OverTheWire-website",
     "bamr87",
     "bamr87.github.io",
     "bashos",
@@ -30,8 +29,8 @@
     "csv-vscoode"
   ],
   "counts": {
-    "projects": 26,
-    "pages": 9005
+    "projects": 25,
+    "pages": 8772
   },
   "projects": {
     "it-journey": {
@@ -81,18 +80,6 @@
       "max_depth": 3,
       "skipped": 0,
       "fingerprint": "e3d3face0a2e07dd"
-    },
-    "OverTheWire-website": {
-      "title": "OverTheWire",
-      "corpus": "docs/OverTheWire-website",
-      "tree": "context/nav/OverTheWire-website.json",
-      "browse": "docs/browse/OverTheWire-website.md",
-      "registered": true,
-      "pages": 232,
-      "sections": 17,
-      "max_depth": 3,
-      "skipped": 0,
-      "fingerprint": "d13ab0297f60cc87"
     },
     "bamr87": {
       "title": "Fleet Hub",
@@ -376,11 +363,11 @@
       "tree": "context/nav/brain.json",
       "browse": "docs/browse/brain.md",
       "registered": false,
-      "pages": 187,
+      "pages": 186,
       "sections": 2,
       "max_depth": 2,
       "skipped": 0,
-      "fingerprint": "902e1350b34dacb2"
+      "fingerprint": "65e83226d9358d2e"
     },
     "results": {
       "title": "Results",

@@ -39,12 +39,6 @@ Automation scripts for forking, linting, stashing, and project management across
 
 [Content map](browse/scripts.md)
 
-### [Wargames](OverTheWire-website/README.md)
-
-OverTheWire wargame guides and security-challenge documentation (external reference corpus). *(232 documents, 17 sections)*
-
-[Content map](browse/OverTheWire-website.md)
-
 ### [👋 Hi, I'm Amr Abdel-Motaleb](bamr87/README.md)
 
 Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards. *(378 documents, 52 sections)*

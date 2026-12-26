@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Brain - content map
 
-Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar: **187 pages** across **2 sections** (max depth 2).
+Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar: **186 pages** across **2 sections** (max depth 2).
 
 - [Second Brain](../brain/index.md)
 - [All pages](../brain/pages.md)
@@ -173,7 +173,7 @@ Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar:
   - [Writing](../brain/concepts/writing.md)
   - [Yaml](../brain/concepts/yaml.md)
   - [ZSH](../brain/concepts/zsh.md)
-- **Projects** <small>(26)</small>
+- **Projects** <small>(25)</small>
   - [Apex redirect](../brain/projects/bash-365-apex.md)
   - [BASH Consulting](../brain/projects/bash-365.com.md)
   - [Bash Crawl](../brain/projects/bashcrawl.md)
@@ -191,7 +191,6 @@ Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar:
   - [Lifehacker](../brain/projects/lifehacker.dev.md)
   - [OCRmd](../brain/projects/ocrmd.md)
   - [Outbox](../brain/projects/outbox.md)
-  - [OverTheWire](../brain/projects/OverTheWire-website.md)
   - [Personal Site](../brain/projects/bamr87.github.io.md)
   - [Rewind Arcade](../brain/projects/rewind-arcade.md)
   - [SCHEMA Protocol](../brain/projects/SCHEMA.md)

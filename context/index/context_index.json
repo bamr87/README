@@ -3,7 +3,7 @@
     "generator": "scripts/context_engine",
     "engine_version": "1.0.0",
     "enrichment": "ai:local",
-    "project_count": 26,
+    "project_count": 25,
     "nav_manifest": "context/nav/index.json"
   },
   "projects": {
@@ -58,19 +58,6 @@
       "browse": "docs/browse/it-journey.md",
       "nav_pages": 578,
       "nav_sections": 54
-    },
-    "OverTheWire-website": {
-      "repo": "OverTheWireOrg/OverTheWire-website",
-      "kind": "site",
-      "status": "active",
-      "corpus_files": 232,
-      "fingerprint": "880c692317be6f62",
-      "card": "context/cards/OverTheWire-website.md",
-      "facts": "context/facts/OverTheWire-website.json",
-      "nav": "context/nav/OverTheWire-website.json",
-      "browse": "docs/browse/OverTheWire-website.md",
-      "nav_pages": 232,
-      "nav_sections": 17
     },
     "bamr87": {
       "repo": "bamr87/bamr87",
@@ -484,39 +471,6 @@
         "docs/scripts/FORKME/FORKME.md",
         "docs/scripts/FORKME/FORKME-EXAMPLES.md",
         "docs/scripts/STASHME/STASHME-EXAMPLES.md"
-      ]
-    },
-    {
-      "id": "nav:OverTheWire-website",
-      "type": "nav",
-      "path": "context/nav/OverTheWire-website.json",
-      "title": "OverTheWire navigation",
-      "project": "OverTheWire-website",
-      "summary": "232 pages in 17 sections",
-      "browse": "docs/browse/OverTheWire-website.md"
-    },
-    {
-      "id": "card:OverTheWire-website",
-      "type": "card",
-      "path": "context/cards/OverTheWire-website.md",
-      "title": "Wargames",
-      "project": "OverTheWire-website",
-      "summary": "The wargames offered by the OverTheWire community can help you to learn and practice security concepts in the form of fun-filled games.",
-      "kind": "site",
-      "topics": [
-        "security",
-        "wargames",
-        "ctf"
-      ],
-      "key_docs": [
-        "docs/OverTheWire-website/README.md",
-        "docs/OverTheWire-website/wargames/blacksun/reading_material.md",
-        "docs/OverTheWire-website/wargames/krypton/krypton6.md",
-        "docs/OverTheWire-website/information/sshinfra.md",
-        "docs/OverTheWire-website/wargames/drifter/drifter0.md",
-        "docs/OverTheWire-website/rules/index.md",
-        "docs/OverTheWire-website/wargames/bandit/index.md",
-        "docs/OverTheWire-website/wargames/leviathan/index.md"
       ]
     },
     {
@@ -1448,7 +1402,6 @@
       "card:lifehacker.dev": 1
     },
     "1.0": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -1477,7 +1430,6 @@
     },
     "1.0.0": {
       "apex": 1,
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -1610,12 +1562,6 @@
     "161486": {
       "card:cv-pro": 1
     },
-    "16263": {
-      "card:OverTheWire-website": 1
-    },
-    "168697": {
-      "card:OverTheWire-website": 1
-    },
     "170": {
       "card:zer0-mistakes": 3
     },
@@ -1720,9 +1666,6 @@
     "2150809": {
       "card:bashos": 1
     },
-    "219": {
-      "card:OverTheWire-website": 3
-    },
     "2198": {
       "apex": 1,
       "card:lifehacker.dev": 2
@@ -1747,10 +1690,6 @@
       "apex": 2,
       "card:lifehacker.dev": 2
     },
-    "232": {
-      "apex": 3,
-      "card:OverTheWire-website": 8
-    },
     "233222": {
       "card:djangoerp": 1
     },
@@ -1768,9 +1707,6 @@
     },
     "262": {
       "card:zer0-CMS": 1
-    },
-    "263": {
-      "card:OverTheWire-website": 1
     },
     "26320": {
       "card:zpl-viewer": 1
@@ -1843,7 +1779,6 @@
       "card:bamr87": 7
     },
     "3885219b6810": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:outbox": 1,
       "card:zpl-viewer": 1
@@ -2036,9 +1971,6 @@
     "868": {
       "card:zer0-CMS": 1
     },
-    "880c692317be6f62": {
-      "card:OverTheWire-website": 2
-    },
     "8926834": {
       "card:it-journey": 1
     },
@@ -2099,7 +2031,6 @@
       "card:bashos": 2
     },
     "access": {
-      "card:OverTheWire-website": 1,
       "card:fredgar-ai": 2,
       "card:law-ai": 2,
       "card:outbox": 1,
@@ -2122,7 +2053,6 @@
     },
     "across": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -2156,8 +2086,7 @@
       "nav:gitorio": 1
     },
     "active": {
-      "apex": 26,
-      "card:OverTheWire-website": 3,
+      "apex": 25,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
@@ -2265,7 +2194,7 @@
       "card:it-journey": 2
     },
     "agents": {
-      "apex": 7,
+      "apex": 6,
       "card:SCHEMA": 6,
       "card:bashos": 2,
       "card:law-ai": 3,
@@ -2355,12 +2284,6 @@
     "alias": {
       "apex": 1,
       "card:bash-365-apex": 2
-    },
-    "alongside": {
-      "card:OverTheWire-website": 1
-    },
-    "also": {
-      "apex": 1
     },
     "amendment": {
       "card:bamr87": 1,
@@ -2479,12 +2402,6 @@
       "nav:bashos": 1,
       "nav:githubai": 1,
       "nav:law-ai": 1
-    },
-    "applications": {
-      "apex": 1
-    },
-    "approximately": {
-      "apex": 1
     },
     "apps": {
       "card:bamr87": 1,
@@ -2641,7 +2558,7 @@
       "nav:law-ai": 1
     },
     "automation": {
-      "apex": 6,
+      "apex": 5,
       "card:bash-365.com": 2,
       "card:gitorio": 6,
       "card:it-journey": 3,
@@ -2698,7 +2615,7 @@
       "nav:zer0-mistakes": 1
     },
     "bamr87": {
-      "apex": 56,
+      "apex": 55,
       "card:SCHEMA": 5,
       "card:bamr87": 35,
       "card:bamr87.github.io": 5,
@@ -2746,9 +2663,7 @@
       "card:bamr87": 2
     },
     "bandit": {
-      "card:OverTheWire-website": 5,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "barcodes": {
@@ -2770,7 +2685,6 @@
     },
     "bash": {
       "apex": 7,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 5,
@@ -2833,7 +2747,7 @@
       "card:bash-365.com": 2
     },
     "bashcrawl": {
-      "apex": 7,
+      "apex": 6,
       "card:bashcrawl": 31,
       "card:it-journey": 1,
       "nav:bashcrawl": 2,
@@ -2893,9 +2807,7 @@
       "nav:bashcrawl": 1
     },
     "behemoth": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "beit": {
@@ -2906,9 +2818,7 @@
       "card:bashos": 2
     },
     "blacksun": {
-      "card:OverTheWire-website": 4,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "blog": {
@@ -2960,8 +2870,6 @@
       "nav:zer0-CMS": 1
     },
     "branch": {
-      "apex": 1,
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -3000,8 +2908,7 @@
       "card:zpl-viewer": 1
     },
     "browse": {
-      "apex": 27,
-      "card:OverTheWire-website": 4,
+      "apex": 26,
       "card:SCHEMA": 4,
       "card:bamr87": 4,
       "card:bamr87.github.io": 4,
@@ -3045,7 +2952,7 @@
       "card:godotgo": 2
     },
     "builder": {
-      "apex": 7,
+      "apex": 6,
       "card:cv-pro": 10,
       "card:gitorio": 2,
       "nav:cv-pro": 1
@@ -3086,7 +2993,6 @@
       "card:fredgar-ai": 2
     },
     "can": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:djangoerp": 2
     },
@@ -3098,10 +3004,10 @@
       "card:csv-vscoode": 1
     },
     "card": {
-      "apex": 29
+      "apex": 28
     },
     "cards": {
-      "apex": 79
+      "apex": 76
     },
     "carries": {
       "card:SCHEMA": 1,
@@ -3133,7 +3039,6 @@
       "card:bamr87": 4
     },
     "categories": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -3162,7 +3067,6 @@
     },
     "category": {
       "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -3209,11 +3113,7 @@
       "card:bamr87": 1,
       "nav:bamr87": 1
     },
-    "central": {
-      "apex": 1
-    },
     "challenges": {
-      "card:OverTheWire-website": 1,
       "card:it-journey": 1,
       "card:lifehacker.dev": 1,
       "nav:it-journey": 1,
@@ -3402,7 +3302,6 @@
     },
     "code": {
       "apex": 17,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -3433,7 +3332,6 @@
       "card:bamr87": 2
     },
     "code_languages": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -3510,14 +3408,7 @@
       "nav:zer0-CMS": 2
     },
     "common": {
-      "apex": 1,
       "card:fredgar-ai": 1
-    },
-    "community": {
-      "card:OverTheWire-website": 1
-    },
-    "community-driven": {
-      "card:OverTheWire-website": 1
     },
     "company": {
       "apex": 2,
@@ -3575,7 +3466,6 @@
       "card:zer0-CMS": 2
     },
     "concepts": {
-      "card:OverTheWire-website": 2,
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
@@ -3598,7 +3488,7 @@
       "card:gitorio": 2
     },
     "connect": {
-      "apex": 2
+      "apex": 1
     },
     "connection": {
       "card:zpl-viewer": 1
@@ -3616,6 +3506,9 @@
       "apex": 3,
       "card:bamr87.github.io": 1,
       "nav:bamr87.github.io": 1
+    },
+    "consolidated-context": {
+      "apex": 1
     },
     "consolidation": {
       "card:djangoerp": 1
@@ -3673,12 +3566,11 @@
       "nav:bamr87": 1
     },
     "contains": {
-      "card:OverTheWire-website": 1,
       "card:outbox": 1,
       "card:zpl-viewer": 1
     },
     "content": {
-      "apex": 27,
+      "apex": 26,
       "card:bash-365.com": 3,
       "card:bashcrawl": 2,
       "card:law-ai": 2,
@@ -3688,8 +3580,7 @@
       "nav:zer0-CMS": 2
     },
     "context": {
-      "apex": 59,
-      "card:OverTheWire-website": 2,
+      "apex": 57,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -3718,7 +3609,6 @@
     },
     "context_engine": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -3771,7 +3661,6 @@
       "nav:it-journey": 1
     },
     "contributing": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bash-365-apex": 1,
       "card:bash-365.com": 1,
@@ -3857,8 +3746,7 @@
       "nav:zer0-CMS": 1
     },
     "corpus": {
-      "apex": 29,
-      "card:OverTheWire-website": 4,
+      "apex": 26,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -3905,9 +3793,6 @@
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
-    "covering": {
-      "card:OverTheWire-website": 1
-    },
     "cpp": {
       "card:vs-sonic-pi": 2
     },
@@ -3927,9 +3812,6 @@
       "apex": 2,
       "card:zpl-viewer": 2
     },
-    "creative": {
-      "apex": 1
-    },
     "crewai": {
       "apex": 2,
       "card:law-ai": 2
@@ -3942,7 +3824,7 @@
       "card:zer0-mistakes": 2
     },
     "csv": {
-      "apex": 7,
+      "apex": 6,
       "card:csv-vscoode": 11
     },
     "csv-vscoode": {
@@ -3958,8 +3840,6 @@
       "card:csv-vscoode": 2
     },
     "ctf": {
-      "apex": 1,
-      "card:OverTheWire-website": 2,
       "card:lifehacker.dev": 2
     },
     "culture": {
@@ -4009,9 +3889,6 @@
     "cypher": {
       "card:law-ai": 2
     },
-    "d13ab0297f60cc87": {
-      "card:OverTheWire-website": 1
-    },
     "d7cb7bd0bc464705": {
       "card:zer0-mistakes": 1
     },
@@ -4020,6 +3897,9 @@
     },
     "d8d83296055b5bc5": {
       "card:zpl-viewer": 1
+    },
+    "dash": {
+      "apex": 1
     },
     "dashb": {
       "apex": 1
@@ -4208,7 +4088,6 @@
       "nav:bamr87": 1
     },
     "depth": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -4262,9 +4141,6 @@
     "desktop": {
       "card:bashos": 1
     },
-    "detected": {
-      "card:OverTheWire-website": 1
-    },
     "dev": {
       "card:bamr87": 3,
       "card:bamr87.github.io": 1,
@@ -4285,7 +4161,6 @@
       "nav:bashos": 1
     },
     "developers": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:outbox": 1,
       "card:zpl-viewer": 1
@@ -4409,9 +4284,6 @@
     "distribution": {
       "card:SCHEMA": 1
     },
-    "diverse": {
-      "apex": 1
-    },
     "django": {
       "apex": 6,
       "card:djangoerp": 5,
@@ -4443,7 +4315,6 @@
       "nav:law-ai": 1
     },
     "doc_count": {
-      "card:OverTheWire-website": 4,
       "card:SCHEMA": 7,
       "card:bamr87": 8,
       "card:bamr87.github.io": 5,
@@ -4493,8 +4364,7 @@
       "card:ocrmd": 2
     },
     "documents": {
-      "apex": 26,
-      "card:OverTheWire-website": 2,
+      "apex": 25,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -4557,13 +4427,8 @@
       "nav:zer0-CMS": 2
     },
     "drifter": {
-      "card:OverTheWire-website": 4,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
-    },
-    "drifter0.md": {
-      "card:OverTheWire-website": 3
     },
     "drsai": {
       "card:lifehacker.dev": 5,
@@ -4606,7 +4471,6 @@
       "nav:lifehacker.dev": 4
     },
     "ecosystem": {
-      "apex": 1,
       "card:djangoerp": 2
     },
     "edgar": {
@@ -4623,7 +4487,7 @@
       "card:csv-vscoode": 1
     },
     "editor": {
-      "apex": 4,
+      "apex": 3,
       "card:csv-vscoode": 7,
       "card:vs-sonic-pi": 2
     },
@@ -4634,7 +4498,7 @@
       "card:it-journey": 2
     },
     "educational": {
-      "apex": 3,
+      "apex": 2,
       "card:it-journey": 2
     },
     "effects": {
@@ -4656,12 +4520,6 @@
     },
     "enables": {
       "card:csv-vscoode": 1
-    },
-    "enabling": {
-      "apex": 1
-    },
-    "encompasses": {
-      "apex": 1
     },
     "end": {
       "card:zer0-CMS": 1,
@@ -4692,7 +4550,6 @@
       "nav:zer0-CMS": 1
     },
     "engine_version": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -4724,7 +4581,6 @@
       "nav:it-journey": 1
     },
     "enrichment": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -4752,7 +4608,6 @@
       "card:zpl-viewer": 1
     },
     "enrichment_model": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:outbox": 1,
       "card:zpl-viewer": 1
@@ -4783,7 +4638,6 @@
       "nav:bamr87.github.io": 1
     },
     "environment": {
-      "apex": 1,
       "card:bashos": 1,
       "card:fredgar-ai": 1,
       "card:gitorio": 1,
@@ -4808,9 +4662,6 @@
     "es-de": {
       "apex": 2,
       "card:rewind-arcade": 4
-    },
-    "establishing": {
-      "apex": 1
     },
     "europe": {
       "card:lifehacker.dev": 2
@@ -4847,9 +4698,6 @@
       "card:zer0-mistakes": 2,
       "card:zpl-viewer": 1
     },
-    "everything": {
-      "apex": 1
-    },
     "evidence": {
       "card:gitorio": 1,
       "nav:gitorio": 1
@@ -4879,9 +4727,6 @@
     "excel-style": {
       "apex": 2,
       "card:csv-vscoode": 1
-    },
-    "exercises": {
-      "card:OverTheWire-website": 1
     },
     "expedite-sprint": {
       "card:bamr87": 1,
@@ -4914,8 +4759,6 @@
       "nav:law-ai": 1
     },
     "external": {
-      "apex": 2,
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -4947,7 +4790,7 @@
       "nav:law-ai": 1
     },
     "factorio-style": {
-      "apex": 3,
+      "apex": 2,
       "card:gitorio": 2
     },
     "factory": {
@@ -4958,8 +4801,7 @@
       "nav:law-ai": 1
     },
     "facts": {
-      "apex": 80,
-      "card:OverTheWire-website": 1,
+      "apex": 77,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -4993,7 +4835,6 @@
       "card:law-ai": 2
     },
     "false": {
-      "card:OverTheWire-website": 6,
       "card:SCHEMA": 3,
       "card:bamr87": 2,
       "card:bamr87.github.io": 4,
@@ -5106,7 +4947,6 @@
       "card:bashos": 3
     },
     "file_count": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5150,7 +4990,6 @@
       "card:zpl-viewer": 1
     },
     "fingerprint": {
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -5212,7 +5051,7 @@
       "card:law-ai": 2
     },
     "fleet": {
-      "apex": 7,
+      "apex": 6,
       "card:bamr87": 9,
       "card:gitorio": 1,
       "card:scripts": 2,
@@ -5258,9 +5097,6 @@
     "forkme.md": {
       "card:scripts": 3
     },
-    "form": {
-      "card:OverTheWire-website": 1
-    },
     "formats": {
       "card:rewind-arcade": 1
     },
@@ -5269,9 +5105,7 @@
       "nav:lifehacker.dev": 1
     },
     "formulaone": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "foundation": {
@@ -5349,7 +5183,6 @@
       "nav:zer0-CMS": 1
     },
     "full": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5386,9 +5219,6 @@
       "apex": 1,
       "card:ocrmd": 2
     },
-    "fun-filled": {
-      "card:OverTheWire-website": 2
-    },
     "functionality": {
       "card:csv-vscoode": 1
     },
@@ -5397,8 +5227,7 @@
       "nav:it-journey": 1
     },
     "game": {
-      "apex": 9,
-      "card:OverTheWire-website": 1,
+      "apex": 8,
       "card:bashcrawl": 5,
       "card:godotgo": 7,
       "card:rewind-arcade": 7
@@ -5411,7 +5240,6 @@
     },
     "games": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:godotgo": 8,
       "nav:godotgo": 1
     },
@@ -5422,7 +5250,7 @@
       "card:it-journey": 2
     },
     "gaming": {
-      "apex": 3,
+      "apex": 2,
       "card:rewind-arcade": 4
     },
     "gate": {
@@ -5431,6 +5259,9 @@
     "gated": {
       "card:gitorio": 1,
       "nav:gitorio": 1
+    },
+    "gates": {
+      "apex": 1
     },
     "gcp": {
       "card:bamr87": 1,
@@ -5448,7 +5279,6 @@
     },
     "generated_by": {
       "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5494,7 +5324,6 @@
     },
     "get_project": {
       "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5537,10 +5366,6 @@
     "gh-600": {
       "card:it-journey": 4,
       "nav:it-journey": 2
-    },
-    "gh-pages": {
-      "apex": 1,
-      "card:OverTheWire-website": 2
     },
     "git": {
       "card:gitorio": 3,
@@ -5588,8 +5413,7 @@
       "card:bamr87": 2
     },
     "github.com": {
-      "apex": 27,
-      "card:OverTheWire-website": 2,
+      "apex": 26,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -5634,7 +5458,7 @@
       "nav:gitorio": 1
     },
     "gitorio": {
-      "apex": 6,
+      "apex": 5,
       "card:gitorio": 28,
       "nav:gitorio": 1
     },
@@ -5654,7 +5478,7 @@
       "card:godotgo": 4
     },
     "godotgo": {
-      "apex": 7,
+      "apex": 6,
       "card:godotgo": 30,
       "nav:godotgo": 1
     },
@@ -5672,7 +5496,6 @@
     },
     "governance": {
       "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:bamr87": 2,
       "card:bash-365.com": 3,
       "card:gitorio": 2
@@ -5706,7 +5529,7 @@
       "nav:zer0-mistakes": 1
     },
     "grid": {
-      "apex": 6,
+      "apex": 5,
       "card:csv-vscoode": 9
     },
     "grid-editor.md": {
@@ -5780,8 +5603,7 @@
       "nav:zer0-mistakes": 3
     },
     "guides": {
-      "apex": 4,
-      "card:OverTheWire-website": 3,
+      "apex": 2,
       "card:bamr87": 1,
       "card:bash-365.com": 2,
       "card:zer0-CMS": 3,
@@ -5829,7 +5651,6 @@
       "nav:bamr87": 1
     },
     "has_agents_md": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5857,7 +5678,6 @@
       "card:zpl-viewer": 1
     },
     "has_changelog": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5885,7 +5705,6 @@
       "card:zpl-viewer": 1
     },
     "has_claude_md": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5913,7 +5732,6 @@
       "card:zpl-viewer": 1
     },
     "has_contributing": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5941,7 +5759,6 @@
       "card:zpl-viewer": 1
     },
     "has_schema_md": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5969,7 +5786,6 @@
       "card:zpl-viewer": 1
     },
     "has_security_policy": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -5997,7 +5813,6 @@
       "card:zpl-viewer": 1
     },
     "headings": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -6025,7 +5840,6 @@
       "card:zpl-viewer": 1
     },
     "help": {
-      "card:OverTheWire-website": 2,
       "card:bashcrawl": 1,
       "nav:bashcrawl": 1
     },
@@ -6118,9 +5932,6 @@
       "apex": 1,
       "card:bash-365-apex": 2
     },
-    "hosts": {
-      "card:OverTheWire-website": 1
-    },
     "hourly": {
       "card:bamr87": 1,
       "nav:bamr87": 1
@@ -6143,8 +5954,7 @@
       "card:bamr87.github.io": 6
     },
     "https": {
-      "apex": 27,
-      "card:OverTheWire-website": 2,
+      "apex": 26,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -6190,7 +6000,6 @@
       "card:godotgo": 2
     },
     "identity": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -6255,20 +6064,14 @@
       "card:rewind-arcade": 1
     },
     "includes": {
-      "card:OverTheWire-website": 5,
       "card:it-journey": 1,
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 6,
-      "nav:OverTheWire-website": 1,
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 1
     },
-    "including": {
-      "apex": 1
-    },
     "index": {
       "apex": 1,
-      "card:OverTheWire-website": 5,
       "card:SCHEMA": 6,
       "card:bamr87": 9,
       "card:bamr87.github.io": 8,
@@ -6294,18 +6097,15 @@
       "card:zer0-CMS": 12,
       "card:zer0-mistakes": 11,
       "card:zpl-viewer": 2,
-      "nav:OverTheWire-website": 1,
       "nav:bamr87.github.io": 4,
       "nav:lifehacker.dev": 12,
       "nav:zer0-CMS": 1
     },
     "index.md": {
-      "card:OverTheWire-website": 10,
       "card:bash-365.com": 2,
       "card:lifehacker.dev": 2
     },
     "indexed": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -6333,7 +6133,6 @@
       "card:zpl-viewer": 1
     },
     "indexed_documents": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -6363,20 +6162,11 @@
     "inference": {
       "card:law-ai": 2
     },
-    "information": {
-      "card:OverTheWire-website": 8,
-      "nav:OverTheWire-website": 1
-    },
-    "informational": {
-      "card:OverTheWire-website": 1
-    },
     "infra": {
       "card:bamr87": 8,
       "nav:bamr87": 5
     },
     "infrastructure": {
-      "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:bamr87": 3,
       "card:zer0-CMS": 1,
       "nav:bamr87": 1,
@@ -6398,9 +6188,6 @@
       "card:law-ai": 1,
       "nav:it-journey": 1,
       "nav:law-ai": 1
-    },
-    "initiatives": {
-      "apex": 1
     },
     "injected": {
       "apex": 2,
@@ -6473,7 +6260,7 @@
       "nav:zer0-mistakes": 1
     },
     "intelligence": {
-      "apex": 3,
+      "apex": 2,
       "card:law-ai": 2,
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
@@ -6483,7 +6270,7 @@
       "card:vs-sonic-pi": 2
     },
     "interactive": {
-      "apex": 3,
+      "apex": 2,
       "card:bashcrawl": 2
     },
     "internet": {
@@ -6580,7 +6367,6 @@
       "nav:it-journey": 1
     },
     "json": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 3,
       "card:bamr87.github.io": 1,
@@ -6653,7 +6439,6 @@
       "nav:githubai": 2
     },
     "key": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -6681,7 +6466,6 @@
       "card:zpl-viewer": 1
     },
     "key_docs": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -6713,7 +6497,6 @@
     },
     "kind": {
       "apex": 1,
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
@@ -6766,13 +6549,8 @@
       "nav:lifehacker.dev": 2
     },
     "krypton": {
-      "card:OverTheWire-website": 4,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
-    },
-    "krypton6.md": {
-      "card:OverTheWire-website": 3
     },
     "kubernetes": {
       "card:it-journey": 1,
@@ -6872,7 +6650,6 @@
     },
     "learn": {
       "apex": 2,
-      "card:OverTheWire-website": 2,
       "card:bashcrawl": 3,
       "card:bashos": 1
     },
@@ -6882,7 +6659,7 @@
       "nav:it-journey": 1
     },
     "legal": {
-      "apex": 3,
+      "apex": 2,
       "card:law-ai": 9,
       "nav:law-ai": 3
     },
@@ -6902,9 +6679,7 @@
       "card:it-journey": 2
     },
     "leviathan": {
-      "card:OverTheWire-website": 5,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "lib": {
@@ -6957,8 +6732,6 @@
       "card:lifehacker.dev": 2
     },
     "like": {
-      "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1
     },
     "line": {
@@ -7020,7 +6793,6 @@
     },
     "local": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:law-ai": 1,
       "card:ocrmd": 2,
@@ -7122,9 +6894,7 @@
       "card:csv-vscoode": 1
     },
     "manpage": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "manual": {
@@ -7161,8 +6931,7 @@
       "card:djangoerp": 2
     },
     "map": {
-      "apex": 26,
-      "card:OverTheWire-website": 1,
+      "apex": 25,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -7230,7 +6999,6 @@
       "card:zer0-CMS": 2
     },
     "max": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -7258,7 +7026,6 @@
       "card:zpl-viewer": 1
     },
     "max_depth": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -7286,14 +7053,11 @@
       "card:zpl-viewer": 1
     },
     "maze": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "mcp": {
       "apex": 4,
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 3,
       "card:bamr87.github.io": 2,
@@ -7327,7 +7091,6 @@
     },
     "mcp.json": {
       "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -7460,9 +7223,6 @@
     "mode": {
       "card:githubai": 1
     },
-    "modes": {
-      "card:OverTheWire-website": 1
-    },
     "modular": {
       "apex": 2,
       "card:djangoerp": 4,
@@ -7511,7 +7271,6 @@
       "card:bamr87.github.io": 3
     },
     "name": {
-      "card:OverTheWire-website": 6,
       "card:SCHEMA": 9,
       "card:bamr87": 10,
       "card:bamr87.github.io": 7,
@@ -7543,20 +7302,15 @@
       "nav:gitorio": 1
     },
     "narnia": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "natas": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "nav": {
-      "apex": 28,
-      "card:OverTheWire-website": 3,
+      "apex": 27,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
@@ -7587,11 +7341,10 @@
       "apex": 1
     },
     "navigate": {
-      "apex": 2
+      "apex": 1
     },
     "navigation": {
-      "apex": 27,
-      "card:OverTheWire-website": 2,
+      "apex": 26,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -7684,7 +7437,6 @@
       "nav:zer0-mistakes": 3
     },
     "null": {
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 5,
       "card:bamr87": 3,
       "card:bamr87.github.io": 2,
@@ -7752,12 +7504,6 @@
       "apex": 4,
       "card:ocrmd": 2
     },
-    "offered": {
-      "card:OverTheWire-website": 1
-    },
-    "official": {
-      "card:OverTheWire-website": 1
-    },
     "offline": {
       "apex": 2,
       "card:outbox": 2,
@@ -7783,7 +7529,6 @@
     },
     "open": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 2,
       "card:bamr87.github.io": 2,
       "card:bashcrawl": 2,
@@ -7938,26 +7683,6 @@
       "card:gitorio": 3,
       "nav:gitorio": 1
     },
-    "overthewire": {
-      "apex": 2,
-      "card:OverTheWire-website": 3
-    },
-    "overthewire-website": {
-      "apex": 5,
-      "card:OverTheWire-website": 24
-    },
-    "overthewire-website.json": {
-      "apex": 3,
-      "card:OverTheWire-website": 2
-    },
-    "overthewire-website.md": {
-      "apex": 4,
-      "card:OverTheWire-website": 2
-    },
-    "overthewireorg": {
-      "apex": 2,
-      "card:OverTheWire-website": 5
-    },
     "overview": {
       "card:SCHEMA": 1,
       "card:bash-365-apex": 1,
@@ -8005,8 +7730,7 @@
       "nav:bamr87": 1
     },
     "pages": {
-      "apex": 34,
-      "card:OverTheWire-website": 9,
+      "apex": 33,
       "card:SCHEMA": 12,
       "card:bamr87": 23,
       "card:bamr87.github.io": 25,
@@ -8071,14 +7795,10 @@
       "card:djangoerp": 2,
       "card:zpl-viewer": 1
     },
-    "participating": {
-      "card:OverTheWire-website": 1
-    },
     "partners": {
       "card:bash-365.com": 1
     },
     "path": {
-      "card:OverTheWire-website": 4,
       "card:SCHEMA": 6,
       "card:bamr87": 9,
       "card:bamr87.github.io": 4,
@@ -8134,7 +7854,7 @@
       "card:vs-sonic-pi": 2
     },
     "personal": {
-      "apex": 3,
+      "apex": 2,
       "card:bamr87.github.io": 3
     },
     "personnalisation": {
@@ -8168,7 +7888,7 @@
       "nav:bamr87": 1
     },
     "pipelines": {
-      "apex": 2,
+      "apex": 1,
       "card:bashcrawl": 1,
       "card:csv-vscoode": 3,
       "nav:bashcrawl": 1
@@ -8180,7 +7900,6 @@
       "card:godotgo": 1
     },
     "plaintext": {
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -8298,7 +8017,7 @@
       "nav:bamr87": 2
     },
     "portfolio": {
-      "apex": 3,
+      "apex": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 4
     },
@@ -8337,7 +8056,6 @@
       "card:lifehacker.dev": 2
     },
     "practice": {
-      "card:OverTheWire-website": 2,
       "card:bash-365.com": 2
     },
     "practitioner": {
@@ -8378,7 +8096,6 @@
       "card:scripts": 1
     },
     "present": {
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -8458,8 +8175,7 @@
       "nav:gitorio": 1
     },
     "project": {
-      "apex": 12,
-      "card:OverTheWire-website": 2,
+      "apex": 13,
       "card:SCHEMA": 2,
       "card:bamr87": 4,
       "card:bamr87.github.io": 3,
@@ -8489,7 +8205,6 @@
       "nav:gitorio": 1
     },
     "project-card": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -8517,7 +8232,6 @@
       "card:zpl-viewer": 1
     },
     "projects": {
-      "apex": 1,
       "card:bamr87": 6,
       "card:bamr87.github.io": 2,
       "card:it-journey": 1,
@@ -8563,7 +8277,7 @@
       "nav:it-journey": 1
     },
     "protocol": {
-      "apex": 5,
+      "apex": 4,
       "card:SCHEMA": 10,
       "card:outbox": 5,
       "nav:SCHEMA": 1
@@ -8571,9 +8285,6 @@
     "prototype": {
       "apex": 2,
       "card:law-ai": 2
-    },
-    "prototypes": {
-      "apex": 1
     },
     "provider": {
       "card:law-ai": 1,
@@ -8601,7 +8312,6 @@
       "nav:cv-pro": 1
     },
     "published": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -8678,7 +8388,6 @@
     },
     "python3": {
       "apex": 6,
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
@@ -8719,7 +8428,6 @@
     },
     "query": {
       "apex": 4,
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -8807,7 +8515,6 @@
       "nav:zer0-mistakes": 1
     },
     "qwen3.5-9b": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:outbox": 1,
       "card:zpl-viewer": 1
@@ -8826,9 +8533,6 @@
     "ranger": {
       "card:lifehacker.dev": 1,
       "nav:lifehacker.dev": 1
-    },
-    "ranges": {
-      "apex": 1
     },
     "rapide": {
       "card:zer0-mistakes": 2,
@@ -8864,12 +8568,8 @@
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
-    "reading_material.md": {
-      "card:OverTheWire-website": 3
-    },
     "readme": {
-      "apex": 6,
-      "card:OverTheWire-website": 1,
+      "apex": 7,
       "card:SCHEMA": 1,
       "card:bamr87": 3,
       "card:bamr87.github.io": 1,
@@ -8899,7 +8599,6 @@
     },
     "readme.md": {
       "apex": 1,
-      "card:OverTheWire-website": 6,
       "card:SCHEMA": 7,
       "card:bamr87": 12,
       "card:bamr87.github.io": 7,
@@ -9007,8 +8706,6 @@
       "nav:lifehacker.dev": 1
     },
     "reference": {
-      "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:bamr87": 1,
       "card:bashcrawl": 1,
       "card:bashos": 1,
@@ -9043,7 +8740,6 @@
     },
     "registered": {
       "apex": 1,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9070,8 +8766,10 @@
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
     },
+    "registry": {
+      "apex": 1
+    },
     "registry_description": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9133,8 +8831,7 @@
       "card:outbox": 2
     },
     "repo": {
-      "apex": 2,
-      "card:OverTheWire-website": 2,
+      "apex": 3,
       "card:SCHEMA": 4,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -9178,8 +8875,7 @@
       "card:bamr87.github.io": 1
     },
     "repository": {
-      "apex": 30,
-      "card:OverTheWire-website": 2,
+      "apex": 28,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 1,
@@ -9236,7 +8932,6 @@
       "card:djangoerp": 2
     },
     "resources": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 2,
       "card:bamr87.github.io": 2,
       "card:bashcrawl": 2,
@@ -9267,7 +8962,7 @@
       "nav:law-ai": 1
     },
     "retro": {
-      "apex": 3,
+      "apex": 2,
       "card:godotgo": 1,
       "card:rewind-arcade": 4
     },
@@ -9301,7 +8996,7 @@
       "nav:rewind-arcade": 1
     },
     "rewind-arcade": {
-      "apex": 6,
+      "apex": 5,
       "card:rewind-arcade": 28,
       "nav:rewind-arcade": 1
     },
@@ -9327,7 +9022,6 @@
       "nav:bamr87": 1
     },
     "rollups": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9355,7 +9049,6 @@
       "card:zpl-viewer": 1
     },
     "root_docs": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9396,9 +9089,6 @@
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
-    "rules": {
-      "card:OverTheWire-website": 5
-    },
     "run": {
       "apex": 3,
       "card:djangoerp": 2,
@@ -9435,7 +9125,6 @@
       "card:godotgo": 3
     },
     "samples": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9479,7 +9168,7 @@
       "card:ocrmd": 3
     },
     "schema": {
-      "apex": 9,
+      "apex": 8,
       "card:SCHEMA": 32,
       "card:law-ai": 2,
       "card:zer0-CMS": 2,
@@ -9508,7 +9197,6 @@
       "card:zer0-CMS": 1
     },
     "schema_version": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9581,7 +9269,6 @@
     },
     "scripts.context_engine": {
       "apex": 6,
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
@@ -9647,7 +9334,6 @@
       "card:fredgar-ai": 2
     },
     "section": {
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 5,
       "card:bamr87": 8,
       "card:bamr87.github.io": 3,
@@ -9680,8 +9366,7 @@
       "card:law-ai": 2
     },
     "sections": {
-      "apex": 27,
-      "card:OverTheWire-website": 2,
+      "apex": 26,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -9710,8 +9395,6 @@
       "nav:it-journey": 1
     },
     "security": {
-      "apex": 1,
-      "card:OverTheWire-website": 6,
       "card:bash-365-apex": 1,
       "card:bash-365.com": 2,
       "card:bashcrawl": 1,
@@ -9734,10 +9417,6 @@
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1,
       "nav:lifehacker.dev": 1
-    },
-    "security-challenge": {
-      "apex": 2,
-      "card:OverTheWire-website": 1
     },
     "security.md": {
       "card:bash-365-apex": 4,
@@ -9770,6 +9449,7 @@
       "card:lifehacker.dev": 3
     },
     "seeds": {
+      "apex": 1,
       "card:gitorio": 7,
       "card:lifehacker.dev": 4,
       "nav:gitorio": 2,
@@ -9780,9 +9460,7 @@
       "nav:lifehacker.dev": 3
     },
     "semtex": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "semver": {
@@ -9814,7 +9492,6 @@
     },
     "server": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 3,
       "card:bamr87.github.io": 1,
@@ -9844,7 +9521,6 @@
     },
     "server.py": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -9872,7 +9548,6 @@
       "card:zpl-viewer": 1
     },
     "serves": {
-      "apex": 1,
       "card:outbox": 1
     },
     "services": {
@@ -9912,7 +9587,7 @@
       "card:gitorio": 1
     },
     "shared": {
-      "apex": 3,
+      "apex": 2,
       "card:bamr87": 2
     },
     "shawarma": {
@@ -9920,7 +9595,6 @@
       "nav:bamr87.github.io": 1
     },
     "shell": {
-      "apex": 1,
       "card:bamr87.github.io": 3,
       "card:bashcrawl": 3,
       "card:bashos": 2,
@@ -9940,7 +9614,6 @@
       "nav:zer0-mistakes": 1
     },
     "should": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:outbox": 1
     },
@@ -9948,11 +9621,7 @@
       "card:bashcrawl": 1,
       "nav:bashcrawl": 1
     },
-    "signal": {
-      "card:OverTheWire-website": 1
-    },
     "signals": {
-      "card:OverTheWire-website": 2,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -9984,7 +9653,6 @@
     },
     "site": {
       "apex": 12,
-      "card:OverTheWire-website": 3,
       "card:bamr87.github.io": 8,
       "card:bash-365-apex": 3,
       "card:bash-365.com": 7,
@@ -10010,7 +9678,7 @@
       "nav:zer0-mistakes": 2
     },
     "sites": {
-      "apex": 3,
+      "apex": 1,
       "card:zer0-CMS": 7,
       "nav:zer0-CMS": 1
     },
@@ -10026,7 +9694,6 @@
       "nav:bashos": 2
     },
     "skipped": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10103,7 +9770,6 @@
       "nav:zer0-CMS": 2
     },
     "source_fingerprint": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10160,9 +9826,6 @@
     "specialist": {
       "card:bamr87": 2
     },
-    "specialized": {
-      "apex": 1
-    },
     "specifications": {
       "card:outbox": 1
     },
@@ -10205,12 +9868,6 @@
       "card:zpl-viewer": 4,
       "nav:zer0-CMS": 3
     },
-    "ssh": {
-      "card:OverTheWire-website": 1
-    },
-    "sshinfra.md": {
-      "card:OverTheWire-website": 3
-    },
     "stack": {
       "card:bamr87": 3,
       "card:bash-365.com": 1,
@@ -10232,7 +9889,7 @@
       "nav:bamr87": 1
     },
     "standards": {
-      "apex": 3,
+      "apex": 2,
       "card:bamr87": 2,
       "card:githubai": 1,
       "card:it-journey": 1,
@@ -10304,7 +9961,6 @@
     },
     "status": {
       "apex": 2,
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 3,
       "card:bamr87": 3,
       "card:bamr87.github.io": 3,
@@ -10369,7 +10025,6 @@
     },
     "structure": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 8,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10397,9 +10052,6 @@
       "card:zpl-viewer": 1
     },
     "structured": {
-      "apex": 1
-    },
-    "structures": {
       "apex": 1
     },
     "studies": {
@@ -10431,6 +10083,7 @@
       "nav:lifehacker.dev": 2
     },
     "submodule": {
+      "apex": 1,
       "card:bamr87": 3,
       "nav:bamr87": 1
     },
@@ -10458,7 +10111,6 @@
       "nav:zer0-CMS": 1
     },
     "summary": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10491,9 +10143,6 @@
     },
     "supported": {
       "card:zpl-viewer": 1
-    },
-    "supports": {
-      "apex": 1
     },
     "surfaces": {
       "card:bamr87": 1,
@@ -10545,7 +10194,6 @@
       "nav:rewind-arcade": 1
     },
     "tags": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10711,9 +10359,6 @@
       "apex": 2,
       "card:zpl-viewer": 5
     },
-    "these": {
-      "card:OverTheWire-website": 1
-    },
     "things": {
       "card:SCHEMA": 2,
       "card:bash-365.com": 2,
@@ -10746,7 +10391,6 @@
     },
     "through": {
       "apex": 3,
-      "card:OverTheWire-website": 1,
       "card:bashos": 2
     },
     "timer": {
@@ -10755,7 +10399,6 @@
     },
     "title": {
       "apex": 1,
-      "card:OverTheWire-website": 6,
       "card:SCHEMA": 8,
       "card:bamr87": 11,
       "card:bamr87.github.io": 6,
@@ -10792,7 +10435,7 @@
       "card:rewind-arcade": 2
     },
     "tooling": {
-      "apex": 12,
+      "apex": 11,
       "card:SCHEMA": 3,
       "card:bashcrawl": 3,
       "card:bashos": 3,
@@ -10817,7 +10460,7 @@
       "nav:bash-365.com": 1
     },
     "tools": {
-      "apex": 4,
+      "apex": 3,
       "card:SCHEMA": 3,
       "card:bamr87": 16,
       "card:bamr87.github.io": 2,
@@ -10849,7 +10492,6 @@
       "card:bash-365.com": 1
     },
     "top_dirs": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10877,7 +10519,6 @@
       "card:zpl-viewer": 1
     },
     "top_sections": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10905,7 +10546,6 @@
       "card:zpl-viewer": 1
     },
     "top_tags": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10933,8 +10573,7 @@
       "card:zpl-viewer": 1
     },
     "topics": {
-      "apex": 8,
-      "card:OverTheWire-website": 1,
+      "apex": 7,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10962,7 +10601,6 @@
       "card:zpl-viewer": 1
     },
     "total_bytes": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -10990,7 +10628,6 @@
       "card:zpl-viewer": 1
     },
     "total_words": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -11053,8 +10690,7 @@
       "card:godotgo": 2
     },
     "tree": {
-      "apex": 27,
-      "card:OverTheWire-website": 2,
+      "apex": 26,
       "card:SCHEMA": 2,
       "card:bamr87": 2,
       "card:bamr87.github.io": 2,
@@ -11087,7 +10723,6 @@
     },
     "true": {
       "apex": 1,
-      "card:OverTheWire-website": 4,
       "card:SCHEMA": 7,
       "card:bamr87": 8,
       "card:bamr87.github.io": 6,
@@ -11135,7 +10770,7 @@
       "card:csv-vscoode": 1
     },
     "tutorial": {
-      "apex": 5,
+      "apex": 4,
       "card:bashcrawl": 2,
       "card:vs-sonic-pi": 4,
       "card:zer0-CMS": 1,
@@ -11152,7 +10787,6 @@
       "nav:bamr87": 1
     },
     "type": {
-      "card:OverTheWire-website": 3,
       "card:SCHEMA": 5,
       "card:bamr87": 8,
       "card:bamr87.github.io": 3,
@@ -11371,14 +11005,8 @@
       "card:zer0-mistakes": 2,
       "nav:zer0-mistakes": 2
     },
-    "under": {
-      "apex": 1
-    },
     "undo": {
       "card:csv-vscoode": 2
-    },
-    "unified": {
-      "apex": 1
     },
     "united": {
       "card:lifehacker.dev": 1
@@ -11398,7 +11026,6 @@
       "nav:bamr87": 1
     },
     "url": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -11435,7 +11062,6 @@
       "nav:bashos": 1
     },
     "users": {
-      "card:OverTheWire-website": 1,
       "card:csv-vscoode": 1,
       "card:zer0-mistakes": 1
     },
@@ -11447,9 +11073,7 @@
       "nav:scripts": 2
     },
     "utumno": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "v0.x": {
@@ -11469,9 +11093,6 @@
     "variations": {
       "card:law-ai": 1,
       "nav:law-ai": 1
-    },
-    "various": {
-      "card:OverTheWire-website": 1
     },
     "vault": {
       "card:lifehacker.dev": 1,
@@ -11519,9 +11140,7 @@
       "card:gitorio": 2
     },
     "vortex": {
-      "card:OverTheWire-website": 1,
       "card:lifehacker.dev": 1,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 1
     },
     "vs-sonic-pi": {
@@ -11553,15 +11172,8 @@
     "walkthrough.md": {
       "card:bashcrawl": 3
     },
-    "wargame": {
-      "apex": 2,
-      "card:OverTheWire-website": 1
-    },
     "wargames": {
-      "apex": 2,
-      "card:OverTheWire-website": 28,
       "card:lifehacker.dev": 3,
-      "nav:OverTheWire-website": 1,
       "nav:lifehacker.dev": 2
     },
     "warn": {
@@ -11591,7 +11203,6 @@
     },
     "website": {
       "apex": 2,
-      "card:OverTheWire-website": 1,
       "card:bamr87.github.io": 1,
       "card:bash-365.com": 2,
       "nav:bamr87.github.io": 1
@@ -11659,7 +11270,6 @@
       "nav:zer0-CMS": 1
     },
     "words": {
-      "card:OverTheWire-website": 1,
       "card:SCHEMA": 1,
       "card:bamr87": 1,
       "card:bamr87.github.io": 1,
@@ -11726,7 +11336,7 @@
       "nav:bashcrawl": 1
     },
     "workspace": {
-      "apex": 5,
+      "apex": 4,
       "card:djangoerp": 1,
       "card:godotgo": 2,
       "card:rewind-arcade": 2
@@ -11792,9 +11402,6 @@
     "year-of-ai.github.io": {
       "card:lifehacker.dev": 2,
       "nav:lifehacker.dev": 2
-    },
-    "yes": {
-      "card:OverTheWire-website": 1
     },
     "zer0": {
       "card:bash-365.com": 1,

@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-26T06:03:25+00:00",
+  "generated_at": "2026-12-26T06:27:03+00:00",
   "engine_version": "1.0.0",
   "enrichment": "ai:local",
   "project_enrichment": {
-    "OverTheWire-website": "ai:local",
     "SCHEMA": "heuristic",
     "bamr87": "heuristic",
     "bamr87.github.io": "heuristic",
@@ -30,13 +29,12 @@
     "zer0-mistakes": "heuristic",
     "zpl-viewer": "ai:local"
   },
-  "project_count": 26,
+  "project_count": 25,
   "fingerprints": {
     "scripts": "46501ffd4aeb7b72",
     "bashcrawl": "0348ed0ae08cc2d6",
     "zer0-mistakes": "c8a85a4e766edaf0",
     "it-journey": "ca3cfc7c3af9d4f0",
-    "OverTheWire-website": "880c692317be6f62",
     "bamr87": "5eb6ea234d8ad47f",
     "bamr87.github.io": "cd2ab6ad73496bfa",
     "bashos": "188809e51efc56a9",
@@ -60,24 +58,23 @@
     "csv-vscoode": "144a9841152b491c"
   },
   "corpus": {
-    "pages": 8814,
-    "words": 9671907
+    "pages": 8582,
+    "words": 9655644
   },
   "sections": {
     "schema_version": 1,
-    "fingerprint": "9016073934dfaedc",
-    "sections": 75457,
-    "pages": 8746
+    "fingerprint": "be60a30f0c27d25a",
+    "sections": 75198,
+    "pages": 8514
   },
   "navigation": {
-    "pages": 9005,
-    "corpora": 26,
+    "pages": 8772,
+    "corpora": 25,
     "fingerprints": {
       "it-journey": "617cf61bcf9b8d7a",
       "zer0-mistakes": "d7cb7bd0bc464705",
       "bashcrawl": "e04d26c0a552784f",
       "scripts": "e3d3face0a2e07dd",
-      "OverTheWire-website": "d13ab0297f60cc87",
       "bamr87": "80029ae2309f3bd4",
       "bamr87.github.io": "069129c6bbd9b180",
       "bashos": "a177fe58e9cecdcd",

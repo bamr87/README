@@ -3,11 +3,6 @@
   "projects_with_index": 24,
   "features": 653,
   "projects": {
-    "OverTheWire-website": {
-      "file": null,
-      "commit": "828d6bc8576a",
-      "features": []
-    },
     "SCHEMA": {
       "file": "features/features.yml",
       "commit": "be3037ac532d",

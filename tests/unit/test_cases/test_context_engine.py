@@ -209,7 +209,7 @@ class TestRegistry(ContextEngineFixture):
             with self.subTest(**{field: value}):
                 delta = load_registry(self._registry_with_delta(field, value)).get("delta")
                 self.assertTrue(delta.clone_spec.startswith("https://github.com/"))
-        # The fleet registry itself, external OverTheWire gh-pages pin included.
+        # The fleet registry itself.
         self.assertTrue(load_registry().projects)
 
     def test_sync_repos_txt_generates_and_is_idempotent(self):

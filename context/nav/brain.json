@@ -5,18 +5,18 @@
   "title": "Brain",
   "corpus": "docs/brain",
   "counts": {
-    "pages": 187,
+    "pages": 186,
     "sections": 2,
     "max_depth": 2,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "902e1350b34dacb2",
+  "fingerprint": "65e83226d9358d2e",
   "tree": {
     "type": "section",
     "title": "Brain",
     "index": "brain/index.md",
-    "pages": 187,
+    "pages": 186,
     "children": [
       {
         "type": "page",
@@ -998,7 +998,7 @@
         "type": "section",
         "title": "Projects",
         "rel": "projects",
-        "pages": 26,
+        "pages": 25,
         "children": [
           {
             "type": "page",
@@ -1101,12 +1101,6 @@
             "title": "Outbox",
             "path": "brain/projects/outbox.md",
             "rel": "projects/outbox.md"
-          },
-          {
-            "type": "page",
-            "title": "OverTheWire",
-            "path": "brain/projects/OverTheWire-website.md",
-            "rel": "projects/OverTheWire-website.md"
           },
           {
             "type": "page",

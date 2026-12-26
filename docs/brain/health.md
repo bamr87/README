@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**124** unresolved link targets, **3198** orphan pages, **501** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**124** unresolved link targets, **2968** orphan pages, **488** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -86,7 +86,6 @@ title: Vault health
 | bashos | 635 |
 | zer0-CMS | 385 |
 | zer0-mistakes | 242 |
-| OverTheWire-website | 230 |
 | law-ai | 98 |
 | bamr87 | 90 |
 | vs-sonic-pi | 89 |
@@ -149,7 +148,6 @@ title: Vault health
 | Society & Economics | 10 |
 | Architecture | 9 |
 | 0003 — Missions | 8 |
-| Index | 8 |
 | Scripts | 8 |
 | Troubleshooting | 8 |
 | About | 7 |
@@ -177,3 +175,4 @@ title: Vault health
 | Economy | 4 |
 | Geography | 4 |
 | Government & Politics | 4 |
+| GUI | 4 |
