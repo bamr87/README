@@ -39,6 +39,17 @@ class TestBrowserScripts(unittest.TestCase):
             result = _node("--check", str(ASSETS / name))
             self.assertEqual(result.returncode, 0, f"{name}: {result.stderr}")
 
+    def test_the_webgl_probe_asks_for_all_the_engine_requires(self):
+        # sigma throws without these; the probe has to ask first, so the reader gets the
+        # explanation and the links instead of "This view could not be loaded".
+        engine = (ASSETS / "graph-engine.bundle.js").read_text(encoding="utf-8")
+        required = set(re.findall(r'!\w+\.getExtension\("(\w+)"\)\)throw', engine))
+        self.assertIn("EXT_color_buffer_float", required)
+        probe = (ASSETS / "brain.js").read_text(encoding="utf-8")
+        probe = probe[probe.index("function hasWebGL2"):probe.index("return webgl2;")]
+        for name in required:
+            self.assertIn(name, probe)
+
     def test_the_workspace_logic_suite_passes(self):
         result = _node("--test", str(ROOT / "tests" / "js" / "workspace.test.cjs"))
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)

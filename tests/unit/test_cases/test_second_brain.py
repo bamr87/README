@@ -904,6 +904,15 @@ class TestSiteHook(unittest.TestCase):
         # Two notes that link each other are linked once: each has one linked note.
         self.assertEqual([n["d"] for n in payload["nodes"]], [1, 1])
 
+    def test_a_translated_tree_is_marked_with_its_language(self):
+        french = [f"p/fr/{i}.md" for i in range(views.LANGUAGE_MIN_NOTES)]
+        brazilian = [f"p/manual/pt-BR/{i}.md" for i in range(views.LANGUAGE_MIN_NOTES)]
+        # A package named `ml` is machine learning, not Malayalam; `src` and `en` are no translation.
+        others = ["p/packages/ml/README.md", "fr/README.md", "p/fr.md",
+                  *(f"p/{folder}/{i}.md" for folder in ("src", "en") for i in range(20))]
+        found = views.languages(french + brazilian + others)
+        self.assertEqual(found, {**dict.fromkeys(french, "fr"), **dict.fromkeys(brazilian, "pt-BR")})
+
     def test_the_site_palette_is_the_vaults(self):
         with tempfile.TemporaryDirectory() as temp:
             docs = Path(temp)
