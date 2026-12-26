@@ -90,6 +90,14 @@ processing:
     embed: qwen3-embedding-0.6b
     rerank: qwen3-reranker-0.6b
     vision: qwen3-vl-8b
+  # How `build` cuts every indexed page into sections for the section index
+  # (.cache/knowledge.db; chunk.py). A heading at a split_at level starts a
+  # section; longer ones are cut at paragraph breaks to max_chars, and one
+  # shorter than min_chars joins the section before it.
+  chunk:
+    split_at: [1, 2, 3]
+    max_chars: 2400
+    min_chars: 120
 
 brain:
   concept_min_pages: 5

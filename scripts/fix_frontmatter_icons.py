@@ -35,6 +35,9 @@ import sys
 from pathlib import Path
 from typing import Dict, Optional, Tuple
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.context_engine.pages import parse_front_matter  # noqa: E402
+
 # Icon sets bundled with mkdocs-material; a value inside one of them resolves.
 KNOWN_SETS = ("material/", "fontawesome/", "octicons/", "simple/")
 
@@ -87,7 +90,6 @@ BOOTSTRAP_TO_MATERIAL: Dict[str, str] = {
     "world": "material/earth",
 }
 
-FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---[ \t]*\r?\n", re.DOTALL)
 ICON_LINE = re.compile(r"^icon:[ \t]*(.*?)[ \t]*(#.*)?$", re.MULTILINE)
 
 
@@ -122,10 +124,10 @@ def normalize_frontmatter(frontmatter: Dict) -> Tuple[Dict, bool]:
 
 def _rewrite_text(text: str) -> Tuple[str, Optional[str], Optional[str]]:
     """Rewrite one document's icon line textually (frontmatter stays byte-stable)."""
-    match = FRONTMATTER.match(text)
-    if not match:
+    front = parse_front_matter(text)        # the fences only: the edit is textual
+    if front.block is None:
         return text, None, None
-    block = match.group(1)
+    block = front.block
     icon = ICON_LINE.search(block)
     if not icon:
         return text, None, None
@@ -141,7 +143,7 @@ def _rewrite_text(text: str) -> Tuple[str, Optional[str], Optional[str]]:
     new_block = block[:icon.start()] + "\n".join(parts) + block[icon.end():]
     if not parts:                                   # dropped the only line
         new_block = re.sub(r"\n\n+", "\n", block[:icon.start()] + block[icon.end():])
-    new_text = f"---\n{new_block.strip(chr(10))}\n---\n" + text[match.end():]
+    new_text = f"---\n{new_block.strip(chr(10))}\n---\n" + text[front.fence_end:]
     return new_text, raw, resolved
 
 

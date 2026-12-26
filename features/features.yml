@@ -110,7 +110,7 @@ features:
     evidence: []
   - id: README-010
     title: "MCP get_doc tool"
-    description: "Read one indexed corpus page by path over MCP, confined to docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59."
+    description: "Read one corpus page by path over MCP, confined to Markdown pages inside docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59."
     implemented: true
     status: shipped
     prd: ["FR9"]
@@ -289,5 +289,20 @@ features:
     tags: [ai, local-model, cache, enrichment]
     tests:
       - tests/unit/test_cases/test_local_model.py
+    scenarios: []
+    evidence: []
+  - id: README-024
+    title: "Corpus search by section"
+    description: "Every build cuts each page of the registered corpora at its H1-H3 headings into sections (at most 2,400 characters, with breadcrumb, heading anchor, document type, tier and crawled commit) and indexes them with SQLite FTS5 and BM25 in .cache/knowledge.db, never committed. `query --scope corpus|all` and MCP `search_context` with `scope`, `project` and `doc_type` return the section that answers with a snippet, fenced as untrusted upstream text with its provenance; the eval reports section hit@1 and hit@5 (ADR 0005 P2, ADR 0003 K1)."
+    implemented: true
+    status: shipped
+    prd: ["FR17"]
+    surface: api
+    link: scripts/context_engine/sections.py
+    docs: scripts/README.md
+    tags: [retrieval, search, mcp, fts5]
+    tests:
+      - tests/unit/test_cases/test_context_engine.py
+      - tests/unit/test_cases/test_evaluate.py
     scenarios: []
     evidence: []

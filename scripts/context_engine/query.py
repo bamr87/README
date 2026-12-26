@@ -6,28 +6,22 @@ the MCP server (mcp/server.py). Purely read-only: it never rebuilds.
 """
 
 import json
-import re
 from pathlib import Path
-from typing import Dict, FrozenSet, List, Optional, Tuple
+from typing import Dict, List, Optional
 
 from .config import (
     APEX_PATH, BRAIN_DIR, CARDS_DIR, CONTEXT_INDEX_PATH, DOCS_DIR, FEATURES_PATH,
-    DOCS_INDEX_PATH, FACTS_DIR, GRAPH_PATH, MANIFEST_PATH, NAV_DIR,
+    FACTS_DIR, GRAPH_PATH, MANIFEST_PATH, NAV_DIR,
     NAV_FLEET_PATH, ROOT, SECRET_SCREEN_PATH, SOURCES_DIR,
 )
+from . import config as _config
 from . import features as _features
+from . import sections as _sections
+from .pages import read_page
 from .vault import Resolver, notes_from_graph
 
 # get_doc returns at most this many characters of a page body by default.
 DOC_MAX_CHARS = 20000
-
-# A leading YAML front matter block: `---` lines around it, the corpus contract.
-_FRONT_MATTER = re.compile(r"\A---[ \t]*\r?\n(?:.*?\r?\n)?---[ \t]*(?:\r?\n|\Z)",
-                           re.DOTALL)
-
-# docs_index.json path set, keyed by (index path, mtime, size) so a rebuild
-# while the MCP server runs is picked up without re-reading on every call.
-_DOC_PATHS_CACHE: Dict[Tuple[str, int, int], FrozenSet[str]] = {}
 
 
 class ContextMissing(RuntimeError):
@@ -103,56 +97,43 @@ def nav_paths(node: Dict, out: Optional[List[Dict]] = None,
     return out
 
 
-def doc_paths() -> FrozenSet[str]:
-    """Every page path listed in docs/docs_index.json, relative to docs/."""
-    index_path = _require(DOCS_INDEX_PATH, fix="python3 scripts/generate_docs_index.py")
-    stat = index_path.stat()
-    key = (str(index_path), stat.st_mtime_ns, stat.st_size)
-    paths = _DOC_PATHS_CACHE.get(key)
-    if paths is None:
-        index = json.loads(index_path.read_text(encoding="utf-8"))
-        paths = frozenset(
-            doc["path"] for doc in index.get("documents", [])
-            if isinstance(doc, dict) and isinstance(doc.get("path"), str))
-        _DOC_PATHS_CACHE.clear()
-        _DOC_PATHS_CACHE[key] = paths
-    return paths
-
-
-def _indexed_doc(path: str) -> Path:
+def _corpus_page(path: str) -> Path:
     """
-    The file under docs/ for an indexed page path, or ContextMissing.
+    The file under docs/ for a corpus page path, or ContextMissing.
 
     Accepts the path as get_nav and search_context give it (`<project>/...`,
-    or `docs/<project>/...` from key_docs). Anything not listed in
-    docs/docs_index.json, or resolving outside docs/ (a symlink), is refused
-    before the file is opened; the refusal never echoes a filesystem path.
+    or `docs/<project>/...` from key_docs). A corpus page is a Markdown file
+    inside docs/, the generated and public corpus. A path that is empty,
+    absolute, not `.md`, has an empty, `.`/`..` or dot-prefixed segment (which
+    MkDocs does not publish either), or resolves outside docs/ (a symlink) is
+    refused before the file is opened, as is a page that does not exist; the
+    refusal never echoes a filesystem path.
     """
     rel = str(path or "").strip()
     if rel.startswith("docs/"):
         rel = rel[len("docs/"):]
     candidate = DOCS_DIR / rel
-    if (not rel or rel not in doc_paths()
-            or not candidate.resolve().is_relative_to(DOCS_DIR.resolve())):
+    if (not rel.endswith(".md") or "\\" in rel or "\0" in rel
+            or any(not part or part.startswith(".") for part in rel.split("/"))
+            or not candidate.resolve().is_relative_to(DOCS_DIR.resolve())
+            or not candidate.is_file()):
         raise ContextMissing(
-            "unknown document: pass a page path listed in docs/docs_index.json "
+            "unknown document: pass the path of a Markdown page under docs/ "
             "(get_nav with flat=true, or search_context key_docs)")
-    # Listed but gone: the index is older than the corpus.
-    return _require(candidate, fix="python3 scripts/generate_docs_index.py")
+    return candidate
 
 
 def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
     """
-    One indexed corpus page: its body without front matter, capped at
+    One corpus page: its body without front matter, capped at
     `max_chars` with an explicit truncation note, plus where it comes from.
 
     `project` and `repo` are the registry project the page was aggregated
     from (the first path segment), or None for this repository's own pages.
     """
-    target = _indexed_doc(path)
+    target = _corpus_page(path)
     rel = target.relative_to(DOCS_DIR).as_posix()
-    body = _FRONT_MATTER.sub("", target.read_text(encoding="utf-8", errors="replace"),
-                             count=1).lstrip("\r\n")
+    body = read_page(target).body.lstrip("\n")
     total = len(body)
     limit = max(1, int(max_chars))
     truncated = total > limit
@@ -256,10 +237,14 @@ def with_provenance(results: List[Dict], manifest: Optional[Dict] = None,
         manifest = _json_or_empty(MANIFEST_PATH)
     if index is None:
         index = _json_or_empty(CONTEXT_INDEX_PATH)
-    return [{**row, "provenance": provenance(row.get("project"),
-                                             row.get("path") or row.get("id"),
-                                             manifest, index)}
-            for row in results]
+    rows = []
+    for row in results:
+        source = provenance(row.get("project"), row.get("path") or row.get("id"),
+                            manifest, index)
+        if row.get("type") == "section" and row.get("commit") and row.get("project"):
+            source["commit"] = row["commit"]    # the commit its text was crawled at
+        rows.append({**row, "provenance": source})
+    return rows
 
 
 def project_status(manifest: Optional[Dict] = None) -> Dict[str, Dict]:
@@ -337,6 +322,56 @@ def search(terms: List[str], index: Optional[Dict] = None, limit: int = 10) -> L
             "key_docs": doc.get("key_docs", [])[:5],
         })
     return results
+
+
+SCOPES = ("cards", "corpus", "all")
+
+
+def search_sections(terms: List[str], project: Optional[str] = None,
+                    doc_type: Optional[str] = None, limit: int = 10) -> List[Dict]:
+    """The corpus sections that best answer `terms` (sections.py), best first."""
+    try:
+        return _sections.search(" ".join(terms), _config.KNOWLEDGE_DB_PATH,
+                                project=project, doc_type=doc_type, limit=limit)
+    except _sections.SectionsUnavailable as exc:
+        raise ContextMissing(str(exc)) from exc
+
+
+def search_scoped(terms: List[str], scope: str = "cards", project: Optional[str] = None,
+                  doc_type: Optional[str] = None, limit: int = 10,
+                  index: Optional[Dict] = None) -> List[Dict]:
+    """
+    `cards`: the pyramid (cards, apex, navigation), as `search`. `corpus`: the
+    section index. `all`: both, merged by reciprocal rank fusion. `project`
+    keeps one project's rows; `doc_type` applies to sections only.
+    """
+    if scope not in SCOPES:
+        raise ValueError(f"unknown scope {scope!r} (known: {', '.join(SCOPES)})")
+    cards: List[Dict] = []
+    if scope in ("cards", "all"):
+        cards = search(terms, index=index, limit=limit if project is None else 200)
+        if project is not None:
+            cards = [row for row in cards if row.get("project") == project]
+        cards = cards[:limit]
+    if scope == "cards":
+        return cards
+    found = search_sections(terms, project=project, doc_type=doc_type, limit=limit)
+    return found if scope == "corpus" else _sections.merge(cards, found, limit)
+
+
+def sections_status(manifest: Optional[Dict] = None) -> Dict:
+    """
+    The local section index against the build that wrote the committed
+    manifest: `stale` when its fingerprint differs (pull, then rebuild).
+    """
+    if manifest is None:
+        manifest = _json_or_empty(MANIFEST_PATH)
+    local = _sections.status(_config.KNOWLEDGE_DB_PATH)
+    built = manifest.get("sections") or {}
+    report = {"path": ".cache/knowledge.db", **local}
+    if local.get("present") and built.get("fingerprint"):
+        report["stale"] = local.get("fingerprint") != built.get("fingerprint")
+    return report
 
 
 def load_graph() -> Dict:
