@@ -193,6 +193,9 @@ def transform(text: str, rel: str, project: Project, source: Source,
     meta["source_url"] = (f"https://github.com/{project.repo}/blob/"
                           f"{source.branch}/{rel}")
     meta, _ = normalize_frontmatter(meta)
+    if "template" in meta:
+        # It names a file of the upstream site's theme; MkDocs would look for it in ours and stop the build.
+        meta["source_template"] = meta.pop("template")
     if "tags" in meta:
         meta["tags"] = _flat_tags(meta["tags"])
     head = yaml.dump(meta, default_flow_style=False, allow_unicode=True)

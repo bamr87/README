@@ -15,6 +15,8 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
+- 2026-12-25 [[brain/projects/bashos|BashOS]]: +0 ~1 -0
+    - [[bashos/site/pages/index|bashOS]]
 - 2026-12-24 [[brain/projects/bash-365-apex|Apex redirect]]: +0 ~1 -0
     - [[bash-365-apex/AGENTS|bash-365-apex]]
 - 2026-12-23 [[brain/projects/bash-365.com|BASH Consulting]]: +0 ~23 -0
@@ -45,10 +47,6 @@ Read this first. It holds what moved lately and what everything else connects th
 - 2026-12-22 [[brain/projects/law-ai|Law AI]]: +0 ~2 -0
     - [[law-ai/CHANGELOG|Changelog]]
     - [[law-ai/backend/README|Law AI — Backend]]
-- 2026-12-20 [[brain/projects/godotgo|GodotGo]]: +4 ~10 -0
-    - [[godotgo/docs/adr/0003-retro-studio-toolkit|ADR 0003 — A pinned retro studio toolkit installed into the workspace]]
-    - [[godotgo/docs/amendments/0003-authored-and-ai-assets|0003 — Allow authored and AI-generated art in games]]
-    - [[godotgo/docs/retro-studio|Retro studio toolkit]]
 
 ## Most linked pages
 

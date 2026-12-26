@@ -103,7 +103,7 @@
       "kind": "tooling",
       "status": "active",
       "corpus_files": 2753,
-      "fingerprint": "86857d10f8cd7292",
+      "fingerprint": "188809e51efc56a9",
       "card": "context/cards/bashos.md",
       "facts": "context/facts/bashos.json",
       "nav": "context/nav/bashos.json",
@@ -1631,7 +1631,7 @@
     "17541": {
       "card:scripts": 1
     },
-    "17573972": {
+    "17573979": {
       "card:bashos": 1
     },
     "1776": {
@@ -1657,6 +1657,9 @@
     },
     "1879739bf16c62d7": {
       "card:SCHEMA": 2
+    },
+    "188809e51efc56a9": {
+      "card:bashos": 2
     },
     "1987": {
       "card:lifehacker.dev": 9,
@@ -2032,9 +2035,6 @@
     },
     "868": {
       "card:zer0-CMS": 1
-    },
-    "86857d10f8cd7292": {
-      "card:bashos": 2
     },
     "880c692317be6f62": {
       "card:OverTheWire-website": 2

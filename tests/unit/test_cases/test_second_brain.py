@@ -64,6 +64,14 @@ class TestTransform(unittest.TestCase):
         once = transform("---\ntags: one\n---\n# T\n", "a.md", PROJECT, SOURCE)
         self.assertEqual(transform(once, "a.md", PROJECT, SOURCE), once)
 
+    def test_an_upstream_template_never_reaches_mkdocs(self):
+        # MkDocs looks the name up in this site's theme, and a miss stops the whole build.
+        once = transform("---\ntemplate: home.html\n---\n# T\n", "a.md", PROJECT, SOURCE)
+        meta, _ = split_front_matter(once)
+        self.assertNotIn("template", meta)
+        self.assertEqual(meta["source_template"], "home.html")
+        self.assertEqual(transform(once, "a.md", PROJECT, SOURCE), once)
+
     def test_relative_links_follow_renamed_directories(self):
         out = transform("[x](../.github/a.md) [y](https://e.com/.x) [z](#.a)\n", "d/a.md",
                         PROJECT, SOURCE)

@@ -148,3 +148,4 @@
 {"added": 2, "changed": 9, "commit": "47ec348b8966", "date": "2026-12-24", "pages": 749, "project": "zer0-CMS", "removed": 0, "sample": ["docs/PIPELINES.md", "docs/adr/0015-content-pipelines.md", "AGENTS.md", "CHANGELOG.md", "apps/aieo/CONTRIBUTING.md", "apps/aieo/docs/DEVELOPMENT.md", "content/sites/README.md", "docs/CICD.md"]}
 {"added": 0, "changed": 23, "commit": "fdfb65024e8a", "date": "2026-12-23", "pages": 129, "project": "bash-365.com", "removed": 0, "sample": ["AGENTS.md", "CHANGELOG.md", "PRD.md", "about.md", "ai-operations.md", "contact.md", "docs/automation.md", "docs/brain.md"]}
 {"added": 0, "changed": 1, "commit": "d7ad06eda431", "date": "2026-12-24", "pages": 16, "project": "bash-365-apex", "removed": 0, "sample": ["AGENTS.md"]}
+{"added": 0, "changed": 1, "commit": "132cbb75fc3c", "date": "2026-12-25", "pages": 2753, "project": "bashos", "removed": 0, "sample": ["site/pages/index.md"]}
