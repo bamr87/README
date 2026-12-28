@@ -10,10 +10,14 @@ steps:
   - expect: { visible: ".brain-explorer-link a" }
   - click: ".brain-explorer-link a"
   - wait: { selector: ".brain-explorer iframe" }
+  # The runner cannot see into the frame, so give the app time to draw.
+  - wait: { ms: 4000 }
   - screenshot: explorer-page
   # The app itself, so the steps below can see inside it.
   - goto: /assets/gephi-lite/index.html
-  - wait: { selector: "canvas.sigma-nodes" }
-  - expect: { visible: "text=fleet-graph.xml" }
+  # The canvas is there before the graph is; the file name appears once it loads.
+  - wait: { selector: "text=fleet-graph.xml" }
+  - expect: { visible: "canvas.sigma-nodes" }
+  - wait: { ms: 2000 }
   - screenshot: explorer-app
   - expect: { no_console_errors: true }
