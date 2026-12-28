@@ -73,6 +73,13 @@ class TestGexf(unittest.TestCase):
         self.assertEqual([self._fields(graph, e, "edge")["relation"] for e in edges],
                          ["same repository", "same repository", "between repositories", "generated note"])
 
+    def test_a_link_has_a_solid_colour(self):
+        # Gephi Lite reads a translucent colour (a="0.3") as text and draws every link grey.
+        graph = self._graph([_node("0", "a"), _node("1", "b")], [[0, 1], [1, 0]])
+        found = [c.attrib for c in graph.findall("g:edges/g:edge/viz:color", NS)]
+        self.assertTrue(all(set(c) == {"r", "g", "b"} for c in found))
+        self.assertNotEqual(found[0], found[1], "a link wears the colour of the repository it starts in")
+
     def test_upstream_text_cannot_break_the_file(self):
         # Titles and summaries come from other repositories.
         graph = self._graph([_node('<b>"A" & \'B\'</b>', "a", s='"/><node id="9"/> \x00\x0b end')])

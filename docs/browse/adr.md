@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Adr - content map
 
-Every published page in [`docs/adr/`](../adr/) as it appears in the sidebar: **7 pages** across **0 sections** (max depth 1).
+Every published page in [`docs/adr/`](../adr/) as it appears in the sidebar: **8 pages** across **0 sections** (max depth 1).
 
 - [Architecture Decision Records](../adr/README.md)
 - [ADR 0001 — Record architecture decisions](../adr/0001-record-architecture-decisions.md)
@@ -17,4 +17,5 @@ Every published page in [`docs/adr/`](../adr/) as it appears in the sidebar: **7
 - [ADR 0003 — README is the fleet's knowledge plane, and the hub console…](../adr/0003-readme-as-the-fleet-knowledge-plane.md)
 - [ADR 0004 — The site's graph is a WebGL explorer, and the Atlas draws…](../adr/0004-webgl-graph-explorer-and-atlas.md)
 - [ADR 0005 — A local-model processing plane on the x870e node](../adr/0005-local-model-processing-plane.md)
+- [ADR 0006 — A Gephi Lite explorer beside the site's graph view, as a…](../adr/0006-gephi-lite-graph-explorer.md)
 - [ADR NNNN — Title in sentence case](../adr/0000-template.md)

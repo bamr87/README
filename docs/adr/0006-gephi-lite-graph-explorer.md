@@ -28,8 +28,8 @@ The site gains `/brain/explorer/`, which opens the vault's graph in a self-hoste
 
 **Positive**
 
-- Readers get communities, PageRank, betweenness, more layouts, filters by tag and type of link, and a table of every note, with about 160 lines of ours to keep.
-- The type of a link shows something the graph view hides: of 20,337 links, 4,107 touch a generated note and only 65 go straight from one repository to another.
+- Readers get communities, PageRank, betweenness, more layouts, filters by tag and type of link, a table of every note, and a panel that links a selected note to its page, with about 160 lines of ours to keep.
+- The type of a link shows something the graph view hides: of the vault's 20,337 links on 2026-12-28, 4,107 touch a generated note and only 65 go straight from one repository to another.
 - Nothing is replaced yet, so removing the prototype is deleting one module, one script and one job.
 
 **Negative**

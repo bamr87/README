@@ -5,18 +5,18 @@
   "title": "Adr",
   "corpus": "docs/adr",
   "counts": {
-    "pages": 7,
+    "pages": 8,
     "sections": 0,
     "max_depth": 1,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "5c47334b90bcdc11",
+  "fingerprint": "722e902e16fdaa66",
   "tree": {
     "type": "section",
     "title": "Adr",
     "index": "adr/README.md",
-    "pages": 7,
+    "pages": 8,
     "children": [
       {
         "type": "page",
@@ -54,6 +54,12 @@
         "title": "ADR 0005 \u2014 A local-model processing plane on the x870e node",
         "path": "adr/0005-local-model-processing-plane.md",
         "rel": "0005-local-model-processing-plane.md"
+      },
+      {
+        "type": "page",
+        "title": "ADR 0006 \u2014 A Gephi Lite explorer beside the site's graph view, as a\u2026",
+        "path": "adr/0006-gephi-lite-graph-explorer.md",
+        "rel": "0006-gephi-lite-graph-explorer.md"
       },
       {
         "type": "page",

@@ -19,6 +19,8 @@ import re
 from pathlib import Path
 from xml.sax.saxutils import quoteattr
 
+from brain_site import views
+
 APP = Path(__file__).parent / "gephi-lite"
 APP_URL = "assets/gephi-lite"
 # GEXF under an .xml name: GitHub Pages compresses XML, and the app tells the format by its content.
@@ -27,7 +29,9 @@ PAGE = "brain/explorer.md"
 GRAPH_PAGE_SLOT = '<div class="brain-view" data-brain-view="graph"></div>'
 
 HUB = "brain"   # the generated notes: a link to or from one was written by the engine, not an author
-EDGE_ALPHA = 0.3
+# A link is its note's colour, mostly grey, so thousands of them stay behind the notes in light and dark.
+# Solid, not translucent: the app reads a fractional opacity as text and drops the colour.
+EDGE_GREY, EDGE_FADE = "#b4b4b4", 0.65
 _NOT_XML = re.compile("[^\t\n\r\u0020-\ud7ff\ue000-\ufffd\U00010000-\U0010ffff]")
 # (column in the app, GEXF type). Tags are comma-separated, which the app reads as keywords.
 NODE_FIELDS = (("repository", "string"), ("kind", "string"), ("tags", "string"), ("words", "integer"),
@@ -54,10 +58,9 @@ def _attr(value: object) -> str:
     return quoteattr(_NOT_XML.sub("", str(value)))
 
 
-def _viz(colour: str, alpha: float | None = None) -> str:
+def _viz(colour: str) -> str:
     r, g, b = (int(colour[i:i + 2], 16) for i in (1, 3, 5))
-    opacity = "" if alpha is None else f' a="{alpha}"'
-    return f'<viz:color r="{r}" g="{g}" b="{b}"{opacity}/>'
+    return f'<viz:color r="{r}" g="{g}" b="{b}"/>'
 
 
 def relation(source: dict, target: dict) -> str:
@@ -101,7 +104,7 @@ def gexf(payload: dict, site_url: str) -> str:
     for i, (a, b) in enumerate(payload["edges"]):
         out.append(f'<edge id="{i}" source="{a}" target="{b}"><attvalues>'
                    f'<attvalue for="0" value="{relation(nodes[a], nodes[b])}"/></attvalues>'
-                   f'{_viz(colours[a], EDGE_ALPHA)}</edge>')
+                   f'{_viz(views._mix(colours[a], EDGE_GREY, EDGE_FADE))}</edge>')
     out += ['</edges>', '</graph>', '</gexf>', '']
     return "\n".join(out)
 
@@ -120,8 +123,8 @@ def page(source: dict) -> str:
         "---\ntitle: Graph explorer\nkind: map\nhide:\n- navigation\n- toc\n---",
         "# Graph explorer",
         "The notes and links of the [graph view](graph.md), opened in [Gephi Lite](https://gephi.org/lite/). "
-        "Filter them by repository, kind, tag or type of link, find communities, rank notes by PageRank or "
-        "betweenness, and use the Data tab to read every note as a row that links to its page. "
+        "Select a note to read its summary and open its page. Filter by repository, kind, tag or type of link, "
+        "find communities, rank notes by PageRank or betweenness, and use the Data tab to read every note as a row. "
         "This is a prototype beside the graph view, not a replacement for it.",
         f'<div class="brain-explorer"><iframe src="{app}" title="The fleet\'s graph in Gephi Lite" '
         'allow="fullscreen"></iframe></div>',

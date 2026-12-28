@@ -105,7 +105,7 @@ The logic with no DOM in it (the folder tree, the search, the saved layout) is a
 
 ### The graph explorer
 
-`/brain/explorer/` opens the graph in [Gephi Lite](https://gephi.org/lite/), a complete network-analysis app. It is a prototype beside `/brain/graph/`, to decide whether it should replace it ([ADR 0006](docs/adr/0006-gephi-lite-graph-explorer.md)). It adds what the graph view does not have: communities, centrality, more layouts, filters by tag and by type of link, and a table of every note with a link to its page. It does not have the graph view's shortest-path finder, repository names on the canvas or deep links to a note.
+`/brain/explorer/` opens the graph in [Gephi Lite](https://gephi.org/lite/), a complete network-analysis app. It is a prototype beside `/brain/graph/`, to decide whether it should replace it ([ADR 0006](docs/adr/0006-gephi-lite-graph-explorer.md)). It adds what the graph view does not have: communities, centrality, more layouts, filters by tag and by type of link, and a table of every note. Selecting a note shows its summary and a link to its page. It does not have the graph view's shortest-path finder, repository names on the canvas or deep links to a note.
 
 To see it in a local site, build the app once, then build the site as usual:
 
