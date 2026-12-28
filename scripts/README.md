@@ -941,6 +941,19 @@ client = GrokClient(config)
 6. `clean_frontmatter.py` - Normalize frontmatter format
 7. `generate_docs_index.py` - Regenerate documentation index
 
+#### `build_gephi_lite.sh`
+
+**Purpose**: Build [Gephi Lite](https://github.com/gephi/gephi-lite), the app behind the site's graph explorer (`/brain/explorer/`), into `brain_site/gephi-lite/`.
+
+**When it runs**: `deploy-pages.yaml` runs it before the site build and caches the result until the script changes. Run it yourself to see the explorer in a local site; without it, `mkdocs build` leaves the explorer out.
+
+```bash
+bash scripts/build_gephi_lite.sh   # git, Node.js 24 or later; about a minute
+mkdocs serve
+```
+
+The version, the upstream commit and the last day npm may resolve packages from are pinned at the top of the script. The output is ignored by git, because Gephi Lite is GPL-3.0 and this repository is MIT ([ADR 0006](../docs/adr/0006-gephi-lite-graph-explorer.md)).
+
 ---
 
 ## Usage Guide

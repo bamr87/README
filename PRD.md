@@ -135,6 +135,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-020](features/features.yml) | Atlas and project emblems | shipped | route `/brain/atlas/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
 | [README-021](features/features.yml) | Fleet feature catalog (find_features) | shipped | [`scripts/context_engine/features.py`](scripts/context_engine/features.py) · [`scripts/README.md`](scripts/README.md) | FR1, FR7 |
 | [README-022](features/features.yml) | Context eval | shipped | [`scripts/context_engine/evaluate.py`](scripts/context_engine/evaluate.py) · [`evals/README.md`](evals/README.md) | FR16 |
+| [README-023](features/features.yml) | Graph explorer (Gephi Lite) | partial | route `/brain/explorer/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
 
 **Requirement → feature trace**
 
@@ -154,7 +155,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | §1.1 | README-013 |
 | FR12 | README-015 |
 | FR13 | README-016 |
-| FR14 | README-017, README-020 |
+| FR14 | README-017, README-020, README-023 |
 | FR15 | README-019 |
 | FR16 | README-022 |
 <!-- features:end -->

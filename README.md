@@ -105,7 +105,7 @@ AI clients query the same pyramid through MCP — the server is registered in [`
 | 5. Navigate | `docs/` + registry `navigation:` | `nav.yml`, `context/nav/`, `docs/browse/` | `scripts/context_engine/navigator.py` |
 | 6. Distill | corpus + registry + nav | `context/` pyramid (L2→L0) | `python3 -m scripts.context_engine build` |
 | 7. Serve | `context/` | CLI + MCP answers | `mcp/server.py` |
-| 8. Publish | `docs/` + `context/vault/graph.json` + `context/nav/` | the site, with Obsidian's views, the graph explorer, the Atlas and the workspace | `brain_site/hook.py`, `brain_site/views.py` |
+| 8. Publish | `docs/` + `context/vault/graph.json` + `context/nav/` | the site, with Obsidian's views, the graph explorer, the Atlas and the workspace | `brain_site/hook.py`, `brain_site/views.py`, `brain_site/explorer.py` |
 
 Ingest normalizes as it writes: upstream `icon:` frontmatter is mapped onto bundled Material icons (`scripts/fix_frontmatter_icons.py`) and soft-wrapped prose is unwrapped (`tools/unwrap-prose.py`), so each crawled page lands in a state the navigation and the `markdown-oneline` gate already accept.
 

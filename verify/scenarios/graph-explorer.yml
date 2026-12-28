@@ -1,0 +1,19 @@
+# A reader opens the graph in Gephi Lite from the graph view.
+# Needs the app: run scripts/build_gephi_lite.sh before the site build.
+schema: scenario/v1
+id: graph-explorer
+feature: README-023
+title: "The fleet's graph opens in Gephi Lite"
+viewports: [desktop]
+steps:
+  - goto: /brain/graph/
+  - expect: { visible: ".brain-explorer-link a" }
+  - click: ".brain-explorer-link a"
+  - wait: { selector: ".brain-explorer iframe" }
+  - screenshot: explorer-page
+  # The app itself, so the steps below can see inside it.
+  - goto: /assets/gephi-lite/index.html
+  - wait: { selector: "canvas.sigma-nodes" }
+  - expect: { visible: "text=fleet-graph.xml" }
+  - screenshot: explorer-app
+  - expect: { no_console_errors: true }

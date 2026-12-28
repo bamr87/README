@@ -15,6 +15,7 @@ coverage: full
 | `README.md` | file | Stage-by-stage script documentation | required |
 | `SCHEMA.md` | file | This file | required |
 | `analyze_doc_structure.py` | file | Corpus structure analysis utility | |
+| `build_gephi_lite.sh` | file | Publish stage: builds Gephi Lite, the app behind `/brain/explorer/`, from a pinned upstream commit into the git-ignored `brain_site/gephi-lite/` | |
 | `check_frontmatter.py` | file | Frontmatter validator (+ --fix) | required |
 | `check_tracked_surfaces.py` | file | Integrity gate: every path a generated surface names is a git-tracked file, and no corpus path is gitignored | required |
 | `clean_frontmatter.py` | file | Frontmatter normalizer | |

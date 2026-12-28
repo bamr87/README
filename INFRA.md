@@ -171,7 +171,7 @@ These are the roles of README's row in the hub's `_data/hf_profiles.yml`. A run 
 | Workflow | Trigger | Plane | Does |
 | --- | --- | --- | --- |
 | `aggregate-docs.yaml` | weekly cron (Mondays 03:23 UTC), manual; kill switch `AGGREGATE_DOCS_ENABLED=false` | control | sync → collect → corpus index → build (`XAI_API_KEY` if set) → schema lint → `navcheck` → tracked-surfaces check → commit |
-| `deploy-pages.yaml` | push to `main` on site paths, after `aggregate-docs`, manual | control → serving | `mkdocs build`, deploy to Pages |
+| `deploy-pages.yaml` | push to `main` on site paths, after `aggregate-docs`, manual | control → serving | build Gephi Lite (cached), `mkdocs build`, deploy to Pages |
 | `docs-quality-check.yaml` | pull requests | control | schema lint, `navcheck`, tracked surfaces, doc lint, PR comment |
 | `ci.yml`, `conformance.yml`, `verify.yml`, `pr-review.yml`, `release.yml` | pull requests, pushes | control | the hub's reusable gates and release-please |
 | `markdown-oneline.yml` | Markdown changes | control | one paragraph per line |
