@@ -306,3 +306,18 @@ features:
       - tests/unit/test_cases/test_evaluate.py
     scenarios: []
     evidence: []
+  - id: README-025
+    title: "Graph explorer (Gephi Lite)"
+    description: "A prototype beside the graph view: the vault's graph opened in a self-hosted Gephi Lite, with filters by repository, kind, tag and type of link, community detection, centrality, layouts and a table of every note that links to its page, plus the graph as a GEXF download for desktop Gephi. The app is built from pinned upstream source when the site deploys, and the site builds without it."
+    implemented: true
+    status: partial
+    prd: ["FR14"]
+    surface: ui
+    link: /brain/explorer/
+    docs: MKDOCS.md
+    tags: [site, mkdocs, graph, gephi]
+    tests:
+      - tests/unit/test_cases/test_explorer.py
+    scenarios:
+      - verify/scenarios/graph-explorer.yml
+    evidence: []

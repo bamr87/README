@@ -25,7 +25,7 @@ from mkdocs.structure.nav import Link, Navigation, Section
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from brain_site import views  # noqa: E402
+from brain_site import explorer, views  # noqa: E402
 from scripts.context_engine.config import BROWSE_DIR, GRAPH_PATH, NAV_DIR, NAV_FLEET_PATH  # noqa: E402
 from scripts.context_engine.registry import Registry, load_registry  # noqa: E402
 from scripts.context_engine.vault import (  # noqa: E402
@@ -198,6 +198,10 @@ def on_files(files, config):
     files.append(File.generated(config, f"{PUBLISHED}/graph.json",
                                 content=json.dumps(payload, ensure_ascii=False,
                                                    separators=(",", ":"))))
+    # The Gephi Lite explorer, when scripts/build_gephi_lite.sh has built the app.
+    for path, body in explorer.files(payload, config.site_url or "").items():
+        source = {"abs_src_path": str(body)} if isinstance(body, Path) else {"content": body}
+        files.append(File.generated(config, path, inclusion=InclusionLevel.NOT_IN_NAV, **source))
     return files
 
 
@@ -403,6 +407,8 @@ def on_page_context(context, page, config, nav):
 def on_page_content(content, page, config, files):
     path = page.file.src_uri
     content = _illustrate(content, page)
+    if explorer.available():
+        content = explorer.link_from_graph_page(content)
     if page.meta.get("kind") == "map" and page.meta.get("hide"):
         return content
     back = state["incoming"].get(path, [])

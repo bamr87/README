@@ -14,6 +14,7 @@ on:
     paths:
       - 'docs/**'
       - 'brain_site/**'
+      - 'scripts/build_gephi_lite.sh'
       - 'context/vault/**'
       - 'mkdocs.yml'
       - 'nav.yml'
@@ -39,8 +40,48 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # The graph explorer's app (/brain/explorer/), compiled from pinned upstream source.
+  # A job of its own with read access only: upstream's install scripts must not run
+  # beside the Pages and OIDC permissions the build and deploy jobs hold.
+  gephi-lite:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Restore the built app
+        id: app
+        uses: actions/cache@v6
+        with:
+          path: brain_site/gephi-lite
+          key: gephi-lite-${{ hashFiles('scripts/build_gephi_lite.sh') }}
+
+      - name: Set up Node.js
+        if: steps.app.outputs.cache-hit != 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Build Gephi Lite
+        if: steps.app.outputs.cache-hit != 'true'
+        run: bash scripts/build_gephi_lite.sh
+
+      - name: Hand the app to the site build
+        uses: actions/upload-artifact@v7
+        with:
+          name: gephi-lite
+          path: brain_site/gephi-lite
+          if-no-files-found: error
+          retention-days: 1
+
+  build:
+    needs: gephi-lite
+    # The explorer is optional: when its app does not build, the run shows the failed
+    # job and the site still deploys, without the explorer.
+    if: ${{ !cancelled() && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -65,6 +106,13 @@ jobs:
         with:
           enablement: true
 
+      - name: Add the graph explorer's app
+        if: needs.gephi-lite.result == 'success'
+        uses: actions/download-artifact@v8
+        with:
+          name: gephi-lite
+          path: brain_site/gephi-lite
+
       - name: Build site
         run: mkdocs build --site-dir site
 
@@ -75,6 +123,7 @@ jobs:
 
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages

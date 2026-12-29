@@ -21,3 +21,4 @@ Add an ADR in the same PR as the change it justifies.
 | 0003 | [README is the fleet's knowledge plane, and the hub console reads it](0003-readme-as-the-fleet-knowledge-plane.md) | proposed |
 | 0004 | [The site's graph is a WebGL explorer, and the Atlas draws the navigation](0004-webgl-graph-explorer-and-atlas.md) | proposed |
 | 0005 | [A local-model processing plane on the x870e node](0005-local-model-processing-plane.md) | proposed |
+| 0006 | [A Gephi Lite explorer beside the site's graph view, as a prototype](0006-gephi-lite-graph-explorer.md) | proposed |

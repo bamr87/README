@@ -7,6 +7,10 @@ temp/
 # MkDocs build output. Anchored: the corpus has its own site/ directories.
 /site/
 
+# Gephi Lite, built from upstream by scripts/build_gephi_lite.sh; its GPL code
+# stays out of this repository.
+/brain_site/gephi-lite/
+
 # Script output files
 output/temp/
 output/analysis/*.json

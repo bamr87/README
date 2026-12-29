@@ -139,6 +139,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | [README-022](features/features.yml) | Context eval | shipped | [`scripts/context_engine/evaluate.py`](scripts/context_engine/evaluate.py) · [`evals/README.md`](evals/README.md) | FR16 |
 | [README-023](features/features.yml) | Local-model enrichment and the completion cache | shipped | [`scripts/context_engine/ai.py`](scripts/context_engine/ai.py) · [`scripts/README.md`](scripts/README.md) | FR4, NFR7 |
 | [README-024](features/features.yml) | Corpus search by section | shipped | [`scripts/context_engine/sections.py`](scripts/context_engine/sections.py) · [`scripts/README.md`](scripts/README.md) | FR17 |
+| [README-025](features/features.yml) | Graph explorer (Gephi Lite) | partial | route `/brain/explorer/` · [`MKDOCS.md`](MKDOCS.md) | FR14 |
 
 **Requirement → feature trace**
 
@@ -158,7 +159,7 @@ Every user-facing capability has a stable id in the feature catalog [`features/f
 | §1.1 | README-013 |
 | FR12 | README-015 |
 | FR13 | README-016 |
-| FR14 | README-017, README-020 |
+| FR14 | README-017, README-020, README-025 |
 | FR15 | README-019 |
 | FR16 | README-022 |
 | NFR7 | README-023 |

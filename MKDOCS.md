@@ -15,6 +15,7 @@ This repo (`bamr87/README`) builds a standalone [MkDocs Material](https://squidf
 | [`overrides/`](overrides/) | Hand-written theme overrides wired by `theme.custom_dir`: `main.html` (SEO and Open Graph meta, skip link, the development-only page bridge), `404.html`, `assets/fleet-tokens.css` (design tokens, registered under `extra_css`) |
 | [`brain_site/hook.py`](brain_site/hook.py) | MkDocs hook: resolves `[[wikilinks]]`, callouts and Jekyll's Liquid links (`{{ '/path/' \| relative_url }}`), says so on a page that moved (`redirect_to`) or that its own site fills from a layout, publishes a `README.md` at `…/README/` when another page holds its address, lists the projects beside the home page, adds backlinks, draws the Atlas and the project emblems, and publishes the graph and the browser assets in [`brain_site/assets/`](brain_site/assets/) (the views in `brain.js`, the graph's arithmetic in `graph-logic.js`, the workspace in `workspace.js`) |
 | [`brain_site/views.py`](brain_site/views.py) | Build-time pictures: repository colours, the constellation layout the graph opens on, and the Atlas SVG (no MkDocs import, unit-tested) |
+| [`brain_site/explorer.py`](brain_site/explorer.py) | The Gephi Lite graph explorer: the graph as GEXF, the page around the app and the guard on it (no MkDocs import, unit-tested) |
 | [`brain_site/VENDOR.md`](brain_site/VENDOR.md) | How `assets/graph-engine.bundle.js` (sigma and graphology) is built and updated |
 | [`requirements-docs.txt`](requirements-docs.txt) | Site build deps (`mkdocs`, `mkdocs-material`, `pymdown-extensions`); the hook also needs `requirements.txt` |
 | [`.github/workflows/deploy-pages.yaml`](.github/workflows/deploy-pages.yaml) | Builds and deploys to GitHub Pages |
@@ -69,6 +70,7 @@ These overrides cover UPS-FE-01, UPS-FE-11 and UPS-FE-25. UPS-FE-15 (no 404 page
 | The app window | `/brain/workspace/`: files, tabs, split panes, links, outline, commands | `workspace.js` (next section) |
 | Wikilinks, callouts | Links and admonitions | `hook.py`, at render time; `docs/` is not changed |
 | Graph view | `/brain/graph/`: a WebGL explorer. Repositories as labelled constellations ("By repository", laid out at build time) or relaxed by their links ("By connection", ForceAtlas2 in a worker); hover lights the nearest note's links, a click opens a summary card, Shift-click (or Ctrl, or Cmd) picks several notes, double-click opens the note; the notes picked can be shown alone with what is one, two or three links away; find-and-fly (`/`), concept and orphan filters, translations hidden until asked for (all, or by language: a repository's folder named by a language code with at least ten notes, `views.languages`), repository toggles (All, None, Invert, "only" for one), grouped by the registry's `kind` or site tab on request, which also packs the map group by group; a shortest-path finder; zoom, fit and full-screen buttons with keys for them (`+`, `-`, `0`, and the arrows once the graph has the focus); controls that fold away, folded at first on a narrow view; and a `#path` deep link to the selected note | `brain.js` + `graph-logic.js` + `graph-engine.bundle.js` |
+| *(no Obsidian equivalent)* | `/brain/explorer/`: the same graph in Gephi Lite, a prototype ([below](#the-graph-explorer)) | `explorer.py` + `scripts/build_gephi_lite.sh` |
 | Local graph | Right sidebar of each page: the note at the centre, its links in a ring, a second ring on demand | `brain.js` + `graph-logic.js` + `graph-engine.bundle.js` |
 | *(no Obsidian equivalent)* | `/brain/atlas/`: a sunburst of every corpus's navigation, each wedge linked to its section; an emblem of the same kind on each project note | `views.py` via `hook.py`, drawn at build time; `brain.js` names the hovered wedge |
 | Backlinks, outgoing links | Panel at the foot of each page | `hook.py` |
@@ -101,11 +103,28 @@ Under 760 pixels the workspace shows one pane, puts the ribbon along the bottom 
 
 The logic with no DOM in it (the folder tree, the search, the saved layout) is at the top of `workspace.js` and is what `tests/js/workspace.test.cjs` loads under node; `tests/unit/test_cases/test_brain_site.py` runs that suite, checks both scripts parse, and fails if a generated view page asks for a view the browser does not have. A new view is a function that takes a host element and an options object and returns `{ destroy() }`; inside the workspace it gets `{ embedded: true }` and leaves the address and the page's keyboard to the workspace. Add it to `BrainVault.views` in `brain.js`, or call `BrainVault.register(name, mount)` from a script loaded after it, and list the script in `SCRIPTS` in `hook.py`. A view the site draws at build time, such as the Atlas, keeps its picture: `brain.js` only wires it up. The workspace's local graph is the same ring layout as the page's side panel (`BrainVault.localGraph`), with a third ring on offer.
 
+### The graph explorer
+
+`/brain/explorer/` opens the graph in [Gephi Lite](https://gephi.org/lite/), a complete network-analysis app. It is a prototype beside `/brain/graph/`, to decide whether it should replace it ([ADR 0006](docs/adr/0006-gephi-lite-graph-explorer.md)). It adds what the graph view does not have: communities, centrality, more layouts, filters by tag and by type of link, and a table of every note. Selecting a note shows its summary and a link to its page. It does not have the graph view's shortest-path finder, repository names on the canvas or deep links to a note.
+
+To see it in a local site, build the app once, then build the site as usual:
+
+```bash
+bash scripts/build_gephi_lite.sh   # git, Node.js 24 or later; about a minute
+mkdocs serve
+```
+
+- **Optional.** The app is not in the repository: the script puts it in `brain_site/gephi-lite/`, which git ignores. Without that directory the site has no explorer page and the graph view has no link to one.
+- **The data** is `assets/brain/fleet-graph.xml`: GEXF, from the same payload as the graph view, so the notes, colours and layout match. The name ends in `.xml` because GitHub Pages compresses XML; the page offers it for download as `.gexf`. Links keep their direction and carry a `relation`: `same repository`, `between repositories`, or `generated note` for the links the engine wrote in `docs/brain/`.
+- **The guard.** Gephi Lite runs code it finds in its own JSON format and opens any file its address names, so an unguarded copy would let a crafted link run a stranger's script on this domain. `explorer.py` adds a policy and a short script to the app's `index.html`: it opens the fleet's graph and can call no other host. The build stops if a new version of the page leaves no place for them. The same policy turns off the app's GitHub sign-in and map background.
+- **The licence.** Gephi Lite is GPL-3.0. The page links to its licence and to the exact source, and none of its code is copied here.
+
 ## Deployment (GitHub Pages)
 
 Deployment is automated by [`.github/workflows/deploy-pages.yaml`](.github/workflows/deploy-pages.yaml):
 
-- **Triggers:** each successful run of `Aggregate Documentation`, because a commit made with `GITHUB_TOKEN` starts no workflow; pushes to `main` touching `docs/**`, `brain_site/**`, `context/vault/**`, `mkdocs.yml`, `nav.yml`, `requirements-docs.txt`, or the workflow itself; plus manual `workflow_dispatch`.
+- **Graph explorer:** a first job builds Gephi Lite and caches it until `scripts/build_gephi_lite.sh` changes. If it fails, the run is marked failed and the site still deploys, without the explorer.
+- **Triggers:** each successful run of `Aggregate Documentation`, because a commit made with `GITHUB_TOKEN` starts no workflow; pushes to `main` touching `docs/**`, `brain_site/**`, `scripts/build_gephi_lite.sh`, `context/vault/**`, `mkdocs.yml`, `nav.yml`, `requirements-docs.txt`, or the workflow itself; plus manual `workflow_dispatch`.
 - **How:** builds with `mkdocs build`, uploads the `site/` artifact, and publishes via the official `actions/deploy-pages` (no `gh-pages` branch — uses the Pages artifact flow).
 
 **One-time setup:** in the repo's **Settings → Pages**, set **Source = "GitHub Actions"**. Until that's done the workflow build will succeed but the deploy step has nowhere to publish.
