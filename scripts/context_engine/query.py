@@ -17,7 +17,7 @@ from .config import (
 from . import config as _config
 from . import features as _features
 from . import sections as _sections
-from .pages import read_page
+from .pages import page_body, read_page
 from .vault import Resolver, notes_from_graph
 
 # get_doc returns at most this many characters of a page body by default.
@@ -133,7 +133,7 @@ def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
     """
     target = _corpus_page(path)
     rel = target.relative_to(DOCS_DIR).as_posix()
-    body = read_page(target).body.lstrip("\n")
+    body = page_body(read_page(target).text).lstrip("\n")
     total = len(body)
     limit = max(1, int(max_chars))
     truncated = total > limit

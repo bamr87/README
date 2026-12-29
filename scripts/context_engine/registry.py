@@ -22,8 +22,6 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-import yaml
-
 from .config import KILOCODEIGNORE_PATH, REGISTRY_PATH, REPOS_TXT_PATH
 
 
@@ -391,6 +389,10 @@ class Registry:
 def load_registry(path: Path = REGISTRY_PATH) -> Registry:
     if not path.is_file():
         raise RegistryError(f"registry not found: {path}")
+    # Here, not at the top: the MCP server imports ChunkRules through sections.py
+    # and runs without PyYAML (PRD NFR3).
+    import yaml
+
     try:
         data = yaml.safe_load(path.read_text(encoding="utf-8"))
     except yaml.YAMLError as exc:

@@ -23,7 +23,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.context_engine import (  # noqa: E402
-    ENGINE_VERSION, assembler, extractor, indexer, navigator, query, screen,
+    ENGINE_VERSION, assembler, extractor, indexer, navigator, pages, query, screen,
     synthesizer,
 )
 from scripts.context_engine.ai import (  # noqa: E402
@@ -2498,6 +2498,67 @@ class TestMCPGetDocOverCorpus(unittest.TestCase):
         self.assertTrue(result["content"][0]["text"].startswith(
             f"project: {corpus} · repo: "))
         self.assertIn(f"path: docs/{pages[0]['path']}", result["content"][0]["text"])
+
+
+class TestStdlibOnlyReads(unittest.TestCase):
+    """The MCP server needs the standard library alone (PRD NFR3, mcp/README.md)."""
+
+    TOOL_ARGUMENTS = {
+        "list_projects": {}, "get_readme": {}, "get_nav": {}, "get_schema": {},
+        "context_status": {}, "get_hot": {}, "vault_lint": {},
+        "get_project": {"name": "bashcrawl"},
+        "search_context": {"query": "jekyll theme"},
+        "get_doc": {"path": "bashcrawl/README.md"},
+        "get_note": {"target": "bashcrawl/README.md"},
+        "get_neighbours": {"target": "bashcrawl/README.md"},
+        "find_features": {"query": "search"},
+    }
+
+    @unittest.skipUnless(CONTEXT_BUILT, "context pyramid not built")
+    def test_every_tool_answers_the_same_without_site_packages(self):
+        server = _load_mcp_server()
+        requests = [{"jsonrpc": "2.0", "id": 0, "method": "tools/list"}]
+        requests += [{"jsonrpc": "2.0", "id": number, "method": "tools/call",
+                      "params": {"name": name, "arguments": arguments}}
+                     for number, (name, arguments)
+                     in enumerate(self.TOOL_ARGUMENTS.items(), start=1)]
+        proc = subprocess.run(
+            [sys.executable, "-I", "-S", str(PROJECT_ROOT / "mcp" / "server.py")],
+            input="".join(json.dumps(r) + "\n" for r in requests),
+            capture_output=True, text=True, encoding="utf-8", timeout=120)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        replies = [json.loads(line) for line in proc.stdout.splitlines()]
+        self.assertEqual({tool["name"] for tool in replies[0]["result"]["tools"]},
+                         set(self.TOOL_ARGUMENTS), "give every tool a call here")
+        self.assertEqual(len(replies), len(requests))
+        for request, reply in zip(requests[1:], replies[1:]):
+            with self.subTest(tool=request["params"]["name"]):
+                self.assertFalse(reply["result"]["isError"], reply)
+                self.assertEqual(reply, server.handle_request(request))
+
+    def test_page_body_without_pyyaml(self):
+        cases = {
+            "---\ntitle: A\n---\nBody\n": "Body\n",
+            "---\n# note\n\n\"title\": A\n---\nBody\n": "Body\n",
+            "---\n---\nBody\n": "Body\n",
+            "---\nA rule, then prose.\n---\nBody\n": None,
+            "---\n- a\n- b\n---\nBody\n": None,
+            "No fences: here\n": None,
+        }
+        for text, body in cases.items():
+            with self.subTest(text=text):
+                expected = text if body is None else body
+                self.assertEqual(pages.page_body(text), expected)
+                with mock.patch.dict(sys.modules, {"yaml": None}):
+                    self.assertEqual(pages.page_body(text), expected)
+
+    def test_page_body_agrees_with_the_parser_over_the_corpus(self):
+        store = pages.PageStore()
+        parsed = {page.path: page.body for page in store}
+        with mock.patch.dict(sys.modules, {"yaml": None}):
+            differ = [page.path for page in store
+                      if pages.page_body(page.text) != parsed[page.path]]
+        self.assertEqual(differ, [])
 
 
 if __name__ == "__main__":
