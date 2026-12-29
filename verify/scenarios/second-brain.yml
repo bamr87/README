@@ -8,6 +8,12 @@ steps:
   - goto: /brain/graph/
   - wait: { selector: ".brain-view canvas" }
   - expect: { visible: ".brain-controls" }
+  # Translations start hidden; the toggle shows every language.
+  - expect: { count: { selector: ".brain-languages input", min: 2 } }
+  - expect: { count: { selector: ".brain-languages input:checked", max: 0 } }
+  - click: "[data-opt=translations]"
+  - expect: { count: { selector: ".brain-languages input:checked", min: 2 } }
+  - click: "[data-opt=translations]"
   - screenshot: graph
   - fill: { selector: ".brain-find input", value: "token rotation" }
   - expect: { count: { selector: ".brain-suggest li", min: 1 } }

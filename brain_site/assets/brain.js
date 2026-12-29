@@ -58,7 +58,8 @@
     if (webgl2 === null) {
       try {
         const gl = document.createElement("canvas").getContext("webgl2");
-        webgl2 = !!gl;
+        // sigma also draws into float textures, and throws where the browser cannot.
+        webgl2 = !!gl && !!gl.getExtension("EXT_color_buffer_float");
         const lose = gl && gl.getExtension("WEBGL_lose_context");
         if (lose) lose.loseContext();
       } catch (error) {
@@ -102,6 +103,10 @@
   }
   const sizeOf = (n) => (n.k === "project" ? 9 : n.k === "concept" ? 5 : 2) + Math.min(10, Math.sqrt(n.d || 0) * 1.15);
   const plural = (count, word) => `${count.toLocaleString()} ${word}${count === 1 ? "" : "s"}`;
+  // "pt-BR" -> "Brazilian Portuguese"; the code itself where the browser has no name for it.
+  function languageName(code) {
+    try { return new Intl.DisplayNames(["en"], { type: "language" }).of(code) || code; } catch (error) { return code; }
+  }
   const escapeHtml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
   function buildGraph(B, v, indices, place, scale = 1) {
@@ -248,7 +253,7 @@
   async function mountGlobalGraph(host, options = {}) {
     const own = !options.embedded;
     if (!hasWebGL2()) {
-      unsupported(host, `This view needs WebGL 2, which this browser does not offer. Browse the <a href="${siteUrl("brain/atlas/")}">Atlas</a> or <a href="${siteUrl("brain/pages/")}">All pages</a> instead.`);
+      unsupported(host, `This view needs WebGL 2 with float textures, which this browser does not offer; hardware acceleration may be off. Browse the <a href="${siteUrl("brain/atlas/")}">Atlas</a> or <a href="${siteUrl("brain/pages/")}">All pages</a> instead.`);
       return null;
     }
     const [B, v] = await Promise.all([engine(), vault()]);
@@ -322,6 +327,8 @@
       </div>
       <label><input type="checkbox" data-opt="concepts" checked> Concepts</label>
       <label><input type="checkbox" data-opt="orphans"> Notes with no links</label>
+      <label data-translations><input type="checkbox" data-opt="translations"> Translations<span class="brain-count"></span></label>
+      <details data-translations><summary>Languages</summary><div class="brain-groups brain-languages"></div></details>
       <details><summary>Repositories</summary><div class="brain-groups"></div></details>
       <div class="brain-stats"></div>`;
     host.appendChild(panel);
@@ -339,7 +346,7 @@
 
     const hidden = new Set();
     const boxes = new Map();
-    const groups = panel.querySelector(".brain-groups");
+    const groups = panel.querySelector(".brain-groups:not(.brain-languages)");
     const counts = new Map(known.map((c) => [c.p, c.n]));
     [...counts.keys()].filter((p) => p !== "").sort((a, b) => counts.get(b) - counts.get(a)).forEach((p) => {
       const row = document.createElement("label");
@@ -364,15 +371,48 @@
     const concepts = panel.querySelector('[data-opt="concepts"]');
     const orphans = panel.querySelector('[data-opt="orphans"]');
     const stats = panel.querySelector(".brain-stats");
+
+    // Translations repeat the notes they translate, so they start hidden: all at once, or by language.
+    const spoken = new Set();
+    const tongues = new Map();
+    const translated = new Map();
+    v.nodes.forEach((n) => { if (n.l) translated.set(n.l, (translated.get(n.l) || 0) + 1); });
+    const translations = panel.querySelector('[data-opt="translations"]');
+    const showLanguage = (code, on) => {
+      if (on) spoken.add(code); else spoken.delete(code);
+      tongues.get(code).checked = on;
+      translations.checked = spoken.size === translated.size;
+      translations.indeterminate = spoken.size > 0 && spoken.size < translated.size;
+    };
+    if (!translated.size) panel.querySelectorAll("[data-translations]").forEach((el) => el.remove());
+    else {
+      panel.querySelector("label[data-translations] .brain-count").textContent = [...translated.values()].reduce((a, b) => a + b, 0).toLocaleString();
+      [...translated].map(([code, count]) => [languageName(code), code, count]).sort((a, b) => a[0].localeCompare(b[0])).forEach(([name, code, count]) => {
+        const row = document.createElement("label");
+        row.innerHTML = `<input type="checkbox"><span class="brain-group-name"></span><span class="brain-count">${count}</span>`;
+        row.querySelector(".brain-group-name").textContent = name;
+        const box = row.querySelector("input");
+        box.dataset.language = code;
+        tongues.set(code, box);
+        box.addEventListener("change", () => { showLanguage(code, box.checked); apply(); });
+        panel.querySelector(".brain-languages").appendChild(row);
+      });
+      translations.addEventListener("change", () => {
+        const on = translations.checked;
+        translated.forEach((_, code) => showLanguage(code, on));
+        apply();
+      });
+    }
     function apply() {
       const test = (a) => {
         const n = v.nodes[a.i];
-        return !hidden.has(n.p) && (orphans.checked || (n.d || 0) > 0) && (concepts.checked || n.k !== "concept");
+        return !hidden.has(n.p) && (!n.l || spoken.has(n.l)) && (orphans.checked || (n.d || 0) > 0) && (concepts.checked || n.k !== "concept");
       };
       r.setFilter(test);
-      let shown = 0;
+      let shown = 0, links = 0;
       graph.forEachNode((_, a) => { if (test(a)) shown += 1; });
-      stats.textContent = `${plural(shown, "note")} of ${graph.order.toLocaleString()} · ${plural(graph.size, "link")} · ${plural(counts.size, "group")}`;
+      graph.forEachEdge((_, attrs, s, t, a, b) => { if (test(a) && test(b)) links += 1; });
+      stats.textContent = `${plural(shown, "note")} of ${graph.order.toLocaleString()} · ${plural(links, "link")} · ${plural(counts.size, "group")}`;
     }
     [concepts, orphans].forEach((el) => el.addEventListener("change", apply));
 
@@ -505,7 +545,7 @@
         li.setAttribute("role", "option");
         li.innerHTML = `<span class="brain-swatch" style="background:${colourOf(v, v.nodes[i])}"></span><span></span><small></small>`;
         li.children[1].textContent = v.nodes[i].t;
-        li.children[2].textContent = v.nodes[i].p;
+        li.children[2].textContent = v.nodes[i].l ? `${v.nodes[i].p} · ${v.nodes[i].l}` : v.nodes[i].p;
         if (k === cursor) li.className = "is-active";
         li.addEventListener("mousedown", (e) => { e.preventDefault(); choose(i); });
         return li;
@@ -516,9 +556,10 @@
       const key = String(i);
       const n = v.nodes[i];
       // A note the filters hide is shown before flying to it.
-      if (hidden.has(n.p) || (!orphans.checked && !(n.d > 0)) || (!concepts.checked && n.k === "concept")) {
+      if (hidden.has(n.p) || (n.l && !spoken.has(n.l)) || (!orphans.checked && !(n.d > 0)) || (!concepts.checked && n.k === "concept")) {
         hidden.delete(n.p);
         if (boxes.has(n.p)) boxes.get(n.p).checked = true;
+        if (n.l) showLanguage(n.l, true);
         if (!(n.d > 0)) orphans.checked = true;
         if (n.k === "concept") concepts.checked = true;
         apply();
@@ -1008,7 +1049,7 @@
       if (page === generation) { active.push(handle); } else { handle.destroy(); }
     }).catch((error) => {
       console.error(`brain: the ${host.dataset.brainView} view failed to load`, error);
-      host.textContent = "This view could not be loaded. Reload the page to try again.";
+      host.textContent = `This view could not be loaded (${error.message}). Reload the page to try again.`;
     });
   }
   // A script loaded after this one (workspace.js) adds its view here; a host

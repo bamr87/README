@@ -890,7 +890,7 @@
           if (tab.el === host) tab.handles.push(handle); else handle.destroy();
         }).catch((error) => {
           console.error(`brain: the ${tab.kind} view failed to load`, error);
-          host.textContent = "This view could not be loaded.";
+          host.textContent = `This view could not be loaded (${error.message}).`;
         });
       }
       return tab.el;

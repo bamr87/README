@@ -119,6 +119,7 @@ def graph_payload(graph: dict, urls: dict[str, str], navs: list | None = None,
         degree[b] += 1
     layout = views.constellation(kept, degree)
     titles = {name: nav.get("title") or name for name, nav in navs or []}
+    spoken = views.languages(node["path"] for node in kept)
     nodes = []
     for node, (x, y), d in zip(kept, layout["positions"], degree, strict=True):
         row = {"t": node["title"], "p": node["project"], "k": node["kind"],
@@ -127,6 +128,8 @@ def graph_payload(graph: dict, urls: dict[str, str], navs: list | None = None,
         repo = posixpath.splitext(posixpath.basename(node["path"]))[0]
         if node["kind"] == "project" and repo in palette:
             row["c"] = palette[repo]   # a project note wears its repository's colour
+        if node["path"] in spoken:
+            row["l"] = spoken[node["path"]]   # a translation; the graph hides them until asked
         nodes.append(row)
     return {
         "fingerprint": graph.get("fingerprint", ""),
