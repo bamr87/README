@@ -22,15 +22,13 @@ from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Tuple
 from urllib.parse import unquote
 
-import yaml
-
 from .config import DOCS_DIR, GRAPH_PATH
+from .pages import PageStore, parse_front_matter, split_front_matter
 
 GRAPH_SCHEMA_VERSION = "1.0"
 SUMMARY_LIMIT = 180
 SKIP_TOP = {"browse", "results"}            # machine reports, not knowledge
 
-_FRONT_MATTER = re.compile(r"\A---\s*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
 _FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 _INLINE_CODE = re.compile(r"(`+)(?:(?!\1).)+?\1")
 # `\|` is how a wikilink's alias is written inside a table row.
@@ -46,17 +44,6 @@ def norm(text: str) -> str:
     text = unicodedata.normalize("NFKC", str(text)).casefold()
     text = re.sub(r"[^\w\s-]", " ", text)
     return " ".join(text.replace("_", " ").split())
-
-
-def split_note(text: str) -> Tuple[Dict, str]:
-    match = _FRONT_MATTER.match(text)
-    if not match:
-        return {}, text
-    try:
-        data = yaml.load(match.group(1), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
-    except yaml.YAMLError:
-        return {}, text[match.end():]
-    return (data if isinstance(data, dict) else {}), text[match.end():]
 
 
 def map_prose(text: str, fn: Callable[[str], str]) -> str:
@@ -147,7 +134,11 @@ def _summary(meta: Dict, body: str) -> str:
 
 
 def parse_note(path: str, text: str) -> Note:
-    meta, body = split_note(text)
+    return note_from(path, *split_front_matter(text))
+
+
+def note_from(path: str, meta: Dict, body: str) -> Note:
+    """A note from a page already split (`pages.split_front_matter`)."""
     stem = posixpath.basename(path)[:-3]
     title = meta.get("title")
     if not isinstance(title, (str, int, float)) or str(title).strip() == "":
@@ -269,8 +260,8 @@ def wikilink_for(path: str, label: Optional[str] = None, anchor: str = "",
 
 def weave_text(path: str, text: str, resolver: Resolver) -> Tuple[str, int]:
     """Make one page's links resolve in Obsidian and on the site. Idempotent."""
-    meta_end = _FRONT_MATTER.match(text)
-    head, body = (text[:meta_end.end()], text[meta_end.end():]) if meta_end else ("", text)
+    start = parse_front_matter(text).body_start
+    head, body = text[:start], text[start:]
     count = 0
 
     def wikilink(match: "re.Match[str]", in_table: bool) -> str:
@@ -350,18 +341,26 @@ def extract_links(note: Note, body: str, resolver: Resolver) -> None:
     note.unresolved = sorted(unresolved)
 
 
-def scan(docs_dir: Path = DOCS_DIR) -> Tuple[Dict[str, Note], Resolver]:
-    """Read the whole vault: every note, with its links resolved."""
-    texts: Dict[str, str] = {}
-    for path in sorted(docs_dir.rglob("*.md")):
-        rel = path.relative_to(docs_dir).as_posix()
-        if rel.split("/")[0] in SKIP_TOP or any(p.startswith(".") for p in rel.split("/")):
-            continue
-        texts[rel] = path.read_text(encoding="utf-8", errors="replace")
-    notes = {rel: parse_note(rel, text) for rel, text in texts.items()}
+def in_vault(rel: str) -> bool:
+    """A docs/ page that is a note: not a machine report, not under a dot folder."""
+    parts = rel.split("/")
+    return parts[0] not in SKIP_TOP and not any(p.startswith(".") for p in parts)
+
+
+def scan(docs_dir: Path = DOCS_DIR, store: Optional[PageStore] = None
+         ) -> Tuple[Dict[str, Note], Resolver]:
+    """
+    Read the whole vault: every note, with its links resolved.
+
+    `store` holds docs/ as its owner last refreshed it; without one, docs_dir
+    is read now.
+    """
+    store = store if store is not None else PageStore(docs_dir)
+    pages = [page for page in store if in_vault(page.path)]
+    notes = {page.path: note_from(page.path, page.meta, page.body) for page in pages}
     resolver = Resolver(notes.values())
-    for rel, note in notes.items():
-        extract_links(note, split_note(texts[rel])[1], resolver)
+    for page in pages:
+        extract_links(notes[page.path], page.body, resolver)
     return notes, resolver
 
 

@@ -17,7 +17,7 @@ title: GIT
 # GIT
 
 > [!abstract] Summary
-> 28 pages across 4 projects (IT Journey, Zer0 Mistakes, Zer0 CMS, Gitorio) cover this subject.
+> Git serves as the foundational version control system across the fleet, enabling developers to track code changes, manage branches, and collaborate effectively through projects like IT Journey, Zer0 CMS, and Zer0 Mistakes. It powers workflows ranging from basic repository creation and atomic commit hygiene to advanced strategies involving semantic versioning, CI/CD automation, and conflict resolution. Specific implementations include setting up Git alongside Docker for theme development, mastering branch strategies for modern teams, and using Git history to craft contributor identities or visualize project evolution over time.
 
 ## Across the fleet
 

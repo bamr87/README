@@ -6,14 +6,15 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 0bb3b774bac39419
 tags:
 ---
 
 # ocrmd
 
-> Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-text search. ocrmd's direction is to become the ultimate open home for all things document digitization: data, tools, resources and transparency, with cross-checked OCR, disagreement flags, a searchable inventory and a local-first path for everyone (constitution §1).
+> ocrmd is an active tooling project that scans books and pages into cross-checked Markdown by diffing local OCR against a Claude vision read with full-text search. It contains 31 files organized into documentation, examples, and mobile directories, offering a local-first path for document digitization with disagreement flags and a searchable inventory. Developers should open this repository to access its comprehensive documentation, architecture details, and security policies for implementing transparent data digitization workflows.
 
 | | |
 |---|---|

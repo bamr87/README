@@ -16,7 +16,7 @@ title: Bash
 # Bash
 
 > [!abstract] Summary
-> 30 pages across 5 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
+> The Bash concept across the fleet primarily centers on the Bashcrawl terminal dungeon adventure, a comprehensive learning path that guides users from basic commands like ls and cd in the Entrance to advanced topics such as pipes, arithmetic, symbolic links, and environment variables through specific chambers like the Rift, Armoury, and Vault. This educational journey is supported by quick-reference cheatsheets for Bash, PowerShell, and Markdown, as well as deep technical resources including a complete GNU Bash reference and guides on scripting automation for projects like Zer0 CMS and the Zer0 Mistakes theme. Additional documentation covers practical applications such as building the Git Init shell script, extending the Bashcrawl dungeon itself, and troubleshooting network issues via scripts that interact with system overlays.
 
 ## Across the fleet
 

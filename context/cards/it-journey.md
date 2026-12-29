@@ -6,7 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: cbb8dc4c28d33593
 tags:
   - agentic-ai
@@ -25,7 +26,7 @@ tags:
 
 # README - it-journey
 
-> Educational IT platform with quests, blog posts, and technical documentation. IT-Journey's direction is to become the ultimate open home for all things IT learning: data, tools, resources and transparency, with gamified quests from zer0 to her0, practical tutorials, and AI-enhanced learning for everyone (constitution §1).
+> The it-journey project is an active educational site built with Jekyll that serves as an open home for IT learning through gamified quests, practical tutorials, and AI-enhanced resources. It contains 561 pages organized into sections like repository tooling, data, and extensive documentation, covering topics from web fundamentals to agentic AI and game development. Developers should open this repository to access its structured learning paths, contribute to its constitution-driven mission, or explore its technical concepts library and development guidelines.
 
 | | |
 |---|---|

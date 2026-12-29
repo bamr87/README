@@ -483,7 +483,7 @@ Every published page in [`docs/lifehacker.dev/`](../lifehacker.dev/) as it appea
     - **Pages** <small>(15)</small>
       - [How drsai makes a book](../lifehacker.dev/agencies/drsai/pages/about.md)
       - **Books** <small>(14)</small>
-        - [Index](../lifehacker.dev/agencies/drsai/pages/_books/it-alphabet/index.md)
+        - [The IT Alphabet](../lifehacker.dev/agencies/drsai/pages/_books/it-alphabet/index.md)
         - **[Deputy Dodge & Ranger Reena](../lifehacker.dev/agencies/drsai/pages/_books/dodge-and-reena/index.md)** <small>(13)</small>
           - [Deputy Dodge & Ranger Reena](../lifehacker.dev/agencies/drsai/pages/_books/dodge-and-reena/index.md)
           - [The Case of the Missing Shinies](../lifehacker.dev/agencies/drsai/pages/_books/dodge-and-reena/03-march.md)

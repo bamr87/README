@@ -16,7 +16,7 @@ title: Statistics
 # Statistics
 
 > [!abstract] Summary
-> 11 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Law AI) cover this subject.
+> Statistics across the fleet range from operational content dashboards in Zer0 CMS, Zer0 Mistakes, and IT Journey that visualize metrics for posts, categories, and tags, to advanced analytical concepts in Law AI and Zer0 CMS that address statistical pitfalls like denominator shifts and advocate for hierarchical Bayesian modeling over simple averages. These resources also include scientific primers on interpreting climate data baselines and anomalies, demonstrating a fleet-wide commitment to both practical site analytics and rigorous data interpretation methods.
 
 ## Across the fleet
 

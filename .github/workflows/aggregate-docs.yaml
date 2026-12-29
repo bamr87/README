@@ -46,12 +46,10 @@ jobs:
       - name: Collect the corpus
         run: python3 -m scripts.context_engine collect
 
-      - name: Regenerate corpus index
-        run: python3 scripts/generate_docs_index.py
-
       # Rebuilds the second brain (docs/brain/) and the context pyramid (facts
       # -> cards -> apex -> query index -> graph), and regenerates the README
-      # AUTO span + docs/index.md. AI enrichment
+      # AUTO span + docs/index.md. The facts read every page of the corpus, so
+      # there is no separate corpus index step. AI enrichment
       # auto-enables when a provider key secret is configured; without one
       # the build is heuristic and fully deterministic.
       - name: Build second brain and context pyramid

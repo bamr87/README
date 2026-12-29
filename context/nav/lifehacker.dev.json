@@ -16,7 +16,7 @@
     "agencies/irony-works/README.md",
     "agencies/wargames/README.md"
   ],
-  "fingerprint": "0932fdcea92186cb",
+  "fingerprint": "670aff93f8d038e8",
   "tree": {
     "type": "section",
     "title": "Lifehacker",
@@ -3048,7 +3048,7 @@
                     "children": [
                       {
                         "type": "page",
-                        "title": "Index",
+                        "title": "The IT Alphabet",
                         "path": "lifehacker.dev/agencies/drsai/pages/_books/it-alphabet/index.md",
                         "rel": "agencies/drsai/pages/_books/it-alphabet/index.md",
                         "folder": "agencies/drsai/pages/_books/it-alphabet"

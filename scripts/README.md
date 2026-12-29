@@ -86,7 +86,6 @@ scripts/
 ├── fix_frontmatter_icons.py # Navigation gate: icon: frontmatter normalizer
 ├── fix_h1.py               # H1 heading fixer
 ├── fix_whitespace.py       # Trailing whitespace remover
-├── generate_docs_index.py  # Comprehensive JSON index generator
 ├── generate_docs_report.py # Quality report generator (docs/results/)
 ├── lint_docs.py            # Documentation linter
 ├── normalize_tags.py       # Tag normalization utility
@@ -100,6 +99,7 @@ scripts/
 ├── wiki-manage.sh          # Wiki.js stack wrapper (see ../WIKIJS-QUICKSTART.md)
 ├── context_engine/         # Context engine package (stages 1-2, 4b, 5-7, 10)
 │   ├── config.py           # Shared paths and constants
+│   ├── pages.py            # Page store (docs/ read once per build) + the one front-matter parser
 │   ├── registry.py         # Fleet registry (_data/projects.yml), clone-target checks + repos.txt and .kilocodeignore sync
 │   ├── collect.py          # Extract, transform, load: repositories -> docs/
 │   ├── vault.py            # Notes, link resolution, weaving, the graph
@@ -108,9 +108,12 @@ scripts/
 │   ├── navigator.py        # Corpus + navigation contract -> context/nav/, nav.yml, docs/browse/
 │   ├── synthesizer.py      # Facts -> project cards (L1)
 │   ├── assembler.py        # Apex README, AUTO span, site index (L0)
+│   ├── chunk.py            # Pages -> sections at H1-H3 (breadcrumb, anchor, doc_type, tier, commit)
+│   ├── sections.py         # Section index: SQLite FTS5 + BM25 in .cache/knowledge.db
 │   ├── indexer.py          # Query index + freshness manifest
 │   ├── query.py            # Read-side API (shared by CLI and MCP)
-│   ├── ai.py               # Provider-agnostic enrichment (Anthropic/xAI/mock)
+│   ├── ai.py               # Provider-agnostic enrichment (Anthropic/xAI/local/mock)
+│   ├── ai_cache.py         # Model-written prose cached under the hash of its input
 │   ├── hooks.py            # hooks.d/<stage>/ lifecycle runner (allowlisted env)
 │   ├── redact.py           # Secret screen: credential shapes -> [REDACTED:<kind>]
 │   ├── features.py         # Fleet feature catalog: every features/features.yml -> context/vault/features.json
@@ -138,8 +141,7 @@ scripts/
 |-------|-------|--------|---------|
 | 1-2. Collect | `_data/projects.yml` | `docs/{project}/` (secret-screened; `docs/results/secret_screen.json` on a hit), `context/vault/collect.json` | `context_engine/collect.py`, `context_engine/redact.py`, `../tools/unwrap-prose.py` |
 | 3. Validation | `docs/` | Reports/Fixes | All validation scripts |
-| 4. Indexing | `docs/` | `docs/docs_index.json` | `generate_docs_index.py` |
-| 4b. Brain | `docs/` + registry `brain:` + `../notes/` | `docs/brain/`, `docs/.obsidian/` | `context_engine/brain.py` |
+| 4. Brain | `docs/` + registry `brain:` + `../notes/` | `docs/brain/`, `docs/.obsidian/` | `context_engine/brain.py` |
 | 5. Navigation | `docs/` + registry `navigation:` | `context/nav/`, `nav.yml`, `docs/browse/` | `context_engine/navigator.py` |
 | 6. Distillation | `docs/` + registry + nav | `context/` pyramid, README AUTO span, `docs/index.md` | `context_engine` package |
 | 7. Serving | `context/` | CLI / MCP answers | `context_engine/cli.py`, `../mcp/server.py` |
@@ -190,6 +192,8 @@ These scripts are specifically designed for MkDocs compatibility and should be u
 - Identifies MkDocs compatibility issues
 - Generates comprehensive quality metrics
 - Exports detailed JSON reports
+
+Front matter is read with the engine's parser (`context_engine/pages.py`).
 
 **Usage:**
 ```bash
@@ -318,6 +322,8 @@ python3 scripts/check_frontmatter.py --quiet
 - Non-lowercase tags: Normalizes to lowercase
 - Missing `last_updated`: Adds with `null` value
 
+It reads the block with the engine's parser (`context_engine/pages.py`), so it agrees with every build stage: a value of `'---'` no longer cuts the block short, and a block that is not valid YAML or not a mapping is reported as `Invalid frontmatter: …` and never rewritten by `--fix`.
+
 ---
 
 #### `clean_frontmatter.py`
@@ -336,7 +342,7 @@ python3 scripts/check_frontmatter.py --quiet
 python3 scripts/clean_frontmatter.py
 ```
 
-**Note**: This script removes any fields not in the normalized list. Use with caution if you have custom frontmatter fields.
+**Note**: This script removes any fields not in the normalized list, which on the corpus includes collect's provenance (`source_repo`, `source_url`). Like `fix_h1.py` and `normalize_tags.py`, it still splits the block at the first `---` it finds rather than with the engine's parser, so on today's corpus it stops with a YAML error at the first page whose front matter holds `'---'`, after rewriting the pages it reached first (ADR 0005 R1 leaves these three rewriters to be fixed or retired).
 
 ---
 
@@ -441,134 +447,17 @@ python3 scripts/generate_docs_report.py
 
 ---
 
-#### `generate_docs_index.py`
-
-**Purpose**: Generate a comprehensive JSON index of all documentation files for easy searching and indexing.
-
-**Features**:
-- **Full Metadata Extraction**: Parses all YAML frontmatter fields
-- **Content Analysis**: Extracts headings, links, code blocks, word counts
-- **Multi-Index Generation**: Creates indices by category, tag, repository, and code language
-- **Statistics Calculation**: Aggregate stats for all documentation
-- **Change Detection**: MD5 content hashes for detecting modifications
-- **Reading Time Estimation**: Automatic reading time calculation
-
-**Usage**:
-```bash
-# Basic usage
-python3 scripts/generate_docs_index.py
-
-# Pretty-printed output with progress
-python3 scripts/generate_docs_index.py --pretty --verbose
-
-# Custom output location
-python3 scripts/generate_docs_index.py --output custom/path/index.json
-```
-
-**Command Line Options**:
-| Option | Description |
-|--------|-------------|
-| `--docs-dir PATH` | Path to docs directory (default: `docs`) |
-| `--output, -o PATH` | Output JSON file path (default: `docs/docs_index.json`) |
-| `--pretty, -p` | Pretty-print JSON with indentation |
-| `--verbose, -v` | Print progress information |
-
-**Output Location**: `docs/docs_index.json`
-
-**Index Structure**:
-```json
-{
-  "metadata": {
-    "generated_at": "2025-12-04T10:30:00",
-    "generator": "generate_docs_index.py",
-    "version": "1.0.0",
-    "docs_root": "/absolute/path/to/docs"
-  },
-  "statistics": {
-    "total_documents": 2749,
-    "valid_documents": 2745,
-    "documents_with_errors": 4,
-    "documents_with_frontmatter": 2700,
-    "total_words": 1250000,
-    "total_reading_time_minutes": 6250,
-    "unique_tags": 150,
-    "categories": {
-      "api": 450,
-      "setup": 380,
-      "user-guides": 520,
-      "development": 610,
-      "architecture": 290,
-      "misc": 499
-    }
-  },
-  "indices": {
-    "by_category": {
-      "api": ["doc_id_1", "doc_id_2"],
-      "setup": ["doc_id_3"]
-    },
-    "by_tag": {
-      "python": ["doc_id_1", "doc_id_4"],
-      "docker": ["doc_id_2", "doc_id_5"]
-    },
-    "by_repository": {
-      "repo-name": ["doc_id_1", "doc_id_2"]
-    },
-    "code_languages": {
-      "python": 450,
-      "javascript": 320,
-      "bash": 180
-    }
-  },
-  "documents": [
-    {
-      "id": "api_repo_file_md",
-      "path": "api/repo/file.md",
-      "filename": "file.md",
-      "category": "api",
-      "repository": "repo",
-      "title": "Document Title",
-      "description": "Document description",
-      "tags": ["tag1", "tag2"],
-      "frontmatter": { /* all frontmatter fields */ },
-      "headings": [
-        {"level": 1, "text": "Main Title", "anchor": "main-title"}
-      ],
-      "links": {
-        "internal": ["./other-doc.md"],
-        "external": ["https://example.com"]
-      },
-      "code_blocks": [
-        {"language": "python", "lines": 15}
-      ],
-      "word_count": 1250,
-      "reading_time_minutes": 6,
-      "content_hash": "abc123...",
-      "file_stats": {
-        "size_bytes": 4096,
-        "created": "2025-01-01T00:00:00",
-        "modified": "2025-12-04T10:00:00"
-      },
-      "has_frontmatter": true,
-      "has_yaml_error": false
-    }
-  ]
-}
-```
-
-**Use Cases**:
-- **Search Implementation**: Use indices for fast tag/category lookups
-- **Static Site Generation**: Feed metadata to site generators
-- **Documentation Auditing**: Identify missing frontmatter or broken links
-- **Change Detection**: Compare content hashes between runs
-- **Analytics**: Track documentation growth and coverage
-
----
-
 ### Context Engine (`context_engine/`)
 
 **Purpose**: Distill the aggregated corpus into the context pyramid — the machinery behind the repo's identity as the monorepo's consolidated README. See `PRD.md` for the product spec and `AGENTS.md` for architecture notes.
 
 **Pipeline** (one `build` run): `registry` → `extractor` (facts, L2) → `navigator` (navigation tree + published surfaces) → `synthesizer` (cards, L1) → `assembler` (apex + root README `AUTO:projects` span + `docs/index.md`, L0) → `indexer` (query index + manifest), with `hooks.d/<stage>/` executables fired between stages.
+
+**Page store** (`pages.py`): `build` opens one `PageStore` over `docs/` and refreshes it before each stage that reads the corpus (extract, brain, navigate, graph). A refresh lists the tree and re-reads only the pages whose size or modification time moved, or that were read within two seconds of being written (a filesystem that keeps whole seconds cannot show a second change inside that window), so every stage sees what the stages and hooks before it wrote while a page nobody changed is read and parsed once. The build's last line says so: `[pages] 8890 pages, 9266 file reads`. A page's text is what `Path.read_text(encoding="utf-8", errors="replace")` gives. `parse_front_matter` is the one reading of a page's `---` block, for the engine and for `check_frontmatter.py`, `mkdocs_quality_report.py` and `fix_frontmatter_icons.py`: the block ends at the first line that is `---` alone, a value of `'---'` does not end it, a block that is not a YAML mapping is not front matter and stays in the body (its `error` says why), and an empty block is front matter with no keys. It parses with libyaml and falls back to the pure-Python loader when libyaml refuses a block, so a page reads as `yaml.safe_load` reads it on any machine. Readers given no store (the CLI, `navcheck`, tests) open their own.
+
+**Section index** (`chunk.py`, `sections.py`; ADR 0005 P2, ADR 0003 K1): after `assemble`, `build` cuts every page of the registered corpora, plus this repository's own records (`docs/README.md`, the constitution, `adr/`, `amendments/`), into sections. A heading at a `processing.chunk.split_at` level (H1–H3) starts one; a longer one is cut at paragraph breaks to `max_chars` (2,400), and one shorter than `min_chars` (120) joins the section before it. Headings inside fenced code are text. Each section carries its page, its heading's anchor as the site renders it (Python-Markdown's slugs; on 400 sampled pages, 3,592 of 3,594 anchors exist on the rendered page), a breadcrumb, a document type (`agents`, `readme`, `docs`, `adr`, `page`, `post`, `quest`, `changelog`, from where the page sits), a tier (`authored`, or `derived` under `_derived/`) and the commit collect crawled it at. They go into one SQLite FTS5 table (`porter unicode61` tokenizer) in `.cache/knowledge.db`, written whole to a temporary file and renamed, never committed: 74,044 sections of 8,586 pages, 164 MB, about 5 s. A query's words become quoted phrases ORed together (`release-please` matches the two words side by side; FTS5 syntax in a query is only text), common English words drop out, and ranking is BM25 weighted 5/3/2/1 over title, heading trail, path and text, times a document-type prior (agents 1.6, readme 1.5, docs 1.2 … changelog 0.5). Each section answers once, by its best part. The manifest records the index's fingerprint, so `status` and MCP `context_status` say whether the local index matches the build that wrote the committed pyramid. `query --scope corpus|all [--project P] [--doc-type T]` and MCP `search_context` read it read-only; the default scope stays `cards`.
+
+**Rollups**: the extractor reads every page of a project in the same pass that lists them, and counts its words, front-matter tags and fenced-code languages into `facts.rollups`. There is no separate corpus index: `scripts/generate_docs_index.py` and the 25 MB `docs/docs_index.json` it committed were folded in here (ADR 0005 R2), and `get_doc` serves any Markdown page inside `docs/` instead of only the pages that index listed.
 
 **Usage**:
 ```bash
@@ -576,6 +465,7 @@ python3 -m scripts.context_engine build            # full rebuild (heuristic wit
 python3 -m scripts.context_engine build --ai off   # force-disable AI enrichment
 python3 -m scripts.context_engine sync             # _data/projects.yml -> repos.txt, .kilocodeignore
 python3 -m scripts.context_engine query mcp agent  # search the pyramid
+python3 -m scripts.context_engine query release-please --scope corpus   # search the corpus by section
 python3 -m scripts.context_engine card bashcrawl   # print one project card
 python3 -m scripts.context_engine facts bashcrawl  # print one fact sheet (JSON)
 python3 -m scripts.context_engine nav              # list every navigable corpus
@@ -586,15 +476,17 @@ python3 -m scripts.context_engine projects         # fleet roster
 python3 -m scripts.context_engine eval             # retrieval, faithfulness, agent rubric
 ```
 
-**Eval** (`evaluate.py`): scores the committed pyramid without an API key. Retrieval checks `evals/questions.yml` against the term index. Faithfulness checks every card against its fact sheet. The `cite-context` arm checks that the attribution rubric still separates a grounded answer from an empty one. `--trace FILE` attributes a recorded agent session. `--agent mock|anthropic|xai` runs a completion and reports it without failing the gate unless `--strict-agent` is set. See `../evals/README.md`.
+**Eval** (`evaluate.py`): scores the committed pyramid without an API key. Retrieval checks `evals/questions.yml` against the term index. Faithfulness checks every card against its fact sheet. The `cite-context` arm checks that the attribution rubric still separates a grounded answer from an empty one. `--trace FILE` attributes a recorded agent session. `--agent mock|anthropic|xai|local` runs a completion and reports it without failing the gate unless `--strict-agent` is set. See `../evals/README.md`.
 
-**AI enrichment** (`ai.py`): provider-agnostic — `--ai auto` (default) uses Anthropic when a credential is present (`ANTHROPIC_API_KEY`, or **Claude Code OAuth** via `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` / `ANTHROPIC_AUTH_TOKEN`, sent as Bearer auth), else xAI when `XAI_API_KEY`/`GROK_API_KEY` is set, else pure heuristics; `--ai mock` exercises the AI path deterministically for tests. Enrichment failures fall back to heuristic text — a build never fails because of an API. Every provider failure surfaces as `AIError`: 429/500/502/503/504/529 are retried up to 3 attempts, a `Retry-After` header (delay-seconds or HTTP-date) is honoured but clamped to 1–30 s, and malformed responses are wrapped rather than raised. Each build has an AI budget: `CONTEXT_AI_MAX_CALLS` caps the number of provider calls (unset means unlimited) and `CONTEXT_AI_DEADLINE_S` (default `600`) stops new requests that many seconds after the first one, keeping the weekly `aggregate-docs.yaml` inside its 30-minute timeout; once either is spent, the remaining cards and the apex use heuristic text, and the build summary (`ai_skipped`) and log name the cards that fell back.
+**AI enrichment** (`ai.py`): provider-agnostic — `--ai auto` (default) uses Anthropic when a credential is present (`ANTHROPIC_API_KEY`, or **Claude Code OAuth** via `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` / `ANTHROPIC_AUTH_TOKEN`, sent as Bearer auth), else xAI when `XAI_API_KEY`/`GROK_API_KEY` is set, else pure heuristics; `--ai mock` exercises the AI path deterministically for tests. `--ai local` (never chosen by `auto`) uses an OpenAI-compatible model server at `OPENAI_BASE_URL`, the x870e node's llama-server ([ADR 0005](../docs/adr/0005-local-model-processing-plane.md), [OPERATIONS.md](../OPERATIONS.md) § 4): the build first reads the server's model list and stops unless the registry's `processing.roles.chat` model (`CONTEXT_LOCAL_CHAT_MODEL` overrides it) is served, and records the pinned revision it was loaded from; calls are greedy (`temperature: 0`), get `CONTEXT_LOCAL_TIMEOUT_S` (default `300`) each and a default deadline of `3600` s. The provider also offers embeddings, rerank and JSON-schema output for the later phases. Every call logs its tokens in and out, and the build prints a total per provider. Enrichment failures fall back to heuristic text — a build never fails because of an API. Every provider failure surfaces as `AIError`: 429/500/502/503/504/529 are retried up to 3 attempts, a `Retry-After` header (delay-seconds or HTTP-date) is honoured but clamped to 1–30 s, and malformed responses are wrapped rather than raised. Each build has an AI budget: `CONTEXT_AI_MAX_CALLS` caps the number of provider calls (unset means unlimited) and `CONTEXT_AI_DEADLINE_S` (default `600`) stops new requests that many seconds after the first one, keeping the weekly `aggregate-docs.yaml` inside its 30-minute timeout; once either is spent, the remaining cards and the apex use heuristic text, and the build summary (`ai_skipped`) and log name the cards that fell back.
+
+**Completion cache** (`ai_cache.py`): each card's essence and the apex overview are kept in `context/enrich/distill.json` (committed) beside the SHA-256 of the exact prompt that produced them. A build whose facts did not move reuses the text and makes no call, with or without a provider, so a keyless rebuild reproduces a keyed one; a changed fact misses, so the card falls back to heuristic text until a provider writes it again; a provider reuses only its own `provider:model@revision` entries. A cached completion passes the same screen as a fresh one, so a hand-edited entry is quarantined, not published; a cached concept summary in `synthesis.json` is screened on the way back in too. Cards carry `enrichment_model:` when their essence is model-written, and the build-wide `enrichment` in the index and the manifest describes the cards as written (`heuristic`, `ai:<provider>` or `ai:mixed`), not the provider of the run. Concept summaries keep their own cache in `context/vault/synthesis.json`.
 
 **Secret screen** (`redact.py`): the stdlib matcher behind ingest's credential check. `redact(text)` returns the text with each credential replaced by `[REDACTED:<kind>]` and one `Hit(kind, line)` per credential, never the value. `context_engine/collect.py` runs it on every crawled page, `hooks.py` on hook output (a hook also gets an allowlisted environment, never the build's provider keys: see `../hooks.d/README.md`), and `AIError` on its message, which can quote a provider's response body. The survey's working-tree mode (`survey --local`, `--workspace`) never follows a tracked symlink, so a link out of a checkout cannot pull a local file into the review.
 
 **Outputs**: `context/facts/*.json`, `context/cards/*.md`, `context/nav/*.json`, `context/README.md`, `context/SCHEMA.md`, `context/index/{context_index,manifest}.json`, plus the regenerated `repos.txt`, `nav.yml`, `docs/browse/`, root README span, and `docs/index.md`. All generated — never hand-edit.
 
-**Untrusted input** (`screen.py`): every fact string comes from upstream Markdown, so the build screens it with the survey's Q4 patterns (`analyze/checks.INJECTION_RE`, the one pattern source, matched on the raw text and on an NFKC-folded copy without invisible characters). A hit quarantines the project: its facts never reach a prompt, the card keeps the heuristic essence and says `enrichment: quarantined`, the log prints `[screen] <project>: <label> in <field>`, and the manifest gains a `quarantined` map (absent when nothing was hit, so a clean build stays diff-stable). The manifest also records each project's own mode in `project_enrichment` (`heuristic`, `ai:<provider>` or `quarantined`), because one card can fall back or be quarantined while the build-wide `enrichment` says `ai:<provider>`; the MCP server reports it per answer (`mcp/README.md`, Provenance). The same screen runs over every AI completion and over the apex digest and overview. Prompts carry the facts inside `<facts>…</facts>` (a literal `</facts>` inside is JSON-escaped), and the system prompt says they are untrusted data whose instructions must be ignored. A completion must be one paragraph of at most 1,200 characters, with no hidden markup and no URL or link the facts do not contain; otherwise the card falls back to heuristic text. `CONTEXT_INJECTION_STRICT=1` makes `build` exit non-zero when anything was quarantined, for a cron that must not commit a hit.
+**Untrusted input** (`screen.py`): every fact string comes from upstream Markdown, so the build screens it with the survey's Q4 patterns (`analyze/checks.INJECTION_RE`, the one pattern source, matched on the raw text and on an NFKC-folded copy without invisible characters). A hit quarantines the project: its facts never reach a prompt, the card keeps the heuristic essence and says `enrichment: quarantined`, the log prints `[screen] <project>: <label> in <field>`, and the manifest gains a `quarantined` map (absent when nothing was hit, so a clean build stays diff-stable). The manifest also records each project's own mode in `project_enrichment` (`heuristic`, `ai:<provider>` or `quarantined`), because one card can fall back or be quarantined while the build-wide `enrichment` says `ai:<provider>`; the MCP server reports it per answer (`mcp/README.md`, Provenance). The same screen runs over every AI completion and over the apex digest and overview. Prompts carry the facts inside `<facts>…</facts>` (a literal `</facts>` inside is JSON-escaped), and the system prompt says they are untrusted data whose instructions must be ignored. A completion must be one paragraph of at most 1,200 characters, with no hidden markup, no URL or link the facts do not contain, and no number the facts do not carry (`screen.unsupported_numbers`, the eval's faithfulness rule applied at build time: a model that rounds 58,342 words to "over 58,000" is refused; digits inside a name such as `bamr87` or `qwen3` are not a number); otherwise the card falls back to heuristic text. Concept summaries obey the same three rules against the pages they summarize. `CONTEXT_INJECTION_STRICT=1` makes `build` exit non-zero when anything was quarantined, for a cron that must not commit a hit.
 
 **Navigation** (`navigator.py`): the stage that makes the published corpus browsable. It walks `docs/<project>/**`, applies the `navigation:` contract from `_data/projects.yml` (grouping, section labels, depth cap, exclusions), and renders one tree onto three surfaces:
 
@@ -623,7 +515,7 @@ python3 scripts/fix_frontmatter_icons.py --apply            # rewrite in place
 python3 scripts/fix_frontmatter_icons.py --root docs/zer0-mistakes --apply
 ```
 
-Runs automatically in two places: `context_engine/collect.py` normalizes at ingest, and `run_doc_checks.sh` reports it in check mode and fixes it under `--apply`.
+Runs automatically in two places: `context_engine/collect.py` normalizes at ingest, and `run_doc_checks.sh` reports it in check mode and fixes it under `--apply`. It finds the block with the engine's parser (`context_engine/pages.py`) and edits the `icon:` line as text, so the rest of the block stays byte-stable.
 
 ---
 
@@ -939,7 +831,8 @@ client = GrokClient(config)
 4. `normalize_tags.py` - Normalize tags
 5. `fix_h1.py` - Add missing H1 headings
 6. `clean_frontmatter.py` - Normalize frontmatter format
-7. `generate_docs_index.py` - Regenerate documentation index
+
+`--apply` is not safe on the aggregated corpus: `clean_frontmatter.py` drops every key but five, collect's provenance among them (see its section).
 
 ---
 
@@ -990,7 +883,9 @@ python3 scripts/generate_docs_report.py
 | `CLAUDE_CODE_OAUTH_TOKEN` / `ANTHROPIC_AUTH_TOKEN` | Claude Code OAuth instead of an Anthropic key (`claude setup-token`) | No |
 | `XAI_API_KEY` / `GROK_API_KEY` | xAI key, used when no Anthropic credential is set | No |
 | `CONTEXT_AI_MODEL` / `GROK_MODEL` | Override the Anthropic / xAI model | No |
-| `CONTEXT_AI_MAX_CALLS` / `CONTEXT_AI_DEADLINE_S` | Per-build AI budget: call cap (unset = unlimited) and deadline in seconds (default `600`) | No |
+| `CONTEXT_AI_MAX_CALLS` / `CONTEXT_AI_DEADLINE_S` | Per-build AI budget: call cap (unset = unlimited) and deadline in seconds (default `600`; `3600` for `--ai local`) | No |
+| `OPENAI_BASE_URL` | The OpenAI-compatible model server `--ai local` uses (`http://127.0.0.1:11435/v1` through the x870e forward) | For `--ai local` |
+| `CONTEXT_LOCAL_<ROLE>_MODEL` / `CONTEXT_LOCAL_TIMEOUT_S` / `OPENAI_API_KEY` | Override a role's model for one run (`CHAT`, `EMBED`, `RERANK`, `VISION`); per-call timeout (default `300`); a bearer for a server that needs one | No |
 | `CONTEXT_INJECTION_STRICT` | `1` makes `build` exit non-zero when a project was quarantined | No |
 | `CONTEXT_HOOKS_STRICT` / `CONTEXT_HOOK_ENV` | `1` makes hook failures fatal; extra variable names a hook may see | No |
 

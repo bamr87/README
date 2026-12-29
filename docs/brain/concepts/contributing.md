@@ -16,7 +16,7 @@ title: Contributing
 # Contributing
 
 > [!abstract] Summary
-> 12 pages across 4 projects (Zer0 Mistakes, Personal Site, IT Journey, Zer0 CMS) cover this subject.
+> Contributing across the fleet primarily involves extending the Zer0-Mistakes Jekyll theme and the IT-Journey gamified platform through specific developer workflows, coding conventions, and local setup procedures. For Zer0-Mistakes, contributors must adhere to a defined code style guide, utilize Docker or native Ruby toolchains for local development, run test suites to ensure CI compliance, and navigate a dual documentation architecture that distinguishes between docs/ and pages/docs/ directories. The IT-Journey project similarly outlines how to contribute content, code, and AI-agent workflows, while the Zer0-Mistakes theme guarantees four specific extension points for consumers including code-block-ready events, asset frontmatter, wiki index shapes, and custom includes.
 
 ## Across the fleet
 

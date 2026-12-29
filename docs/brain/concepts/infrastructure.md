@@ -17,7 +17,7 @@ title: Infrastructure
 # Infrastructure
 
 > [!abstract] Summary
-> 10 pages across 5 projects (Lifehacker, IT Journey, Zer0 Mistakes, BASH Consulting) cover this subject.
+> The concept of infrastructure within the fleet's documentation primarily addresses the evolution of cloud computing, highlighting how services like Amazon Web Services, Microsoft Azure, and Google Cloud Platform shifted computing from on-premise models to scalable, cost-effective solutions for businesses and developers. Specific projects and resources detail the technical implementation of this shift, covering cloud architecture for small businesses, mastery of core services and Infrastructure as Code tools like Terraform, and the historical significance of foundational platforms such as Amazon S3. Beyond digital systems, the documentation also extends the definition of infrastructure to physical urban environments, examining how cities adapt their public health systems and neighborhoods to challenges like extreme heat and power grid failures.
 
 ## Across the fleet
 

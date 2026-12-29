@@ -6,7 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 880c692317be6f62
 tags:
   - ctf
@@ -16,7 +17,7 @@ tags:
 
 # Wargames
 
-> OverTheWire wargame guides and security-challenge documentation (external reference corpus). The wargames offered by the OverTheWire community can help you to learn and practice security concepts in the form of fun-filled games.
+> The OverTheWire-website project hosts documentation for security wargames that help users learn and practice security concepts through fun-filled challenges. It contains 232 pages of guides covering various game modes like Bandit and Leviathan alongside informational resources on SSH infrastructure. Developers should open this repository to access the official guides and rules for participating in these community-driven security exercises.
 
 | | |
 |---|---|

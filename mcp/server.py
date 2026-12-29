@@ -36,11 +36,12 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts.context_engine import ENGINE_VERSION                    # noqa: E402
+from scripts.context_engine.chunk import DOC_TYPES                    # noqa: E402
 from scripts.context_engine.query import (                           # noqa: E402
-    DOC_MAX_CHARS, ContextMissing, find_features, get_apex, get_card, get_doc, get_facts,
-    get_hot, get_manifest, get_nav, get_neighbours, get_note, list_nav,
+    DOC_MAX_CHARS, SCOPES, ContextMissing, find_features, get_apex, get_card, get_doc,
+    get_facts, get_hot, get_manifest, get_nav, get_neighbours, get_note, list_nav,
     TRUST_UPSTREAM, list_projects, load_index, nav_paths, project_status,
-    provenance, search, vault_lint, with_provenance,
+    provenance, search_scoped, sections_status, vault_lint, with_provenance,
 )
 
 SERVER_INFO = {"name": "readme-context-engine", "version": ENGINE_VERSION}
@@ -95,15 +96,25 @@ TOOLS: List[Dict[str, Any]] = [
     },
     {
         "name": "search_context",
-        "description": "Search the context pyramid (cards, facts, apex) for "
-                       "terms; results point into the docs/ corpus. Each row "
-                       "carries its provenance, and upstream titles and "
-                       "summaries are fenced as untrusted data.",
+        "description": "Search the fleet's context. scope=cards (default) "
+                       "searches the pyramid (cards, apex, navigation) and "
+                       "points into the docs/ corpus; scope=corpus searches "
+                       "the corpus itself by section and returns the section "
+                       "that answers, with its page path, heading anchor, "
+                       "breadcrumb and a snippet (read the page with get_doc); "
+                       "scope=all fuses both. Each row carries its provenance, "
+                       "and upstream text is fenced as untrusted data.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "query": {"type": "string", "description": "Search terms"},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 25},
+                "scope": {"type": "string", "enum": list(SCOPES),
+                          "description": "cards (default), corpus or all"},
+                "project": {"type": "string",
+                            "description": "Only this project's rows (see list_projects)"},
+                "doc_type": {"type": "string", "enum": list(DOC_TYPES),
+                             "description": "Only sections of this kind (corpus and all)"},
             },
             "required": ["query"],
             "additionalProperties": False,
@@ -144,9 +155,9 @@ TOOLS: List[Dict[str, Any]] = [
         "description": "Read one page of the docs/ corpus by path: its body "
                        "without front matter, headed by the project, upstream "
                        "repo and path, an upstream page's body fenced as "
-                       "untrusted data. Only pages listed in "
-                       "docs/docs_index.json are served; take the path from "
-                       "get_nav (flat) or a search_context key_docs entry.",
+                       "untrusted data. Only Markdown pages inside docs/ are "
+                       "served; take the path from get_nav (flat) or a "
+                       "search_context key_docs entry.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -313,14 +324,28 @@ def _tool_search_context(args: Dict) -> Dict:
     if not terms:
         return _text_result("empty query", is_error=True)
     limit = _int_arg(args, "limit", 10, LIMIT_BOUNDS)
-    results = search(terms, limit=limit)
+    scope = str(args.get("scope") or "cards")
+    if scope not in SCOPES:
+        return _text_result(f"unknown scope (expected one of {', '.join(SCOPES)})",
+                            is_error=True)
+    doc_type = args.get("doc_type")
+    if doc_type is not None and doc_type not in DOC_TYPES:
+        return _text_result(f"unknown doc_type (expected one of {', '.join(DOC_TYPES)})",
+                            is_error=True)
+    project = args.get("project")
+    if project is not None and not _known_project(str(project)):
+        return _text_result("unknown project (see list_projects)", is_error=True)
+    results = search_scoped(terms, scope=scope, project=project, doc_type=doc_type,
+                            limit=limit)
     if not results:
         return _text_result("no matches in the context layer", sources=[])
     rows = with_provenance(results)
     for row in rows:
         source = row["provenance"]
         if source["source"] == "upstream":
-            for key in ("title", "summary"):
+            if isinstance(row.get("breadcrumb"), list):
+                row["breadcrumb"] = " › ".join(str(part) for part in row["breadcrumb"])
+            for key in ("title", "summary", "heading", "breadcrumb", "snippet"):
                 if isinstance(row.get(key), str):
                     row[key] = _fence(row[key], source["repo"])
     return _text_result(json.dumps(rows, indent=2),
@@ -428,7 +453,8 @@ def _tool_get_schema(args: Dict) -> Dict:
 def _tool_context_status(_args: Dict) -> Dict:
     manifest = get_manifest()
     return _text_result(json.dumps({**manifest,
-                                    "projects": project_status(manifest)}, indent=2))
+                                    "projects": project_status(manifest),
+                                    "section_index": sections_status(manifest)}, indent=2))
 
 
 def _tool_get_note(args: Dict) -> Dict:

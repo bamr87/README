@@ -16,7 +16,7 @@ title: Privacy
 # Privacy
 
 > [!abstract] Summary
-> 17 pages across 5 projects (Zer0 Mistakes, Zer0 CMS, Lifehacker, BASH Consulting) cover this subject.
+> Privacy within the fleet primarily concerns the implementation of privacy-aware web measurement and consent management for the Zer0-Mistakes and Zer0 CMS projects, which offer integrations for PostHog, Google Analytics, and Tag Manager alongside GDPR/CCPA-compliant cookie consent systems. These tools enable sites to track custom events and respect user preferences like Do Not Track through granular permissions displayed via a Bootstrap modal. While the BASH Consulting project outlines its own approach to collecting and protecting visitor information, other pages in the corpus discuss broader privacy contexts such as historical social networking data collection and government surveillance revelations.
 
 ## Across the fleet
 

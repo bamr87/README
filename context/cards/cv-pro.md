@@ -6,14 +6,15 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 781018a4efac52f2
 tags:
 ---
 
 # cv-pro — the CV machine and its builder, in one repository
 
-> CV as code and the CV Builder Pro app in one repository: cv/ (the data, contract and renders) and app/ (the React builder). CV Pro's direction is to become the ultimate open home for all things professional CVs: data, tools, resources and transparency, with CVs as code, LaTeX typesetting, reviewed AI parsing and multi-format export for everyone (constitution §1).
+> The cv-pro repository unifies the CV Builder Pro React application with the cv data contract and rendering engine into a single source of truth for professional CVs as code. It provides a comprehensive suite of documentation covering features, quick starts, and development workflows to support LaTeX typesetting, AI parsing, and multi-format exports. Developers should open this project to access the complete machine for building, maintaining, and publishing CVs with full transparency and open resources.
 
 | | |
 |---|---|

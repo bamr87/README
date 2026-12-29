@@ -6,14 +6,15 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 1c3bc5d501757696
 tags:
 ---
 
 # DjangoERP
 
-> Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning. Django ERP's direction is to become the ultimate open home for all things enterprise resource planning: data, tools, resources and transparency, with a double-entry core, modular order-to-cash, procure-to-pay and make-to-stock flows, and an inspectable API for everyone (constitution §1).
+> DjangoERP is an active modular Django REST application designed to serve as an open home for enterprise resource planning, featuring a double-entry core and flows for order-to-cash, procure-to-pay, and make-to-stock operations. The project contains 25 files totaling 191964 bytes and includes documentation for its API, architecture, and development roadmap alongside simulation tools. Developers should open this repository to access its inspectable API, review the consolidation roadmap, or contribute to its evolving ecosystem of data and transparency tools.
 
 | | |
 |---|---|

@@ -43,7 +43,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~495,366 words across 561 indexed documents
+- ~495,177 words across 561 indexed documents
 - code samples in: bash, yaml, html, text, liquid, markdown, javascript, css
 
 ## Navigation

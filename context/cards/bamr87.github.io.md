@@ -6,7 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 8a9a957b812450c9
 tags:
   - about
@@ -25,7 +26,7 @@ tags:
 
 # Profile & Résumé
 
-> Amr Abdel-Motaleb's personal profile, résumé and project portfolio site, built with Jekyll on GitHub Pages. This site's direction is to become the ultimate open home for this practitioner's public profile, résumé and work: data, tools, resources and transparency, with an inspectable Jekyll portfolio and a current résumé, for collaborators and the general public (constitution §1).
+> This project is Amr Abdel-Motaleb's personal profile and project portfolio site built with Jekyll on GitHub Pages, serving as an open home for his public résumé, data, and work. It contains 99 pages organized into documentation, home content, and source sections, offering transparency through an inspectable Jekyll portfolio and current résumé for collaborators and the general public. Developers or visitors would open it to explore his professional experience, technical skills, and specific projects related to enterprise systems.
 
 | | |
 |---|---|

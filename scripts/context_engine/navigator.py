@@ -48,13 +48,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
-import yaml
-
 from . import ENGINE_VERSION
 from .config import (
     BROWSE_DIR, DOCS_DIR, GENERATED_NOTICE, MKDOCS_NAV_PATH, NAV_DIR,
     NAV_FLEET_PATH, ROOT,
 )
+from .pages import Page, PageStore, read_page
 from .registry import NavDefaults, NavSpec, Project, Registry
 
 NAV_SCHEMA_VERSION = "1.0"
@@ -63,10 +62,7 @@ NAV_SCHEMA_VERSION = "1.0"
 ORDER_KEYS = ("nav_order", "order", "weight", "sidebar_position")
 # Frontmatter flag that keeps a page out of the sidebar.
 EXCLUDE_KEY = "nav_exclude"
-# Only the first slice of a file is read to recover its title/order.
-HEAD_BYTES = 8192
 
-_FM_END = re.compile(r"\n---\s*\n")
 _H1 = re.compile(r"^#\s+(.+)$", re.MULTILINE)
 _ACRONYMS = {
     "ai", "api", "aws", "cd", "ci", "cli", "cms", "crm", "css", "csv", "db",
@@ -182,28 +178,10 @@ class DocMeta:
     excluded: bool = False
 
 
-def read_doc_meta(path: Path) -> DocMeta:
-    """Recover title/order/icon from a document's frontmatter or first H1."""
-    fallback = humanize(path.stem)
-    try:
-        with path.open("r", encoding="utf-8", errors="replace") as handle:
-            head = handle.read(HEAD_BYTES)
-    except OSError:
-        return DocMeta(title=fallback)
-
-    frontmatter: Dict = {}
-    body = head
-    if head.startswith("---"):
-        match = _FM_END.search(head, 3)
-        if match:
-            try:
-                loaded = yaml.safe_load(head[3:match.start() + 1])
-                if isinstance(loaded, dict):
-                    frontmatter = loaded
-            except yaml.YAMLError:
-                frontmatter = {}
-            body = head[match.end():]
-
+def doc_meta(page: Page, stem: str) -> DocMeta:
+    """Recover title/order/icon from a page's frontmatter or first H1."""
+    fallback = humanize(stem)
+    frontmatter, body = page.meta, page.body
     title = frontmatter.get("title")
     if not isinstance(title, str) or not title.strip():
         h1 = _H1.search(body)
@@ -224,6 +202,14 @@ def read_doc_meta(path: Path) -> DocMeta:
         icon=icon if isinstance(icon, str) and icon.strip() else None,
         excluded=bool(frontmatter.get(EXCLUDE_KEY)),
     )
+
+
+def read_doc_meta(path: Path) -> DocMeta:
+    """`doc_meta` for one file read now, outside any store."""
+    try:
+        return doc_meta(read_page(path), path.stem)
+    except OSError:
+        return DocMeta(title=humanize(path.stem))
 
 
 # --------------------------------------------------------------------------
@@ -299,7 +285,13 @@ class NavContext:
     excludes: GlobSet
     max_depth: int
     navigate_hidden: bool
+    store: PageStore
     skipped: List[str] = field(default_factory=list)
+
+    def meta(self, rel: str, path: Path) -> DocMeta:
+        """A page's DocMeta from the store, or read now if the store lacks it."""
+        page = self.store.get(f"{self.project}/{rel}")
+        return doc_meta(page, path.stem) if page is not None else read_doc_meta(path)
 
 
 def _sort_key(node: NavNode) -> Tuple[int, int, float, str]:
@@ -371,8 +363,8 @@ def _scan(directory: Path, rel: str, ctx: NavContext, depth: int) -> Optional[Na
     index_meta: Optional[DocMeta] = None
 
     for name, path in files.items():
-        meta = read_doc_meta(path)
         entry_rel = f"{rel}/{name}" if rel else name
+        meta = ctx.meta(entry_rel, path)
         if meta.excluded:
             ctx.skipped.append(entry_rel)
             continue
@@ -493,9 +485,15 @@ def _fingerprint(payload: Dict) -> str:
 
 def build_project_nav(name: str, title: str, spec: NavSpec,
                       defaults: NavDefaults,
-                      docs_dir: Optional[Path] = None) -> Dict:
-    """Build the navigation tree for one corpus directory (`docs/<name>/`)."""
-    docs_dir = docs_dir or DOCS_DIR
+                      docs_dir: Optional[Path] = None,
+                      store: Optional[PageStore] = None) -> Dict:
+    """
+    Build the navigation tree for one corpus directory (`docs/<name>/`).
+
+    The walk lists the folders itself; page titles and order come from
+    `store` (docs/ as its owner last refreshed it), or from docs_dir read now.
+    """
+    docs_dir = store.root if store is not None else (docs_dir or DOCS_DIR)
     corpus = docs_dir / name
     ctx = NavContext(
         project=name,
@@ -505,6 +503,7 @@ def build_project_nav(name: str, title: str, spec: NavSpec,
         excludes=GlobSet(list(defaults.exclude) + list(spec.exclude)),
         max_depth=spec.max_depth or defaults.max_depth,
         navigate_hidden=defaults.navigate_hidden,
+        store=store if store is not None else PageStore(docs_dir, scope=name),
     )
     root = _scan(corpus, "", ctx, 1) if corpus.is_dir() else None
     if root is None:
@@ -535,14 +534,16 @@ def build_project_nav(name: str, title: str, spec: NavSpec,
     }
 
 
-def build_fleet_nav(registry: Registry, docs_dir: Optional[Path] = None) -> Dict:
+def build_fleet_nav(registry: Registry, docs_dir: Optional[Path] = None,
+                    store: Optional[PageStore] = None) -> Dict:
     """Build every project's tree plus the unregistered leftovers in docs/."""
-    docs_dir = docs_dir or DOCS_DIR
+    docs_dir = store.root if store is not None else (docs_dir or DOCS_DIR)
+    store = store if store is not None else PageStore(docs_dir)
     defaults = registry.navigation
     navs: Dict[str, Dict] = {}
     for project in registry.nav_ordered():
         navs[project.name] = build_project_nav(
-            project.name, project.nav_title, project.nav, defaults, docs_dir)
+            project.name, project.nav_title, project.nav, defaults, docs_dir, store)
 
     known = {p.name for p in registry.projects} | {"browse"}
     extras: List[Dict] = []
@@ -551,7 +552,7 @@ def build_fleet_nav(registry: Registry, docs_dir: Optional[Path] = None) -> Dict
             if not entry.is_dir() or entry.name in known or _hidden(entry.name):
                 continue
             nav = build_project_nav(entry.name, humanize(entry.name), NavSpec(),
-                                    defaults, docs_dir)
+                                    defaults, docs_dir, store)
             if nav["counts"]["pages"]:
                 nav["registered"] = False
                 extras.append(nav)
@@ -934,9 +935,10 @@ def _relative(path: Path) -> str:
 
 
 def navigate(registry: Registry, docs_dir: Optional[Path] = None,
-             write_mkdocs: bool = True, write_browse: bool = True) -> Dict:
+             write_mkdocs: bool = True, write_browse: bool = True,
+             store: Optional[PageStore] = None) -> Dict:
     """Full navigation stage: build the fleet tree and write every surface."""
-    fleet = build_fleet_nav(registry, docs_dir or DOCS_DIR)
+    fleet = build_fleet_nav(registry, docs_dir or DOCS_DIR, store)
     write_nav_tree(fleet)
     if write_mkdocs:
         write_mkdocs_nav(fleet, registry)

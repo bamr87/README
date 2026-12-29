@@ -6,7 +6,8 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: heuristic
+enrichment: ai:local
+enrichment_model: qwen3.5-9b@3885219b6810
 source_fingerprint: 31260e10e4be62e3
 tags:
   - conditional
@@ -25,7 +26,7 @@ tags:
 
 # Law AI
 
-> Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first via Ollama. Law AI's direction is to become the ultimate open home for all things legal: data, tools, resources and transparency, with queryable and auditable case law and statutes, a citation knowledge graph, cited AI, LSAT and legal study, and API-first access for everyone (constitution §1).
+> Law AI is an open legal intelligence platform prototype built with Django, CrewAI agents, and a Neo4j knowledge graph that aims to serve as a transparent home for auditable case law, statutes, and legal study tools. The project contains 309 documentation pages covering its backend, specs, and LawMode.ai interface, offering API-first access and local-first capabilities via Ollama for developers interested in legal data and inference. You should open this repository to explore its spec-driven development approach, review its active status and security policies, or contribute to its vision of making legal resources queryable and accessible to everyone.
 
 | | |
 |---|---|

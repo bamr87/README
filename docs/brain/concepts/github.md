@@ -17,7 +17,7 @@ title: Github
 # Github
 
 > [!abstract] Summary
-> 17 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
+> Across the fleet, GitHub serves as the foundational platform for the IT Journey project, where beginners learn to fork repositories, master Git workflows, and file platform bugs upstream while maintaining clean commit hygiene. The Zer0 Mistakes and Zer0 CMS projects leverage GitHub for deploying customized themes to GitHub Pages and integrating AI assistants like Claude and Copilot to enhance development productivity through structured tooling. Additionally, the Gitorio project utilizes GitHub as the underlying Git system for drafting documentation, while the IT Journey home page acts as a centralized dashboard syncing live repository activity and goals.
 
 ## Across the fleet
 

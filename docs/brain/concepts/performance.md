@@ -17,7 +17,7 @@ title: Performance
 # Performance
 
 > [!abstract] Summary
-> 11 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, Personal Site, IT Journey) cover this subject.
+> Performance optimization across the fleet focuses on sustained load testing, build-time efficiency, and resource delivery strategies. The Throttle Wraith project validates rig stability under continuous stress, while the Obsidian Resolver in Zer0 CMS and Zer0 Mistakes improves build times by caching page-URL indexes and short-circuiting rewrites for large vaults. Additionally, the Personal Site addresses static content delivery by minimizing cookie usage, and Zer0 Mistakes and Zer0 CMS ensure offline capability and security by vendoring Bootstrap 5.3.3 assets directly into the repository.
 
 ## Across the fleet
 

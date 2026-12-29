@@ -17,7 +17,7 @@ title: Jekyll
 # Jekyll
 
 > [!abstract] Summary
-> 128 pages across 7 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> Jekyll serves as the foundational static site generator for the Zer0-Mistakes theme, an AI-native project within the fleet that prioritizes a Docker-first development workflow and integrates modern tools like Bootstrap 5 and AI assistants such as Copilot and Codex. The documentation across the Zer0 CMS and Zer0 Mistakes projects details how to install, customize, and deploy this theme, often highlighting a dual-rendering architecture where a single Markdown tree functions simultaneously as an Obsidian vault for authoring and a Jekyll source for publishing. Additionally, the IT Journey gamified platform leverages Jekyll to teach users how to host sites on GitHub Pages, while specific guides address technical features, configuration via interactive forms, and troubleshooting common compilation issues.
 
 ## Across the fleet
 

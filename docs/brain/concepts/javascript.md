@@ -16,7 +16,7 @@ title: Javascript
 # Javascript
 
 > [!abstract] Summary
-> 10 pages across 4 projects (IT Journey, Zer0 Mistakes, BASH Consulting, Zer0 CMS) cover this subject.
+> JavaScript is utilized across the fleet to build interactive web features ranging from pure HTML and CSS visualizations in the Stats Dashboard to dynamic quest tracking and diagrammatic integrations in Jekyll projects. Specific implementations include the ES6 modular navigation architecture for the Zer0 Mistakes and Zer0 CMS systems, which provide hover dropdowns and keyboard accessibility, as well as a dependency-free particle engine in Constellation that renders SVG logos and 3D point clouds. Additional usage covers fundamental learning resources on variables and DOM manipulation, a specific commit strategy involving JavaScript assignments, and extension points that allow per-page scripts within the Zer0 Mistakes framework.
 
 ## Across the fleet
 

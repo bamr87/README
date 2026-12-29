@@ -17,7 +17,7 @@ title: SEO
 # SEO
 
 > [!abstract] Summary
-> 30 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, BASH Consulting, IT Journey) cover this subject.
+> SEO across the fleet primarily refers to the built-in configuration capabilities of the Zer0-Mistakes and Zer0 CMS projects for generating Open Graph and Twitter meta tags, JSON-LD structured data, XML sitemaps, and search indexes. These tools extend beyond traditional search engine optimization to include AI-engine optimization features like E-E-A-T signals, FAQ pages, and glossary collections designed to improve AI search grounding and LLM retrieval. Additionally, the Breadcrumbs Navigation component in Zer0 CMS and Zer0 Mistakes provides hierarchical Schema.org markup to enhance user orientation and support rich search results.
 
 ## Across the fleet
 

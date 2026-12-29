@@ -16,7 +16,7 @@ title: Tracking
 # Tracking
 
 > [!abstract] Summary
-> 11 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Law AI) cover this subject.
+> Tracking capabilities across the fleet primarily focus on web analytics and user behavior monitoring, with the Zer0 Mistakes and Zer0 CMS projects offering integrations for Google Analytics 4, PostHog, and Google Tag Manager to analyze traffic and manage marketing tags while maintaining privacy-conscious configurations. In contrast, the IT Journey project provides a personal vault for tracking quest completion and objective progress within its realms, while the Law AI project addresses tracking through an error log that records questions that annoyed users to identify weaknesses.
 
 ## Across the fleet
 

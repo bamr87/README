@@ -17,7 +17,7 @@ title: Github Actions
 # Github Actions
 
 > [!abstract] Summary
-> 27 pages across 6 projects (IT Journey, Zer0 Mistakes, Lifehacker, Zer0 CMS) cover this subject.
+> GitHub Actions serves as the foundational automation engine across the fleet, powering everything from basic workflow construction and matrix builds to complex autonomous loops where agents draft content, file bugs, and execute self-perfecting test-fix-merge cycles. Projects like Epic Quest, The Council of Many, and The War Machine leverage these actions to orchestrate multi-agent coordination, enforce deterministic verification gates, and manage lifecycle events ranging from OODA dispatch to sealed evidence minting. Specific implementations within the Zer0 Mistakes and Zer0 CMS themes utilize these pipelines for continuous integration and deployment, while initiatives such as The Knowledge Vault and 404 Hunting apply the technology to aggregate documentation and protect digital realms from broken links.
 
 ## Across the fleet
 

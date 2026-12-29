@@ -80,6 +80,25 @@ collect:
 #                       before the cards and the apex, so keep it small
 #   concept_stop      - tags that describe a page's status, not its subject
 #   concept_aliases   - spelling variants folded into one concept
+# The processing plane (ADR 0005 § 5): which local model plays each role when a
+# build runs with `--ai local`. The names are presets of the model server
+# OPENAI_BASE_URL points at (the x870e node's llama-server; INFRA.md § 5); no
+# URL, host or key lives here. CONTEXT_LOCAL_<ROLE>_MODEL overrides one run.
+processing:
+  roles:
+    chat: qwen3.5-9b
+    embed: qwen3-embedding-0.6b
+    rerank: qwen3-reranker-0.6b
+    vision: qwen3-vl-8b
+  # How `build` cuts every indexed page into sections for the section index
+  # (.cache/knowledge.db; chunk.py). A heading at a split_at level starts a
+  # section; longer ones are cut at paragraph breaks to max_chars, and one
+  # shorter than min_chars joins the section before it.
+  chunk:
+    split_at: [1, 2, 3]
+    max_chars: 2400
+    min_chars: 120
+
 brain:
   concept_min_pages: 5
   concept_min_links: 3
