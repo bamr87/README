@@ -19,7 +19,7 @@ from scripts.context_engine.collect import (  # noqa: E402
 from scripts.context_engine.hidden import strip_hidden  # noqa: E402
 from scripts.context_engine.pages import split_front_matter  # noqa: E402
 from scripts.context_engine.registry import (  # noqa: E402
-    BrainConfig, CollectRules, Project, Registry, load_registry,
+    BrainConfig, CollectRules, NavSpec, Project, Registry, load_registry,
 )
 from scripts.context_engine.vault import (  # noqa: E402
     Resolver, build_graph, extract_links, looks_like_link, map_prose, norm, parse_note,
@@ -153,6 +153,12 @@ class TestResolver(unittest.TestCase):
         self.assertIsNone(self.r.resolve_url("https://e.com/guide/", "two/a.md"))
         self.assertIsNone(self.r.resolve_url("/nowhere/", "two/a.md"))
 
+    def test_a_path_inside_a_liquid_filter_is_a_url(self):
+        for url in ("{{ '/guide/' | relative_url }}", '{{ "/guide/#top" | absolute_url }}', "{{'/guide/'|relative_url}}"):
+            self.assertEqual(self.r.resolve_url(url, "two/a.md"), "one/guide.md", url)
+        self.assertIsNone(self.r.resolve_url("{{ 'https://e.com/guide/' | relative_url }}", "two/a.md"))
+        self.assertIsNone(self.r.resolve_url("{{ page.url }}", "two/a.md"))
+
 
 class TestWeave(unittest.TestCase):
     PAGES = {
@@ -170,11 +176,39 @@ class TestWeave(unittest.TestCase):
         self.assertIn("| [[p/b\\|Target Page]] |", out)
         self.assertEqual(count, 3)
 
+    def test_each_line_gets_its_own_link_form(self):
+        """A table row escapes the pipe; the prose around it does not (#102)."""
+        text = "[[Target Page]] [t](/perma/)\n\n| [[Target Page]] | [t](/perma/) |\n\n[[Target Page]] [t](/perma/)\n"
+        out, count = weave_text("p/c.md", text, resolver(self.PAGES))
+        prose = "[[p/b|Target Page]] [[p/b|t]]"
+        row = "| [[p/b\\|Target Page]] | [[p/b\\|t]] |"
+        self.assertEqual(out, f"{prose}\n\n{row}\n\n{prose}\n")
+        self.assertEqual(count, 6)
+
     def test_is_idempotent(self):
         once, _ = weave_pages(self.PAGES)
         twice, stats = weave_pages(once)
         self.assertEqual(once, twice)
         self.assertEqual(stats["pages"], 0)
+
+
+class TestLiquidLinks(unittest.TestCase):
+    """`{{ '/a/' | relative_url }}` holds spaces and a pipe; a link pattern that stops at a space never saw one."""
+
+    PAGES = {"p/b.md": "---\npermalink: /b/\ntitle: B\n---\nBody.\n",
+             "p/a.md": "[one]({{ '/b/' | relative_url }}) and [two]({{ '/b/#part' | relative_url }}).\n\n"
+                       "| x | y |\n|---|---|\n| [cell]({{ '/b/' | relative_url }}) | kept |\n"}
+
+    def test_the_crawl_weaves_them(self):
+        woven, stats = weave_pages(self.PAGES)
+        self.assertIn("[[p/b|one]] and [[p/b#part|two]].", woven["p/a.md"])
+        self.assertIn("| [[p/b\\|cell]] | kept |", woven["p/a.md"])
+        self.assertEqual(stats["links"], 3)
+
+    def test_the_graph_counts_them(self):
+        note = parse_note("p/a.md", self.PAGES["p/a.md"])
+        extract_links(note, self.PAGES["p/a.md"], resolver(self.PAGES))
+        self.assertEqual(note.links, ["p/b.md"])
 
 
 class TestGraph(unittest.TestCase):
@@ -881,6 +915,105 @@ HOOK = _load_hook()
 
 
 @unittest.skipIf(HOOK is None, "mkdocs is not installed")
+class TestPagesThatShowedNothing(unittest.TestCase):
+    """Pages whose text the site lost: Liquid in tables, redirects, layout-made pages, shared addresses."""
+
+    def setUp(self):
+        self.r = resolver({"p/b.md": "---\npermalink: /b/\ntitle: B\n---\nBody.\n", "p/a.md": "A\n"})
+        self.crawled = {"source_url": "https://github.com/o/p/blob/main/a.md"}
+
+    def test_a_table_row_keeps_its_columns(self):
+        import markdown
+        row = "| Event | Why |\n|---|---|\n| [Known]({{ '/b/' | relative_url }}) | first |\n" \
+              "| [Gone]({{ '/nowhere/' | relative_url }}) | second |\n| {{ x | y }} | third |\n"
+        out = HOOK.render_liquid(row, "p/a.md", self.r)
+        self.assertIn("| [Known](b.md) | first |", out)
+        page = markdown.markdown(out, extensions=["tables"])
+        for text in ("first", "second", "third", "Gone", "{{ x | y }}"):
+            self.assertIn(text, page.replace("&#124;", "|"))
+        self.assertNotIn("relative_url", page)
+
+    def test_code_and_plain_links_stay(self):
+        text = "`{{ '/b/' | relative_url }}` [x](https://e.com)\n\n```\n[y]({{ '/b/' | relative_url }})\n```\n"
+        self.assertEqual(HOOK.render_liquid(text, "p/a.md", self.r), text)
+
+    def test_a_redirect_says_where_the_page_went(self):
+        out = HOOK.stand_in("", {**self.crawled, "redirect_to": "https://e.com/new/"}, "p/a.md", self.r)
+        self.assertIn("This page moved", out)
+        self.assertIn("<https://e.com/new/>", out)
+        self.assertIn("(b.md)", HOOK.stand_in("", {**self.crawled, "redirect_to": ["/b/"]}, "p/a.md", self.r))
+        self.assertNotIn("javascript", HOOK.stand_in("", {**self.crawled, "redirect_to": "javascript:x()"}, "p/a.md", self.r))
+
+    def test_a_page_its_site_fills_in_says_so(self):
+        loop = "# Archives\n\n{% comment %} how it works {% endcomment %}\n{% for p in site.posts %}<li>{{ p.title }}</li>{% endfor %}\n"
+        out = HOOK.stand_in(loop, self.crawled, "p/a.md", self.r)
+        self.assertIn("no text of its own", out)
+        self.assertNotIn("site.posts", out)
+        for text, meta in (("Real text.\n", self.crawled), ("@AGENTS.md\n", self.crawled), ("", {"kind": "map"})):
+            self.assertEqual(HOOK.stand_in(text, meta, "p/a.md", self.r), text)
+
+    def test_a_readme_gets_its_own_address_when_another_page_holds_it(self):
+        self.assertEqual(HOOK.second_addresses(["README.md", "index.md", "p/README.md", "p/index.md", "p/tools.md",
+                                                "p/tools/README.md", "p/alone/README.md"]),
+                         {"p/README.md": "p/README/index.html", "p/tools/README.md": "p/tools/README/index.html"})
+
+
+@unittest.skipIf(HOOK is None, "mkdocs is not installed")
+class TestHomeNav(unittest.TestCase):
+    """Home is one page, so the theme's sidebar beside it had nothing to list."""
+
+    @staticmethod
+    def nav(tree):
+        from mkdocs.config.defaults import MkDocsConfig
+        from mkdocs.structure.files import File, Files
+        from mkdocs.structure.nav import get_navigation
+        paths = []
+
+        def walk(node):
+            for child in node if isinstance(node, list) else node.values():
+                walk(child) if isinstance(child, (dict, list)) else paths.append(child)
+        walk(tree)
+        config = MkDocsConfig()
+        config.load_dict({"site_name": "t", "nav": tree})
+        config.validate()
+        return get_navigation(Files([File(p, "docs", "site", True) for p in paths]), config)
+
+    def setUp(self):
+        self.before = self.nav([
+            {"Home": "index.md"},
+            {"Second Brain": [{"Second Brain": "brain/index.md"}, {"Graph": "brain/graph.md"},
+                              {"Concepts": [{"About": "brain/concepts/about.md"}]}]},
+            {"One": [{"README": "one/README.md"}, {"Docs": [{"A": "one/docs/a.md"}]}]},
+            {"Fleet": [{"Two": [{"Notes": [{"N": "two/n.md"}]}, {"README": "two/README.md"}]},
+                       {"Three": [{"Guide": [{"G": "three/g.md"}]}]}]},
+            {"Browse": [{"Content map": "browse/index.md"}, {"One": "browse/one.md"}]}])
+        self.after = HOOK.home_nav(self.before, ["one", "two", "three"])
+
+    def test_the_sidebar_lists_every_tab(self):
+        home = self.after.items[0]
+        self.assertTrue(home.active)
+        self.assertIs(home.children[0], self.before.homepage)
+        listed = {g.title: [(c.title, c.url) for c in g.children] for g in home.children[1:]}
+        self.assertEqual(listed, {
+            "Second Brain": [("Second Brain", "brain/"), ("Graph", "brain/graph/")],
+            "Projects": [("One", "one/")],
+            # A project opens on its own page, or on its first when it has none.
+            "Fleet": [("Two", "two/"), ("Three", "three/g/")],
+            "Browse": [("Content map", "browse/")]})
+
+    def test_the_tabs_and_other_pages_keep_theirs(self):
+        self.assertEqual([i.title for i in self.after.items], [i.title for i in self.before.items])
+        self.assertIs(self.after.homepage, self.before.homepage)
+        for old, new in zip(self.before.items[1:], self.after.items[1:]):
+            self.assertIs(old, new)
+        self.assertIsNone(self.before.homepage.parent)
+        HOOK.state["navs"] = [("one", {})]
+        context = {"nav": self.before}
+        other = next(p for p in self.before.pages if not p.is_homepage)
+        self.assertIs(HOOK.on_page_context(context, other, None, self.before)["nav"], self.before)
+
+
+@unittest.skipIf(HOOK is None, "mkdocs is not installed")
 class TestSiteHook(unittest.TestCase):
     def setUp(self):
         self.r = resolver({"p/a.md": "---\ntitle: A\n---\n", "q/deep/b.md": "---\ntitle: B\n---\n"})
@@ -925,6 +1058,20 @@ class TestSiteHook(unittest.TestCase):
         # Two notes that link each other are linked once: each has one linked note.
         self.assertEqual([n["d"] for n in payload["nodes"]], [1, 1])
 
+    def test_a_cluster_carries_what_the_graph_can_group_it_by(self):
+        registry = Registry(hub={}, projects=[
+            Project(name="a", repo="o/a", url="u", kind="app", nav=NavSpec(tab="Fleet")),
+            Project(name="b", repo="o/b", url="u", kind="game")])
+        repos = HOOK.repo_groups(registry)
+        self.assertEqual(repos, {"a": {"kind": "app", "tab": "Fleet"}, "b": {"kind": "game"}})
+        nodes = [{"title": p, "project": p, "kind": "doc", "summary": "", "tags": [],
+                  "path": f"{p}/x.md", "words": 1} for p in ("a", "b", "adr")]
+        urls = {node["path"]: node["path"] for node in nodes}
+        payload = HOOK.graph_payload({"nodes": nodes, "edges": []}, urls, repos=repos)
+        found = {c["p"]: (c.get("kind"), c.get("tab")) for c in payload["clusters"]}
+        # A folder that is not a registered project says so by carrying neither.
+        self.assertEqual(found, {"a": ("app", "Fleet"), "b": ("game", None), "adr": (None, None)})
+
     def test_a_translated_tree_is_marked_with_its_language(self):
         french = [f"p/fr/{i}.md" for i in range(views.LANGUAGE_MIN_NOTES)]
         brazilian = [f"p/manual/pt-BR/{i}.md" for i in range(views.LANGUAGE_MIN_NOTES)]
@@ -950,6 +1097,8 @@ class TestSiteHook(unittest.TestCase):
             self.assertTrue((HOOK.ASSETS / name).is_file(), name)
         # workspace.js registers its view with brain.js.
         self.assertLess(HOOK.SCRIPTS.index("brain.js"), HOOK.SCRIPTS.index("workspace.js"))
+        # brain.js draws with graph-logic.js.
+        self.assertLess(HOOK.SCRIPTS.index("graph-logic.js"), HOOK.SCRIPTS.index("brain.js"))
         # The graph engine is published, and brain.js loads it only where a graph is drawn.
         self.assertTrue((HOOK.ASSETS / "graph-engine.bundle.js").is_file())
         self.assertNotIn("graph-engine.bundle.js", HOOK.SCRIPTS)

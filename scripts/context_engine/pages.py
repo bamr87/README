@@ -16,6 +16,10 @@ read nor parsed again.
 A page's text is what `Path.read_text(encoding="utf-8", errors="replace")`
 returns: universal newlines, undecodable bytes replaced. Its size is its size
 on disk.
+
+PyYAML is imported where a block is parsed, not when this module loads: the
+MCP server reaches this module through `query.py` and runs on the standard
+library alone (PRD NFR3). `page_body` is the one read it needs.
 """
 
 import re
@@ -24,19 +28,15 @@ import time
 from pathlib import Path
 from typing import Dict, Iterator, List, NamedTuple, Optional, Tuple
 
-import yaml
-
 from .config import DOCS_DIR
 
 # A leading `---` line, then the block, then the first line that is `---`
 # alone (trailing spaces allowed), or the end of the text. The block may be
 # empty.
 _FENCES = re.compile(r"\A---[ \t]*\n(?:(.*?)\n)?---[ \t]*(?:\n|\Z)", re.S)
-# libyaml when PyYAML has it, about eight times faster. It refuses a few things
-# the pure-Python loader takes (JSON-style surrogate escapes such as "\ud83d"),
-# so a block it refuses is read again by the pure-Python loader: every block
-# parses exactly as `yaml.safe_load` parses it, with or without libyaml.
-_FAST_LOADER = getattr(yaml, "CSafeLoader", None)
+# A block that starts like a mapping: blank lines and comments, then `key:`, or
+# nothing at all. Only `page_body` asks, and only where PyYAML is missing.
+_MAPPING_START = re.compile(r"(?:[ \t]*(?:#[^\n]*)?\n)*(?:[\w\"'][^\n:]*:(?:\s|\Z)|[ \t]*(?:#[^\n]*)?\Z)")
 # A page read less than this long after it was last modified may change again
 # without its modification time moving, on a filesystem that keeps whole or
 # even seconds (HFS+, FAT). Such a page is read again at the next refresh.
@@ -54,12 +54,27 @@ class FrontMatter(NamedTuple):
 
 
 def _load(block: str):
-    if _FAST_LOADER is not None:
+    """
+    The block as YAML, or ValueError saying why it is not.
+
+    libyaml when PyYAML has it, about eight times faster. It refuses a few
+    things the pure-Python loader takes (JSON-style surrogate escapes such as
+    "\\ud83d"), so a block it refuses is read again by the pure-Python loader:
+    every block parses exactly as `yaml.safe_load` parses it, with or without
+    libyaml.
+    """
+    import yaml
+
+    fast = getattr(yaml, "CSafeLoader", None)
+    if fast is not None:
         try:
-            return yaml.load(block, Loader=_FAST_LOADER)
+            return yaml.load(block, Loader=fast)
         except (yaml.YAMLError, ValueError):
             pass
-    return yaml.load(block, Loader=yaml.SafeLoader)
+    try:
+        return yaml.load(block, Loader=yaml.SafeLoader)
+    except yaml.YAMLError as exc:
+        raise ValueError(str(exc)) from exc
 
 
 def parse_front_matter(text: str) -> FrontMatter:
@@ -78,7 +93,7 @@ def parse_front_matter(text: str) -> FrontMatter:
     block = match.group(1) or ""
     try:
         data = _load(block)
-    except (yaml.YAMLError, ValueError) as exc:
+    except ValueError as exc:
         reason = " ".join(str(exc).split())
         return FrontMatter({}, 0, block, match.end(), f"invalid YAML: {reason}")
     if data is None:
@@ -93,6 +108,24 @@ def split_front_matter(text: str) -> Tuple[Dict, str]:
     """A page's front matter and its body (see `parse_front_matter`)."""
     front = parse_front_matter(text)
     return front.meta, text[front.body_start:]
+
+
+def page_body(text: str) -> str:
+    """
+    A page's body, for a reader that needs nothing else (`get_doc`).
+
+    The same body `split_front_matter` gives. Without PyYAML the block cannot
+    be parsed, so it is front matter when it starts like a mapping. `collect`
+    writes a valid block on every page it keeps, so the two readings agree on
+    the whole corpus, and a test holds them to it.
+    """
+    try:
+        return split_front_matter(text)[1]
+    except ModuleNotFoundError:
+        match = _FENCES.match(text)
+        if match and _MAPPING_START.match(match.group(1) or ""):
+            return text[match.end():]
+        return text
 
 
 def decode(raw: bytes) -> str:

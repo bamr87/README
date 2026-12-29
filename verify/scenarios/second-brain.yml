@@ -15,11 +15,22 @@ steps:
   - expect: { count: { selector: ".brain-languages input:checked", min: 2 } }
   - click: "[data-opt=translations]"
   - screenshot: graph
+  # Repositories: none, all, and grouped by kind.
+  - click: "[data-set=none]"
+  - expect: { count: { selector: ".brain-repos .brain-row input:checked", max: 0 } }
+  - expect: { visible: ".brain-empty" }
+  - click: "[data-set=all]"
+  - expect: { count: { selector: ".brain-repos .brain-row input:not(:checked)", max: 0 } }
+  - select: { selector: "[data-by]", value: kind }
+  - expect: { count: { selector: ".brain-row--group", min: 3 } }
+  - screenshot: graph-grouped
   - fill: { selector: ".brain-find input", value: "token rotation" }
   - expect: { count: { selector: ".brain-suggest li", min: 1 } }
   - press: Enter
   - expect: { visible: ".brain-card h3" }
   - screenshot: graph-selected
+  - click: "[data-reach='1']"
+  - expect: { visible: "[data-reach='1'][aria-pressed=true]" }
   - goto: /brain/concepts/docker/
   - wait: { selector: ".brain-local canvas" }
   - expect: { visible: ".admonition" }

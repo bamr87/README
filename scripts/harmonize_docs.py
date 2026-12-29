@@ -135,7 +135,7 @@ def cmd_analyze(args):
         )
     else:
         # Process one batch at a time for interactive use
-        results = engine.process_batch(
+        engine.process_batch(
             batch_size=args.batch_size,
             delay_between_calls=args.delay
         )

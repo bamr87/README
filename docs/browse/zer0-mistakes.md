@@ -11,6 +11,7 @@ nav_exclude: true
 
 Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears in the sidebar: **563 pages** across **95 sections** (max depth 6).
 
+- [zer0-mistakes (README)](../zer0-mistakes/README.md)
 - **[Repository & tooling](../zer0-mistakes/scripts/README.md)** <small>(10)</small>
   - [Docker Configuration](../zer0-mistakes/docker/README.md)
   - **[Gem Automation Scripts](../zer0-mistakes/scripts/README.md)** <small>(9)</small>
@@ -28,7 +29,6 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
           - [zer0-mistakes AI Installation Wizard](../zer0-mistakes/scripts/install/ai/prompts/wizard.system.md)
           - [zer0-mistakes Profile & Deploy Advisor](../zer0-mistakes/scripts/install/ai/prompts/suggest.system.md)
           - [zer0-mistakes Site Diagnosis](../zer0-mistakes/scripts/install/ai/prompts/diagnose.system.md)
-- [zer0-mistakes (README)](../zer0-mistakes/README.md)
 - [Changelog](../zer0-mistakes/CHANGELOG.md)
 - [CLAUDE.md](../zer0-mistakes/CLAUDE.md)
 - [Contributing to Zer0-Mistakes](../zer0-mistakes/CONTRIBUTING.md)

@@ -17,7 +17,7 @@ This repo ships a project-scope `.mcp.json`, so Claude Code picks the server up 
 }
 ```
 
-Any other MCP client can launch it the same way (command `python3`, args `mcp/server.py`, cwd = repo root). No dependencies beyond Python 3.9+.
+Any other MCP client can launch it the same way (command `python3`, args `mcp/server.py`, cwd = repo root). No dependencies beyond Python 3.9+: the modules it reads through import PyYAML only where YAML is parsed, and `get_doc` drops a page's front matter without it. `TestStdlibOnlyReads` starts the server with no site-packages, calls every tool and compares each answer with the one it gives with PyYAML installed; give a new tool a call there.
 
 ## Tools
 

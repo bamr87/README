@@ -43,7 +43,7 @@
       "sections": 54,
       "max_depth": 5,
       "skipped": 0,
-      "fingerprint": "617cf61bcf9b8d7a"
+      "fingerprint": "37f9d71884fa2651"
     },
     "zer0-mistakes": {
       "title": "Zer0 Mistakes",
@@ -55,7 +55,7 @@
       "sections": 95,
       "max_depth": 6,
       "skipped": 2,
-      "fingerprint": "d7cb7bd0bc464705"
+      "fingerprint": "f998b55a3cca179b"
     },
     "bashcrawl": {
       "title": "Bash Crawl",
@@ -67,7 +67,7 @@
       "sections": 16,
       "max_depth": 3,
       "skipped": 0,
-      "fingerprint": "e04d26c0a552784f"
+      "fingerprint": "fd6639ec471d275f"
     },
     "scripts": {
       "title": "Scripts",

@@ -11,13 +11,20 @@
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "617cf61bcf9b8d7a",
+  "fingerprint": "37f9d71884fa2651",
   "tree": {
     "type": "section",
     "title": "IT Journey",
     "index": "it-journey/README.md",
     "pages": 578,
     "children": [
+      {
+        "type": "page",
+        "title": "README - it-journey",
+        "path": "it-journey/README.md",
+        "rel": "README.md",
+        "is_index": true
+      },
       {
         "type": "group",
         "title": "Repository & tooling",
@@ -419,13 +426,6 @@
             ]
           }
         ]
-      },
-      {
-        "type": "page",
-        "title": "README - it-journey",
-        "path": "it-journey/README.md",
-        "rel": "README.md",
-        "is_index": true
       },
       {
         "type": "page",

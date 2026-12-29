@@ -155,8 +155,6 @@ class MkDocsLinkFixer:
     
     def _fix_jekyll_links(self, content: str) -> str:
         """Convert Jekyll/Hugo liquid tags to standard markdown"""
-        modified = False
-        
         # Pattern: {{ '/path' | relative_url }} or {{ site.baseurl }}/path
         jekyll_patterns = [
             (r"\{\{\s*'([^']+)'\s*\|\s*relative_url\s*\}\}", r'\1'),
@@ -168,7 +166,6 @@ class MkDocsLinkFixer:
             if re.search(pattern, content):
                 content = re.sub(pattern, replacement, content)
                 self.stats['jekyll_links_converted'] += 1
-                modified = True
         
         return content
     
