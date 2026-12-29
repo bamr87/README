@@ -53,7 +53,7 @@ Level 0000 quests focus on:
 | [[it-journey/pages/_quests/0000/git-basics\|Git Basics: Version Control Introduction]] | 🟢 Easy | 60-75 minutes | main_quest | ✅ Complete |
 | [[it-journey/pages/_quests/0000/markdown-mastery\|Markdown Mastery: Content Formatting Fundamentals]] | 🟢 Easy | 30-45 minutes | main_quest | ✅ Complete |
 | [[it-journey/pages/_quests/0000/terminal-fundamentals\|Terminal Fundamentals: Command Line Navigation Quest]] | 🟢 Easy | 45-60 minutes | main_quest | ✅ Complete |
-| [[it-journey/pages/_quests/0000/bashcrawl/README\|Bashcrawl Terminal Adventure]] | 🟢 Easy | 60-90 minutes | main_quest | ✅ Complete |
+| [[it-journey/pages/_quests/0000/bashcrawl\|Bashcrawl Terminal Adventure]] | 🟢 Easy | 60-90 minutes | main_quest | ✅ Complete |
 | [bashrun and Beyond: Building an Advanced Terminal Game](/quests/0000/side-quests/bash-run/) | 🟡 Medium | 90-120 minutes | side_quest | ✅ Complete |
 | [[it-journey/pages/_quests/0000/begin-your-it-journey\|Begin your IT Journey]] | 🟢 Easy | 30-45 minutes | main_quest | ✅ Complete |
 | [[it-journey/pages/_quests/0000/character-selection\|Character Selection]] | 🟢 Easy | 20-30 minutes | main_quest | ✅ Complete |

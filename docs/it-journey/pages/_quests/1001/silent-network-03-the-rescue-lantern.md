@@ -262,7 +262,7 @@ Before you call a disk corrupt, check who else is writing to it.
 - [ ] Why might a journal directory hold two machine-ID folders?
 - [ ] What two commands would you run before concluding a disk is failing?
 
-## 🎮 Implementation Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Read an installed Linux system's last boot from a rescue system, without booting it.
 
@@ -294,13 +294,13 @@ graph LR
     C3 --> C4[IV The Silencing Script]
 ```
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🏮 **Lantern Bearer** — read the logs of a system that could not speak for itself
 - ⚡ **Skills unlocked:** key-only rescue access, offline journals, read-only forensics
 - 🏆 **100 XP** toward the campaign
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 You know *what* happened: NetworkManager was stopped three seconds after it started. Next, find *who* stopped it, and why it never came back.
 
@@ -308,7 +308,7 @@ You know *what* happened: NetworkManager was stopped three seconds after it star
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|Chapter II — The Deaf Gatekeeper]]
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [journalctl(1)](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) — `-D`, `--list-boots`, `-b`, `-u`
 - [dumpe2fs(8)](https://man7.org/linux/man-pages/man8/dumpe2fs.8.html) and [e2fsck(8)](https://man7.org/linux/man-pages/man8/e2fsck.8.html) — ext4 metadata, and `-n` for a read-only check
@@ -318,4 +318,4 @@ You know *what* happened: NetworkManager was stopped three seconds after it star
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] **Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Previous:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]] **Next:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] **Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Previous:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]] **Next:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]] · [[Linux Fundamentals: Enter the Penguin's Domain]] **Unlocks:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

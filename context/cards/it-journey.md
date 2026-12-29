@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: cbb8dc4c28d33593
+source_fingerprint: ca3cfc7c3af9d4f0
 tags:
   - agentic-ai
   - automation
@@ -33,7 +33,7 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/it-journey` - 561 docs |
+| Corpus | `docs/it-journey` - 578 docs |
 | External | no |
 
 ## Signals
@@ -43,17 +43,17 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~1,041,939 words across 561 indexed documents
-- code samples in: bash, plaintext, yaml, text, markdown, mermaid, powershell, python
+- ~1,125,794 words across 578 indexed documents
+- code samples in: bash, plaintext, text, yaml, markdown, mermaid, powershell, python
 
 ## Navigation
 
-561 published pages in 55 sections (max depth 5) — [browse the full map](../../docs/browse/it-journey.md) · [tree as JSON](../nav/it-journey.json)
+578 published pages in 54 sections (max depth 5) — [browse the full map](../../docs/browse/it-journey.md) · [tree as JSON](../nav/it-journey.json)
 
 - **Repository & tooling** (55 pages)
 - **Data** (9 pages)
-- **Documentation** (44 pages)
-- **IT-Journey — Home** (442 pages)
+- **Documentation** (47 pages)
+- **IT-Journey — Home** (456 pages)
 
 ## Key documents
 
@@ -64,7 +64,7 @@ tags:
 - [`CHANGELOG.md`](../../docs/it-journey/CHANGELOG.md)
 - [`SECURITY.md`](../../docs/it-journey/SECURITY.md)
 - [`CODE_OF_CONDUCT.md`](../../docs/it-journey/CODE_OF_CONDUCT.md)
-- [`docs/technical-concepts-library.md`](../../docs/it-journey/docs/technical-concepts-library.md)
+- [`docs/quests/QUEST_OVERHAUL_PLAN.md`](../../docs/it-journey/docs/quests/QUEST_OVERHAUL_PLAN.md)
 
 ## Query this context
 

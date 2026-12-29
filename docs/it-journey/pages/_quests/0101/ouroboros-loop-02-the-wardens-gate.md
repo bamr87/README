@@ -209,7 +209,7 @@ Study the real two-line fix and its battle report:
 - PR [#422](https://github.com/bamr87/it-journey/pull/422) — `bamr87/it-journey@cfeb5e3aa` (+24/−2): the caller-permissions grant, the artifact-name fix, and the `max_slices=0` smoke-test pattern, written up after three silent `startup_failure` mornings
 - The gate pattern at full scale: `gate:` jobs in `.github/workflows/quest-perfection.yml`, `quest-fix.yml`, and `quest-walkthrough.yml` — every lane carries its own `*_ENABLED` switch (`QUEST_PERFECTION_ENABLED`, `QUEST_FIX_ENABLED`, …), so a human can kill one arm without silencing the others
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** stage-gate your potion book like a real fleet.
 
@@ -218,7 +218,7 @@ Study the real two-line fix and its battle report:
 - [ ] Deliberately reproduce the `startup_failure` (call the stub while its jobs request `contents: write` under a read-only caller), read the error on the run page, then fix it with the caller grant
 - [ ] Prove both kill switches work independently: walk-only mode (`LOOP_ENABLED=true`, `FIX_ENABLED` unset) runs the check and skips the fix lane cleanly
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🚦 **Warden of the Gate** — earned when your disarmed loop runs green, silent, and free
 - ⚡ Skills unlocked: gate jobs · kill switches · least privilege · startup-failure forensics
@@ -234,12 +234,12 @@ graph LR
     click Next "/quests/0011/ouroboros-loop-03-summon-the-golem/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - 🤖 [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Chapter III — Summon the Golem]]: a Claude Code agent joins the loop, under oath
 - 👑 Campaign hub: [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GitHub Actions: workflow permissions](https://docs.github.com/actions/security-for-github-actions/security-guides/automatic-token-authentication#permissions-for-the-github_token)
 - [GitHub Actions: reusing workflows](https://docs.github.com/actions/sharing-automations/reusing-workflows) — the caller/called permission rules
@@ -249,4 +249,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[The First Turn]] · **Next:** [[Summon the Golem]] **Level home:** [[Level 0101 - CI/CD & DevOps]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[it-journey/pages/_quests/0000/ouroboros-loop-01-the-first-turn|The First Turn: A Loop That Checks One Scroll a Day]] · **Next:** [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Summon the Golem: An AI Agent Joins the Loop]] **Level hub:** [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0000/ouroboros-loop-01-the-first-turn|The First Turn: A Loop That Checks One Scroll a Day]] **Unlocks:** [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Summon the Golem: An AI Agent Joins the Loop]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

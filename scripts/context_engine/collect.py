@@ -32,7 +32,7 @@ import subprocess
 import sys
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional
 
 import yaml
 
@@ -42,6 +42,7 @@ from .config import (
 from .features import read_index, update_catalog
 from .hidden import strip_hidden, strip_hidden_values
 from .navigator import GlobSet
+from .pages import PageStore, split_front_matter
 from .redact import redact
 from .registry import CollectRules, Project, Registry
 from .vault import weave_pages
@@ -60,7 +61,6 @@ SECRET_SCREEN_NAME = "results/secret_screen.json"
 
 class SecretScreenError(RuntimeError):
     """The secret screen redacted at least one credential in this crawl."""
-_FRONT_MATTER = re.compile(r"\A---\s*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
 _H1 = re.compile(r"^#\s+(.+)$", re.M)
 # A relative Markdown link target, so renamed dot-segments can follow the page.
 _LINK_TARGET = re.compile(r"(\]\()(?![a-z][a-z0-9+.-]*:|#|/)([^)\s]+)", re.I)
@@ -156,21 +156,6 @@ def _rename_link_targets(body: str, hidden_prefix: str) -> str:
     return _LINK_TARGET.sub(repl, body)
 
 
-def split_front_matter(text: str) -> Tuple[Dict, str]:
-    """Front matter and body; unparseable front matter is left in the body."""
-    match = _FRONT_MATTER.match(text)
-    if match:
-        try:
-            data = yaml.safe_load(match.group(1))
-        except yaml.YAMLError:
-            return {}, text
-        if isinstance(data, dict):
-            return data, text[match.end():]
-        if data is None:
-            return {}, text[match.end():]
-    return {}, text
-
-
 def _title(meta: Dict, body: str, rel: str) -> str:
     title = meta.get("title")
     if title not in (None, ""):
@@ -208,6 +193,9 @@ def transform(text: str, rel: str, project: Project, source: Source,
     meta["source_url"] = (f"https://github.com/{project.repo}/blob/"
                           f"{source.branch}/{rel}")
     meta, _ = normalize_frontmatter(meta)
+    if "template" in meta:
+        # It names a file of the upstream site's theme; MkDocs would look for it in ours and stop the build.
+        meta["source_template"] = meta.pop("template")
     if "tags" in meta:
         meta["tags"] = _flat_tags(meta["tags"])
     head = yaml.dump(meta, default_flow_style=False, allow_unicode=True)
@@ -281,14 +269,14 @@ def collect_frozen(project: Project, registry: Registry, docs_dir: Path,
     """
     prefix = registry.collect.hidden_prefix
     corpus = docs_dir / project.name
-    found = {upstream_path(p.relative_to(corpus).as_posix(), prefix): p
-             for p in corpus.rglob("*.md")}
+    cut = len(project.name) + 1
+    found = {upstream_path(page.path[cut:], prefix): page
+             for page in PageStore(docs_dir, scope=project.name)}
     source = Source(root=corpus, commit="", commit_date="", branch=project.branch or "main")
     pages: Dict[str, str] = {}
     hits: List[Dict] = []
     for rel in select(list(found), registry.collect, project.collect):
-        text = _screen(found[rel].read_text(encoding="utf-8", errors="replace"),
-                       project, rel, hits)
+        text = _screen(found[rel].text, project, rel, hits)
         pages[corpus_path(rel, prefix)] = transform(text, rel, project, source, prefix)
     staged = _stage(pages, cache_dir.parent / "collect-stage" / project.name)
     return {"source": source, "pages": staged, "tracked": len(found), "frozen": True,
@@ -346,12 +334,16 @@ def collect_project(project: Project, registry: Registry,
 
 
 def _record(entries: Dict[str, Dict], log_lines: List[Dict],
-            manifest_path: Path, log_path: Path) -> None:
+            manifest_path: Path, log_path: Path,
+            keep: Optional[List[str]] = None) -> None:
+    """Merge a crawl into the manifest; `keep` drops the projects the registry no longer has."""
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     merged: Dict[str, Dict] = {}
     if manifest_path.is_file():
         merged = json.loads(manifest_path.read_text(encoding="utf-8"))
     merged.update(entries)
+    if keep is not None:
+        merged = {name: entry for name, entry in merged.items() if name in keep}
     manifest_path.write_text(json.dumps(merged, indent=2, sort_keys=True) + "\n",
                              encoding="utf-8")
     if log_lines:
@@ -362,12 +354,8 @@ def _record(entries: Dict[str, Dict], log_lines: List[Dict],
 
 def _on_disk(docs_dir: Path, skip: List[str]) -> Dict[str, str]:
     """Corpus pages this run did not stage, so links into them still resolve."""
-    pages: Dict[str, str] = {}
-    for path in docs_dir.rglob("*.md"):
-        rel = path.relative_to(docs_dir).as_posix()
-        if rel.split("/")[0] not in skip:
-            pages[rel] = path.read_text(encoding="utf-8", errors="replace")
-    return pages
+    return {page.path: page.text for page in PageStore(docs_dir)
+            if page.path.split("/")[0] not in skip}
 
 
 def collect(registry: Registry, names: Optional[List[str]] = None,
@@ -439,11 +427,11 @@ def collect(registry: Registry, names: Optional[List[str]] = None,
         print(f"[collect] {project.name}: {len(pages)} of {result['tracked']} "
               f"Markdown files (+{len(changes['added'])} "
               f"~{len(changes['changed'])} -{len(changes['removed'])})")
-    _record(entries, log_lines, manifest_path, log_path)
+    keep = None if names else [p.name for p in registry.active() if p.aggregate]
+    _record(entries, log_lines, manifest_path, log_path, keep=keep)
     # The feature catalog: a frozen project keeps its last rows (it has no "features" here).
     found = {name: result["features"] for name, result in results.items() if result.get("features")}
-    update_catalog(features_path, found,
-                   keep=None if names else [p.name for p in registry.active() if p.aggregate])
+    update_catalog(features_path, found, keep=keep)
     secrets = [hit for result in results.values() for hit in result.get("secrets", [])]
     write_secret_screen(secrets, sum(len(r["pages"]) for r in results.values()),
                         docs_dir / SECRET_SCREEN_NAME)

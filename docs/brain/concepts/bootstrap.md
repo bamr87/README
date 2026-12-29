@@ -17,7 +17,7 @@ title: Bootstrap
 # Bootstrap
 
 > [!abstract] Summary
-> 35 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> Bootstrap serves as the foundational styling framework within the Zer0-Mistakes Jekyll theme and related IT Journey projects, providing a vendored version of Bootstrap 5.3.3 that includes grid systems, components, color modes, and icons to enable mobile-first responsive design without requiring custom CSS. This framework is integrated directly into the theme's assets under the assets/vendor directory to ensure security for GitHub Pages hosting and to support offline development, while also powering visualizations in data analytics portals and documentation card grids. Projects like Zer0-Mistakes and the IT Journey series leverage these prebuilt utilities to streamline site creation, allowing developers to focus on content and logic rather than frontend implementation details.
 
 ## Across the fleet
 
@@ -67,5 +67,5 @@ title: Bootstrap
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (8 shared pages)
 - [[brain/concepts/github-pages|Github Pages]] (6 shared pages)
 - [[brain/concepts/tutorial|Tutorial]] (6 shared pages)
+- [[brain/concepts/responsive-design|Responsive Design]] (4 shared pages)
 - [[brain/concepts/customization|Customization]] (3 shared pages)
-- [[brain/concepts/frontend|Frontend]] (3 shared pages)

@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: e54418fe93edcf7d
+source_fingerprint: e5edda0b32554c1b
 tags:
 ---
 
@@ -21,7 +21,7 @@ tags:
 | Kind | game |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/godotgo` - 35 docs |
+| Corpus | `docs/godotgo` - 39 docs |
 | External | no |
 
 ## Signals
@@ -31,15 +31,16 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~28,223 words across 35 indexed documents
+- ~31,494 words across 39 indexed documents
 - code samples in: bash, gdscript, plaintext, text, json, python
 
 ## Navigation
 
-35 published pages in 7 sections (max depth 4) — [browse the full map](../../docs/browse/godotgo.md) · [tree as JSON](../nav/godotgo.json)
+39 published pages in 8 sections (max depth 4) — [browse the full map](../../docs/browse/godotgo.md) · [tree as JSON](../nav/godotgo.json)
 
-- **Documentation** (16 pages)
+- **Documentation** (19 pages)
 - **Games** (10 pages)
+- **Templates** (2 pages)
 
 ## Key documents
 

@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 781018a4efac52f2
+source_fingerprint: 27e1511d39446e4f
 tags:
 ---
 
@@ -30,7 +30,7 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~20,441 words across 33 indexed documents
+- ~22,069 words across 33 indexed documents
 - code samples in: bash, plaintext, ts, typescript, text
 
 ## Navigation
@@ -47,9 +47,9 @@ tags:
 - [`CLAUDE.md`](../../docs/cv-pro/CLAUDE.md)
 - [`AGENTS.md`](../../docs/cv-pro/AGENTS.md)
 - [`CHANGELOG.md`](../../docs/cv-pro/CHANGELOG.md)
+- [`cv/CV.md`](../../docs/cv-pro/cv/CV.md)
 - [`app/README.md`](../../docs/cv-pro/app/README.md)
 - [`app/PRD.md`](../../docs/cv-pro/app/PRD.md)
-- [`cv/CV.md`](../../docs/cv-pro/cv/CV.md)
 - [`app/AGENTS.md`](../../docs/cv-pro/app/AGENTS.md)
 
 ## Query this context

@@ -16,8 +16,8 @@ from typing import Any, Callable, Dict, List, Optional
 
 try:
     import requests
-except ImportError:
-    raise ImportError("requests is required. Install with: pip install requests")
+except ImportError as err:
+    raise ImportError("requests is required. Install with: pip install requests") from err
 
 from .schemas import (
     AGENT_TOOLS,
@@ -345,9 +345,6 @@ class MockGrokClient:
     
     def chat(self, messages: List[Dict], tools: List[Dict] = None) -> Dict:
         """Return mock response with tool calls."""
-        # Extract some info from the user message
-        user_msg = messages[-1].get('content', '') if messages else ''
-        
         # Generate mock tool calls
         mock_tool_calls = [
             {

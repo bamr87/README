@@ -16,7 +16,7 @@ title: Tutorial
 # Tutorial
 
 > [!abstract] Summary
-> 12 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> The concept of a tutorial within the fleet encompasses step-by-step guides and learning resources provided by Zer0 Mistakes, Zer0 CMS, and IT Journey to assist developers with specific technical tasks. These resources cover practical topics such as configuring and deploying the Zer0-Mistakes Jekyll theme using Docker and Bootstrap 5, mastering commit hygiene and atomic commits, and setting up Django projects for version control. Additionally, the fleet offers demonstrations for building dynamic news sites and general how-to guides to facilitate modern web development workflows.
 
 ## Across the fleet
 
@@ -37,8 +37,8 @@ title: Tutorial
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
-- [[it-journey/pages/_quests/tools/django-and-git|Conjure a Django Project into a GitHub Vault]]
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
+- [[it-journey/pages/_quests/0010/django-and-git|Conjure a Django Project into a GitHub Vault]]
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 

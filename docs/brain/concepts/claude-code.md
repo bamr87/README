@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 10
+pages: 11
 projects: 3
 tags:
 - brain/concept
@@ -16,7 +16,7 @@ title: Claude Code
 # Claude Code
 
 > [!abstract] Summary
-> 10 pages across 3 projects (IT Journey, Fleet Hub, SCHEMA Protocol) cover this subject.
+> 11 pages across 3 projects (IT Journey, Fleet Hub, SCHEMA Protocol) cover this subject.
 
 ## Across the fleet
 
@@ -25,15 +25,16 @@ title: Claude Code
 - [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]]
 - [[it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars|The Named Familiars: Agents, Skills, and a Self-Review Loop]]
 - [[it-journey/pages/_quests/1100/self-operating-website-10-the-bard-forge|The Bard Forge: The Quest That Writes Quests]]
-- [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Summon the Golem: An AI Agent Joins the Loop]]
 - [[it-journey/pages/_quests/1101/ouroboros-loop-06-the-fixers-oath|The Fixer's Oath: Repairs Kept by Gates, Not Grades]]
+- [[it-journey/pages/_quests/0011/ouroboros-loop-03-summon-the-golem|Summon the Golem: An AI Agent Joins the Loop]]
 - [[it-journey/pages/_quests/1010/analytics-mcp-setup|Connect Google Analytics to Your AI Agent via MCP]]
 
-### [[brain/projects/bamr87|Fleet Hub]] (3)
+### [[brain/projects/bamr87|Fleet Hub]] (4)
 
 - [[bamr87/pages/posts/2026-09-03-observability-for-ai-agents|Giving Your AI Agents a Flight Recorder]]
 - [[bamr87/pages/posts/2026-11-04-triaging-a-fleet-backlog-through-a-governed-write-path|Triaging a fleet backlog through a governed write path]]
 - [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
+- [[bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one|Reviewing 485 GitHub Actions workflows before changing one]]
 
 ### [[brain/projects/SCHEMA|SCHEMA Protocol]] (1)
 
@@ -42,6 +43,8 @@ title: Claude Code
 ## Related concepts
 
 - [[brain/concepts/automation|Automation]] (5 shared pages)
-- [[brain/concepts/ci-cd|CI CD]] (3 shared pages)
+- [[brain/concepts/ci-cd|CI CD]] (4 shared pages)
+- [[brain/concepts/code-review|Code Review]] (2 shared pages)
+- [[brain/concepts/github-actions|Github Actions]] (2 shared pages)
 - [[brain/concepts/governance|Governance]] (2 shared pages)
 - [[brain/concepts/observability|Observability]] (2 shared pages)

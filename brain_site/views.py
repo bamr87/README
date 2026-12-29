@@ -11,7 +11,9 @@ coordinates and the same SVG, byte for byte.
 
 import html
 import math
-from collections.abc import Callable, Sequence
+import re
+from collections import Counter
+from collections.abc import Callable, Iterable, Sequence
 
 from scripts.context_engine.brain import CONCEPT_COLOUR, PALETTE
 
@@ -118,6 +120,34 @@ def section_of(path: str, project: str) -> str:
     """The first folder of a note inside its repository's corpus; '' for top-level pages."""
     rel = path[len(project) + 1:] if project and path.startswith(project + "/") else path
     return rel.split("/", 1)[0] if "/" in rel else ""
+
+
+# Folder names that are language codes (ISO 639-1, and `fil`). English is the vault's own language.
+LANGUAGES = frozenset(
+    "af am ar az be bg bn bs ca cs cy da de el eo es et eu fa fi fil fr ga gl gu he hi hr hu hy "
+    "id is it ja ka kk km kn ko lo lt lv mk ml mn mr ms my nb ne nl nn no pa pl pt ro ru si sk "
+    "sl sq sr sv sw ta te th tl tr uk ur uz vi zh zu".split())
+# A translation is a whole tree; a stray folder named `ml` or `no` is not one.
+LANGUAGE_MIN_NOTES = 10
+_LOCALE = re.compile(r"^([a-z]{2,3})(?:-(?:[A-Z]{2}|[A-Z][a-z]{3}))?$")
+
+
+def languages(paths: Iterable[str]) -> dict[str, str]:
+    """path -> language code, for the notes that sit in a repository's translated tree.
+
+    A tree is a folder named by a language code (`fr/`, `manual/pt-BR/`) that holds
+    at least LANGUAGE_MIN_NOTES notes of one repository. A note in none is left out.
+    """
+    found: dict[str, tuple[str, str]] = {}
+    for path in paths:
+        folders = path.split("/")
+        for folder in folders[1:-1]:
+            match = _LOCALE.match(folder)
+            if match and match.group(1) in LANGUAGES:
+                found[path] = (folders[0], folder)
+                break
+    sizes = Counter(found.values())
+    return {path: key[1] for path, key in found.items() if sizes[key] >= LANGUAGE_MIN_NOTES}
 
 
 def constellation(nodes: Sequence[dict], degree: Sequence[int]) -> dict:

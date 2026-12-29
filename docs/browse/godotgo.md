@@ -9,7 +9,7 @@ nav_exclude: true
 
 # GodotGo - content map
 
-Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the sidebar: **35 pages** across **7 sections** (max depth 4).
+Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the sidebar: **39 pages** across **8 sections** (max depth 4).
 
 - [GodotGo (README)](../godotgo/README.md)
 - [Changelog](../godotgo/CHANGELOG.md)
@@ -19,25 +19,27 @@ Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the side
 - [godotgo tools](../godotgo/tools/README.md)
 - [PRD — GodotGo](../godotgo/PRD.md)
 - [Security Policy](../godotgo/SECURITY.md)
-- [Templates](../godotgo/templates/blank/README.md)
-- **[Documentation](../godotgo/docs/README.md)** <small>(16)</small>
+- **[Documentation](../godotgo/docs/README.md)** <small>(19)</small>
   - [godotgo documentation](../godotgo/docs/README.md)
   - [AI-assisted development](../godotgo/docs/ai-development.md)
   - [Authoring a game](../godotgo/docs/authoring-games.md)
   - [Framework API reference](../godotgo/docs/reference/framework-api.md)
   - [godotgo — Constitution](../godotgo/docs/constitution.md)
   - [Material Maker workflow](../godotgo/docs/material-maker.md)
+  - [Retro studio toolkit](../godotgo/docs/retro-studio.md)
   - [The GodotGo framework](../godotgo/docs/framework.md)
   - [Verification: what proves the framework works](../godotgo/docs/verification.md)
-  - **[Amendments — godotgo](../godotgo/docs/amendments/README.md)** <small>(4)</small>
+  - **[Amendments — godotgo](../godotgo/docs/amendments/README.md)** <small>(5)</small>
     - [Amendments — godotgo](../godotgo/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../godotgo/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Missions](../godotgo/docs/amendments/0002-mission-statement.md)
+    - [0003 — Allow authored and AI-generated art in games](../godotgo/docs/amendments/0003-authored-and-ai-assets.md)
     - [NNNN — Title of the amendment](../godotgo/docs/amendments/0000-template.md)
-  - **[Architecture Decision Records](../godotgo/docs/adr/README.md)** <small>(4)</small>
+  - **[Architecture Decision Records](../godotgo/docs/adr/README.md)** <small>(5)</small>
     - [Architecture Decision Records](../godotgo/docs/adr/README.md)
     - [0002 Shellkeep Original Content](../godotgo/docs/adr/0002-shellkeep-original-content.md)
     - [ADR 0001 — Record architecture decisions](../godotgo/docs/adr/0001-record-architecture-decisions.md)
+    - [ADR 0003 — A pinned retro studio toolkit installed into the workspace](../godotgo/docs/adr/0003-retro-studio-toolkit.md)
     - [ADR NNNN — Title in sentence case](../godotgo/docs/adr/0000-template.md)
 - **Games** <small>(10)</small>
   - [Cascade](../godotgo/games/cascade/README.md)
@@ -53,3 +55,6 @@ Every published page in [`docs/godotgo/`](../godotgo/) as it appears in the side
     - [Readme](../godotgo/games/shellkeep/README.md)
     - [Contributing](../godotgo/games/shellkeep/CONTRIBUTING.md)
     - [Porting](../godotgo/games/shellkeep/PORTING.md)
+- **Templates** <small>(2)</small>
+  - [GAMETITLE (README)](../godotgo/templates/blank/README.md)
+  - [GAMETITLE (README)](../godotgo/templates/pixel/README.md)

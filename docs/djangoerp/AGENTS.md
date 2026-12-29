@@ -6,7 +6,7 @@ title: djangoerp
 ---
 # djangoerp
 
-> Django ERP's direction is to become the ultimate open home for all things enterprise resource planning: data, tools, resources and transparency, with a double-entry core, modular order-to-cash, procure-to-pay and make-to-stock flows, and an inspectable API for everyone ([constitution](docs/constitution.md) §1).
+> Django ERP's direction is to become the ultimate open home for all things enterprise resource planning: a production-grade, open-source ERP that a company can run its books on, part of the bashOS ecosystem, with a double-entry core, modular order-to-cash, procure-to-pay and make-to-stock flows, and one inspectable contract for everyone ([constitution](docs/constitution.md) §1).
 
 ## What this repo is
 
@@ -72,7 +72,7 @@ Docker gotchas (details in [docs/DOCKER.md](docs/DOCKER.md)):
 | Path | Role |
 | --- | --- |
 | `djangoerp/` | Project package: `settings/` (base/dev/prod), root `urls.py`, `celery.py`, WSGI/ASGI |
-| `core/` | `TimestampMixin`, `DocumentSequence` (claim numbers only via `DocumentSequence.next_number(prefix)`), `audit.py` (`log_event`), `exceptions.py` (the DRF exception handler: 409 for a delete a `PROTECT` key refuses), `viewsets.py` (`ProtectedHistoryDestroyMixin`: DELETE removes drafts only), `demo.py` + `demo_erp`, and `tests.py` (the end-to-end suite) |
+| `core/` | `TimestampMixin`, `DocumentSequence` (claim numbers only via `DocumentSequence.next_number(prefix)`), `audit.py` (`log_event`), `exceptions.py` (the DRF exception handler: 409 for a delete a `PROTECT` key refuses), `middleware.py` + `logging.py` (`X-Request-Id`, stamped on every log line; `JsonFormatter`), `test_runner.py` (quiet console unless `TEST_LOG_LEVEL`), `viewsets.py` (`ProtectedHistoryDestroyMixin`: DELETE removes drafts only), `demo.py` + `demo_erp`, and `tests.py` (the end-to-end suite) |
 | `company/` | `Company` (the legal entity whose books these are), the landing page, `/health/` and `/version` — kept out of `core/`, which stays infrastructure-only |
 | `accounts/` | `UserRole` (admin/accountant/viewer/auditor), `AuditLog`, JWT login, the shared permission classes |
 | `coa/`, `journal/` | Chart of accounts (`AccountType`, self-referencing `Account`); the double-entry ledger, `services.post_entry` and `services.reverse_entry` |
@@ -93,7 +93,7 @@ Each app owns `models.py`, `migrations/`, `tests.py` and usually `serializers.py
 ## Conventions
 
 - **Backlog of record:** GitHub Issues with the fleet labels. Pick up issues labelled `agent:ready`; never touch `agent:hold` or `human-review`.
-- **Definition of Done:** the fleet default pull request template (inherited; none here) plus the done-criteria above.
+- **Definition of Done:** [`.github/pull_request_template.md`](dot-github/pull_request_template.md): the fleet block (byte-identical to the hub's community kit) plus the done-criteria above. It is a copy because `bash-365/.github` carries no default to inherit; so are `CONTRIBUTING.md`, `SECURITY.md` and `CODE_OF_CONDUCT.md`.
 - **Decisions:** ADRs in `docs/adr/NNNN-slug.md`, indexed in `docs/adr/README.md` (0002 absorption costing, 0003 the agent sandbox, 0004 the workspace shell). Add one for anything hard to reverse.
 - **Commits:** Conventional Commits (`feat fix docs style refactor test chore perf ci build`). The PR title is the squash subject.
 - **Branches:** `feature/`, `fix/`, `docs/`, `refactor/`, `test/` or `chore/` off `main`; open a PR.
@@ -137,7 +137,7 @@ Hard-won in `amrs-project`; never regress them (`amrs-django`'s `reports/generat
 ## Architecture notes
 
 - **Auth is JWT only** (chosen over `amrs-django`'s Token auth): SimpleJWT authentication and an `IsAuthenticated` default, so every endpoint needs a bearer token unless a viewset overrides it. `CustomTokenObtainPairSerializer` adds the profile and role to the login response.
-- **Settings are split** into `djangoerp/settings/{base,dev,prod}.py`, picked by whether `DJANGO_SETTINGS_MODULE` ends in `.prod`. `dev` runs Celery eagerly and defaults to SQLite; `prod` adds `SECURE_HSTS_*`/secure-cookie hardening and refuses an unset, empty or `django-insecure` `SECRET_KEY`. New configuration goes in `base.py` as `env(...)` with a safe default, documented in `.env.example`.
+- **Settings are split** into `djangoerp/settings/{base,dev,prod}.py`, picked by whether `DJANGO_SETTINGS_MODULE` ends in `.prod`. `dev` runs Celery eagerly and defaults to SQLite; `prod` adds `SECURE_HSTS_*`/secure-cookie hardening, refuses an unset, empty or `django-insecure` `SECRET_KEY`, and turns on the production baseline: rate limits (`DEFAULT_THROTTLE_RATES`, `None` = off in dev and tests; sign-in and refresh share the `auth` scope), JSON logs, connection reuse. `TRUSTED_PROXY_COUNT` (default 0) is the only switch that trusts `X-Forwarded-*`; never set DRF's `NUM_PROXIES` to `None`, which keys rate limits on a header the client writes. New configuration goes in `base.py` as `env(...)` with a safe default, documented in `.env.example`.
 - **Filtering and paging are global:** `DjangoFilterBackend`, `SearchFilter`, `OrderingFilter` and `PageNumberPagination` (`PAGE_SIZE=20`) are project-wide, so viewsets declare `filterset_fields`/`search_fields` without repeating `filter_backends`.
 - **Reports and MRP are async.** `SavedReport` starts `generating`; `generate_report.delay()` dispatches on `template.report_type`, writes `result_data` and ends `completed` or `failed` (`error_message`). A new report type is a `ReportTemplate.REPORT_TYPES` choice plus a branch and generator in `report_generators.py`. `mrp.engine.run_mrp` does the same for `MRPRun` (results in `log`). Dev's `CELERY_TASK_ALWAYS_EAGER=True` runs both without a worker.
 - **Audit logging is wired through services.** `core.audit.log_event` writes `accounts.AuditLog` rows (`action='update'`, event name in `details['event']`) for every document transition. There is no generic model-change middleware: master-data CRUD is not audited, only document flows. New transitions must call `log_event`.
@@ -147,7 +147,7 @@ Hard-won in `amrs-project`; never regress them (`amrs-django`'s `reports/generat
 
 ## Fleet context
 
-One of ~40 repos managed by the [bamr87/bamr87 dash](https://github.com/bamr87/bamr87) (registry: `_data/projects.yml`; standards: `specs/`). It is vendored there as a git submodule: commit and push here first; the hub only bumps its pointer afterwards. Shared CI, release, schema and agent kits are seeded from the hub's `templates/`; prefer adopting them over hand-rolling equivalents. `amrs-project`, `afms` and `amrs-django` are the repos the financial core came from; see each one's own agent file for what still lives there.
+Lives in the [`bash-365`](https://github.com/bash-365) organization (BASH Consulting), beside [bashOS](https://github.com/bash-365/bashos). It is one of ~40 repos managed by the [bamr87/bamr87 dash](https://github.com/bamr87/bamr87), which lists `bash-365` among its owners (hub ADR 0011; registry: `_data/projects.yml`; standards: `docs/specs/`). It is vendored there as a git submodule: commit and push here first; the hub only bumps its pointer afterwards. Shared CI, release, schema and agent kits are seeded from the hub's `templates/`; prefer adopting them over hand-rolling equivalents. `amrs-project`, `afms` and `amrs-django` are the repos the financial core came from; see each one's own agent file for what still lives there.
 
 ## Standard deviations
 

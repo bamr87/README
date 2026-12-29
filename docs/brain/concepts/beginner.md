@@ -22,14 +22,14 @@ title: Beginner
 
 ### [[brain/projects/it-journey|IT Journey]] (15)
 
-- [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
-- [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]]
 - [[it-journey/pages/_quests/0000/os-selection|OS Selection: Choose Your Realm of Power]]
+- [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]]
+- [[it-journey/pages/_quests/0000/begin-your-it-journey|Begin Your IT Journey: Survey the Realm]]
+- [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
 - [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
 - [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]]
 - [[it-journey/pages/_quests/0001/liquid-templating|Liquid Templating: Dynamic Content for Jekyll Sites]]
 - [[it-journey/pages/_quests/0001/yaml-configuration|YAML Configuration: Site Settings Mastery]]
-- [[it-journey/pages/_quests/0000/begin-your-it-journey|Begin Your IT Journey: Survey the Realm]]
 - [[it-journey/pages/_quests/0001/advanced-markdown|Advanced Markdown: Tables, Footnotes & Kramdown]]
 - [[it-journey/pages/_quests/0001/analytics-integration|Analytics Integration: Privacy-Aware Web Measurement]]
 - [[it-journey/pages/_quests/0001/bootstrap-framework|Bootstrap Framework: Build Responsive Sites Fast]]
@@ -51,10 +51,9 @@ title: Beginner
 ## Related concepts
 
 - [[brain/concepts/jekyll|Jekyll]] (12 shared pages)
-- [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (12 shared pages)
 - [[brain/concepts/frontend|Frontend]] (8 shared pages)
 - [[brain/concepts/ruby|Ruby]] (5 shared pages)
 - [[brain/concepts/web-development|WEB Development]] (5 shared pages)
 - [[brain/concepts/getting-started|Getting Started]] (4 shared pages)
 - [[brain/concepts/git|GIT]] (2 shared pages)
-- [[brain/concepts/it-fundamentals|IT Fundamentals]] (2 shared pages)
+- [[brain/concepts/responsive-design|Responsive Design]] (2 shared pages)

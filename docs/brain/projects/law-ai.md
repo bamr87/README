@@ -16,7 +16,7 @@ title: Law AI
 > [!info] app: `bamr87/law-ai`
 > Open legal intelligence platform prototype: Django, CrewAI agents and a Neo4j knowledge graph, local-first via Ollama.
 
-**309** pages collected from commit `b02a47893cd7` (2026-12-11).
+**309** pages collected from commit `6c62e2fff014` (2026-12-22).
 
 ## Most connected pages
 
@@ -41,12 +41,20 @@ title: Law AI
 - [[brain/concepts/article-answer-choice-elimination|article:answer-choice-elimination]] (5)
 - [[brain/concepts/article-blind-review-method|article:blind-review-method]] (5)
 - [[brain/concepts/article-lr-inference-family|article:lr-inference-family]] (5)
+- [[brain/concepts/article-argument-anatomy|article:argument-anatomy]] (4)
+- [[brain/concepts/article-lr-strengthen-and-weaken|article:lr-strengthen-and-weaken]] (4)
+- [[brain/concepts/article-building-a-study-plan|article:building-a-study-plan]] (3)
+- [[brain/concepts/article-causal-reasoning-foundations|article:causal-reasoning-foundations]] (3)
+- [[brain/concepts/article-error-log-and-diagnosis|article:error-log-and-diagnosis]] (3)
+- [[brain/concepts/article-lr-flaw-family|article:lr-flaw-family]] (3)
+- [[brain/concepts/article-lr-main-point-and-role|article:lr-main-point-and-role]] (3)
+- [[brain/concepts/article-lr-parallel-family|article:lr-parallel-family]] (3)
+- [[brain/concepts/article-rc-passage-types-and-mapping|article:rc-passage-types-and-mapping]] (3)
+- [[brain/concepts/concept-percent-vs-number|concept:percent-vs-number]] (3)
+- [[brain/concepts/concept-sampling-flaw|concept:sampling-flaw]] (3)
 - [[brain/concepts/strategy|Strategy]] (3)
 - [[brain/concepts/writing|Writing]] (2)
 - [[brain/concepts/authoring|Authoring]] (1)
-- [[brain/concepts/setup|Setup]] (1)
-- [[brain/concepts/statistics|Statistics]] (1)
-- [[brain/concepts/tracking|Tracking]] (1)
 
 ## Shares concepts with
 

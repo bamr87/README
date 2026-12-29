@@ -31,3 +31,9 @@ title: article:lr-assumption-family
 - [[law-ai/backend/law_ai/lsat/services/data/library/lr-section-guide|Logical Reasoning — Section Guide]]
 - [[law-ai/backend/law_ai/lsat/services/data/library/quantifiers-and-overlap|Quantifiers — All, Most, Some, and What Combines]]
 - [[law-ai/backend/law_ai/lsat/services/data/library/writing-argumentative-method|The Argumentative Writing Method]]
+
+## Related concepts
+
+- [[brain/concepts/article-lr-flaw-family|article:lr-flaw-family]] (2 shared pages)
+- [[brain/concepts/article-lr-main-point-and-role|article:lr-main-point-and-role]] (2 shared pages)
+- [[brain/concepts/article-lr-strengthen-and-weaken|article:lr-strengthen-and-weaken]] (2 shared pages)

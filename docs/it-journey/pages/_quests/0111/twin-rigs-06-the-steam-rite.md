@@ -233,7 +233,7 @@ If a game misbehaves, open its **Properties**, then **Compatibility**, and try a
 - [ ] What does Proton translate?
 - [ ] What is the most common reason an online game will not run?
 
-## 🎮 Implementation Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Prove the install works, and record a report from the rig.
 
@@ -275,7 +275,7 @@ graph LR
     C6 --> C7[The Free Stalls]
 ```
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - ♨️ **Rite Keeper** — installed an immutable gaming operating system on hardware you built
 - ⚡ **Skills unlocked:** safe disk imaging, immutable OS operation, Proton troubleshooting
@@ -283,7 +283,7 @@ graph LR
 
 *Chapters sit at different levels by design: the campaign uses the level number for progression, and each chapter also appears on its own level hub.*
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The Steam store is one door. The next chapter opens a much freer market.
 
@@ -291,7 +291,7 @@ The Steam store is one door. The next chapter opens a much freer market.
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|Chapter V — The Great Forge]]
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [SteamOS Installation and Repair](https://help.steampowered.com/en/faqs/view/65B4-2AA3-5F37-4227) — the authoritative guide, and it may be newer than this quest
 - [SteamOS issue tracker](https://github.com/ValveSoftware/SteamOS) — compatibility reports and bugs
@@ -303,4 +303,4 @@ The Steam store is one door. The next chapter opens a much freer market.
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Previous:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|The Great Forge: Assemble a Desktop from Bare Parts]] **Next:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Previous:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|The Great Forge: Assemble a Desktop from Bare Parts]] **Next:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|The Great Forge: Assemble a Desktop from Bare Parts]] **Unlocks:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

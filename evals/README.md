@@ -29,6 +29,10 @@ The agent score attributes an answer. It does not grade the prose.
 
 A path the answer cites that no tool call returned is listed as an unsupported cite. The default completer, `cite-context`, names exactly the paths it was handed, and that arm is part of the gate so the rubric cannot silently rot. `--agent mock`, `--agent anthropic` and `--agent xai` run a real completion with the retrieved paths fenced as untrusted data. Their rate is reported and does not fail the gate unless `--strict-agent` is set.
 
+## Sections
+
+The eval also scores the section index (`.cache/knowledge.db`, ADR 0005 P2) against the same questions, and reports it without gating: for each question, the rank of the first section on an expected page and of the first section of the expected project, as hit@1, hit@k and MRR. It reads the build's index when its fingerprint is the committed manifest's, and otherwise builds one from `docs/` for the run, which is what CI does (about five seconds). The gold questions were written for the cards, so their expected page is a project's README, and a section on another page of the right project counts only at the project level. A gate on these numbers waits for questions whose expected pages are sections.
+
 ## A recorded session
 
 A trace file is a JSON list. `example-trace.json` is a retrieval hit:

@@ -99,11 +99,9 @@ graph LR
 - [ ] **Design an escalation path** — agent failure triggers a PR comment + human notification
 - [ ] **Test failure recovery** — simulate a tool error and verify the retry + escalation path works
 
-## ⚔️ The Quest Begins
-
 Your agent will fail. That's not the problem — failing silently is. In this quest you'll forge a shield that retries what's worth retrying, stops when it should, and leaves a clear report for whoever picks up the fight next.
 
-### Chapter 1 — Classifying Agent Failures
+## 🧙‍♂️ Chapter 1: Classifying Agent Failures
 
 Not all failures are equal. Before you write a single retry, sort what you can and can't retry:
 
@@ -119,7 +117,7 @@ Not all failures are equal. Before you write a single retry, sort what you can a
 
 ---
 
-### Chapter 2 — Implementing Retry Logic in GitHub Actions
+## 🧙‍♂️ Chapter 2: Implementing Retry Logic in GitHub Actions
 
 > **Exercise 7.1:** Add retry configuration to your agent workflow.
 
@@ -203,7 +201,7 @@ jobs:
 
 ---
 
-### Chapter 3 — Designing the Escalation Ladder
+## 🧙‍♂️ Chapter 3: Designing the Escalation Ladder
 
 Your escalation ladder decides what happens at each failure level:
 
@@ -244,7 +242,7 @@ Level 4 — Timeout:              Hard stop + comment + disable agent label
 
 ---
 
-### Chapter 4 — Testing Failure Scenarios
+## 🧙‍♂️ Chapter 4: Testing Failure Scenarios
 
 > **Exercise 7.3:** Create a test that deliberately causes each failure type and verify the escalation path.
 
@@ -272,7 +270,7 @@ echo "=== All failure scenarios validated ==="
 
 ---
 
-### Chapter 5 — Agent Error Reporting Format
+## 🧙‍♂️ Chapter 5: Agent Error Reporting Format
 
 Every failed agent run should produce a machine-readable error report:
 
@@ -293,7 +291,7 @@ Every failed agent run should produce a machine-readable error report:
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 Run this self-contained check (no external script needed) from your sandbox repo root:
 
@@ -307,7 +305,7 @@ grep -q 'error_report_version' work/gh-600/scripts/*.json 2>/dev/null && echo "�
 # 🏆 All green → Quest Q7 complete!
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|

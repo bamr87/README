@@ -203,4 +203,4 @@ Three risks deserve to be in the document rather than discovered later. First, *
 
 The honest summary: every component in this stack exists today, is open source or has an open standard, and is running in production somewhere — what does not yet exist is the assembly. That is a systems-integration project, not a research program, and Phase 1 is small enough for one motivated engineer with a quarter of nights and weekends.
 
-If you're an IT lead looking at this and thinking "I want the governed-agent workstation but not the build project," that gap — assembling governed AI on infrastructure you control — is exactly the kind of work we scope. [[zer0-mistakes/pages/contact|Get in touch]] and bring your ugliest runbook.
+If you're an IT lead looking at this and thinking "I want the governed-agent workstation but not the build project," that gap — assembling governed AI on infrastructure you control — is exactly the kind of work we scope. [[bash-365.com/contact|Get in touch]] and bring your ugliest runbook.

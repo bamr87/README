@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 7782bea89db41195
+source_fingerprint: 0348ed0ae08cc2d6
 tags:
   - bash
   - education
@@ -33,7 +33,7 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~58,372 words across 86 indexed documents
+- ~58,555 words across 86 indexed documents
 - code samples in: bash, plaintext, js, text, json, yaml
 
 ## Navigation

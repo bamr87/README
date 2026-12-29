@@ -240,7 +240,7 @@ The real closing of the real circle:
 - PR [#445](https://github.com/bamr87/it-journey/pull/445) — `bamr87/it-journey@08ca5d1cc`: the repair from that same morning — opened by the fix lane, **merged by the merge warden**, no human hands
 - The smuggle guard at scale: `scripts/ci/classify_changes.py` + its gate in `.github/workflows/content-auto-merge.yml`
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** prove the wards hold, then write the human's page.
 
@@ -250,7 +250,7 @@ The real closing of the real circle:
 - [ ] **The runbook:** one page — what each switch disarms, where evidence/ledger/digest live, what `needs-human` means, and the first three commands to run when the morning digest is red
 - [ ] **The disarm drill:** `gh variable delete AUTOMERGE_ENABLED` and confirm fixes still open PRs that politely wait for a human — autonomy degraded, never wedged
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - ♾️ **Loop Weaver** — the serpent turned once, unaided, on a repo you built from an empty directory
 - 👑 **Perfection Engineer** — campaign complete: return to the [[it-journey/pages/_quests/codex/ouroboros-loop|hub]] and claim it
@@ -267,13 +267,13 @@ graph LR
     click Hub "/quests/codex/ouroboros-loop/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - 👑 Claim the campaign: [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 - 🏰 The prequel, if you skipped it: [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]]
 - 🔭 Deepen the scrying: [[it-journey/pages/_quests/1010/README|Level 1010 — Monitoring & Observability]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [`gh pr checks`](https://cli.github.com/manual/gh_pr_checks) — read its `--watch` caveat with today's eyes
 - [GitHub Actions: `pull_request_target`](https://docs.github.com/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows#pull_request_target) — why the warden never checks out the PR's code
@@ -283,4 +283,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[The Fixer's Oath]] **Level home:** [[Level 1110 - Architecture & Design Patterns]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Previous:** [[The Fixer's Oath: Repairs Kept by Gates, Not Grades]] **Level hub:** [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[The Fixer's Oath: Repairs Kept by Gates, Not Grades]] **Unlocks:** [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

@@ -92,7 +92,7 @@ The corpus is the retrieval store, and the published site becomes the index the 
 
 | Phase | Repository | Change | Exit criterion |
 | --- | --- | --- | --- |
-| K1 | README | The retrieval eval set, the section index in `query.py`, `scope` on `search_context` | hit@1 and hit@5 reported; "release-please" and "kill switch" return sections |
+| K1 | README | The retrieval eval set, the section index in `query.py`, `scope` on `search_context` | hit@1 and hit@5 reported; "release-please" and "kill switch" return sections. **Shipped by ADR 0005 P2**, with the gold set in `evals/questions.yml` rather than `tests/evals/retrieval.jsonl` |
 | K2 | README | Roster from the hub, the overlay, slug names, metadata-only cards | Every active hub project has a card; "ragio" finds `ragio-ai` |
 | K3 | README | Profiles from `AGENTS.md`, `sdlc.yml` and `features.yml` | "How do I test djangoerp?" is answered from `profile.commands` with path and commit |
 | K4 | hub | `/api/knowledge/*`, the four `knowledge_*` tools, the Assist prompt, the `mcp_servers.yml` row | Assist answers a repository question citing a `knowledge_*` tool, not Grep |

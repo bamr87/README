@@ -209,7 +209,7 @@ With the sword equipped, the guardian falls and the door to the Chamber opens. L
 
 - **Continue main line** → [Chamber](/quests/0000/side-quests/chamber/)
 - **Explore other branches** → [Chapel](/quests/0000/side-quests/hidden-chapel/) · [Vault](/quests/0000/side-quests/vault/) · [Scrap](/quests/0000/side-quests/scrap/)
-- **Back to hub** → [[it-journey/pages/_quests/0000/bashcrawl/README|Bashcrawl Hub]]
+- **Back to hub** → [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Hub]]
 
 ---
 
@@ -222,7 +222,7 @@ Continue your terminal adventure with these resources:
 - [Bashcrawl Web Demo](https://bamr87.github.io/bashcrawl/) — Play in your browser, no installation required
 - [Bashcrawl on GitHub](https://github.com/bamr87/bashcrawl) — Source code, setup, and open contributions
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/) — Official Bash reference for brave heroes
-- [[it-journey/pages/_quests/0000/bashcrawl/README|IT-Journey Bashcrawl Hub]] — Full quest series and walkthroughs
+- [[it-journey/pages/_quests/0000/bashcrawl|IT-Journey Bashcrawl Hub]] — Full quest series and walkthroughs
 - [chmod Calculator](https://chmod-calculator.com/) — Permission wizard for every adventurer
 - [DailyDebian chmod Calculator](https://dailydebian.com/pages/chmod-calculator) — Numeric and symbolic modes, the exact command, plus SUID, SGID and the sticky bit
 
@@ -234,5 +234,5 @@ Continue your terminal adventure with these resources:
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0000/bashcrawl/cellar|Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet]] **Unlocks:** [[it-journey/pages/_quests/0000/bashcrawl/chamber|Bashcrawl Chamber: Bash Arithmetic and the Statue Boss]] **Sequel quests:** [[it-journey/pages/_quests/0000/bashcrawl/chamber|Bashcrawl Chamber: Bash Arithmetic and the Statue Boss]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0000/bashcrawl/cellar|Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet]] · [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Quest: Terminal Adventure RPG]] **Unlocks:** [[it-journey/pages/_quests/0000/bashcrawl/chamber|Bashcrawl Chamber: Bash Arithmetic and the Statue Boss]] **Sequel quests:** [[it-journey/pages/_quests/0000/bashcrawl/chamber|Bashcrawl Chamber: Bash Arithmetic and the Statue Boss]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

@@ -268,7 +268,7 @@ Once Wi-Fi has a driver, the Wi-Fi helper from Chapter IV finds its radio, and t
 - [ ] Which channel would you pick for a machine you rely on, and why?
 - [ ] Which four commands prove the update fixed Wi-Fi?
 
-## 🎮 Implementation Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Produce the driver table for your own machine, and close the campaign.
 
@@ -298,19 +298,19 @@ graph LR
     C5 --> Hub[👑 The Silent Network Boss Gate]
 ```
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🌋 **Core Diver** — matched every chip on the board to the kernel that drives it
 - ⚡ **Skills unlocked:** PCI ID forensics, driver alias checks, kernel timelines, update channels
 - 🏆 **100 XP** toward the campaign
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - 👑 **Return to the hub** and pass the Boss Gate: [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]]
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|Chapter IV — The Silencing Script]]
 - 🕹️ **Put the rig to work:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [The PCI ID repository](https://pci-ids.ucw.cz/) — vendor and device names behind `lspci -nn`
 - [mediatek-mt7927-dkms](https://github.com/jetm/mediatek-mt7927-dkms) — the out-of-tree driver and its upstream tracking notes
@@ -322,4 +322,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] **Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Previous:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] **Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Previous:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

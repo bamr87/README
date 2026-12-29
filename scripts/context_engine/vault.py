@@ -22,21 +22,22 @@ from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Tuple
 from urllib.parse import unquote
 
-import yaml
-
 from .config import DOCS_DIR, GRAPH_PATH
+from .pages import PageStore, parse_front_matter, split_front_matter
 
 GRAPH_SCHEMA_VERSION = "1.0"
 SUMMARY_LIMIT = 180
 SKIP_TOP = {"browse", "results"}            # machine reports, not knowledge
 
-_FRONT_MATTER = re.compile(r"\A---\s*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
 _FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 _INLINE_CODE = re.compile(r"(`+)(?:(?!\1).)+?\1")
 # `\|` is how a wikilink's alias is written inside a table row.
 WIKILINK = re.compile(r"(!?)\[\[([^\[\]\n]+?)\]\]")
-MD_LINK = re.compile(r"(?<!!)\[([^\[\]\n]*)\]\(\s*<?([^()\s>]+(?:\([^()\s]*\)[^()\s>]*)*)>?(?:\s+\"[^\"]*\")?\s*\)")
-_LIQUID = re.compile(r"\{\{.*?\}\}|\{%.*?%\}")
+# A target is one word, except that a Liquid tag in it carries spaces: `{{ '/a/' | relative_url }}`.
+_TAG = r"\{\{[^{}\n]*\}\}|\{%[^{}\n]*%\}"
+MD_LINK = re.compile(r"(?<!!)\[([^\[\]\n]*)\]\(\s*<?((?:" + _TAG + r"|(?!\{[{%])[^()\s>])+(?:\([^()\s]*\)[^()\s>]*)*)>?(?:\s+\"[^\"]*\")?\s*\)")
+LIQUID = re.compile(r"\{\{.*?\}\}|\{%.*?%\}")
+_LIQUID_PATH = re.compile(r"""\{\{-?\s*(['"])(.*?)\1\s*\|\s*(?:relative|absolute)_url\s*-?\}\}""")
 _SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 _INDEX_STEMS = {"index", "readme", "home"}
 
@@ -46,17 +47,6 @@ def norm(text: str) -> str:
     text = unicodedata.normalize("NFKC", str(text)).casefold()
     text = re.sub(r"[^\w\s-]", " ", text)
     return " ".join(text.replace("_", " ").split())
-
-
-def split_note(text: str) -> Tuple[Dict, str]:
-    match = _FRONT_MATTER.match(text)
-    if not match:
-        return {}, text
-    try:
-        data = yaml.load(match.group(1), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
-    except yaml.YAMLError:
-        return {}, text[match.end():]
-    return (data if isinstance(data, dict) else {}), text[match.end():]
 
 
 def map_prose(text: str, fn: Callable[[str], str]) -> str:
@@ -109,8 +99,13 @@ def looks_like_link(target: str) -> bool:
     return not re.search(r"[$\"'=<>`{}]|^\s*-[a-z]\b|\s(?:-eq|-ne|-gt|-lt|&&|\|\|)\s", target)
 
 
+def plain_url(url: str) -> str:
+    """A link target without its Liquid: the path a URL filter is given stays, other tags go."""
+    return LIQUID.sub("", _LIQUID_PATH.sub(lambda m: m.group(2), url)).strip()
+
+
 def _permalink_key(url: str) -> str:
-    url = _LIQUID.sub("", unquote(url)).split("#")[0].split("?")[0]
+    url = plain_url(unquote(url)).split("#")[0].split("?")[0]
     url = re.sub(r"(index)?\.html?$", "", url)
     return url.strip("/ ").casefold()
 
@@ -147,7 +142,11 @@ def _summary(meta: Dict, body: str) -> str:
 
 
 def parse_note(path: str, text: str) -> Note:
-    meta, body = split_note(text)
+    return note_from(path, *split_front_matter(text))
+
+
+def note_from(path: str, meta: Dict, body: str) -> Note:
+    """A note from a page already split (`pages.split_front_matter`)."""
     stem = posixpath.basename(path)[:-3]
     title = meta.get("title")
     if not isinstance(title, (str, int, float)) or str(title).strip() == "":
@@ -229,11 +228,11 @@ class Resolver:
 
     def resolve_url(self, url: str, source: Optional[str] = None) -> Optional[str]:
         """A Markdown link target -> note path, or None when it leaves the vault."""
-        raw = url.strip()
+        raw = plain_url(url)
         if _SCHEME.match(raw) or raw.startswith("#"):
             return None
-        liquid = bool(_LIQUID.search(raw))
-        path = _LIQUID.sub("", unquote(raw)).split("#")[0].split("?")[0]
+        liquid = bool(LIQUID.search(url))
+        path = unquote(raw).split("#")[0].split("?")[0]
         if raw.startswith("/") or liquid:
             candidates = self.permalinks.get(_permalink_key(raw))
             if candidates:
@@ -269,8 +268,8 @@ def wikilink_for(path: str, label: Optional[str] = None, anchor: str = "",
 
 def weave_text(path: str, text: str, resolver: Resolver) -> Tuple[str, int]:
     """Make one page's links resolve in Obsidian and on the site. Idempotent."""
-    meta_end = _FRONT_MATTER.match(text)
-    head, body = (text[:meta_end.end()], text[meta_end.end():]) if meta_end else ("", text)
+    start = parse_front_matter(text).body_start
+    head, body = text[:start], text[start:]
     count = 0
 
     def wikilink(match: "re.Match[str]", in_table: bool) -> str:
@@ -288,21 +287,21 @@ def weave_text(path: str, text: str, resolver: Resolver) -> Tuple[str, int]:
     def md_link(match: "re.Match[str]", in_table: bool) -> str:
         nonlocal count
         label, url = match.group(1), match.group(2)
-        if not (url.startswith("/") or _LIQUID.search(url)) or "|" in label or not label.strip():
+        if not (url.startswith("/") or LIQUID.search(url)) or "|" in label or not label.strip():
             return match.group(0)
         found = resolver.resolve_url(url, path)
         if not found:
             return match.group(0)
         count += 1
-        anchor = url.split("#", 1)[1] if "#" in url else ""
+        anchor = plain_url(url).partition("#")[2]
         return wikilink_for(found, label.strip(), anchor, in_table)
 
     def prose(block: str) -> str:
         lines = []
         for line in block.splitlines(keepends=True):
             in_table = line.lstrip().startswith("|")
-            line = WIKILINK.sub(lambda m: wikilink(m, in_table), line)
-            lines.append(MD_LINK.sub(lambda m: md_link(m, in_table), line))
+            line = WIKILINK.sub(lambda m, t=in_table: wikilink(m, t), line)
+            lines.append(MD_LINK.sub(lambda m, t=in_table: md_link(m, t), line))
         return "".join(lines)
 
     return head + map_prose(body, prose), count
@@ -350,18 +349,26 @@ def extract_links(note: Note, body: str, resolver: Resolver) -> None:
     note.unresolved = sorted(unresolved)
 
 
-def scan(docs_dir: Path = DOCS_DIR) -> Tuple[Dict[str, Note], Resolver]:
-    """Read the whole vault: every note, with its links resolved."""
-    texts: Dict[str, str] = {}
-    for path in sorted(docs_dir.rglob("*.md")):
-        rel = path.relative_to(docs_dir).as_posix()
-        if rel.split("/")[0] in SKIP_TOP or any(p.startswith(".") for p in rel.split("/")):
-            continue
-        texts[rel] = path.read_text(encoding="utf-8", errors="replace")
-    notes = {rel: parse_note(rel, text) for rel, text in texts.items()}
+def in_vault(rel: str) -> bool:
+    """A docs/ page that is a note: not a machine report, not under a dot folder."""
+    parts = rel.split("/")
+    return parts[0] not in SKIP_TOP and not any(p.startswith(".") for p in parts)
+
+
+def scan(docs_dir: Path = DOCS_DIR, store: Optional[PageStore] = None
+         ) -> Tuple[Dict[str, Note], Resolver]:
+    """
+    Read the whole vault: every note, with its links resolved.
+
+    `store` holds docs/ as its owner last refreshed it; without one, docs_dir
+    is read now.
+    """
+    store = store if store is not None else PageStore(docs_dir)
+    pages = [page for page in store if in_vault(page.path)]
+    notes = {page.path: note_from(page.path, page.meta, page.body) for page in pages}
     resolver = Resolver(notes.values())
-    for rel, note in notes.items():
-        extract_links(note, split_note(texts[rel])[1], resolver)
+    for page in pages:
+        extract_links(notes[page.path], page.body, resolver)
     return notes, resolver
 
 

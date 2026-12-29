@@ -3,38 +3,28 @@
 
 Usage: python scripts/check_frontmatter.py [--fix] [--quiet]
 """
-import os
-import re
 import sys
 from pathlib import Path
 import yaml
-from datetime import datetime
 
-
-def parse_frontmatter(content: str):
-    if content.startswith("---"):
-        # find second '---' after start
-        idx = content.find("---", 3)
-        if idx != -1:
-            return content[3:idx], content[idx+3:]
-    return None, content
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.context_engine.pages import parse_front_matter  # noqa: E402
 
 
 def check_file(path: Path, fix=False):
     text = path.read_text(encoding="utf-8")
-    raw_fm, body = parse_frontmatter(text)
+    # The engine's own reading of the block (scripts/context_engine/pages.py),
+    # so this check and every stage agree on what a page's front matter is.
+    front = parse_front_matter(text)
+    body = text[front.body_start:]
     changed = False
     issues = []
-    fm = {}
-    if raw_fm is None:
+    fm = dict(front.meta)
+    if front.block is None:
         issues.append("Missing frontmatter")
-        fm = {}
-    else:
-        try:
-            fm = yaml.safe_load(raw_fm) or {}
-        except Exception as e:
-            issues.append(f"Invalid YAML: {e}")
-            fm = {}
+    elif front.error:
+        issues.append(f"Invalid frontmatter: {front.error}")
+        fix = False                 # never rewrite a block it cannot read
 
     # required fields
     required = ["title", "tags", "category"]

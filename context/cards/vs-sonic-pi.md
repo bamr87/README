@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: e68e32b938d92812
+source_fingerprint: 6991157b889c2de9
 tags:
 ---
 
@@ -21,7 +21,7 @@ tags:
 | Kind | tooling |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/vs-sonic-pi` - 118 docs |
+| Corpus | `docs/vs-sonic-pi` - 121 docs |
 | External | no |
 
 ## Signals
@@ -31,14 +31,14 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~83,651 words across 118 indexed documents
-- code samples in: plaintext, typescript, ruby, bash, jsonc, markdown, json, cpp
+- ~90,464 words across 121 indexed documents
+- code samples in: plaintext, typescript, ruby, bash, jsonc, json, markdown, cpp
 
 ## Navigation
 
-118 published pages in 6 sections (max depth 3) — [browse the full map](../../docs/browse/vs-sonic-pi.md) · [tree as JSON](../nav/vs-sonic-pi.json)
+121 published pages in 6 sections (max depth 3) — [browse the full map](../../docs/browse/vs-sonic-pi.md) · [tree as JSON](../nav/vs-sonic-pi.json)
 
-- **Documentation** (25 pages)
+- **Documentation** (28 pages)
 - **Media** (85 pages)
 
 ## Key documents

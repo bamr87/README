@@ -1,0 +1,202 @@
+{
+  "agents": {
+    "members": "79ac10cab177",
+    "model": "qwen3.5-9b",
+    "text": "Across the fleet, agents are defined as governed AI entities that operate within structured frameworks to ensure repeatable outputs and stateless navigation. Projects like BASH Consulting and Zer0 Mistakes establish these agents through specific entry points such as AGENTS.md files and high-precedence rule sets like the zer0-mistakes Constitution, while the SCHEMA Protocol provides a lintable directory structure so agents can locate resources without guessing. The IT Journey project further supports this ecosystem by enforcing universal formatting rules via hooks and runners, ensuring that the context agents consume remains consistent and reliable."
+  },
+  "ai": {
+    "members": "e9dc6d48f49b",
+    "model": "qwen3.5-9b",
+    "text": "Across the fleet, AI is treated as a foundational layer for development and operations, with projects like zer0-mistakes and zer0-cms integrating multi-agent frameworks such as Copilot, Codex, and Claude through a centralized AGENTS.md entry point to streamline coding and GitHub interactions. The BASH Consulting initiatives focus on governance and practical adoption, offering guides for running AI-native consulting practices, building native context frameworks with subagents, and implementing ethical machine learning pipelines for production deployment. Meanwhile, Level 1101 provides the educational backbone for mastering neural networks and MLOps, while AIEO efforts within the Zer0 ecosystem optimize content for AI search engines using Schema.org and E-E-A-T signals to ensure strong LLM grounding."
+  },
+  "analytics": {
+    "members": "c16a09caea08",
+    "model": "qwen3.5-9b",
+    "text": "Analytics across the fleet encompasses privacy-conscious web measurement tools like Google Analytics 4, PostHog, and Google Tag Manager, which are integrated into the Zer0 Mistakes and Zer0 CMS themes to track traffic, custom events, and marketing data while respecting GDPR and CCPA regulations. Beyond standard tracking, the documentation details specialized data initiatives such as the IT Journey Statistics Portal for content metrics, a local-first page view counter, and advanced exploratory analyses using Bayesian modeling and UMAP to interpret behavioral logs. Additionally, the BASH Consulting project applies data warehousing and business intelligence techniques to transform ERP and accounting data into trusted dashboards for Denver SMBs."
+  },
+  "architecture": {
+    "members": "32ad97da58d6",
+    "model": "qwen3.5-9b",
+    "text": "The concept of architecture spans technical system design, such as the dual-rendering setup in Zer0 CMS that synchronizes Markdown trees for both Obsidian vaults and Jekyll publishing, and the agent appliance stack in bashOS which treats the kernel as a first-class OS service. It also encompasses strategic frameworks like the BASH engagement method used for ERP implementations and the IT Journey's focus on leadership and innovation, alongside specific documentation strategies that maintain separate technical, public, and AI instruction guides. Furthermore, the fleet emphasizes the governance of these structures through Architecture Decision Records, rigorous quality assurance practices, and detailed component specifications that serve as a single source of truth for UI/UX elements."
+  },
+  "automation": {
+    "members": "3e8e8aa64f0f",
+    "model": "qwen3.5-9b",
+    "text": "Automation across the fleet centers on the IT Journey project, which implements a self-operating website where AI agents draft content, file bugs, and manage pull requests under human oversight, supported by Bash Incantations for scripting and Bashcrawl for agent playtesting. The Zer0 Mistakes and Zer0 CMS projects contribute by providing CI/CD pipelines, schema-driven frontmatter validation, and Docker-based publishing workflows that ensure reproducible builds and governed deployment. Together, these initiatives establish a secure, audit-logged ecosystem featuring named agent personas, kill switches, and autonomous loops that verify their own output before merging."
+  },
+  "bash": {
+    "members": "c0ba28429105",
+    "model": "qwen3.5-9b",
+    "text": "The Bash concept across the fleet primarily centers on the Bashcrawl terminal dungeon adventure, a comprehensive learning path that guides users from basic commands like ls and cd in the Entrance to advanced topics such as pipes, arithmetic, symbolic links, and environment variables through specific chambers like the Rift, Armoury, and Vault. This educational journey is supported by quick-reference cheatsheets for Bash, PowerShell, and Markdown, as well as deep technical resources including a complete GNU Bash reference and guides on scripting automation for projects like Zer0 CMS and the Zer0 Mistakes theme. Additional documentation covers practical applications such as building the Git Init shell script, extending the Bashcrawl dungeon itself, and troubleshooting network issues via scripts that interact with system overlays."
+  },
+  "bootstrap": {
+    "members": "7660e589594f",
+    "model": "qwen3.5-9b",
+    "text": "Bootstrap serves as the foundational styling framework within the Zer0-Mistakes Jekyll theme and related IT Journey projects, providing a vendored version of Bootstrap 5.3.3 that includes grid systems, components, color modes, and icons to enable mobile-first responsive design without requiring custom CSS. This framework is integrated directly into the theme's assets under the assets/vendor directory to ensure security for GitHub Pages hosting and to support offline development, while also powering visualizations in data analytics portals and documentation card grids. Projects like Zer0-Mistakes and the IT Journey series leverage these prebuilt utilities to streamline site creation, allowing developers to focus on content and logic rather than frontend implementation details."
+  },
+  "claude": {
+    "members": "b9aa2b9c27dc",
+    "model": "qwen3.5-9b",
+    "text": "Claude is utilized across the fleet to build governed AI context frameworks that transform repositories into repeatable systems with skills and subagents, while also powering chat assistants configured with GitHub tool use and streaming proxies for safe GitHub Pages integration. The concept extends to AI-guided site builders that walk users through setup wizards using their own tokens and to automated Jekyll preview image generators that analyze article renders to create social media assets. Additionally, Claude supports the creation of machine-checkable irony encyclopedias by implementing schema-first curation, adversarial gates, and natural selection processes for curating paradoxes and satirical content."
+  },
+  "contributing": {
+    "members": "fb878a83065a",
+    "model": "qwen3.5-9b",
+    "text": "Contributing across the fleet primarily involves extending the Zer0-Mistakes Jekyll theme and the IT-Journey gamified platform through specific developer workflows, coding conventions, and local setup procedures. For Zer0-Mistakes, contributors must adhere to a defined code style guide, utilize Docker or native Ruby toolchains for local development, run test suites to ensure CI compliance, and navigate a dual documentation architecture that distinguishes between docs/ and pages/docs/ directories. The IT-Journey project similarly outlines how to contribute content, code, and AI-agent workflows, while the Zer0-Mistakes theme guarantees four specific extension points for consumers including code-block-ready events, asset frontmatter, wiki index shapes, and custom includes."
+  },
+  "git": {
+    "members": "a61fcb28bdc7",
+    "model": "qwen3.5-9b",
+    "text": "Git serves as the foundational version control system across the fleet, enabling developers to track code changes, manage branches, and collaborate effectively through projects like IT Journey, Zer0 CMS, and Zer0 Mistakes. It powers workflows ranging from basic repository creation and atomic commit hygiene to advanced strategies involving semantic versioning, CI/CD automation, and conflict resolution. Specific implementations include setting up Git alongside Docker for theme development, mastering branch strategies for modern teams, and using Git history to craft contributor identities or visualize project evolution over time."
+  },
+  "github": {
+    "members": "b69b7459183f",
+    "model": "qwen3.5-9b",
+    "text": "Across the fleet, GitHub serves as the foundational platform for the IT Journey project, where beginners learn to fork repositories, master Git workflows, and file platform bugs upstream while maintaining clean commit hygiene. The Zer0 Mistakes and Zer0 CMS projects leverage GitHub for deploying customized themes to GitHub Pages and integrating AI assistants like Claude and Copilot to enhance development productivity through structured tooling. Additionally, the Gitorio project utilizes GitHub as the underlying Git system for drafting documentation, while the IT Journey home page acts as a centralized dashboard syncing live repository activity and goals."
+  },
+  "github-actions": {
+    "members": "fcf10532f77a",
+    "model": "qwen3.5-9b",
+    "text": "GitHub Actions serves as the foundational automation engine across the fleet, powering everything from basic workflow construction and matrix builds to complex autonomous loops where agents draft content, file bugs, and execute self-perfecting test-fix-merge cycles. Projects like Epic Quest, The Council of Many, and The War Machine leverage these actions to orchestrate multi-agent coordination, enforce deterministic verification gates, and manage lifecycle events ranging from OODA dispatch to sealed evidence minting. Specific implementations within the Zer0 Mistakes and Zer0 CMS themes utilize these pipelines for continuous integration and deployment, while initiatives such as The Knowledge Vault and 404 Hunting apply the technology to aggregate documentation and protect digital realms from broken links."
+  },
+  "github-pages": {
+    "members": "1be8a80a75f2",
+    "model": "qwen3.5-9b",
+    "text": "GitHub Pages serves as the primary static hosting target for the fleet's Jekyll-based projects, specifically Zer0 Mistakes and Zer0 CMS, enabling free publication of sites without requiring a dedicated server. The deployment workflow relies on GitHub Actions to automatically build and publish content authored in Obsidian or generated via AI tools directly to the repository's Pages domain, often utilizing a fork-and-deploy strategy or a remote-theme starter for rapid setup. To ensure security and offline capability, the projects vendored assets like Bootstrap 5.3.3 and icons directly into the codebase, while the overall architecture integrates CI/CD pipelines with AI agents for content generation and preview management."
+  },
+  "governance": {
+    "members": "667a116e821c",
+    "model": "qwen3.5-9b",
+    "text": "Governance across the fleet encompasses establishing structured rules and oversight mechanisms to ensure safety, consistency, and strategic alignment in both human and AI-driven environments. Projects like Zer0 Mistakes define this through a high-precedence constitution with mission invariants and quality gates, while BASH Consulting applies it to cloud infrastructure, AI adoption pilots, and native context frameworks that enforce data rules and repeatable outputs. The IT Journey and Fleet Hub extend these principles to technical communities and autonomous agents, utilizing autonomy scales and review gates to manage risk without granting unrestricted write access, whereas Lifehacker and Zer0 CMS draw historical and philosophical parallels to stakeholder influence and constitutional legacy."
+  },
+  "infrastructure": {
+    "members": "385defd6e0fd",
+    "model": "qwen3.5-9b",
+    "text": "The concept of infrastructure within the fleet's documentation primarily addresses the evolution of cloud computing, highlighting how services like Amazon Web Services, Microsoft Azure, and Google Cloud Platform shifted computing from on-premise models to scalable, cost-effective solutions for businesses and developers. Specific projects and resources detail the technical implementation of this shift, covering cloud architecture for small businesses, mastery of core services and Infrastructure as Code tools like Terraform, and the historical significance of foundational platforms such as Amazon S3. Beyond digital systems, the documentation also extends the definition of infrastructure to physical urban environments, examining how cities adapt their public health systems and neighborhoods to challenges like extreme heat and power grid failures."
+  },
+  "javascript": {
+    "members": "9cefd9829fdc",
+    "model": "qwen3.5-9b",
+    "text": "JavaScript is utilized across the fleet to build interactive web features ranging from pure HTML and CSS visualizations in the Stats Dashboard to dynamic quest tracking and diagrammatic integrations in Jekyll projects. Specific implementations include the ES6 modular navigation architecture for the Zer0 Mistakes and Zer0 CMS systems, which provide hover dropdowns and keyboard accessibility, as well as a dependency-free particle engine in Constellation that renders SVG logos and 3D point clouds. Additional usage covers fundamental learning resources on variables and DOM manipulation, a specific commit strategy involving JavaScript assignments, and extension points that allow per-page scripts within the Zer0 Mistakes framework."
+  },
+  "jekyll": {
+    "members": "cf8bbd0a822e",
+    "model": "qwen3.5-9b",
+    "text": "Jekyll serves as the foundational static site generator for the Zer0-Mistakes theme, an AI-native project within the fleet that prioritizes a Docker-first development workflow and integrates modern tools like Bootstrap 5 and AI assistants such as Copilot and Codex. The documentation across the Zer0 CMS and Zer0 Mistakes projects details how to install, customize, and deploy this theme, often highlighting a dual-rendering architecture where a single Markdown tree functions simultaneously as an Obsidian vault for authoring and a Jekyll source for publishing. Additionally, the IT Journey gamified platform leverages Jekyll to teach users how to host sites on GitHub Pages, while specific guides address technical features, configuration via interactive forms, and troubleshooting common compilation issues."
+  },
+  "linux": {
+    "members": "c773306207c5",
+    "model": "qwen3.5-9b",
+    "text": "The fleet documentation covers Linux through practical guides on navigating file systems, scripting with Bash, and managing permissions alongside specific hardware projects like the Raspberry Pi and SteamOS. Security training is provided via the OverTheWire wargames, which range from beginner tasks like reading files and decoding data in Bandit to advanced exploitation challenges in Blacksun, while the bashOS project defines a reference architecture for an agent appliance where the kernel acts as a first-class service."
+  },
+  "liquid": {
+    "members": "cc6a8be18c5f",
+    "model": "qwen3.5-9b",
+    "text": "Liquid is the templating language powering the Jekyll-based sites across the fleet, enabling dynamic content generation through variables, filters, loops, and conditionals at build time. Projects like the Stats Dashboard and Contribution Calendar leverage Liquid alongside HTML and CSS to render data visualizations such as progress rings and heatmaps, while the Jekyll Quest Tracking system uses it for dynamic filtering and level-aware displays. Documentation from IT Journey, Zer0 Mistakes, and Zer0 CMS confirms that Liquid is the core mechanism for outputting content and executing logic, including the automatic generation of collapsible page tree sidebars from URL structures without manual navigation files."
+  },
+  "manufacturing": {
+    "members": "7b95e635c9e1",
+    "model": "qwen3.5-9b",
+    "text": "Manufacturing within the fleet documentation spans modern operational strategies and historical industrial evolution, covering contemporary ERP implementation architectures for SMBs and mid-market manufacturers alongside historical analyses of 1776 textile production and the pre-steam economy. The concept addresses current challenges such as hybrid cloud-on-premise designs, AI adoption gaps requiring specific skills and systems, and supply chain scrutiny exemplified by the Foxconn labor crisis, while also examining historical disruptions like the Rana Plaza collapse and wartime trade shifts. Projects involved include BASH Consulting, Lifehacker, and Zer0 CMS (including its Zer0 Mistakes variant), which collectively provide technical consulting, historical context, and strategic frameworks for navigating industrial transformation."
+  },
+  "markdown": {
+    "members": "1dacacd01aec",
+    "model": "qwen3.5-9b",
+    "text": "Markdown serves as the foundational syntax for content authoring across the IT Journey and Personal Site projects, enabling the creation of rich documentation, blog posts, and live websites via Jekyll and GitHub Pages. The fleet leverages this format for everything from basic formatting and code blocks to advanced features like tables, footnotes, and Kramdown attributes, while specific initiatives enforce a one-paragraph-per-line prose rule and provide conversion tools for HTML and Jupyter Notebooks. Projects such as Zer0 Mistakes and Zer0 CMS further integrate Markdown into a dual documentation architecture that supports technical docs, public documentation, and AI instructions."
+  },
+  "mcp": {
+    "members": "657537820674",
+    "model": "qwen3.5-9b",
+    "text": "The Model Context Protocol (MCP) serves as the foundational mechanism for securely connecting GitHub Copilot agents to external tools, APIs, and data sources like Google Analytics and company registries, enabling autonomous agents to execute tasks such as traffic reporting and data aggregation. Projects including the IT Journey series, BASH Consulting, and BashOS leverage MCP to wire agents into production environments, ensuring they operate with least-privilege permissions and built-in observability while adhering to the GH-600 certification standards. This protocol allows agents to transform plain-English queries into actionable operations across diverse systems, from microVM-based appliances to specific domain tools, effectively bridging the gap between AI reasoning and real-world data infrastructure."
+  },
+  "navigation": {
+    "members": "94f972e3ab52",
+    "model": "qwen3.5-9b",
+    "text": "Navigation across the fleet encompasses both the IT-Journey learning paths, which guide users through Linux fundamentals and epic quests via a world map and codex, and the technical implementation of navigation systems within the Zer0 Mistakes and Zer0 CMS projects. The Zer0 Mistakes and Zer0 CMS projects provide a modular ES6 navigation architecture featuring hover dropdowns, keyboard accessibility, and collection-aware sidebars, while also offering dynamic breadcrumbs with Schema.org data, automatic table of contents, and floating back-to-top buttons to enhance user orientation."
+  },
+  "observability": {
+    "members": "3fd66d08a1c1",
+    "model": "qwen3.5-9b",
+    "text": "Observability across the fleet ranges from foundational practices like mastering metrics, logs, and traces to specialized implementations for AI agents and multi-agent systems. Projects such as The All-Seeing Eye, The Scribe's Codex, and Giving Your AI Agents a Flight Recorder focus on instrumenting GitHub Copilot and Claude Code workflows with execution traces, audit trails, and inter-agent failure detection. Other initiatives like Monitoring Fundamentals and Observability for Small Apps provide broader guidance on the three pillars of observability, SLI/SLO definitions, and right-sized stacks for web applications, while specific tools enable querying Google Analytics data directly through AI agents."
+  },
+  "obsidian": {
+    "members": "e284731c75f3",
+    "model": "qwen3.5-9b",
+    "text": "The Obsidian concept across the fleet describes a dual-rendering architecture primarily implemented in the Zer0 CMS and Zer0 Mistakes projects, where a single Markdown tree functions simultaneously as an Obsidian vault for authoring and a Jekyll source for publishing to GitHub Pages. This workflow leverages the claude-obsidian skills and specific frontmatter conventions to enable a daily loop from empty notes to published pages while supporting Obsidian-specific features like wiki links and knowledge graphs, as seen in the IT Journey documentation. The system relies on bridge plugins and a resolver engine to convert the vault content into a themed site, with dedicated resources available for troubleshooting integration issues and optimizing performance on large vaults."
+  },
+  "open-source": {
+    "members": "2e016597a660",
+    "model": "qwen3.5-9b",
+    "text": "Open source serves as the foundational philosophy for the IT-Journey platform, which provides free, gamified education on building AI-powered CMS systems, gaming rigs, and agent appliances while adhering to seven guiding principles. Projects like the Zer0 CMS and bashOS leverage this approach to promote transparency, ethical engineering, and reproducible architectures, whereas the BASH Consulting path emphasizes qualifying as a partner through actual open-source contributions rather than claims. The fleet also highlights the broader impact of this model by referencing the crowdsourced success of Wikipedia and detailing specific workflows for maintaining licenses, triaging issues, and contributing code to the community."
+  },
+  "performance": {
+    "members": "f695cf9a8e81",
+    "model": "qwen3.5-9b",
+    "text": "Performance optimization across the fleet focuses on sustained load testing, build-time efficiency, and resource delivery strategies. The Throttle Wraith project validates rig stability under continuous stress, while the Obsidian Resolver in Zer0 CMS and Zer0 Mistakes improves build times by caching page-URL indexes and short-circuiting rewrites for large vaults. Additionally, the Personal Site addresses static content delivery by minimizing cookie usage, and Zer0 Mistakes and Zer0 CMS ensure offline capability and security by vendoring Bootstrap 5.3.3 assets directly into the repository."
+  },
+  "planning": {
+    "members": "d688503d8fb5",
+    "model": "qwen3.5-9b",
+    "text": "Planning across the fleet encompasses both technical infrastructure preparation and strategic organizational foresight, involving projects like The War Chest, BASH Consulting, Zer0 Mistakes, and Zer0 CMS. Specific initiatives include using Python scripts to validate gaming PC and Raspberry Pi parts ledgers, constructing 12-month IT roadmaps that prioritize risk and value while avoiding vendor lock-in, and defining development trajectories for the zer0-mistakes Jekyll theme. The concept also extends to operational resilience through placeholder quest system mapping, weekly planning signals for lean teams to manage uncertainty, and community coordination strategies for local crisis response."
+  },
+  "privacy": {
+    "members": "b3539e923ce0",
+    "model": "qwen3.5-9b",
+    "text": "Privacy within the fleet primarily concerns the implementation of privacy-aware web measurement and consent management for the Zer0-Mistakes and Zer0 CMS projects, which offer integrations for PostHog, Google Analytics, and Tag Manager alongside GDPR/CCPA-compliant cookie consent systems. These tools enable sites to track custom events and respect user preferences like Do Not Track through granular permissions displayed via a Bootstrap modal. While the BASH Consulting project outlines its own approach to collecting and protecting visitor information, other pages in the corpus discuss broader privacy contexts such as historical social networking data collection and government surveillance revelations."
+  },
+  "python": {
+    "members": "bfda1af71265",
+    "model": "qwen3.5-9b",
+    "text": "Python serves as the primary language for modernizing legacy COBOL systems through shadowing gates, porting relics, and building reconciliation ledgers within the IT Journey projects. It powers scalable ETL pipelines, data analysis with Pandas, and statistical workloads while supporting the development of Django applications, Jupyter notebooks, and system design frameworks across the fleet. Specific initiatives include breaching SEC EDGAR data, analyzing the Barodybroject stack, and automating hardware procurement checks via scripts in the War Chest project."
+  },
+  "research": {
+    "members": "2ba6d5af57b1",
+    "model": "qwen3.5-9b",
+    "text": "Research across the fleet encompasses driving engineering innovation through structured experimentation and technical bets while also covering the interpretation of complex scientific datasets like climate trends. Projects such as Innovation and R&D focus on managing risky technical bets using portfolio models, whereas Zer0 CMS and Zer0 Mistakes provide resources for analyzing climate data baselines and anomalies. Additional documentation from Lifehacker contextualizes research within broader scientific breakthroughs, including 2011 Nobel Prizes and space exploration milestones like the Tiangong-1 launch."
+  },
+  "search": {
+    "members": "fd78ec1a533e",
+    "model": "qwen3.5-9b",
+    "text": "The concept of search within the fleet documentation primarily refers to client-side functionality implemented in the Zer0 Mistakes and Zer0 CMS themes, which utilizes a JSON index to provide a modal interface with keyboard shortcut activation for discovering site content. Beyond this specific implementation, the IT Journey project leverages a unified index to allow users to jump directly to guides or cheatsheets, while other pages discuss broader search engine optimization strategies involving XML sitemaps and structured data for external discovery. The documentation also touches on external search engines like Wolfram Alpha and Bing as historical context and outlines how structuring internal knowledge can prepare it for AI retrieval tools."
+  },
+  "security": {
+    "members": "a551c34c0dbd",
+    "model": "qwen3.5-9b",
+    "text": "The fleet's security documentation spans practical hands-on training and strategic governance, featuring the Wargames project for learning OverTheWire challenges and multiple IT Journey pages that cover threat modeling, secure coding against the OWASP Top 10, API authentication, and ethical penetration testing. For small business contexts, BASH Consulting provides foundational guides on identity as a perimeter, zero trust architecture, and essential controls like backups and cloud migration, while Zer0 CMS and Zer0 Mistakes offer specific CodeQL scanning practices. The collection further emphasizes operational security through IT Journey resources on secrets management, kill switch implementation, and database protection, ensuring a comprehensive approach from initial concept to deployment and maintenance."
+  },
+  "seo": {
+    "members": "7b2233de12cf",
+    "model": "qwen3.5-9b",
+    "text": "SEO across the fleet primarily refers to the built-in configuration capabilities of the Zer0-Mistakes and Zer0 CMS projects for generating Open Graph and Twitter meta tags, JSON-LD structured data, XML sitemaps, and search indexes. These tools extend beyond traditional search engine optimization to include AI-engine optimization features like E-E-A-T signals, FAQ pages, and glossary collections designed to improve AI search grounding and LLM retrieval. Additionally, the Breadcrumbs Navigation component in Zer0 CMS and Zer0 Mistakes provides hierarchical Schema.org markup to enhance user orientation and support rich search results."
+  },
+  "setup": {
+    "members": "fbb1b539b87e",
+    "model": "qwen3.5-9b",
+    "text": "The Setup concept across the fleet encompasses the initial configuration of the Zer0-Mistakes Jekyll theme and the Zer0 CMS, covering everything from installing Docker, Git, and development tools on macOS, Windows, and Linux to opening the repository as an Obsidian vault with specific plugin and frontmatter conventions. Documentation for this phase includes quick start guides, a bare-minimum remote-theme starter requiring only three files, and an AI-guided Site Builder that utilizes Claude or Grok to automate the nine-step setup process. Additionally, the setup scope extends to the intelligent 404 page, which automatically detects whether a site is a fork, remote-theme consumer, or full clone to guide visitors to the correct entry point."
+  },
+  "statistics": {
+    "members": "180fe2c78fe3",
+    "model": "qwen3.5-9b",
+    "text": "Statistics across the fleet range from operational content dashboards in Zer0 CMS, Zer0 Mistakes, and IT Journey that visualize metrics for posts, categories, and tags, to advanced analytical concepts in Law AI and Zer0 CMS that address statistical pitfalls like denominator shifts and advocate for hierarchical Bayesian modeling over simple averages. These resources also include scientific primers on interpreting climate data baselines and anomalies, demonstrating a fleet-wide commitment to both practical site analytics and rigorous data interpretation methods."
+  },
+  "tracking": {
+    "members": "6dfb7ebfad26",
+    "model": "qwen3.5-9b",
+    "text": "Tracking capabilities across the fleet primarily focus on web analytics and user behavior monitoring, with the Zer0 Mistakes and Zer0 CMS projects offering integrations for Google Analytics 4, PostHog, and Google Tag Manager to analyze traffic and manage marketing tags while maintaining privacy-conscious configurations. In contrast, the IT Journey project provides a personal vault for tracking quest completion and objective progress within its realms, while the Law AI project addresses tracking through an error log that records questions that annoyed users to identify weaknesses."
+  },
+  "tutorial": {
+    "members": "7a6c5e2d7f57",
+    "model": "qwen3.5-9b",
+    "text": "The concept of a tutorial within the fleet encompasses step-by-step guides and learning resources provided by Zer0 Mistakes, Zer0 CMS, and IT Journey to assist developers with specific technical tasks. These resources cover practical topics such as configuring and deploying the Zer0-Mistakes Jekyll theme using Docker and Bootstrap 5, mastering commit hygiene and atomic commits, and setting up Django projects for version control. Additionally, the fleet offers demonstrations for building dynamic news sites and general how-to guides to facilitate modern web development workflows."
+  },
+  "web": {
+    "members": "8f055da3877f",
+    "model": "qwen3.5-9b",
+    "text": "The concept of WEB in this documentation spans from foundational development skills taught in the IT Journeyman Challenges, which cover GitHub Pages, Jekyll, Liquid, YAML, Git, and scripting, to historical milestones of major web technologies like Google Chrome, Netflix streaming, Bitcoin, and search engines such as Bing and Wolfram Alpha. Beyond technical history and learning paths, the fleet also highlights critical web security risks through Zer0 CMS and Zer0 Mistakes, specifically warning that seemingly harmless assets like favicon.ico files and trailing slash redirects can act as catastrophic liabilities leading to open redirects and cache poisoning."
+  },
+  "yaml": {
+    "members": "97aa9e7f233f",
+    "model": "qwen3.5-9b",
+    "text": "YAML serves as the foundational configuration language for the Jekyll-based sites within the fleet, specifically powering the site identity, branding, and analytics settings in the Zer0 Mistakes and Zer0 CMS projects while also structuring contributor profiles and achievement badges in the IT Journey project. Documentation across these repositories details how to master YAML syntax to avoid common pitfalls like indentation and quoting errors, and explains how to utilize front matter variables to define page metadata and collections. Additionally, the IT Journey project leverages YAML within its GitHub Actions automation workflows to streamline CI/CD processes, whereas the Lifehacker project utilizes the language for an anachronism audit in a period satire piece."
+  }
+}

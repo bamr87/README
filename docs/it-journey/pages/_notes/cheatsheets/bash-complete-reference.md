@@ -55,7 +55,7 @@ title: 'Complete BASH Reference: Commands & Techniques'
 Want to put these commands into practice? Follow the [Terminal and Bash Learning Path](/docs/terminal/) and use Bashcrawl as your practice environment:
 
 - **[Play Bashcrawl Online](https://bamr87.github.io/bashcrawl/)**: Practice `pwd`, `ls -F`, `cat`, and `cd` immediately in the browser.
-- **[[it-journey/pages/_quests/0000/bashcrawl/README|Bashcrawl Quest: Terminal Adventure RPG]]**: Turn the online experience into a guided quest checklist.
+- **[[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Quest: Terminal Adventure RPG]]**: Turn the online experience into a guided quest checklist.
 - **[Bashcrawl Repository](https://github.com/bamr87/bashcrawl/)**: Study the current full game with TUI, classic, native, tutorial, agent, and static web modes.
 - **[bashrun and Beyond](/quests/0000/side-quests/bash-run/)**: Extend the local Bashcrawl project with new rooms and scripts.
 
@@ -4638,7 +4638,7 @@ atrm job_number                  # Remove job
 - [Bashcrawl Repository](https://github.com/bamr87/bashcrawl/)
 - [Terminal Shortcuts Cheat Sheet](/docs/terminal-shortcuts-cheat-sheet/)
 - [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals Quest]]
-- [[it-journey/pages/_quests/0000/bashcrawl/README|Bashcrawl Terminal Adventure]]
+- [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Terminal Adventure]]
 - [Bash-run Extension Quest](/quests/0000/side-quests/bash-run/)
 - [[it-journey/pages/_quests/0010/bash-scripting|Bash Scripting Mastery]]
 - [[it-journey/pages/_quests/0000/git-basics|Git Basics Quest]]

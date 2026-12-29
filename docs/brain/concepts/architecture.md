@@ -16,7 +16,7 @@ title: Architecture
 # Architecture
 
 > [!abstract] Summary
-> 20 pages across 6 projects (Zer0 Mistakes, IT Journey, BASH Consulting, Zer0 CMS) cover this subject.
+> The concept of architecture spans technical system design, such as the dual-rendering setup in Zer0 CMS that synchronizes Markdown trees for both Obsidian vaults and Jekyll publishing, and the agent appliance stack in bashOS which treats the kernel as a first-class OS service. It also encompasses strategic frameworks like the BASH engagement method used for ERP implementations and the IT Journey's focus on leadership and innovation, alongside specific documentation strategies that maintain separate technical, public, and AI instruction guides. Furthermore, the fleet emphasizes the governance of these structures through Architecture Decision Records, rigorous quality assurance practices, and detailed component specifications that serve as a single source of truth for UI/UX elements.
 
 ## Across the fleet
 
@@ -36,9 +36,9 @@ title: Architecture
 ### [[brain/projects/it-journey|IT Journey]] (4)
 
 - [[it-journey/pages/_quests/1111/README|Level 1111: Leadership & Innovation]]
-- [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]]
 - [[it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist|Write for the Archaeologist: Leave Lore for the Next Digger]]
 - [[it-journey/pages/_quests/1111/architecture-reviews|Architecture Reviews: ADRs and Trade-off Facilitation]]
+- [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]]
 
 ### [[brain/projects/bash-365.com|BASH Consulting]] (2)
 

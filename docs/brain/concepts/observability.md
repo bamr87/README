@@ -16,7 +16,7 @@ title: Observability
 # Observability
 
 > [!abstract] Summary
-> 12 pages across 5 projects (IT Journey, Zer0 Mistakes, Fleet Hub, BASH Consulting) cover this subject.
+> Observability across the fleet ranges from foundational practices like mastering metrics, logs, and traces to specialized implementations for AI agents and multi-agent systems. Projects such as The All-Seeing Eye, The Scribe's Codex, and Giving Your AI Agents a Flight Recorder focus on instrumenting GitHub Copilot and Claude Code workflows with execution traces, audit trails, and inter-agent failure detection. Other initiatives like Monitoring Fundamentals and Observability for Small Apps provide broader guidance on the three pillars of observability, SLI/SLO definitions, and right-sized stacks for web applications, while specific tools enable querying Google Analytics data directly through AI agents.
 
 ## Across the fleet
 

@@ -23,7 +23,9 @@
   grid-template-rows: minmax(0, 1fr) auto;
 }
 .brain-ws [hidden] { display: none !important; }
-.brain-ws button { margin: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+/* Not inside an embedded view: the graph's controls bring their own button
+   styles (brain.css), which this rule would otherwise beat by loading later. */
+.brain-ws button:not(:where(.brain-ws-view *)) { margin: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
 .brain-ws button:disabled { cursor: default; opacity: .35; }
 .brain-ws :focus-visible { outline: 2px solid var(--brain-ws-accent); outline-offset: -2px; }
 .brain-ws h2, .brain-ws h3 { margin: 0; font-size: inherit; font-weight: 700; }

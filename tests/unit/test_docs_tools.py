@@ -55,3 +55,24 @@ def test_the_fixers_leave_the_repository_docs_alone(tmp_path: Path):
         assert run(script, tmp_path)[0] == 0
     assert (probe.read_bytes() if probe.exists() else None) == before
     assert not list((REPO / "docs").glob(f"{tmp_path.name}-sample.md"))
+
+
+def test_check_frontmatter_reads_a_page_as_the_engine_does(tmp_path: Path):
+    """A `'---'` value does not end the block, and a block it cannot read is never rewritten."""
+    docs_dir = tmp_path / "docs"
+    docs_dir.mkdir()
+    dashed = docs_dir / "dashed.md"
+    dashed.write_text("---\ntitle: Dashed\ndescription: '---'\ntags: [a]\n---\n# Dashed\n")
+    broken = docs_dir / "broken.md"
+    broken_text = "---\ntitle: [unclosed\n---\n# Broken\n"
+    broken.write_text(broken_text)
+    code, out, err = run("check_frontmatter.py", tmp_path)
+    report = out.split("== docs/broken.md ==")[1] if "== docs/broken.md ==" in out else ""
+    assert "Invalid frontmatter: invalid YAML" in report, out
+    dashed_report = out.split("== docs/dashed.md ==")[1].split("==")[0] if "== docs/dashed.md ==" in out else ""
+    assert "Invalid" not in dashed_report and "Missing field: title" not in dashed_report, out
+    subprocess.run([sys.executable, str(REPO / "scripts" / "check_frontmatter.py"), "--fix"],
+                   cwd=tmp_path, capture_output=True, text=True)
+    assert broken.read_text() == broken_text
+    fixed = dashed.read_text()
+    assert "description: '---'" in fixed and "title: Dashed" in fixed and "category: misc" in fixed, fixed

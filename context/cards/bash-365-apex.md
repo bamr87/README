@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 33673a7eba1e17b6
+source_fingerprint: 853dc07a8d9aa7ee
 tags:
   - dns
   - github-pages
@@ -33,7 +33,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~3,695 words across 16 indexed documents
+- ~3,772 words across 16 indexed documents
 - code samples in: bash
 
 ## Navigation

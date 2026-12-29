@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 58b555267d6094ce
+source_fingerprint: 7cf25fbb17804c87
 tags:
   - accessibility
   - ai
@@ -33,7 +33,7 @@ tags:
 | Kind | app |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/zer0-CMS` - 747 docs |
+| Corpus | `docs/zer0-CMS` - 749 docs |
 | External | no |
 
 ## Signals
@@ -44,16 +44,16 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~625,603 words across 747 indexed documents
+- ~627,868 words across 749 indexed documents
 - code samples in: bash, yaml, python, html, plaintext, javascript, text, liquid
 
 ## Navigation
 
-744 published pages in 135 sections (max depth 6) — [browse the full map](../../docs/browse/zer0-CMS.md) · [tree as JSON](../nav/zer0-CMS.json)
+746 published pages in 135 sections (max depth 6) — [browse the full map](../../docs/browse/zer0-CMS.md) · [tree as JSON](../nav/zer0-CMS.json)
 
 - **Apps** (252 pages)
 - **content/ — the platform** (61 pages)
-- **Documentation** (36 pages)
+- **Documentation** (38 pages)
 - **media/ — the design system** (3 pages)
 - **Packages** (92 pages)
 - **Sites** (260 pages)

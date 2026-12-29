@@ -267,7 +267,7 @@ This lesson mirrors the real auth-and-safety work merged into the `bamr87/lifeha
 - [bamr87/lifehacker.dev#14](https://github.com/bamr87/lifehacker.dev/pull/14) (`bamr87/lifehacker.dev@efffe270d`) — added the `*_ENABLED` kill-switch repository variable so every automation is off by default.
 - [bamr87/lifehacker.dev#15](https://github.com/bamr87/lifehacker.dev/pull/15) (`bamr87/lifehacker.dev@6666de289`) — separated `gh` CLI auth from `git push` auth so pushes and API calls both carry the correct bot identity.
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Arm and disarm a real automation, proving the kill switch and least-privilege binding work end to end. This works in **any repository you own** — no special access required.
 
@@ -275,7 +275,7 @@ This lesson mirrors the real auth-and-safety work merged into the `bamr87/lifeha
 - [ ] Add a `<NAME>_ENABLED` repo variable and an `if:` gate; set it to `false` and confirm the workflow run shows the job **skipped**
 - [ ] Flip the variable to `true`, re-run, and confirm the job executes and any push/PR is attributed to the bot identity (not your personal account)
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🛡️ **Badge: Security Guardian** — OAuth everywhere, least-privilege PAT, no admin scope
 - 🛡️ **Skill unlocked:** Least-privilege automation credentials
@@ -293,7 +293,7 @@ graph LR
     click C "/quests/1010/self-operating-website-05-the-content-forge/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The robot is now bound — it can act, but never escalate, and you hold the word of unbinding. Next, give it something worthy to do: forge content on its own.
 
@@ -301,7 +301,7 @@ The robot is now bound — it can act, but never escalate, and you hold the word
 - **Next chapter:** [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge]]
 - **Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|The Self-Operating Website]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GitHub Actions — Automatic token authentication & `permissions`](https://docs.github.com/en/actions/security-guides/automatic-token-authentication)
 - [GitHub Actions — Contexts (and where `secrets` is available)](https://docs.github.com/en/actions/writing-workflows)
@@ -313,4 +313,4 @@ The robot is now bound — it can act, but never escalate, and you hold the word
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[The War Machine]] **Next:** [[The Content Forge]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]] **Next:** [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]] **Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]] **Unlocks:** [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

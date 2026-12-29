@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 5083d4d8a88be4b1
+source_fingerprint: ccc29e4e5163651f
 tags:
   - ai-agents
   - automation
@@ -43,7 +43,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~154,171 words across 145 indexed documents
+- ~155,609 words across 145 indexed documents
 - code samples in: bash, plaintext, yaml, diff, mermaid, jsonc, text, json
 
 ## Navigation
@@ -66,7 +66,7 @@ tags:
 - [`CHANGELOG.md`](../../docs/gitorio/CHANGELOG.md)
 - [`SECURITY.md`](../../docs/gitorio/SECURITY.md)
 - [`docs/DECISIONS.md`](../../docs/gitorio/docs/DECISIONS.md)
-- [`docs/ARCHITECTURE.md`](../../docs/gitorio/docs/ARCHITECTURE.md)
+- [`BACKLOG.md`](../../docs/gitorio/BACKLOG.md)
 
 ## Query this context
 

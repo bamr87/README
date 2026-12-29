@@ -2,7 +2,7 @@
 # Needs the app: run scripts/build_gephi_lite.sh before the site build.
 schema: scenario/v1
 id: graph-explorer
-feature: README-023
+feature: README-025
 title: "The fleet's graph opens in Gephi Lite"
 viewports: [desktop]
 steps:

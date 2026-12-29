@@ -19,7 +19,9 @@ title: bashos documentation
 | [`CHANGELOG.md`](../CHANGELOG.md) | Release history: the notable changes in each version, newest first. |
 | [`SECURITY.md`](../SECURITY.md) | Which bashOS versions get security fixes, how to report a vulnerability privately, what is in scope, and how fast you will hear back. |
 | [`chui/`](../chui/README.md) | The optional macOS terminal environment of bashOS — Oh My Zsh, Powerlevel10k, Zellij and the modern CLI — and how to install, use, configure and roll it back. |
+| [`lpic-1/`](../lpic-1/README.md) | Everything to prepare for the LPIC-1 certification (Linux Administrator, version 5.0) in one place: notes for every objective, practice machines to break and repair, labs that check your work, and mock exams. |
 | [`os/`](../os/README.md) | The Linux OS layer of bashOS: install it onto an Amrchy (Arch) or Debian 13 machine, or build it into a bootable image (the Amrchy ISO, or the Debian disk image), so the machine opens the bashOS console and serves the bamr87 Harness… |
+| [`site/`](../site/README.md) | How https://bash-365.github.io/bashos/ is made: a front page, and the repository's own documents rendered by MkDocs. |
 | [`tools/`](../tools/README.md) | Repository scripts for bashOS — the desktop capture, the documentation generators and the Markdown prose fixer; nothing here ships to users. |
 
 ### `docs/`
@@ -28,6 +30,7 @@ title: bashos documentation
 | --- | --- |
 | [`docs/AMRCHY.md`](AMRCHY.md) | How bashOS boots on a machine: amrchy (the Omarchy fork, kept in `amrchy/` as a squashed subtree of bamr87/amrchy) is the framework, bashOS is the layer on it, and `bashos os iso` builds the two into one ISO that installs unattended from a… |
 | [`docs/ARCHITECTURE.md`](ARCHITECTURE.md) | A buildable software stack for bashOS — an image-based Linux appliance where the agent kernel is a first-class OS service, from microVMs to policy plane |
+| [`docs/BOOT.md`](BOOT.md) | `bashos boot` captures and checks every boot a few minutes in, then puts a one-screen boot report and the machine's monitors on its display; what is normal for a machine lives in its settings, never in the code. |
 | [`docs/constitution.md`](constitution.md) | The rules every change to this repo must satisfy, whoever makes it — a human or an AI agent. Agents read this before [AGENTS.md](../AGENTS.md) conventions, the [PRD](../PRD.md), or the [feature catalog](../features/features.yml). Ratified… |
 | [`docs/DESKTOP-TOUR.md`](DESKTOP-TOUR.md) | Everything `bashos gui` does, scene by scene, with real captures of the running app: the console, side by side, the desktop, commands, runs, health, the engine, settings and keys. |
 | [`docs/DESKTOP.md`](DESKTOP.md) | The two interactive surfaces on the kernel — the Textual desktop and the `bashos gui` front end: launching, keys, the window model, the apps, the guard model, and how to add a scene. |
@@ -46,3 +49,4 @@ title: bashos documentation
 | Document | What it covers |
 | --- | --- |
 | [`docs/plans/amrchy-foundation.md`](plans/amrchy-foundation.md) | bashOS stops carrying its own operating-system machinery and becomes an Amrchy product: the framework owns the machine (install, packages, updates, migrations, desktop, agents), and bashOS ships its AI runtime, policy and surfaces through… |
+| [`docs/plans/proxmox-datacenter.md`](plans/proxmox-datacenter.md) | The X870E becomes an always-on Proxmox VE hypervisor (open source, AGPLv3), and bash-365's private platform runs on it as guests that OpenTofu declares and Proxmox Backup Server backs up: the fleet's workload node, the session host… |

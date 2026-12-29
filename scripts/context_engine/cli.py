@@ -11,11 +11,14 @@ from .brain import save_note
 from .builder import build_all
 from .collect import collect
 from .evaluate import render, run_eval
+from .hooks import run_hooks
 from .navigator import check_nav
 from .query import (
-    ContextMissing, get_apex, get_card, get_facts, get_hot, get_manifest, get_nav,
-    find_features, get_neighbours, get_note, list_nav, list_projects, search, vault_lint, with_provenance,
+    SCOPES, ContextMissing, get_apex, get_card, get_facts, get_hot, get_manifest, get_nav,
+    find_features, get_neighbours, get_note, list_nav, list_projects, search_scoped,
+    sections_status, vault_lint, with_provenance,
 )
+from .chunk import DOC_TYPES
 from .registry import RegistryError, load_registry, sync_kilocodeignore, sync_repos_txt
 from .survey import (FleetError, load_fleet, summarize, summarize_review, survey,
                      survey_local, survey_workspace)
@@ -45,6 +48,8 @@ def _cmd_collect(args: argparse.Namespace) -> int:
     entries = collect(load_registry(), names=args.repo or None, workspace=workspace)
     print(f"[done] {len(entries)} projects, "
           f"{sum(e['pages'] for e in entries.values())} pages")
+    if not args.no_hooks:
+        run_hooks("post_collect", {"CONTEXT_COLLECTED": " ".join(sorted(entries))})
     return 0
 
 
@@ -110,15 +115,21 @@ def _cmd_sync(_args: argparse.Namespace) -> int:
 
 
 def _cmd_query(args: argparse.Namespace) -> int:
-    results = search(args.terms, limit=args.limit)
+    results = search_scoped(args.terms, scope=args.scope, project=args.project,
+                            doc_type=args.doc_type, limit=args.limit)
     if args.json:
         # Machine output names each row's source; the text output is unchanged.
-        print(json.dumps(with_provenance(results), indent=2))
+        print(json.dumps(with_provenance(results), indent=2, ensure_ascii=False))
         return 0
     if not results:
         print("no matches in the context layer")
         return 1
     for result in results:
+        if result["type"] == "section":
+            print(f"{result['score']:>6.2f}  section {result['id']}")
+            print(f"        {' › '.join(result['breadcrumb'])}")
+            print(f"        {' '.join(result['snippet'].split())[:160]}")
+            continue
         location = result["path"] or result["id"]
         print(f"{result['score']:>4}  {result['type']:<5} {location}")
         if result.get("summary"):
@@ -253,7 +264,7 @@ def _cmd_apex(_args: argparse.Namespace) -> int:
 
 def _cmd_status(_args: argparse.Namespace) -> int:
     manifest = get_manifest()
-    print(json.dumps(manifest, indent=2))
+    print(json.dumps({**manifest, "section_index": sections_status(manifest)}, indent=2))
     return 0
 
 
@@ -292,8 +303,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     build = sub.add_parser("build", help="run the full pipeline")
     build.add_argument("--ai", default="auto",
-                       choices=["auto", "off", "anthropic", "xai", "mock"],
-                       help="AI enrichment provider (default: auto-detect from env)")
+                       choices=["auto", "off", "anthropic", "xai", "local", "mock"],
+                       help="AI enrichment provider (default: auto-detect a hosted key "
+                            "from env; `local` is the OpenAI-compatible server at "
+                            "OPENAI_BASE_URL)")
     build.add_argument("--no-hooks", action="store_true", help="skip hooks.d/ hooks")
     build.add_argument("--no-readme", action="store_true",
                        help="don't rewrite the root README AUTO span")
@@ -308,6 +321,8 @@ def build_parser() -> argparse.ArgumentParser:
     collect_cmd.add_argument("--workspace", metavar="DIR",
                              help="read local checkouts under DIR where they exist "
                                   "instead of cloning")
+    collect_cmd.add_argument("--no-hooks", action="store_true",
+                             help="skip the post_collect hooks")
     collect_cmd.set_defaults(func=_cmd_collect)
 
     note = sub.add_parser("note", help="read a note with its backlinks and links")
@@ -346,6 +361,11 @@ def build_parser() -> argparse.ArgumentParser:
     query = sub.add_parser("query", help="search the context layer")
     query.add_argument("terms", nargs="+")
     query.add_argument("--limit", type=int, default=10)
+    query.add_argument("--scope", choices=SCOPES, default="cards",
+                       help="cards: the pyramid (default); corpus: page sections "
+                            "from .cache/knowledge.db; all: both, fused")
+    query.add_argument("--project", help="only this project's rows")
+    query.add_argument("--doc-type", choices=DOC_TYPES, help="only sections of this kind")
     query.add_argument("--json", action="store_true")
     query.set_defaults(func=_cmd_query)
 
@@ -415,7 +435,7 @@ def build_parser() -> argparse.ArgumentParser:
     eval_cmd.add_argument("--trace", type=Path, action="append",
                           help="a recorded agent session to attribute; repeatable")
     eval_cmd.add_argument("--agent", default="cite-context",
-                          choices=["cite-context", "off", "mock", "anthropic", "xai"],
+                          choices=["cite-context", "off", "mock", "anthropic", "xai", "local"],
                           help="completer for the paired arm (default: cite-context, "
                                "a keyless self-check of the rubric)")
     eval_cmd.add_argument("--strict-agent", action="store_true",

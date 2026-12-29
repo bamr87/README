@@ -24,8 +24,8 @@ title: Templates
 
 - [[zer0-mistakes/fr/docs/customization/includes|Composants d'include]]
 - [[zer0-mistakes/pages/_docs/customization/includes|Include Components]]
-- [[zer0-mistakes/fr/docs/customization/layouts|Mises en page]]
 - [[zer0-mistakes/pages/_docs/customization/layouts|Layouts]]
+- [[zer0-mistakes/fr/docs/customization/layouts|Mises en page]]
 - [[zer0-mistakes/docs/templates/change-tracking-template|Change Tracking Template]]
 - [[zer0-mistakes/docs/templates/feature-documentation-template|Feature Documentation Template]]
 - [[zer0-mistakes/docs/templates/release-notes-template|Release Notes Template]]

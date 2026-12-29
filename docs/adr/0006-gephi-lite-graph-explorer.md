@@ -3,7 +3,7 @@
 - **Status**: proposed
 - **Date**: 2026-12-28
 - **Deciders**: the maintainer, by merging; proposed by a Claude Code session
-- **Related**: [ADR 0004](0004-webgl-graph-explorer-and-atlas.md) (the sigma graph view this stands beside), feature README-023, `brain_site/explorer.py`, `scripts/build_gephi_lite.sh`
+- **Related**: [ADR 0004](0004-webgl-graph-explorer-and-atlas.md) (the sigma graph view this stands beside), feature README-025, `brain_site/explorer.py`, `scripts/build_gephi_lite.sh`
 
 ## Context
 

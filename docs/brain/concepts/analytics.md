@@ -17,7 +17,7 @@ title: Analytics
 # Analytics
 
 > [!abstract] Summary
-> 22 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, BASH Consulting) cover this subject.
+> Analytics across the fleet encompasses privacy-conscious web measurement tools like Google Analytics 4, PostHog, and Google Tag Manager, which are integrated into the Zer0 Mistakes and Zer0 CMS themes to track traffic, custom events, and marketing data while respecting GDPR and CCPA regulations. Beyond standard tracking, the documentation details specialized data initiatives such as the IT Journey Statistics Portal for content metrics, a local-first page view counter, and advanced exploratory analyses using Bayesian modeling and UMAP to interpret behavioral logs. Additionally, the BASH Consulting project applies data warehousing and business intelligence techniques to transform ERP and accounting data into trusted dashboards for Denver SMBs.
 
 ## Across the fleet
 

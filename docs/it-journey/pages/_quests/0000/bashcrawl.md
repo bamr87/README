@@ -1,0 +1,208 @@
+---
+author: IT-Journey Team
+categories:
+- Quests
+- Terminal
+- Gaming
+- Education
+date: '2025-07-05T12:12:17.000Z'
+description: Explore nine Bashcrawl chambers to master navigation, permissions, environment
+  variables, symlinks, and pipes in a gamified terminal RPG adventure.
+difficulty: 🟢 Easy
+draft: false
+estimated_time: 60-90 minutes
+excerpt: Embark on an epic terminal adventure that teaches Bash commands through nine
+  interconnected dungeon chambers, each a dedicated walkthrough side-quest
+fmContentType: quest
+keywords:
+  primary:
+  - bashcrawl
+  - terminal adventure
+  - bash commands
+  - command line learning
+  secondary:
+  - dungeon game
+  - shell scripting
+  - terminal navigation
+  - linux tutorial
+lastmod: '2026-05-23T02:30:23.000Z'
+learning_style: hands-on
+level: '0000'
+mermaid: true
+permalink: /quests/0000/bashcrawl/
+prerequisites:
+  knowledge_requirements:
+  - Basic computer navigation
+  - Terminal application access
+  - Bash or compatible shell
+preview: /images/previews/bashcrawl-quest-terminal-adventure-rpg.webp
+primary_technology: bash
+quest_arc: Terminal Mastery Arc
+quest_dependencies:
+  unlocks_quests:
+  - /quests/0000/entrance/
+  - /quests/0000/workshop/
+  - /quests/0000/cellar/
+  - /quests/0000/armoury/
+  - /quests/0000/chamber/
+  - /quests/0000/hidden-chapel/
+  - /quests/0000/vault/
+  - /quests/0000/scrap/
+  - /quests/0000/rift/
+  - /quests/0000/agent-mode/
+quest_line: Foundation Path
+quest_series: Bashcrawl Adventure Path
+quest_type: main_quest
+rewards:
+  badges:
+  - 🏆 Terminal Explorer
+  - 🗝️ Dungeon Master
+  progression_points: 200
+skill_focus:
+- Terminal
+- Navigation
+- File System
+source_file: pages/_quests/0000/bashcrawl.md
+source_repo: bamr87/it-journey
+source_url: https://github.com/bamr87/it-journey/blob/main/pages/_quests/0000/bashcrawl.md
+tags:
+- bashcrawl
+- terminal
+- command-line
+- adventure-game
+- bash
+- '0000'
+title: 'Bashcrawl Quest: Terminal Adventure RPG'
+validation_criteria:
+- Navigate through the entrance and read the first scroll
+- Navigate through at least five chambers
+- Defeat at least one combat encounter
+- Complete the Rift final boss
+---
+*Welcome to the Bashcrawl Catacombs — an interactive terminal dungeon where every command is a spell and every directory a new realm to explore. Nine interconnected chambers await, each a side-quest that teaches a core set of Bash skills through gameplay.*
+
+This hub is your **walkthrough and strategy guide** to the game. Play instantly in the browser below, use the nine chamber walkthroughs as your field manual, then graduate to the **advanced version** — [installing Bashcrawl](#play-locally) and playing it in a real shell.
+
+## 🎯 Quest Objectives
+
+- [ ] **Enter the catacombs** — Navigate through the Entrance and read the first scroll
+- [ ] **Explore the dungeon** — Navigate through at least five chambers
+- [ ] **Win a fight** — Defeat at least one combat encounter
+- [ ] **Close the Rift** — Complete the Rift final boss
+
+You'll know it worked when you've beaten the Rift's final boss. Type `status` in-game at any point to check your health and progress.
+
+## 🕹️ Play in Your Browser
+
+The full game runs right here — no install required. Keep this guide open alongside it.
+
+{% include bashcrawl-terminal.html %}
+
+## 🗺️ Catacombs Map
+
+```mermaid
+flowchart TD
+    HUB([🏰 Bashcrawl Hub]) --> ENT[🚪 Entrance]
+    ENT --> WRK[🔨 Workshop]
+    ENT --> CEL[🍷 Cellar]
+    WRK --> CEL
+    CEL --> ARM[⚔️ Armoury]
+    CEL --> CHP[⛪ Hidden Chapel]
+    CEL --> VLT[🔒 Vault]
+    CEL --> SCR[🗑️ Scrap Heap]
+    ARM --> CHM[🐉 Chamber]
+    CHM --> RFT[🌀 The Rift]
+    CHP --> RFT
+    VLT --> RFT
+    SCR --> RFT
+    RFT --> AGT[🤖 Agent Mode]
+    click ENT "/quests/0000/entrance/"
+    click WRK "/quests/0000/workshop/"
+    click CEL "/quests/0000/cellar/"
+    click ARM "/quests/0000/armoury/"
+    click CHM "/quests/0000/chamber/"
+    click CHP "/quests/0000/hidden-chapel/"
+    click VLT "/quests/0000/vault/"
+    click SCR "/quests/0000/scrap/"
+    click RFT "/quests/0000/rift/"
+    click AGT "/quests/0000/agent-mode/"
+```
+
+## 📖 Chapter Guide
+
+| # | Chamber | Difficulty | Key Commands | Walkthrough |
+|---|---------|-----------|--------------|-------------|
+| 1 | 🚪 Entrance | 🟢 Easy | `pwd` `ls` `cd` `cat` | [[it-journey/pages/_quests/0000/bashcrawl/entrance\|Start Here]] |
+| 2 | 🔨 Workshop | 🟢 Easy | `mkdir` `touch` `rm` `echo >` | [[it-journey/pages/_quests/0000/bashcrawl/workshop\|Workshop]] |
+| 3 | 🍷 Cellar | 🟢 Easy | `ls -F` `alias` `file` | [[it-journey/pages/_quests/0000/bashcrawl/cellar\|Cellar]] |
+| 4 | ⚔️ Armoury | 🟡 Medium | `chmod` `./` permissions | [[it-journey/pages/_quests/0000/bashcrawl/armoury|Armoury]] |
+| 5 | 🐉 Chamber | 🟡 Medium | `let` `$(( ))` arithmetic | [[it-journey/pages/_quests/0000/bashcrawl/chamber|Chamber]] |
+| 6 | ⛪ Hidden Chapel | 🔴 Hard | `ls -a` `man` hidden dirs | [[it-journey/pages/_quests/0000/bashcrawl/hidden-chapel|Chapel]] |
+| 7 | 🔒 Vault | 🟡 Medium | `export` `$VAR` `env` | [[it-journey/pages/_quests/0000/bashcrawl/vault\|Vault]] |
+| 8 | 🗑️ Scrap Heap | 🟡 Medium | `ln -s` `readlink` symlinks | [[it-journey/pages/_quests/0000/bashcrawl/scrap|Scrap]] |
+| 9 | 🌀 The Rift | 🔴 Hard | pipes `\|` `&&` redirection | [[it-journey/pages/_quests/0000/bashcrawl/rift|Rift]] |
+| ★ | 🤖 Agent Mode | 🔴 Hard | `--agent` `--batch` `--screenshot-dir` | [[it-journey/pages/_quests/0000/bashcrawl/agent-mode\|Agent]] |
+
+{% include bashcrawl-play-local.html %}
+
+## 🧙 In-Game Commands
+
+| Command | Effect |
+|---------|--------|
+| `quest` | Show current quest objectives |
+| `merlin` | Get a context-aware hint |
+| `status` or `hp` | Show health and progress |
+| `inventory` or `i` | List collected items |
+| `map` | Display the dungeon map |
+| `save` | Save current progress |
+| `load` | Restore last save |
+| `tutorial` | Toggle tutorial mode |
+| `commands` | List all game commands |
+| `help` | Show help screen |
+| `reset` | Reset to a fresh start |
+
+## ⚔️ Combat Commands
+
+| Script | Chamber | Encounter |
+|--------|---------|-----------|
+| `./statue` | Chamber | Solve arithmetic to defeat the stone guardian |
+| `./monster` | Chapel hall | Combat encounter — use weapon from Armoury |
+| `./ghost` | Vault lab | Ghost encounter — environment variable skills required |
+| `./goblet` | Vault stronghold | Solve the goblet puzzle; unlocks the path to the Rift |
+
+## 🔧 Maintenance Commands
+
+```bash
+./setup.sh --verify        # Check installation health
+./setup.sh --repair        # Fix common permission/setup issues
+./main.sh --status         # Show current game progress
+./main.sh --reset          # Reset for a fresh run
+```
+
+## 🧭 Learning Path Tips
+
+- Start with **Entrance → Workshop → Cellar** to build confidence before branching.
+- Keep a command journal: capture one new command and one mistake after each chamber.
+- Replay one chamber in a different mode (Web, Classic, or Native) to reinforce transfer skills.
+
+## 📚 External Resources
+
+- [Bashcrawl — Play Online](https://bamr87.github.io/bashcrawl/)
+- [Bashcrawl GitHub Repository](https://github.com/bamr87/bashcrawl/)
+- [The Spellbook: Bash Cheatsheet](/notes/cheatsheets/bash-cheatsheet/)
+- [[it-journey/pages/_notes/cheatsheets/bash-complete-reference|The Grand Grimoire: Complete Bash Reference]]
+- [Original Upstream — GitLab slackermedia/bashcrawl](https://gitlab.com/slackermedia/bashcrawl)
+
+## 🗺️ Quest Network
+
+**Quest Series**: Bashcrawl Adventure Path
+
+**Prerequisites**: None — this hub is a perfect entry point.
+
+**Child Quests**: All nine chamber walkthroughs above (see Chapter Guide).
+
+**Sequel Quest**: [[it-journey/pages/_quests/0000/bash-run|Bash Run and Beyond]] — extend the dungeon with custom scripting.
+
+---
+
+*Ready? Run `./bash_crawl.sh` or open [Bashcrawl Online](https://bamr87.github.io/bashcrawl/) and type your first command.* ⚔️✨

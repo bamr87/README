@@ -42,7 +42,6 @@ title: WEB Development
 - [[brain/concepts/jekyll|Jekyll]] (7 shared pages)
 - [[brain/concepts/beginner|Beginner]] (5 shared pages)
 - [[brain/concepts/frontend|Frontend]] (5 shared pages)
-- [[brain/concepts/level-0001-web-fundamentals|Level 0001 - Web Fundamentals]] (5 shared pages)
 - [[brain/concepts/bootstrap|Bootstrap]] (3 shared pages)
 - [[brain/concepts/docker|Docker]] (3 shared pages)
 - [[brain/concepts/tutorial|Tutorial]] (3 shared pages)

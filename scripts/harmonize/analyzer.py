@@ -15,8 +15,8 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 
 try:
     import yaml
-except ImportError:
-    raise ImportError("PyYAML is required. Install with: pip install pyyaml")
+except ImportError as err:
+    raise ImportError("PyYAML is required. Install with: pip install pyyaml") from err
 
 
 @dataclass

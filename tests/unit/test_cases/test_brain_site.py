@@ -21,7 +21,7 @@ from scripts.context_engine import brain  # noqa: E402
 from scripts.context_engine.registry import BrainConfig, Project, Registry  # noqa: E402
 
 ASSETS = ROOT / "brain_site" / "assets"
-SCRIPTS = ("brain.js", "workspace.js")
+SCRIPTS = ("graph-logic.js", "brain.js", "workspace.js")
 NODE = shutil.which("node")
 HOST = re.compile(r'data-brain-view="([\w-]+)"')
 # brain.js adds its views as `api.views.<name> =`; a later script registers one.
@@ -39,8 +39,23 @@ class TestBrowserScripts(unittest.TestCase):
             result = _node("--check", str(ASSETS / name))
             self.assertEqual(result.returncode, 0, f"{name}: {result.stderr}")
 
+    def test_the_webgl_probe_asks_for_all_the_engine_requires(self):
+        # sigma throws without these; the probe has to ask first, so the reader gets the
+        # explanation and the links instead of "This view could not be loaded".
+        engine = (ASSETS / "graph-engine.bundle.js").read_text(encoding="utf-8")
+        required = set(re.findall(r'!\w+\.getExtension\("(\w+)"\)\)throw', engine))
+        self.assertIn("EXT_color_buffer_float", required)
+        probe = (ASSETS / "brain.js").read_text(encoding="utf-8")
+        probe = probe[probe.index("function hasWebGL2"):probe.index("return webgl2;")]
+        for name in required:
+            self.assertIn(name, probe)
+
     def test_the_workspace_logic_suite_passes(self):
         result = _node("--test", str(ROOT / "tests" / "js" / "workspace.test.cjs"))
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_the_graph_logic_suite_passes(self):
+        result = _node("--test", str(ROOT / "tests" / "js" / "graph.test.cjs"))
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     def test_workspace_logic_loads_without_a_browser(self):

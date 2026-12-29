@@ -293,7 +293,7 @@ Keep ROMs, BIOS files, and saves out of your `twin-rigs` repository. They are pe
 - [ ] Which direction do saves usually travel, and why?
 - [ ] How would you notice that a game file went bad?
 
-## 🎮 Implementation Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Run the cabinet as a console, with no keyboard, for one full session.
 
@@ -319,7 +319,7 @@ graph LR
     C4 --> C5[The Great Forge]
 ```
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🐫 **Caravan Master** — turned a project into a console with safe saves
 - ⚡ **Skills unlocked:** `rsync` workflows, autostart, scheduled integrity checks, backup discipline
@@ -327,7 +327,7 @@ graph LR
 
 *Chapters sit at different levels by design: the campaign uses the level number for progression, and each chapter also appears on its own level hub.*
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The first rig is complete. The second one will not fit in your hand.
 
@@ -335,7 +335,7 @@ The first rig is complete. The second one will not fit in your hand.
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/0100/twin-rigs-03-waking-the-arcade|Chapter III — Waking the Arcade]]
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [Rewind Arcade Pi guide](https://github.com/bamr87/rewind-arcade/blob/main/emulate/docs/raspberry-pi.md) — storage, sync, autostart, and controllers
 - [Rewind Arcade command reference](https://github.com/bamr87/rewind-arcade/blob/main/emulate/docs/commands.md) — every flag used here
@@ -345,4 +345,4 @@ The first rig is complete. The second one will not fit in your hand.
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]] **Level hub:** [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]] **Previous:** [[it-journey/pages/_quests/0100/twin-rigs-03-waking-the-arcade|Waking the Arcade: Bring Rewind Arcade to Life on the Pi]] **Next:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|The Great Forge: Assemble a Desktop from Bare Parts]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]] **Level hub:** [[it-journey/pages/_quests/0101/README|Level 0101 - Advanced Docker & DevOps]] **Previous:** [[it-journey/pages/_quests/0100/twin-rigs-03-waking-the-arcade|Waking the Arcade: Bring Rewind Arcade to Life on the Pi]] **Next:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|The Great Forge: Assemble a Desktop from Bare Parts]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0100/twin-rigs-03-waking-the-arcade|Waking the Arcade: Bring Rewind Arcade to Life on the Pi]] **Unlocks:** [[it-journey/pages/_quests/0110/twin-rigs-05-the-great-forge|The Great Forge: Assemble a Desktop from Bare Parts]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: bafeace925e5ec83
+source_fingerprint: 188809e51efc56a9
 tags:
   - agentic-ai
   - ai
@@ -30,7 +30,7 @@ tags:
 | Kind | tooling |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/bashos` - 2689 docs |
+| Corpus | `docs/bashos` - 2753 docs |
 | External | no |
 
 ## Signals
@@ -40,18 +40,20 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~2,122,379 words across 2689 indexed documents
-- code samples in: plaintext, bash, lua, json, toml, jsonc, ini, text
+- ~2,150,809 words across 2753 indexed documents
+- code samples in: plaintext, bash, lua, json, toml, ini, jsonc, text
 
 ## Navigation
 
-2689 published pages in 78 sections (max depth 6) — [browse the full map](../../docs/browse/bashos.md) · [tree as JSON](../nav/bashos.json)
+2753 published pages in 84 sections (max depth 6) — [browse the full map](../../docs/browse/bashos.md) · [tree as JSON](../nav/bashos.json)
 
 - **chui** (3 pages)
-- **Documentation** (31 pages)
+- **Documentation** (36 pages)
+- **LPIC-1** (54 pages)
 - **Omarchy** (2603 pages)
 - **one-os** (41 pages)
 - **os — bashOS as the operating system** (4 pages)
+- **The public site** (5 pages)
 
 ## Key documents
 

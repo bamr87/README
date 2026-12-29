@@ -5,18 +5,18 @@
   "title": "Brain",
   "corpus": "docs/brain",
   "counts": {
-    "pages": 187,
+    "pages": 186,
     "sections": 2,
     "max_depth": 2,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "f66e82e273c76697",
+  "fingerprint": "65e83226d9358d2e",
   "tree": {
     "type": "section",
     "title": "Brain",
     "index": "brain/index.md",
-    "pages": 187,
+    "pages": 186,
     "children": [
       {
         "type": "page",
@@ -124,18 +124,6 @@
           },
           {
             "type": "page",
-            "title": "AI Ethics and Responsible AI: Bias Detection, Fairness & Governance",
-            "path": "brain/concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance.md",
-            "rel": "concepts/ai-ethics-and-responsible-ai-bias-detection-fairness-governance.md"
-          },
-          {
-            "type": "page",
-            "title": "Alerting Systems: Alertmanager, Routing, and On-Call",
-            "path": "brain/concepts/alerting-systems-alertmanager-routing-and-on-call.md",
-            "rel": "concepts/alerting-systems-alertmanager-routing-and-on-call.md"
-          },
-          {
-            "type": "page",
             "title": "Analytics",
             "path": "brain/concepts/analytics.md",
             "rel": "concepts/analytics.md"
@@ -160,9 +148,27 @@
           },
           {
             "type": "page",
+            "title": "article:argument-anatomy",
+            "path": "brain/concepts/article-argument-anatomy.md",
+            "rel": "concepts/article-argument-anatomy.md"
+          },
+          {
+            "type": "page",
             "title": "article:blind-review-method",
             "path": "brain/concepts/article-blind-review-method.md",
             "rel": "concepts/article-blind-review-method.md"
+          },
+          {
+            "type": "page",
+            "title": "article:building-a-study-plan",
+            "path": "brain/concepts/article-building-a-study-plan.md",
+            "rel": "concepts/article-building-a-study-plan.md"
+          },
+          {
+            "type": "page",
+            "title": "article:causal-reasoning-foundations",
+            "path": "brain/concepts/article-causal-reasoning-foundations.md",
+            "rel": "concepts/article-causal-reasoning-foundations.md"
           },
           {
             "type": "page",
@@ -172,9 +178,21 @@
           },
           {
             "type": "page",
+            "title": "article:error-log-and-diagnosis",
+            "path": "brain/concepts/article-error-log-and-diagnosis.md",
+            "rel": "concepts/article-error-log-and-diagnosis.md"
+          },
+          {
+            "type": "page",
             "title": "article:lr-assumption-family",
             "path": "brain/concepts/article-lr-assumption-family.md",
             "rel": "concepts/article-lr-assumption-family.md"
+          },
+          {
+            "type": "page",
+            "title": "article:lr-flaw-family",
+            "path": "brain/concepts/article-lr-flaw-family.md",
+            "rel": "concepts/article-lr-flaw-family.md"
           },
           {
             "type": "page",
@@ -184,9 +202,33 @@
           },
           {
             "type": "page",
+            "title": "article:lr-main-point-and-role",
+            "path": "brain/concepts/article-lr-main-point-and-role.md",
+            "rel": "concepts/article-lr-main-point-and-role.md"
+          },
+          {
+            "type": "page",
+            "title": "article:lr-parallel-family",
+            "path": "brain/concepts/article-lr-parallel-family.md",
+            "rel": "concepts/article-lr-parallel-family.md"
+          },
+          {
+            "type": "page",
+            "title": "article:lr-strengthen-and-weaken",
+            "path": "brain/concepts/article-lr-strengthen-and-weaken.md",
+            "rel": "concepts/article-lr-strengthen-and-weaken.md"
+          },
+          {
+            "type": "page",
             "title": "article:pacing-and-time-management",
             "path": "brain/concepts/article-pacing-and-time-management.md",
             "rel": "concepts/article-pacing-and-time-management.md"
+          },
+          {
+            "type": "page",
+            "title": "article:rc-passage-types-and-mapping",
+            "path": "brain/concepts/article-rc-passage-types-and-mapping.md",
+            "rel": "concepts/article-rc-passage-types-and-mapping.md"
           },
           {
             "type": "page",
@@ -268,12 +310,6 @@
           },
           {
             "type": "page",
-            "title": "CI/CD Fundamentals: Continuous Integration and Continuous Deployment\u2026",
-            "path": "brain/concepts/ci-cd-fundamentals-continuous-integration-and-continuous-deployment-essentials.md",
-            "rel": "concepts/ci-cd-fundamentals-continuous-integration-and-continuous-deployment-essentials.md"
-          },
-          {
-            "type": "page",
             "title": "Claude",
             "path": "brain/concepts/claude.md",
             "rel": "concepts/claude.md"
@@ -310,6 +346,18 @@
           },
           {
             "type": "page",
+            "title": "concept:percent-vs-number",
+            "path": "brain/concepts/concept-percent-vs-number.md",
+            "rel": "concepts/concept-percent-vs-number.md"
+          },
+          {
+            "type": "page",
+            "title": "concept:sampling-flaw",
+            "path": "brain/concepts/concept-sampling-flaw.md",
+            "rel": "concepts/concept-sampling-flaw.md"
+          },
+          {
+            "type": "page",
             "title": "Configuration",
             "path": "brain/concepts/configuration.md",
             "rel": "concepts/configuration.md"
@@ -340,6 +388,12 @@
           },
           {
             "type": "page",
+            "title": "CTF",
+            "path": "brain/concepts/ctf.md",
+            "rel": "concepts/ctf.md"
+          },
+          {
+            "type": "page",
             "title": "Customization",
             "path": "brain/concepts/customization.md",
             "rel": "concepts/customization.md"
@@ -355,12 +409,6 @@
             "title": "Data",
             "path": "brain/concepts/data.md",
             "rel": "concepts/data.md"
-          },
-          {
-            "type": "page",
-            "title": "Data Quality Engineering: Testing, Validation & Monitoring Frameworks",
-            "path": "brain/concepts/data-quality-engineering-testing-validation-monitoring-frameworks.md",
-            "rel": "concepts/data-quality-engineering-testing-validation-monitoring-frameworks.md"
           },
           {
             "type": "page",
@@ -394,6 +442,12 @@
           },
           {
             "type": "page",
+            "title": "Disaster Recovery",
+            "path": "brain/concepts/disaster-recovery.md",
+            "rel": "concepts/disaster-recovery.md"
+          },
+          {
+            "type": "page",
             "title": "Discovery",
             "path": "brain/concepts/discovery.md",
             "rel": "concepts/discovery.md"
@@ -409,12 +463,6 @@
             "title": "Ethics",
             "path": "brain/concepts/ethics.md",
             "rel": "concepts/ethics.md"
-          },
-          {
-            "type": "page",
-            "title": "ETL Pipeline Design: Build Scalable Data Pipelines with Python",
-            "path": "brain/concepts/etl-pipeline-design-build-scalable-data-pipelines-with-python.md",
-            "rel": "concepts/etl-pipeline-design-build-scalable-data-pipelines-with-python.md"
           },
           {
             "type": "page",
@@ -520,15 +568,15 @@
           },
           {
             "type": "page",
-            "title": "Infrastructure",
-            "path": "brain/concepts/infrastructure.md",
-            "rel": "concepts/infrastructure.md"
+            "title": "Images",
+            "path": "brain/concepts/images.md",
+            "rel": "concepts/images.md"
           },
           {
             "type": "page",
-            "title": "IT Fundamentals",
-            "path": "brain/concepts/it-fundamentals.md",
-            "rel": "concepts/it-fundamentals.md"
+            "title": "Infrastructure",
+            "path": "brain/concepts/infrastructure.md",
+            "rel": "concepts/infrastructure.md"
           },
           {
             "type": "page",
@@ -550,81 +598,15 @@
           },
           {
             "type": "page",
-            "title": "Level 0001 - Web Fundamentals",
-            "path": "brain/concepts/level-0001-web-fundamentals.md",
-            "rel": "concepts/level-0001-web-fundamentals.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 0101 - CI/CD & DevOps",
-            "path": "brain/concepts/level-0101-ci-cd-devops.md",
-            "rel": "concepts/level-0101-ci-cd-devops.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 0110 - Database Mastery",
-            "path": "brain/concepts/level-0110-database-mastery.md",
-            "rel": "concepts/level-0110-database-mastery.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 0111 - API Development",
-            "path": "brain/concepts/level-0111-api-development.md",
-            "rel": "concepts/level-0111-api-development.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1000 (8) - Cloud Computing",
-            "path": "brain/concepts/level-1000-8-cloud-computing.md",
-            "rel": "concepts/level-1000-8-cloud-computing.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1010 - Monitoring & Observability",
-            "path": "brain/concepts/level-1010-monitoring-observability.md",
-            "rel": "concepts/level-1010-monitoring-observability.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1011 - Security & Compliance",
-            "path": "brain/concepts/level-1011-security-compliance.md",
-            "rel": "concepts/level-1011-security-compliance.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1100 - Data & Templates",
-            "path": "brain/concepts/level-1100-data-templates.md",
-            "rel": "concepts/level-1100-data-templates.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1100 - Data Engineering",
-            "path": "brain/concepts/level-1100-data-engineering.md",
-            "rel": "concepts/level-1100-data-engineering.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1101 - Machine Learning & AI",
-            "path": "brain/concepts/level-1101-machine-learning-ai.md",
-            "rel": "concepts/level-1101-machine-learning-ai.md"
-          },
-          {
-            "type": "page",
-            "title": "Level 1110 - Architecture & Design Patterns",
-            "path": "brain/concepts/level-1110-architecture-design-patterns.md",
-            "rel": "concepts/level-1110-architecture-design-patterns.md"
+            "title": "Latex",
+            "path": "brain/concepts/latex.md",
+            "rel": "concepts/latex.md"
           },
           {
             "type": "page",
             "title": "Linux",
             "path": "brain/concepts/linux.md",
             "rel": "concepts/linux.md"
-          },
-          {
-            "type": "page",
-            "title": "Linux Fundamentals",
-            "path": "brain/concepts/linux-fundamentals.md",
-            "rel": "concepts/linux-fundamentals.md"
           },
           {
             "type": "page",
@@ -637,12 +619,6 @@
             "title": "Machine Learning",
             "path": "brain/concepts/machine-learning.md",
             "rel": "concepts/machine-learning.md"
-          },
-          {
-            "type": "page",
-            "title": "Machine Learning Fundamentals: Supervised & Unsupervised Learning with\u2026",
-            "path": "brain/concepts/machine-learning-fundamentals-supervised-unsupervised-learning-with-scikit-learn.md",
-            "rel": "concepts/machine-learning-fundamentals-supervised-unsupervised-learning-with-scikit-learn.md"
           },
           {
             "type": "page",
@@ -685,12 +661,6 @@
             "title": "Metrics",
             "path": "brain/concepts/metrics.md",
             "rel": "concepts/metrics.md"
-          },
-          {
-            "type": "page",
-            "title": "MLOps Engineering: CI/CD Pipelines for Machine Learning Production",
-            "path": "brain/concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production.md",
-            "rel": "concepts/mlops-engineering-ci-cd-pipelines-for-machine-learning-production.md"
           },
           {
             "type": "page",
@@ -745,12 +715,6 @@
             "title": "Operations",
             "path": "brain/concepts/operations.md",
             "rel": "concepts/operations.md"
-          },
-          {
-            "type": "page",
-            "title": "OS Selection",
-            "path": "brain/concepts/os-selection.md",
-            "rel": "concepts/os-selection.md"
           },
           {
             "type": "page",
@@ -814,9 +778,27 @@
           },
           {
             "type": "page",
+            "title": "Resilience",
+            "path": "brain/concepts/resilience.md",
+            "rel": "concepts/resilience.md"
+          },
+          {
+            "type": "page",
+            "title": "Responsive Design",
+            "path": "brain/concepts/responsive-design.md",
+            "rel": "concepts/responsive-design.md"
+          },
+          {
+            "type": "page",
             "title": "Ruby",
             "path": "brain/concepts/ruby.md",
             "rel": "concepts/ruby.md"
+          },
+          {
+            "type": "page",
+            "title": "Satire",
+            "path": "brain/concepts/satire.md",
+            "rel": "concepts/satire.md"
           },
           {
             "type": "page",
@@ -832,15 +814,15 @@
           },
           {
             "type": "page",
-            "title": "Security",
-            "path": "brain/concepts/security.md",
-            "rel": "concepts/security.md"
+            "title": "Secure Coding Practices: OWASP Top 10 Vulnerability Prevention",
+            "path": "brain/concepts/secure-coding-practices-owasp-top-10-vulnerability-prevention.md",
+            "rel": "concepts/secure-coding-practices-owasp-top-10-vulnerability-prevention.md"
           },
           {
             "type": "page",
-            "title": "Security Fundamentals: CIA Triad and Defense in Depth Strategies",
-            "path": "brain/concepts/security-fundamentals-cia-triad-and-defense-in-depth-strategies.md",
-            "rel": "concepts/security-fundamentals-cia-triad-and-defense-in-depth-strategies.md"
+            "title": "Security",
+            "path": "brain/concepts/security.md",
+            "rel": "concepts/security.md"
           },
           {
             "type": "page",
@@ -922,6 +904,12 @@
           },
           {
             "type": "page",
+            "title": "The Forge and the Vault: Azure Compute, Containers and Storage",
+            "path": "brain/concepts/the-forge-and-the-vault-azure-compute-containers-and-storage.md",
+            "rel": "concepts/the-forge-and-the-vault-azure-compute-containers-and-storage.md"
+          },
+          {
+            "type": "page",
             "title": "Threat Modeling",
             "path": "brain/concepts/threat-modeling.md",
             "rel": "concepts/threat-modeling.md"
@@ -958,6 +946,12 @@
           },
           {
             "type": "page",
+            "title": "Venture Capital",
+            "path": "brain/concepts/venture-capital.md",
+            "rel": "concepts/venture-capital.md"
+          },
+          {
+            "type": "page",
             "title": "Version Control",
             "path": "brain/concepts/version-control.md",
             "rel": "concepts/version-control.md"
@@ -991,6 +985,12 @@
             "title": "Yaml",
             "path": "brain/concepts/yaml.md",
             "rel": "concepts/yaml.md"
+          },
+          {
+            "type": "page",
+            "title": "ZSH",
+            "path": "brain/concepts/zsh.md",
+            "rel": "concepts/zsh.md"
           }
         ]
       },
@@ -998,7 +998,7 @@
         "type": "section",
         "title": "Projects",
         "rel": "projects",
-        "pages": 26,
+        "pages": 25,
         "children": [
           {
             "type": "page",
@@ -1101,12 +1101,6 @@
             "title": "Outbox",
             "path": "brain/projects/outbox.md",
             "rel": "projects/outbox.md"
-          },
-          {
-            "type": "page",
-            "title": "OverTheWire",
-            "path": "brain/projects/OverTheWire-website.md",
-            "rel": "projects/OverTheWire-website.md"
           },
           {
             "type": "page",

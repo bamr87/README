@@ -17,7 +17,7 @@ title: Security
 # Security
 
 > [!abstract] Summary
-> 255 pages across 9 projects (Lifehacker, IT Journey, Zer0 Mistakes, BASH Consulting) cover this subject.
+> The fleet's security documentation spans practical hands-on training and strategic governance, featuring the Wargames project for learning OverTheWire challenges and multiple IT Journey pages that cover threat modeling, secure coding against the OWASP Top 10, API authentication, and ethical penetration testing. For small business contexts, BASH Consulting provides foundational guides on identity as a perimeter, zero trust architecture, and essential controls like backups and cloud migration, while Zer0 CMS and Zer0 Mistakes offer specific CodeQL scanning practices. The collection further emphasizes operational security through IT Journey resources on secrets management, kill switch implementation, and database protection, ensuring a comprehensive approach from initial concept to deployment and maintenance.
 
 ## Across the fleet
 
@@ -41,13 +41,13 @@ title: Security
 
 - [[it-journey/pages/_quests/0000/linux-fundamentals|Linux Fundamentals: Enter the Penguin's Domain]]
 - [[it-journey/pages/_quests/0110/database-security|Database Security: Access Control and Data Encryption]]
+- [[it-journey/pages/_quests/0101/secrets-management|Secrets Management: Secure CI Credentials]]
 - [[it-journey/pages/_quests/0111/api-authentication|API Authentication: Keys, Tokens, OAuth2, and JWT]]
-- [[it-journey/pages/_quests/1011/README|Level 1011 - Feature Development]]
 - [[it-journey/pages/_quests/1011/penetration-testing|Penetration Testing: Tools and Ethical Hacking Methodologies]]
 - [[it-journey/pages/_quests/1011/secure-coding|Secure Coding: Preventing the OWASP Top 10]]
-- [[it-journey/pages/_quests/1011/threat-modeling|Threat Modeling: STRIDE Framework and Attack Trees Analysis]]
-- [[it-journey/pages/_quests/0101/secrets-management|Secrets Management: Secure CI Credentials]]
 - [[it-journey/pages/_quests/1011/security-fundamentals|Security Fundamentals: CIA Triad and Defense in Depth]]
+- [[it-journey/pages/_quests/1011/threat-modeling|Threat Modeling: STRIDE Framework and Attack Trees Analysis]]
+- [[it-journey/pages/_quests/1011/README|Level 1011 - Feature Development]]
 - [[it-journey/pages/_quests/0101/ouroboros-loop-02-the-wardens-gate|The Warden's Gate: Kill Switches and Stage Gates]]
 - [[it-journey/pages/_quests/1011/ouroboros-loop-04-the-sealed-evidence|The Sealed Evidence: Slaying the Self-Grading Golem]]
 
@@ -98,10 +98,10 @@ title: Security
 ## Related concepts
 
 - [[brain/concepts/linux|Linux]] (222 shared pages)
+- [[brain/concepts/ctf|CTF]] (221 shared pages)
 - [[brain/concepts/threat-modeling|Threat Modeling]] (7 shared pages)
 - [[brain/concepts/web|WEB]] (6 shared pages)
-- [[brain/concepts/level-1011-security-compliance|Level 1011 - Security & Compliance]] (5 shared pages)
 - [[brain/concepts/automation|Automation]] (3 shared pages)
 - [[brain/concepts/github-actions|Github Actions]] (3 shared pages)
 - [[brain/concepts/http|Http]] (3 shared pages)
-- [[brain/concepts/security-fundamentals-cia-triad-and-defense-in-depth-strategies|Security Fundamentals: CIA Triad and Defense in Depth Strategies]] (3 shared pages)
+- [[brain/concepts/supply-chain|Supply Chain]] (3 shared pages)

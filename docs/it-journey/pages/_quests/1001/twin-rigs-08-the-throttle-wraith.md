@@ -318,7 +318,7 @@ graph LR
     C8 --> Done[👑 Twin Rig Warden]
 ```
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🐉 **Wraith Banisher** — proved sustained performance on both rigs with logged evidence
 - 👑 **Twin Rig Warden** — completed the campaign
@@ -327,7 +327,7 @@ graph LR
 
 *Chapters sit at different levels by design: the campaign uses the level number for progression, and each chapter also appears on its own level hub.*
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 You built two machines, and you can now prove what they do. Where you go next is up to you:
 
@@ -337,7 +337,7 @@ You built two machines, and you can now prove what they do. Where you go next is
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|Chapter VII — The Free Stalls]]
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [MangoHud](https://github.com/flightlessmango/MangoHud) — the logging options and CSV format used here
 - [Steam Remote Play](https://store.steampowered.com/remoteplay) — how Valve's streaming works
@@ -348,4 +348,4 @@ You built two machines, and you can now prove what they do. Where you go next is
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]] **Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Previous:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]] **Next:** none — final chapter **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/twin-rigs|Epic Quest: The Twin Rigs]] **Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Previous:** [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]] **Next:** none — final chapter **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0101/twin-rigs-04-the-caravan-road|The Caravan Road: Turn the Pi into a Console]] · [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

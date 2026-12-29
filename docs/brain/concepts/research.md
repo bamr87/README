@@ -16,7 +16,7 @@ title: Research
 # Research
 
 > [!abstract] Summary
-> 10 pages across 4 projects (Lifehacker, Zer0 CMS, Zer0 Mistakes, IT Journey) cover this subject.
+> Research across the fleet encompasses driving engineering innovation through structured experimentation and technical bets while also covering the interpretation of complex scientific datasets like climate trends. Projects such as Innovation and R&D focus on managing risky technical bets using portfolio models, whereas Zer0 CMS and Zer0 Mistakes provide resources for analyzing climate data baselines and anomalies. Additional documentation from Lifehacker contextualizes research within broader scientific breakthroughs, including 2011 Nobel Prizes and space exploration milestones like the Tiangong-1 launch.
 
 ## Across the fleet
 

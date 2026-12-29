@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Fredgar AI - content map
 
-Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in the sidebar: **40 pages** across **6 sections** (max depth 3).
+Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in the sidebar: **41 pages** across **6 sections** (max depth 3).
 
 - [Fredgar AI](../fredgar-ai/README.md)
 - [Changelog](../fredgar-ai/CHANGELOG.md)
@@ -23,7 +23,7 @@ Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in th
 - [fredgar-ai tools](../fredgar-ai/tools/README.md)
 - [Product Requirements Document (PRD): Fredgar AI](../fredgar-ai/PRD.md)
 - [Security Policy](../fredgar-ai/SECURITY.md)
-- **[Documentation](../fredgar-ai/docs/README.md)** <small>(28)</small>
+- **[Documentation](../fredgar-ai/docs/README.md)** <small>(29)</small>
   - [fredgar-ai documentation](../fredgar-ai/docs/README.md)
   - [API and CLI](../fredgar-ai/docs/api-and-cli.md)
   - [Architecture](../fredgar-ai/docs/architecture.md)
@@ -34,10 +34,11 @@ Every published page in [`docs/fredgar-ai/`](../fredgar-ai/) as it appears in th
   - [Leadership & stakeholder analytics — methodology and responsible use](../fredgar-ai/docs/leadership-methodology.md)
   - [Releasing](../fredgar-ai/docs/releasing.md)
   - [Static site — the public mirror on GitHub Pages](../fredgar-ai/docs/static-site.md)
-  - **[Amendments — fredgar-ai](../fredgar-ai/docs/amendments/README.md)** <small>(4)</small>
+  - **[Amendments — fredgar-ai](../fredgar-ai/docs/amendments/README.md)** <small>(5)</small>
     - [Amendments — fredgar-ai](../fredgar-ai/docs/amendments/README.md)
     - [0001 — Ratify the constitution](../fredgar-ai/docs/amendments/0001-ratify-constitution.md)
     - [0002 — Missions](../fredgar-ai/docs/amendments/0002-mission-statement.md)
+    - [0004 — A Django-free valuation toolkit (jevv) joins the repository…](../fredgar-ai/docs/amendments/0004-jevv-valuation-toolkit.md)
     - [NNNN — Title of the amendment](../fredgar-ai/docs/amendments/0000-template.md)
   - **[Architecture Decision Records](../fredgar-ai/docs/adr/README.md)** <small>(4)</small>
     - [Architecture Decision Records](../fredgar-ai/docs/adr/README.md)

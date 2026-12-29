@@ -2,6 +2,8 @@
 Sample documentation files for testing.
 """
 
+from pathlib import Path
+
 SAMPLE_DOCS = {
     "api_docs.md": """# API Reference
 

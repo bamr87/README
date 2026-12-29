@@ -8,6 +8,21 @@ title: Changelog
 
 All notable changes to zer0-CMS are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0](https://github.com/bamr87/zer0-CMS/compare/v1.3.0...v1.4.0) (2026-12-23)
+
+
+### Features
+
+* **content:** zer0-review, the shared pull-request content reviewer (ADR 0015 step 3) ([e527b24](https://github.com/bamr87/zer0-CMS/commit/e527b24cafa53413aa23535ed04d0cb7664baf21))
+
+## [1.3.0](https://github.com/bamr87/zer0-CMS/compare/v1.2.0...v1.3.0) (2026-12-19)
+
+
+### Features
+
+* **schema:** declare content pipelines in zer0.json (ADR 0015) ([988095e](https://github.com/bamr87/zer0-CMS/commit/988095ec503d2af511cbd12f096abadc7f6f4430))
+* **schema:** declare content pipelines in zer0.json (ADR 0015) ([da6c793](https://github.com/bamr87/zer0-CMS/commit/da6c793bc0bb9a2beb9b69cae900bc09cc9f9701))
+
 ## [1.2.0](https://github.com/bamr87/zer0-CMS/compare/v1.1.1...v1.2.0) (2026-12-08)
 
 

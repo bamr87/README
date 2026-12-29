@@ -125,9 +125,7 @@ graph TB
 
 ---
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — The Architecture of a Plan-First Agent
+## 🧙‍♂️ Chapter 1: The Architecture of a Plan-First Agent
 
 A safe agent follows this sequence:
 
@@ -147,7 +145,7 @@ The Three Sigils translated into code:
 
 ---
 
-### Chapter 2 — Writing Plan-First Agent Instructions
+## 🧙‍♂️ Chapter 2: Writing Plan-First Agent Instructions
 
 GitHub Copilot's coding agent reads a `.github/copilot-instructions.md` file to understand how to behave in your repository.
 
@@ -206,7 +204,7 @@ If you discover you need additional steps, STOP and re-plan.
 
 ---
 
-### Chapter 3 — Defining the Plan JSON Schema
+## 🧙‍♂️ Chapter 3: Defining the Plan JSON Schema
 
 A parseable plan is a testable plan. Save the schema to `work/gh-600/schemas/agent-plan.json`.
 
@@ -255,7 +253,7 @@ print('✅ Plan is valid')
 
 ---
 
-### Chapter 4 — Building the Human-Approval Gate in GitHub Actions
+## 🧙‍♂️ Chapter 4: Building the Human-Approval Gate in GitHub Actions
 
 > **Exercise 2.3:** Create `.github/workflows/agent-plan-gate.yml` in your sandbox.
 
@@ -322,7 +320,7 @@ jobs:
 
 ---
 
-### Chapter 5 — Putting It All Together
+## 🧙‍♂️ Chapter 5: Putting It All Together
 
 Run this end-to-end scenario in your sandbox to prove the Three Sigils work:
 
@@ -337,7 +335,7 @@ Run this end-to-end scenario in your sandbox to prove the Three Sigils work:
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 ```bash
 # From work/gh-600/
@@ -353,7 +351,7 @@ python3 scripts/validate_quest.py --quest q2
 
 ---
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -364,7 +362,7 @@ python3 scripts/validate_quest.py --quest q2
 
 ---
 
-## 🔗 Continue Your Journey
+## 🗺️ Next Steps in Your Journey
 
 - **Next quest:** [[it-journey/pages/_quests/1000/agentic-observability-and-control|Q3: The All-Seeing Eye — Observability & Control]]
 - **Prerequisite for:** All Domain 2+ quests
@@ -374,5 +372,5 @@ python3 scripts/validate_quest.py --quest q2
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/0111/agentic-sdlc-integration|Initiation Rites: Embedding Agents in the SDLC]] **Unlocks:** [[The All-Seeing Eye: Observability & Control for Autonomous Agents]] **Sequel quests:** [[The All-Seeing Eye: Observability & Control for Autonomous Agents]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/0111/agentic-sdlc-integration|Initiation Rites: Embedding Agents in the SDLC]] **Unlocks:** [[it-journey/pages/_quests/1000/agentic-observability-and-control|The All-Seeing Eye: Observability for AI Agents]] **Sequel quests:** [[it-journey/pages/_quests/1000/agentic-observability-and-control|The All-Seeing Eye: Observability for AI Agents]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

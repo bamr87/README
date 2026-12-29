@@ -538,7 +538,7 @@ Before opening a pull request or sharing your mod, verify your addition like a m
 - [ ] Keep generated web data in sync with the Bashcrawl repo workflow (`make web-build`, then `make web-test`)
 - [ ] Document the command your room teaches and where it fits in the skill progression
 
-## 🏆 Quest Completion Validation
+## 🤝 Quest Completion Checklist
 
 ### Portfolio Artifacts Created
 - [ ] **New dungeon room** — A directory with scroll, treasure, and optional encounters
@@ -552,7 +552,7 @@ Before opening a pull request or sharing your mod, verify your addition like a m
 - [ ] **Environment Variables** — Using `export`, `echo`, `let` for persistent player state
 - [ ] **Code Organization** — Sourcing shared functions, modular script structure
 
-## 📚 References & Resources
+## 📚 Resources
 
 - [The Spellbook: Bash Cheatsheet](/notes/cheatsheets/bash-cheatsheet/) - Quick reference for essential commands and scripting techniques.
 - [The Grand Grimoire: Complete BASH Reference](/docs/bash-complete-reference/) - Exhaustive guide covering every aspect of GNU Bash.
@@ -566,5 +566,5 @@ Before opening a pull request or sharing your mod, verify your addition like a m
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[Linux Fundamentals]] **Recommended:** [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Quest: Terminal Adventure RPG]] · [[Linux Fundamentals: Enter the Penguin's Domain]] **Recommended:** [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

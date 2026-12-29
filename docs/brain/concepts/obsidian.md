@@ -17,7 +17,7 @@ title: Obsidian
 # Obsidian
 
 > [!abstract] Summary
-> 29 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, Lifehacker, IT Journey) cover this subject.
+> The Obsidian concept across the fleet describes a dual-rendering architecture primarily implemented in the Zer0 CMS and Zer0 Mistakes projects, where a single Markdown tree functions simultaneously as an Obsidian vault for authoring and a Jekyll source for publishing to GitHub Pages. This workflow leverages the claude-obsidian skills and specific frontmatter conventions to enable a daily loop from empty notes to published pages while supporting Obsidian-specific features like wiki links and knowledge graphs, as seen in the IT Journey documentation. The system relies on bridge plugins and a resolver engine to convert the vault content into a themed site, with dedicated resources available for troubleshooting integration issues and optimizing performance on large vaults.
 
 ## Across the fleet
 

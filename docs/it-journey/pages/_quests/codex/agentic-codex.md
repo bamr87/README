@@ -101,7 +101,7 @@ Six chapters. Six GH-600 domains. Build, tool, remember, evaluate, coordinate, a
 
 This campaign is exam prep for **[GH-600: Developing in Agentic AI Systems](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600)**. Domain weights below are **ranges from Microsoft Learn** ("Skills at a glance") — Learn does not publish fixed percents. Passing score: **700 or greater**. Certification renews annually via a free Learn assessment.
 
-## Quest objectives
+## 🎯 Quest Objectives
 
 - [ ] **D1 — Agents in the SDLC** — integrate agents in the lifecycle; separate plan vs execute; observability and control
 - [ ] **D2 — Tool Use & Environment** — select tools and permissions; configure MCP; safe execution and retries
@@ -146,9 +146,15 @@ Optional map: [[it-journey/pages/_notes/gh-600/index|GH-600 Study Hub]] · [[it-
 - [GitHub Actions documentation](https://docs.github.com/en/actions)
 - [GitHub Models](https://docs.github.com/en/github-models)
 
-## Campaign completion checklist
+## 🤝 Campaign Completion Checklist
 
 - [ ] Completed all six chapters in order
 - [ ] Broke every domain seal (D1 through D6)
 - [ ] Earned the Warden of Autonomy and Codex Master badges
 - [ ] Passed the Grand Capstone with a governed multi-agent system
+
+## 🕸️ Knowledge Graph
+
+*Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
+
+**Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Unlocks:** [[it-journey/pages/_quests/0111/agentic-codex-01-agents-in-the-sdlc|Initiation Rites: Agents in the SDLC]] · [[it-journey/pages/_quests/1000/agentic-codex-02-tool-use-and-environment|Forging the Arsenal: Tool Use & Environment]] · [[it-journey/pages/_quests/1001/agentic-codex-03-memory-state-and-execution|Vaults of Recollection: Memory & State]] · [[it-journey/pages/_quests/1010/agentic-codex-04-evaluation-and-tuning|The Oracle Rubric: Evaluation & Tuning]] · [[it-journey/pages/_quests/1011/agentic-codex-05-multi-agent-coordination|The Council of Many: Multi-Agent Coordination]] · [[it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability|The Warden Pact: Guardrails & Accountability]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

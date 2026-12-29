@@ -16,16 +16,16 @@ title: Markdown
 # Markdown
 
 > [!abstract] Summary
-> 16 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
+> Markdown serves as the foundational syntax for content authoring across the IT Journey and Personal Site projects, enabling the creation of rich documentation, blog posts, and live websites via Jekyll and GitHub Pages. The fleet leverages this format for everything from basic formatting and code blocks to advanced features like tables, footnotes, and Kramdown attributes, while specific initiatives enforce a one-paragraph-per-line prose rule and provide conversion tools for HTML and Jupyter Notebooks. Projects such as Zer0 Mistakes and Zer0 CMS further integrate Markdown into a dual documentation architecture that supports technical docs, public documentation, and AI instructions.
 
 ## Across the fleet
 
 ### [[brain/projects/it-journey|IT Journey]] (7)
 
-- [[it-journey/pages/_notes/cheatsheets/index|Cheatsheets]]
-- [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]]
-- [[it-journey/pages/_quests/0001/advanced-markdown|Advanced Markdown: Tables, Footnotes & Kramdown]]
 - [[it-journey/pages/_quests/0000/markdown-mastery|Markdown Mastery: Content Formatting Fundamentals]]
+- [[it-journey/pages/_quests/1111/relic-raisers-03-the-elders|The Elders: Recover the Reasons Before They Retire]]
+- [[it-journey/pages/_notes/cheatsheets/index|Cheatsheets]]
+- [[it-journey/pages/_quests/0001/advanced-markdown|Advanced Markdown: Tables, Footnotes & Kramdown]]
 - [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
 - [[it-journey/docs/prose-oneline-universal|Making one-paragraph-per-line universal across repos]]
 - [[it-journey/pages/_notes/cheatsheets/markdown|Markdown Cheatsheet]]

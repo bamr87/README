@@ -98,11 +98,9 @@ graph LR
 - [ ] **Implement persistent memory** — repository files that store long-lived agent knowledge
 - [ ] **Demonstrate context injection** — show the agent reading from memory before making decisions
 
-## ⚔️ The Quest Begins
-
 Your agent forgets everything the moment its run ends — unless you teach it where to look. In this quest you'll build all three vaults in your sandbox repo and wire your agent to read them before it acts.
 
-### Chapter 1 — The Three Memory Tiers
+## 🧙‍♂️ Chapter 1: The Three Memory Tiers
 
 Your agents on GitHub can reach three natural memory tiers:
 
@@ -114,7 +112,7 @@ Your agents on GitHub can reach three natural memory tiers:
 
 ---
 
-### Chapter 2 — Ephemeral Memory: Using the Context Window Well
+## 🧙‍♂️ Chapter 2: Ephemeral Memory: Using the Context Window Well
 
 Ephemeral memory is the LLM's context window — what it's "thinking about" right now. For Copilot coding agents, this is populated by the files it reads, the issue text, and the `copilot-instructions.md`.
 
@@ -136,7 +134,7 @@ Only then proceed to plan.
 
 ---
 
-### Chapter 3 — Session Memory with GitHub Artifacts
+## 🧙‍♂️ Chapter 3: Session Memory with GitHub Artifacts
 
 > **Exercise 8.1:** Implement session memory using GitHub Actions artifacts.
 
@@ -218,7 +216,7 @@ jobs:
 
 ---
 
-### Chapter 4 — Persistent Memory with Repository Files
+## 🧙‍♂️ Chapter 4: Persistent Memory with Repository Files
 
 Persistent memory lives in repository files. It's the eternal archive: it outlasts every run, and any agent you send into the repo can read it.
 
@@ -253,7 +251,7 @@ from previous agent runs that should inform future decisions.
 
 ---
 
-### Chapter 5 — Context Injection: Combining the Tiers
+## 🧙‍♂️ Chapter 5: Context Injection: Combining the Tiers
 
 > **Exercise 8.3:** Update `copilot-instructions.md` to inject all three memory tiers into the agent's context.
 
@@ -284,7 +282,7 @@ from previous agent runs that should inform future decisions.
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 Run this self-contained check (no external script needed) from your sandbox repo root:
 
@@ -296,7 +294,7 @@ grep -q 'Memory Loading Protocol' .github/copilot-instructions.md 2>/dev/null &&
 # 🏆 All green → Quest Q8 complete!
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -305,7 +303,7 @@ grep -q 'Memory Loading Protocol' .github/copilot-instructions.md 2>/dev/null &&
 | 100 XP | Added to Level 1001 total |
 | Unlocks | [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift\|Q9: Anchoring the Drifting Agent]] |
 
-## 🔗 Continue Your Journey
+## 🗺️ Next Steps in Your Journey
 
 - **Next:** [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Q9: Anchoring the Drifting Agent]]
 - **Codex chapter:** [[it-journey/pages/_quests/1001/agentic-codex-03-memory-state-and-execution|Vaults of Recollection: Memory & State]]
@@ -315,5 +313,5 @@ grep -q 'Memory Loading Protocol' .github/copilot-instructions.md 2>/dev/null &&
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling|The Shield of Retries: Safe Execution and Error Handling]] **Unlocks:** [[Anchoring the Drifting Agent: State Persistence and Drift Prevention]] **Sequel quests:** [[Anchoring the Drifting Agent: State Persistence and Drift Prevention]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1001/README|Level 1001 (9) - Kubernetes Orchestration]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling|The Shield of Retries: Safe Execution and Error Handling]] **Unlocks:** [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Anchoring the Drifting Agent: Stop Context Drift]] **Sequel quests:** [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Anchoring the Drifting Agent: Stop Context Drift]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

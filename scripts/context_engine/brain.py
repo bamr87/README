@@ -40,6 +40,7 @@ from .config import (
     BRAIN_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, DOCS_DIR, GENERATED_NOTICE,
     NOTES_DIR, OBSIDIAN_DIR, SYNTHESIS_PATH,
 )
+from .pages import PageStore
 from .registry import Registry
 from .vault import Note, norm, parse_note, scan, wikilink_for
 
@@ -178,6 +179,16 @@ def _heuristic_summary(concept: Concept, notes: Dict[str, Note],
     return f"{lead} {verb}"
 
 
+def _summary_problem(text: str, pages: str) -> Optional[str]:
+    """Why a concept summary may not be published: an injection hit, a broken
+    output contract, or a number its pages do not carry (screen.py)."""
+    unsupported = screen.unsupported_numbers(text, pages)
+    return (", ".join(screen.screen_text(text))
+            or screen.completion_problem(text, pages)
+            or (f"states {', '.join(unsupported)}, which its pages do not carry"
+                if unsupported else None))
+
+
 def summarize_concepts(concepts: List[Concept], notes: Dict[str, Note],
                        titles: Dict[str, str], ai: Optional[BaseProvider], budget: int,
                        cache_path: Path = SYNTHESIS_PATH) -> int:
@@ -193,10 +204,19 @@ def summarize_concepts(concepts: List[Concept], notes: Dict[str, Note],
     for concept in concepts:
         entry = cache.get(concept.slug)
         print_key = _fingerprint(concept)
+        ranked = sorted(concept.members, key=lambda m: (-len(notes[m].links), m))[:20]
+        pages = "\n".join(f"- {notes[m].title} ({titles.get(notes[m].project, notes[m].project)})"
+                          f": {notes[m].summary}" for m in ranked)
+        # A cached summary is untrusted on the way back in, exactly like a
+        # fresh one: a hand-edited synthesis.json cannot publish past the screen.
+        if entry and not isinstance(entry.get("text"), str):
+            entry = None
+        if entry:
+            problem = _summary_problem(entry["text"], pages)
+            if problem:
+                print(f"[screen] concept {concept.slug}: cached summary dropped ({problem})")
+                entry = None
         if ai is not None and spent < budget and (not entry or entry["members"] != print_key):
-            ranked = sorted(concept.members, key=lambda m: (-len(notes[m].links), m))[:20]
-            pages = "\n".join(f"- {notes[m].title} ({titles.get(notes[m].project, notes[m].project)})"
-                              f": {notes[m].summary}" for m in ranked)
             # The pages are untrusted upstream text: screen what goes into the
             # prompt and what comes back, as cards and the apex do (screen.py).
             blocked = screen.screen_text(pages)
@@ -208,8 +228,7 @@ def summarize_concepts(concepts: List[Concept], notes: Dict[str, Note],
             try:
                 text = ai.complete(CONCEPT_PROMPT.format(title=concept.title, pages=pages),
                                    max_tokens=400)
-                problem = (", ".join(screen.screen_text(text))
-                           or screen.completion_problem(text, pages))
+                problem = _summary_problem(text, pages)
                 if problem:
                     raise AIError(f"completion rejected by the screen: {problem}")
             except AIError as exc:
@@ -558,15 +577,26 @@ def generate(registry: Registry, ai: Optional[BaseProvider] = None,
              docs_dir: Path = DOCS_DIR, brain_dir: Optional[Path] = None,
              notes_dir: Path = NOTES_DIR, obsidian_dir: Optional[Path] = None,
              cache_path: Path = SYNTHESIS_PATH, log_path: Path = CHANGE_LOG_PATH,
-             manifest_path: Path = COLLECT_MANIFEST_PATH) -> Dict:
-    """Regenerate docs/brain/ from the corpus. Returns a summary."""
+             manifest_path: Path = COLLECT_MANIFEST_PATH,
+             store: Optional[PageStore] = None) -> Dict:
+    """
+    Regenerate docs/brain/ from the corpus. Returns a summary.
+
+    `store` is the build's page store over docs_dir: the brain refreshes it
+    once it has cleared docs/brain/, so the scan reads the vault without the
+    notes it is about to replace.
+    """
+    if store is not None:
+        docs_dir = store.root
     brain_dir = brain_dir or (BRAIN_DIR if docs_dir == DOCS_DIR else docs_dir / "brain")
     obsidian_dir = obsidian_dir or (OBSIDIAN_DIR if docs_dir == DOCS_DIR
                                     else docs_dir / ".obsidian")
     shutil.rmtree(brain_dir, ignore_errors=True)
     _copy_own_notes(notes_dir, brain_dir)
 
-    notes, _ = scan(docs_dir)
+    if store is not None:
+        store.refresh()
+    notes, _ = scan(docs_dir, store)
     unresolved: Dict[str, List[str]] = defaultdict(list)
     incoming: Counter = Counter()
     for note in notes.values():

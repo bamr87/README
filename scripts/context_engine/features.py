@@ -26,8 +26,6 @@ import re
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
-import yaml
-
 from .redact import redact
 
 SCHEMA = "fleet-features/v1"
@@ -73,6 +71,9 @@ def normalise(row: Dict) -> Optional[Dict]:
 
 def read_index(root: Path, tracked: Iterable[str]) -> Tuple[Optional[str], List[Dict], Optional[str]]:
     """(the index's path, its rows, an error) from one checkout; only a git-tracked index is read."""
+    # Here, not at the top: the MCP server searches the catalog without PyYAML (PRD NFR3).
+    import yaml
+
     tracked = set(tracked)
     for rel in FEATURE_FILES:
         if rel not in tracked:

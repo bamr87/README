@@ -1,5 +1,5 @@
 ---
-author: Quest Master IT-Journey Team
+author: IT-Journey Team
 categories:
 - Quests
 - Frontend

@@ -1,6 +1,6 @@
 ---
 attachments: ''
-author: Quest Master IT-Journey
+author: IT-Journey Team
 categories:
 - Quests
 - Monitoring & Observability
@@ -219,13 +219,13 @@ launchctl print gui/$(id -u)/com.you.ga-weekly-report | grep -i "state\|calendar
 
 It's tempting to run this as a hosted cron, but the script needs the **local service-account key file**. A cloud runner won't have `~/.config/gcloud/ga-reader.json`, so the job belongs on a machine that holds the key — a local launchd/cron job, or a CI runner with the key injected as a **secret** (never committed). Pick whichever matches where your key safely lives.
 
-## ✅ Validation
+## 🤝 Quest Completion Checklist
 
 - [ ] Running the script by hand writes a dated digest and opens an issue
 - [ ] `launchctl print` (or `crontab -l`) shows the job registered
 - [ ] The report contains production-only numbers
 
-## 🏆 Rewards
+## 🏆 Quest Rewards & Achievements
 
 - 🏆 **Automation Architect** — reporting now runs itself
 - ⏰ **Scheduler Sage** — launchd/cron hold no mysteries
@@ -233,3 +233,9 @@ It's tempting to run this as a hosted cron, but the script needs the **local ser
 ## 🎓 Path Complete
 
 You've connected Google Analytics to your agent, learned to query it, and automated the reporting. Loop back to **[[it-journey/pages/_quests/1010/README|the series hub]]** for more Monitoring & Observability quests — or read the full story in the post [The first thing analytics told me was that the analytics were wrong](https://lifehacker.dev/posts/2026/06/14/ai-assisted-analytics-seo-audit/).
+
+## 🕸️ Knowledge Graph
+
+*Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
+
+**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/1010/analytics-mcp-setup|Connect Google Analytics to Your AI Agent via MCP]] **Recommended:** [[it-journey/pages/_quests/1010/query-traffic-with-mcp|Query Your Traffic with the GA MCP Tools]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

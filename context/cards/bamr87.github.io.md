@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 8a9a957b812450c9
+source_fingerprint: cd2ab6ad73496bfa
 tags:
   - about
   - bash
@@ -41,7 +41,7 @@ tags:
 - has CLAUDE.md agent guidance
 - has AGENTS.md operating manual
 - keeps a changelog
-- ~143,760 words across 99 indexed documents
+- ~144,453 words across 99 indexed documents
 - code samples in: plaintext, powershell, html, python, bash, raw, shell, yaml
 
 ## Navigation

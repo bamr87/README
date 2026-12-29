@@ -17,7 +17,7 @@ title: Liquid
 # Liquid
 
 > [!abstract] Summary
-> 10 pages across 4 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
+> Liquid is the templating language powering the Jekyll-based sites across the fleet, enabling dynamic content generation through variables, filters, loops, and conditionals at build time. Projects like the Stats Dashboard and Contribution Calendar leverage Liquid alongside HTML and CSS to render data visualizations such as progress rings and heatmaps, while the Jekyll Quest Tracking system uses it for dynamic filtering and level-aware displays. Documentation from IT Journey, Zer0 Mistakes, and Zer0 CMS confirms that Liquid is the core mechanism for outputting content and executing logic, including the automatic generation of collapsible page tree sidebars from URL structures without manual navigation files.
 
 ## Across the fleet
 

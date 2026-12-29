@@ -16,7 +16,7 @@ title: Outbox
 > [!info] tooling: `bamr87/outbox`
 > Async competitive outbox harness for three agents: mailbox protocol, injected lag, confidence race and replay scorer.
 
-**23** pages collected from commit `33bbcd07005e` (2026-11-18).
+**23** pages collected from commit `d1535feda5bc` (2026-12-25).
 
 ## Most connected pages
 

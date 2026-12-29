@@ -16,12 +16,13 @@ title: Bash
 # Bash
 
 > [!abstract] Summary
-> 30 pages across 5 projects (IT Journey, Zer0 Mistakes, Personal Site, Zer0 CMS) cover this subject.
+> The Bash concept across the fleet primarily centers on the Bashcrawl terminal dungeon adventure, a comprehensive learning path that guides users from basic commands like ls and cd in the Entrance to advanced topics such as pipes, arithmetic, symbolic links, and environment variables through specific chambers like the Rift, Armoury, and Vault. This educational journey is supported by quick-reference cheatsheets for Bash, PowerShell, and Markdown, as well as deep technical resources including a complete GNU Bash reference and guides on scripting automation for projects like Zer0 CMS and the Zer0 Mistakes theme. Additional documentation covers practical applications such as building the Git Init shell script, extending the Bashcrawl dungeon itself, and troubleshooting network issues via scripts that interact with system overlays.
 
 ## Across the fleet
 
 ### [[brain/projects/it-journey|IT Journey]] (21)
 
+- [[it-journey/pages/_quests/0000/bashcrawl|Bashcrawl Quest: Terminal Adventure RPG]]
 - [[it-journey/pages/_quests/0000/bashcrawl/cellar|Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet]]
 - [[it-journey/pages/_quests/0000/bashcrawl/rift|Bashcrawl Rift: Pipes, Redirection, and the Final Boss]]
 - [[it-journey/pages/_notes/cheatsheets/index|Cheatsheets]]
@@ -32,8 +33,7 @@ title: Bash
 - [[it-journey/pages/_quests/0000/bashcrawl/scrap|Bashcrawl Scrap Heap: Symbolic Links and Portal Creation]]
 - [[it-journey/pages/_quests/0000/bashcrawl/vault|Bashcrawl Vault: Environment Variables and the Goblet Puzzle]]
 - [[it-journey/pages/_quests/0000/bashcrawl/workshop|Bashcrawl Workshop: File Management Fundamentals]]
-- [[it-journey/pages/_quests/0000/bashcrawl/agent-mode|Bashcrawl Agent Mode: AI Automation and Contribution]]
-- [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]]
+- [[it-journey/pages/_quests/1010/silent-network-04-the-silencing-script|The Silencing Script: Find What Stops the Network]]
 - and 9 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
@@ -64,5 +64,6 @@ title: Bash
 - [[brain/concepts/linux|Linux]] (4 shared pages)
 - [[brain/concepts/productivity|Productivity]] (4 shared pages)
 - [[brain/concepts/shortcuts|Shortcuts]] (4 shared pages)
+- [[brain/concepts/zsh|ZSH]] (4 shared pages)
 - [[brain/concepts/reference|Reference]] (3 shared pages)
 - [[brain/concepts/devops|Devops]] (2 shared pages)

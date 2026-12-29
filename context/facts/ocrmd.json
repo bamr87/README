@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 31,
-    "fingerprint": "0bb3b774bac39419",
+    "fingerprint": "e647abbd6c750dea",
     "path": "docs/ocrmd",
     "present": true,
-    "total_bytes": 311944
+    "total_bytes": 312444
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -81,7 +81,7 @@
     ],
     "indexed_documents": 31,
     "top_tags": [],
-    "total_words": 47707
+    "total_words": 47769
   },
   "schema_version": "1.0",
   "signals": {

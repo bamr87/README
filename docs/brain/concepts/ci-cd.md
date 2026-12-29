@@ -6,8 +6,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 41
-projects: 3
+pages: 42
+projects: 4
 tags:
 - brain/concept
 title: CI CD
@@ -18,24 +18,24 @@ title: CI CD
 # CI CD
 
 > [!abstract] Summary
-> 41 pages across 3 projects (IT Journey, Zer0 Mistakes, Zer0 CMS) cover this subject.
+> 42 pages across 4 projects (IT Journey, Zer0 Mistakes, Zer0 CMS, Fleet Hub) cover this subject.
 
 ## Across the fleet
 
 ### [[brain/projects/it-journey|IT Journey]] (23)
 
 - [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]]
-- [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 - [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]]
+- [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 - [[it-journey/pages/_quests/0111/agentic-codex-01-agents-in-the-sdlc|Initiation Rites: Agents in the SDLC]]
-- [[it-journey/pages/_quests/0001/docs-in-a-row|The Knowledge Vault: Building an Automated Documentation Hub]]
+- [[it-journey/pages/_quests/0011/prd-codex-mastery|The PRD Codex: Master Product Reality Distillation]]
 - [[it-journey/pages/_quests/0101/cicd-fundamentals|CI/CD Fundamentals: The Build-Test-Deploy Pipeline]]
 - [[it-journey/pages/_quests/0101/relic-raisers-04-the-gauntlet-of-trials|The Gauntlet of Trials: Pin the Relic Before You Touch It]]
-- [[it-journey/pages/_quests/0011/prd-codex-mastery|The PRD Codex: Master Product Reality Distillation]]
-- [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
-- [[it-journey/pages/_quests/1101/mlops|MLOps Engineering: CI/CD Pipelines for ML in Production]]
 - [[it-journey/pages/_quests/0100/self-operating-website-02-the-proving-grounds|The Proving Grounds: The Repo's First CI Gate]]
 - [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]]
+- [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
+- [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]]
+- [[it-journey/pages/_quests/1001/self-operating-website-04-the-sigils-of-trust|The Sigils of Trust: Auth, Secrets, and the Kill Switch]]
 - and 11 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (12)
@@ -62,13 +62,17 @@ title: CI CD
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/docker-publishing|Local Docker Publishing Pipeline]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/testing|Testing]]
 
+### [[brain/projects/bamr87|Fleet Hub]] (1)
+
+- [[bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one|Reviewing 485 GitHub Actions workflows before changing one]]
+
 ## Related concepts
 
 - [[brain/concepts/automation|Automation]] (23 shared pages)
-- [[brain/concepts/github-actions|Github Actions]] (12 shared pages)
+- [[brain/concepts/github-actions|Github Actions]] (13 shared pages)
 - [[brain/concepts/deployment|Deployment]] (6 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (5 shared pages)
+- [[brain/concepts/claude-code|Claude Code]] (4 shared pages)
 - [[brain/concepts/docker|Docker]] (4 shared pages)
-- [[brain/concepts/claude-code|Claude Code]] (3 shared pages)
 - [[brain/concepts/contributing|Contributing]] (3 shared pages)
 - [[brain/concepts/development|Development]] (3 shared pages)

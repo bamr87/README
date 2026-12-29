@@ -487,7 +487,7 @@ This chapter is the campaign hub for Domain 4. Each linked quest takes one craft
 - **[[it-journey/pages/_quests/1010/agentic-failure-root-cause-analysis|The Necromancer's Inquest: Agent Failure Root Cause Analysis]]** — read Actions logs and artifacts, classify failures with the taxonomy, and drive a real failure to its root cause with 5-Why.
 - **[[it-journey/pages/_quests/1011/agentic-behavior-tuning|Reforging the Agent's Mind: Tuning Behavior by Instruction]]** — baseline behaviour, iterate on `copilot-instructions.md`/`AGENTS.md`, and keep an instruction changelog that ties every change to a measured outcome.
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Operate one agent task through the full evaluate-and-tune loop on your own repository.
 
@@ -496,7 +496,7 @@ This chapter is the campaign hub for Domain 4. Each linked quest takes one craft
 - [ ] Take one real or simulated failure, classify it by taxonomy layer, and write a 5-Why RCA terminating at an *instruction/tool/environment* root cause
 - [ ] Ship the prevention, re-run your baseline tasks, and record the before/after in `docs/agent-instructions/CHANGELOG.md`
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 **🎖️ Badges**
 - 🔮 **Oracle of the Rubric** — you graded an agent run against machine-verifiable criteria, no human review required
@@ -522,7 +522,7 @@ graph LR
   class This current;
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 You can now grade an agent, diagnose its failures, and reforge its mind. The next domain raises the stakes from one agent to *many* — where evaluation must cover handoffs, conflicts, and stalled familiars.
 
@@ -530,7 +530,7 @@ You can now grade an agent, diagnose its failures, and reforge its mind. The nex
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1001/agentic-codex-03-memory-state-and-execution|Chapter III — Memory, State & Execution]]
 - 🏰 **Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GH-600 study guide (Microsoft Learn)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) — the official Domain 4 skills outline
 - [GitHub Copilot coding agent](https://docs.github.com/en/copilot/using-github-copilot/coding-agent) — the agent you are grading and tuning
@@ -546,4 +546,4 @@ You can now grade an agent, diagnose its failures, and reforge its mind. The nex
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Memory, State & Execution]] **Next:** [[Multi-Agent Coordination]] **Domain 4 quests:** [[The Oracle's Rubric: Agent Success Signals]] · [[The Necromancer's Inquest: Agent Failure Root Cause Analysis]] · [[Reforging the Agent's Mind: Tuning Behavior by Instruction]] **Reference:** [[Evaluating and Tuning Agents with GitHub Signals]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** [[Memory, State & Execution]] **Next:** [[Multi-Agent Coordination]] **Domain 4 quests:** [[The Oracle's Rubric: Agent Success Signals]] · [[The Necromancer's Inquest: Agent Failure Root Cause Analysis]] · [[Reforging the Agent's Mind: Tuning Behavior by Instruction]] **Reference:** [[Evaluating and Tuning Agents with GitHub Signals]] **Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1001/agentic-codex-03-memory-state-and-execution|Vaults of Recollection: Memory & State]] **Unlocks:** [[it-journey/pages/_quests/1011/agentic-codex-05-multi-agent-coordination|The Council of Many: Multi-Agent Coordination]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

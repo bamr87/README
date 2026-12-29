@@ -17,6 +17,7 @@ By participating in this project, you agree to abide by our [Code of Conduct](CO
 ### Reporting Bugs
 
 If you find a bug, please open an issue with:
+
 - A clear, descriptive title
 - Steps to reproduce the bug
 - Expected behavior vs actual behavior
@@ -26,6 +27,7 @@ If you find a bug, please open an issue with:
 ### Suggesting Features
 
 Feature suggestions are welcome! Please open an issue with:
+
 - A clear description of the feature
 - Use cases and examples
 - Potential implementation approach (if you have ideas)
@@ -34,22 +36,28 @@ Feature suggestions are welcome! Please open an issue with:
 
 1. **Fork the repository**
 2. **Create a feature branch** from `main`:
+
    ```bash
    git checkout -b feature/your-feature-name
    ```
+
 3. **Make your changes**
    - Follow the coding standards (see below)
    - Add tests for new features
    - Update documentation as needed
 4. **Commit your changes**:
+
    ```bash
    git commit -m "feat: add your feature description"
    ```
+
    Use [Conventional Commits](https://www.conventionalcommits.org/) format.
 5. **Push to your fork**:
+
    ```bash
    git push origin feature/your-feature-name
    ```
+
 6. **Open a Pull Request** with a clear description
 
 ## Development Setup
@@ -64,12 +72,14 @@ Feature suggestions are welcome! Please open an issue with:
 ### Initial Setup
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/your-username/aieo.git
    cd aieo
    ```
 
 2. **Run installation script**:
+
    ```bash
    ./scripts/install.sh  # Linux/macOS
    # OR
@@ -77,12 +87,14 @@ Feature suggestions are welcome! Please open an issue with:
    ```
 
 3. **Set up environment variables**:
+
    ```bash
    cp env.example .env
    # Edit .env and add your API keys
    ```
 
 4. **Start development servers**:
+
    ```bash
    # Backend
    cd backend
@@ -101,11 +113,14 @@ Feature suggestions are welcome! Please open an issue with:
 - Follow [PEP 8](https://pep8.org/) style guide
 - Use type hints
 - Maximum line length: 100 characters
-- Use `black` for formatting:
+- Use `ruff` for formatting:
+
   ```bash
-  black backend/
+  ruff format backend/
   ```
+
 - Use `ruff` for linting:
+
   ```bash
   ruff check backend/
   ```
@@ -116,6 +131,7 @@ Feature suggestions are welcome! Please open an issue with:
 - Use TypeScript for type safety
 - Use functional components with hooks
 - Format with Prettier:
+
   ```bash
   npm run format
   ```
@@ -133,6 +149,7 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) format:
 - `chore:` Maintenance tasks
 
 Examples:
+
 ```
 feat: add comparison table detection
 fix: resolve scoring engine edge case
@@ -201,4 +218,3 @@ aieo/
 - Review [ARCHITECTURE.md](docs/ARCHITECTURE.md) for system design
 
 Thank you for contributing! 🎉
-

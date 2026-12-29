@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 25
+pages: 31
 repo: bamr87/djangoerp
 tags:
 - brain/project
@@ -16,19 +16,19 @@ title: Django ERP
 > [!info] app: `bamr87/djangoerp`
 > Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning.
 
-**25** pages collected from commit `ab8e3c7c1568` (2026-12-07).
+**31** pages collected from commit `a7091603302d` (2026-12-15).
 
 ## Most connected pages
 
 - [[djangoerp/README|DjangoERP]]
-- [[djangoerp/AGENTS|djangoerp]]
 - [[djangoerp/PRD|PRD — djangoerp]]
-- [[djangoerp/docs/ARCHITECTURE|DjangoERP architecture]]
+- [[djangoerp/AGENTS|djangoerp]]
 - [[djangoerp/docs/adr/README|Architecture Decision Records]]
 - [[djangoerp/docs/constitution|djangoerp — Constitution]]
-- [[djangoerp/docs/README|djangoerp documentation]]
+- [[djangoerp/docs/plan/production-grade|Production grade: DjangoERP as the open ERP of the bashOS ecosystem]]
+- [[djangoerp/docs/ARCHITECTURE|DjangoERP architecture]]
 - [[djangoerp/docs/amendments/README|Amendments — djangoerp]]
+- [[djangoerp/SECURITY|Security Policy]]
+- [[djangoerp/docs/README|djangoerp documentation]]
+- [[djangoerp/docs/adr/0006-production-grade-erp-in-the-bashos-ecosystem|ADR 0006 — A production-grade ERP in the bashOS ecosystem, reached only through its public contract]]
 - [[djangoerp/docs/plan/billing-platform|Billing platform: invoicing, payments, subscriptions and the books]]
-- [[djangoerp/simulation/README|simulation — the agent simulation sandbox]]
-- [[djangoerp/docs/adr/0003-agent-simulation-sandbox|ADR 0003 — An agent simulation sandbox that drives the ERP through its services]]
-- [[djangoerp/docs/adr/0004-registry-driven-workspace-shell|ADR 0004 — One registry-driven workspace shell for every module]]

@@ -55,6 +55,7 @@ ai_models:
     deep: <id>        # planning, diagnosis and changes across many files
     standard: <id>    # the default: review, triage, content, the assistant
     fast: <id>        # mechanical edits and classification
+    decide: <id> # typed questions: a probability for each allowed answer, no text (docs/JEV.md)
 ```
 
 A class is not an alias. It resolves to an exact id from `allowed:`, and changing its line is the same gated change as changing the list (§ 12.3). Its name says what the work needs and never which vendor serves it. Two classes bound to one model are reported, because a place that names that model could belong to either.
@@ -92,11 +93,19 @@ runs:
     set: sha256:…               # the cases that ran: the file without its `model:` pin, and every set its `inputs_from:` names
     cost_usd: 1.2345
     cost_label: API-equivalent (estimate)
+    # how the run ran, each key only when the runner measured it (ADR 0027 L3, docs/EVALS.md#runners):
+    cost_source: local          # a run on a node's own model: $0 metered, never summed with an API figure
+    runner: <name> <version>    # how the model was asked
+    digest: sha256:…            # the manifest a node served for a local pin
+    turns: 31
+    tokens: {input: 120000, output: 4000}
+    secs: 412.5
+    energy_wh: 31.2             # with energy_source: what was measured, and what it leaves out
 ```
 
 The eval runner is its only writer: `python3 tools/evals.py run <role> --model <id> --record`. Never edit a row by hand. A dry run, a deterministic role and a run that stopped on an error (a spent usage window, a timeout, a refused credential) leave no row, and `--record` refuses `--dry-run` and `--cases`.
 
-The latest row for a role and a model decides how the set stands on that model:
+The latest row for a role and a model decides how the set stands on that model. A set can also be asked how it stands through one runner (`eval_state(..., runner=<name>)`): an executor on a node is held to the set passing on that model through that runner (constitution § 30.6 a), so a pass through one runner is not read as a pass through another.
 
 | State | Means |
 | --- | --- |
@@ -148,6 +157,7 @@ A pull request that changes a class line should carry the plan's output and the 
 | --- | --- |
 | `_data/fleet.yml` `ai_models:` | The allowlist, the classes, which agents each eval set covers, and the files that are tables |
 | `_data/eval_runs.yml` | The recorded model runs; written only by `tools/evals.py --record` |
+| [`catalog/models.yml`](https://github.com/bamr87/model-plane/blob/main/catalog/models.yml) in bamr87/model-plane (`projects/model-plane`) | The Hugging Face catalog a local pin comes from: open-weight models pinned by commit and digest, the runtime that serves each, the repos that use them; not the allowlist ([HUGGINGFACE.md](HUGGINGFACE.md)) |
 | `tools/fleetcore/aimodels.py` | The reader, `status_doc()` and `switch_plan()`; `python3 -m fleetcore.aimodels` is `tools/dash ai models`, `bindings` and `switch` |
 | `tools/evals.py` | The eval runner, and the writer of a recorded run |
 | `tools/test_fleetcore_aimodels.py` | Fixture tests with made-up providers and models, the committed settings, the recorded row, and the rule that the reader names no provider and no model |

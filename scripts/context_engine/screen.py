@@ -97,6 +97,55 @@ def completion_problem(text: str, source: str,
     return None
 
 
+# A number as prose writes it: digits, with or without thousands separators,
+# standing alone. Digits inside a name (bamr87, zer0, qwen3, v1.2) are part of
+# the name, not a claim about a quantity.
+NUMBER_RE = re.compile(r"(?<![\w.])\d[\d,]*(?!\w)")
+
+
+def fact_numbers(value) -> set:
+    """Every number a fact sheet (or any JSON value) carries, as digit strings.
+
+    Integers count as themselves and numbers inside strings as written, with
+    thousands separators dropped; a boolean is not a number."""
+    found = set()
+
+    def walk(node) -> None:
+        if isinstance(node, bool):
+            return
+        if isinstance(node, int):
+            found.add(str(node))
+        elif isinstance(node, float) and node.is_integer():
+            found.add(str(int(node)))
+        elif isinstance(node, str):
+            for raw in NUMBER_RE.findall(node):
+                found.add(raw.replace(",", ""))
+        elif isinstance(node, dict):
+            for child in node.values():
+                walk(child)
+        elif isinstance(node, list):
+            for child in node:
+                walk(child)
+
+    walk(value)
+    return found
+
+
+def unsupported_numbers(text: str, source) -> List[str]:
+    """Numbers in `text` that `source` (facts) does not carry, in order.
+
+    The FR16 faithfulness rule, shared by the eval (evaluate.py) and the build,
+    which drops a completion that breaks it: a model that rounds 58,342 words
+    to "over 58,000" states a number no fact supports."""
+    known = fact_numbers(source)
+    unsupported: List[str] = []
+    for raw in NUMBER_RE.findall(text):
+        number = raw.replace(",", "")
+        if number not in known and number not in unsupported:
+            unsupported.append(number)
+    return unsupported
+
+
 def one_paragraph(text: str) -> str:
     """A completion as the single line a card's `> essence` quote holds."""
     return " ".join(text.split())

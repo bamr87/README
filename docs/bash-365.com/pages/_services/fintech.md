@@ -17,7 +17,7 @@ keywords:
 - QAD Financial
 - Hyperion Financial Management
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/fintech/
 preview: /images/previews/finance-tech.jpg
 slug: finance-tech

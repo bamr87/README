@@ -35,3 +35,5 @@ title: article:answer-choice-elimination
 
 - [[brain/concepts/article-pacing-and-time-management|article:pacing-and-time-management]] (4 shared pages)
 - [[brain/concepts/article-lr-inference-family|article:lr-inference-family]] (2 shared pages)
+- [[brain/concepts/article-lr-parallel-family|article:lr-parallel-family]] (2 shared pages)
+- [[brain/concepts/article-rc-passage-types-and-mapping|article:rc-passage-types-and-mapping]] (2 shared pages)

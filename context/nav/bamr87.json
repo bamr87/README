@@ -5,18 +5,18 @@
   "title": "Fleet Hub",
   "corpus": "docs/bamr87",
   "counts": {
-    "pages": 329,
-    "sections": 47,
+    "pages": 378,
+    "sections": 52,
     "max_depth": 5,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "77535381aaac7175",
+  "fingerprint": "80029ae2309f3bd4",
   "tree": {
     "type": "section",
     "title": "Fleet Hub",
     "index": "bamr87/README.md",
-    "pages": 329,
+    "pages": 378,
     "children": [
       {
         "type": "page",
@@ -181,7 +181,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "bamr87/docs/README.md",
-        "pages": 242,
+        "pages": 278,
         "children": [
           {
             "type": "page",
@@ -384,6 +384,18 @@
           },
           {
             "type": "page",
+            "title": "fleet.yml field guide",
+            "path": "bamr87/docs/FLEET-CONFIG.md",
+            "rel": "docs/FLEET-CONFIG.md"
+          },
+          {
+            "type": "page",
+            "title": "Flow",
+            "path": "bamr87/docs/FLOW.md",
+            "rel": "docs/FLOW.md"
+          },
+          {
+            "type": "page",
             "title": "Forge as the Docker host",
             "path": "bamr87/docs/FORGE-HOST.md",
             "rel": "docs/FORGE-HOST.md"
@@ -516,6 +528,12 @@
           },
           {
             "type": "page",
+            "title": "Release notes: every pending release, change by change, reviewed by an\u2026",
+            "path": "bamr87/docs/RELEASE-NOTES.md",
+            "rel": "docs/RELEASE-NOTES.md"
+          },
+          {
+            "type": "page",
             "title": "Repo Evolution",
             "path": "bamr87/docs/EVOLUTION.md",
             "rel": "docs/EVOLUTION.md"
@@ -570,6 +588,12 @@
           },
           {
             "type": "page",
+            "title": "Standing rules and gotchas",
+            "path": "bamr87/docs/STANDING-RULES.md",
+            "rel": "docs/STANDING-RULES.md"
+          },
+          {
+            "type": "page",
             "title": "Stargazer: the open-source radar",
             "path": "bamr87/docs/STARGAZER.md",
             "rel": "docs/STARGAZER.md"
@@ -606,9 +630,27 @@
           },
           {
             "type": "page",
+            "title": "The Hugging Face model plane",
+            "path": "bamr87/docs/HUGGINGFACE.md",
+            "rel": "docs/HUGGINGFACE.md"
+          },
+          {
+            "type": "page",
             "title": "The local coding model",
             "path": "bamr87/docs/LOCAL-MODEL.md",
             "rel": "docs/LOCAL-MODEL.md"
+          },
+          {
+            "type": "page",
+            "title": "The loops and surfaces",
+            "path": "bamr87/docs/LOOPS.md",
+            "rel": "docs/LOOPS.md"
+          },
+          {
+            "type": "page",
+            "title": "The module build-out",
+            "path": "bamr87/docs/MODULE-BUILDOUT.md",
+            "rel": "docs/MODULE-BUILDOUT.md"
           },
           {
             "type": "page",
@@ -684,9 +726,21 @@
           },
           {
             "type": "page",
+            "title": "Workflow harmonization",
+            "path": "bamr87/docs/WORKFLOW-HARMONIZATION.md",
+            "rel": "docs/WORKFLOW-HARMONIZATION.md"
+          },
+          {
+            "type": "page",
             "title": "Workflow Optimization",
             "path": "bamr87/docs/WORKFLOW-OPTIMIZATION.md",
             "rel": "docs/WORKFLOW-OPTIMIZATION.md"
+          },
+          {
+            "type": "page",
+            "title": "XE runbook \u2014 deploy and apply the observation platform on the workload\u2026",
+            "path": "bamr87/docs/XE-RUNBOOK.md",
+            "rel": "docs/XE-RUNBOOK.md"
           },
           {
             "type": "section",
@@ -861,7 +915,7 @@
             "title": "Amendments \u2014 bamr87",
             "rel": "docs/amendments",
             "index": "bamr87/docs/amendments/README.md",
-            "pages": 51,
+            "pages": 55,
             "children": [
               {
                 "type": "page",
@@ -1148,6 +1202,30 @@
               },
               {
                 "type": "page",
+                "title": "0047 \u2014 Flow first: WIP limits, merge on green, a freeze, right-sized\u2026",
+                "path": "bamr87/docs/amendments/0047-flow-first.md",
+                "rel": "docs/amendments/0047-flow-first.md"
+              },
+              {
+                "type": "page",
+                "title": "0048 \u2014 The same lint, format and test checks in every repository",
+                "path": "bamr87/docs/amendments/0048-lint-everywhere.md",
+                "rel": "docs/amendments/0048-lint-everywhere.md"
+              },
+              {
+                "type": "page",
+                "title": "0049 \u2014 Build, align, and reuse: an OSS and fleet review before every\u2026",
+                "path": "bamr87/docs/amendments/0049-build-align-reuse.md",
+                "rel": "docs/amendments/0049-build-align-reuse.md"
+              },
+              {
+                "type": "page",
+                "title": "0050 \u2014 AI contributor attribution: a role profile, a signing key and a\u2026",
+                "path": "bamr87/docs/amendments/0050-ai-contributor-attribution.md",
+                "rel": "docs/amendments/0050-ai-contributor-attribution.md"
+              },
+              {
+                "type": "page",
                 "title": "NNNN \u2014 Title of the amendment",
                 "path": "bamr87/docs/amendments/0000-template.md",
                 "rel": "docs/amendments/0000-template.md"
@@ -1187,7 +1265,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "bamr87/docs/adr/README.md",
-            "pages": 30,
+            "pages": 37,
             "children": [
               {
                 "type": "page",
@@ -1360,6 +1438,48 @@
               },
               {
                 "type": "page",
+                "title": "ADR 0028 \u2014 The hub's VS Code extension: a fifth operator surface that\u2026",
+                "path": "bamr87/docs/adr/0028-hub-vscode-extension.md",
+                "rel": "docs/adr/0028-hub-vscode-extension.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0029 \u2014 xui, the terminal toolkit repository: the toolkit layers\u2026",
+                "path": "bamr87/docs/adr/0029-xui-terminal-toolkit.md",
+                "rel": "docs/adr/0029-xui-terminal-toolkit.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0031 \u2014 The console's app shell: five regions, one page registry\u2026",
+                "path": "bamr87/docs/adr/0031-console-app-shell.md",
+                "rel": "docs/adr/0031-console-app-shell.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0032 \u2014 Self-host PostHog on the local XE server as shared fleet\u2026",
+                "path": "bamr87/docs/adr/0032-posthog-self-hosted-on-xe.md",
+                "rel": "docs/adr/0032-posthog-self-hosted-on-xe.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0033 \u2014 The Hugging Face model plane on the x870e node: one catalog\u2026",
+                "path": "bamr87/docs/adr/0033-hugging-face-model-plane.md",
+                "rel": "docs/adr/0033-hugging-face-model-plane.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0034 \u2014 One backing plane per node: shared data and model services\u2026",
+                "path": "bamr87/docs/adr/0034-shared-backing-plane.md",
+                "rel": "docs/adr/0034-shared-backing-plane.md"
+              },
+              {
+                "type": "page",
+                "title": "ADR 0036 \u2014 jevv values each loop and directs every transaction by rule\u2026",
+                "path": "bamr87/docs/adr/0036-jevv-value-model.md",
+                "rel": "docs/adr/0036-jevv-value-model.md"
+              },
+              {
+                "type": "page",
                 "title": "ADR NNNN \u2014 Title in sentence case",
                 "path": "bamr87/docs/adr/0000-template.md",
                 "rel": "docs/adr/0000-template.md"
@@ -1441,6 +1561,94 @@
                 "title": "SCHEMA \u2014 changelog.d",
                 "path": "bamr87/docs/changelog.d/SCHEMA.md",
                 "rel": "docs/changelog.d/SCHEMA.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "docs/consolidation.d/ \u2014 one record per repository move",
+            "rel": "docs/consolidation.d",
+            "index": "bamr87/docs/consolidation.d/README.md",
+            "pages": 13,
+            "children": [
+              {
+                "type": "page",
+                "title": "docs/consolidation.d/ \u2014 one record per repository move",
+                "path": "bamr87/docs/consolidation.d/README.md",
+                "rel": "docs/consolidation.d/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "aieo and raising-eliza retired: the originals were deleted",
+                "path": "bamr87/docs/consolidation.d/2026-10-20-aieo-and-raising-eliza.md",
+                "rel": "docs/consolidation.d/2026-10-20-aieo-and-raising-eliza.md"
+              },
+              {
+                "type": "page",
+                "title": "edgar-pipeline retired, absorbed by fredgar-ai",
+                "path": "bamr87/docs/consolidation.d/2026-12-03-edgar-pipeline.md",
+                "rel": "docs/consolidation.d/2026-12-03-edgar-pipeline.md"
+              },
+              {
+                "type": "page",
+                "title": "fleet-observe absorbed by the hub and retired",
+                "path": "bamr87/docs/consolidation.d/2026-12-23-fleet-observe.md",
+                "rel": "docs/consolidation.d/2026-12-23-fleet-observe.md"
+              },
+              {
+                "type": "page",
+                "title": "irony-works and wargames retired",
+                "path": "bamr87/docs/consolidation.d/2026-10-20-irony-works-and-wargames.md",
+                "rel": "docs/consolidation.d/2026-10-20-irony-works-and-wargames.md"
+              },
+              {
+                "type": "page",
+                "title": "ryuoctl absorbs sensor-mesh",
+                "path": "bamr87/docs/consolidation.d/2026-12-03-ryuoctl-absorbs-sensor-mesh.md",
+                "rel": "docs/consolidation.d/2026-12-03-ryuoctl-absorbs-sensor-mesh.md"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 consolidation.d",
+                "path": "bamr87/docs/consolidation.d/SCHEMA.md",
+                "rel": "docs/consolidation.d/SCHEMA.md"
+              },
+              {
+                "type": "page",
+                "title": "schema-lang retired: the original was deleted",
+                "path": "bamr87/docs/consolidation.d/2026-12-23-schema-lang.md",
+                "rel": "docs/consolidation.d/2026-12-23-schema-lang.md"
+              },
+              {
+                "type": "page",
+                "title": "The archived checkouts of ai-seed and csv-vscoode retired",
+                "path": "bamr87/docs/consolidation.d/2026-10-20-ai-seed-and-csv-vscoode.md",
+                "rel": "docs/consolidation.d/2026-10-20-ai-seed-and-csv-vscoode.md"
+              },
+              {
+                "type": "page",
+                "title": "The first round: submodules added",
+                "path": "bamr87/docs/consolidation.d/2026-10-19-first-round-added.md",
+                "rel": "docs/consolidation.d/2026-10-19-first-round-added.md"
+              },
+              {
+                "type": "page",
+                "title": "The first round: submodules retired",
+                "path": "bamr87/docs/consolidation.d/2026-10-19-first-round-retired.md",
+                "rel": "docs/consolidation.d/2026-10-19-first-round-retired.md"
+              },
+              {
+                "type": "page",
+                "title": "wtd and chui retired",
+                "path": "bamr87/docs/consolidation.d/2026-10-20-wtd-and-chui.md",
+                "rel": "docs/consolidation.d/2026-10-20-wtd-and-chui.md"
+              },
+              {
+                "type": "page",
+                "title": "zer0-kernel retired, absorbed by amrchy",
+                "path": "bamr87/docs/consolidation.d/2026-12-03-zer0-kernel.md",
+                "rel": "docs/consolidation.d/2026-12-03-zer0-kernel.md"
               }
             ]
           },
@@ -1536,7 +1744,7 @@
             "type": "section",
             "title": "PRD",
             "rel": "docs/prd",
-            "pages": 18,
+            "pages": 21,
             "children": [
               {
                 "type": "page",
@@ -1555,6 +1763,12 @@
                 "title": "Plan \u2014 GitHub Actions as the agentic SDLC platform: typed decisions\u2026",
                 "path": "bamr87/docs/prd/AGENTIC-SDLC.md",
                 "rel": "docs/prd/AGENTIC-SDLC.md"
+              },
+              {
+                "type": "page",
+                "title": "Plan \u2014 JEVV: seven phases from scope to the first adopted loop",
+                "path": "bamr87/docs/prd/JEVV-PLAN.md",
+                "rel": "docs/prd/JEVV-PLAN.md"
               },
               {
                 "type": "page",
@@ -1618,6 +1832,12 @@
               },
               {
                 "type": "page",
+                "title": "PRD \u2014 JEVV: a financial evaluator for agent loops, with typed decisions\u2026",
+                "path": "bamr87/docs/prd/JEVV.md",
+                "rel": "docs/prd/JEVV.md"
+              },
+              {
+                "type": "page",
                 "title": "PRD \u2014 MCP server lifecycle",
                 "path": "bamr87/docs/prd/MCP-SERVERS.md",
                 "rel": "docs/prd/MCP-SERVERS.md"
@@ -1645,6 +1865,12 @@
                 "title": "SCHEMA \u2014 docs/prd",
                 "path": "bamr87/docs/prd/SCHEMA.md",
                 "rel": "docs/prd/SCHEMA.md"
+              },
+              {
+                "type": "page",
+                "title": "The Graph module \u2014 the module record",
+                "path": "bamr87/docs/prd/GRAPH-MODULE.md",
+                "rel": "docs/prd/GRAPH-MODULE.md"
               }
             ]
           },
@@ -1795,7 +2021,7 @@
         "title": "Infrastructure",
         "rel": "infra",
         "index": "bamr87/infra/README.md",
-        "pages": 14,
+        "pages": 16,
         "children": [
           {
             "type": "page",
@@ -1858,6 +2084,28 @@
                     "rel": "infra/azure/portal/SCHEMA.md"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "infra/cloudflared \u2014 the remote door to the fleet MCP server on a node",
+            "rel": "infra/cloudflared",
+            "index": "bamr87/infra/cloudflared/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "infra/cloudflared \u2014 the remote door to the fleet MCP server on a node",
+                "path": "bamr87/infra/cloudflared/README.md",
+                "rel": "infra/cloudflared/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 infra/cloudflared",
+                "path": "bamr87/infra/cloudflared/SCHEMA.md",
+                "rel": "infra/cloudflared/SCHEMA.md"
               }
             ]
           },
@@ -1932,7 +2180,7 @@
         "type": "section",
         "title": "Pages",
         "rel": "pages",
-        "pages": 9,
+        "pages": 10,
         "children": [
           {
             "type": "page",
@@ -1944,7 +2192,7 @@
             "type": "section",
             "title": "Posts",
             "rel": "pages/posts",
-            "pages": 4,
+            "pages": 5,
             "children": [
               {
                 "type": "page",
@@ -1957,6 +2205,12 @@
                 "title": "Giving Your AI Agents a Flight Recorder",
                 "path": "bamr87/pages/posts/2026-09-03-observability-for-ai-agents.md",
                 "rel": "pages/posts/2026-09-03-observability-for-ai-agents.md"
+              },
+              {
+                "type": "page",
+                "title": "Reviewing 485 GitHub Actions workflows before changing one",
+                "path": "bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one.md",
+                "rel": "pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one.md"
               },
               {
                 "type": "page",
@@ -2061,7 +2315,7 @@
         "title": "tools/",
         "rel": "tools",
         "index": "bamr87/tools/README.md",
-        "pages": 42,
+        "pages": 52,
         "children": [
           {
             "type": "page",
@@ -2241,6 +2495,28 @@
           },
           {
             "type": "section",
+            "title": "tools/apidocs \u2014 the Python API reference",
+            "rel": "tools/apidocs",
+            "index": "bamr87/tools/apidocs/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "tools/apidocs \u2014 the Python API reference",
+                "path": "bamr87/tools/apidocs/README.md",
+                "rel": "tools/apidocs/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/apidocs",
+                "path": "bamr87/tools/apidocs/SCHEMA.md",
+                "rel": "tools/apidocs/SCHEMA.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
             "title": "tools/fleetcore \u2014 one core, three surfaces",
             "rel": "tools/fleetcore",
             "index": "bamr87/tools/fleetcore/README.md",
@@ -2273,7 +2549,7 @@
             "title": "tools/jev/ \u2014 JEV",
             "rel": "tools/jev",
             "index": "bamr87/tools/jev/README.md",
-            "pages": 12,
+            "pages": 15,
             "children": [
               {
                 "type": "page",
@@ -2287,6 +2563,27 @@
                 "title": "SCHEMA \u2014 tools/jev",
                 "path": "bamr87/tools/jev/SCHEMA.md",
                 "rel": "tools/jev/SCHEMA.md"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/jev/decide",
+                "path": "bamr87/tools/jev/decide/SCHEMA.md",
+                "rel": "tools/jev/decide/SCHEMA.md",
+                "folder": "tools/jev/decide"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/jev/typed",
+                "path": "bamr87/tools/jev/typed/SCHEMA.md",
+                "rel": "tools/jev/typed/SCHEMA.md",
+                "folder": "tools/jev/typed"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/jev/value",
+                "path": "bamr87/tools/jev/value/SCHEMA.md",
+                "rel": "tools/jev/value/SCHEMA.md",
+                "folder": "tools/jev/value"
               },
               {
                 "type": "section",
@@ -2457,6 +2754,57 @@
                     "rel": "tools/weekly/briefs/grok-plan.md"
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "tools/xemeter \u2014 the hourly xe meter",
+            "rel": "tools/xe_meter",
+            "index": "bamr87/tools/xe_meter/README.md",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "tools/xemeter \u2014 the hourly xe meter",
+                "path": "bamr87/tools/xe_meter/README.md",
+                "rel": "tools/xe_meter/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/xemeter",
+                "path": "bamr87/tools/xe_meter/SCHEMA.md",
+                "rel": "tools/xe_meter/SCHEMA.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "twindash",
+            "rel": "tools/twindash",
+            "index": "bamr87/tools/twindash/README.md",
+            "pages": 3,
+            "children": [
+              {
+                "type": "page",
+                "title": "twindash",
+                "path": "bamr87/tools/twindash/README.md",
+                "rel": "tools/twindash/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "Documentation",
+                "path": "bamr87/tools/twindash/docs/monitoring-plan.md",
+                "rel": "tools/twindash/docs/monitoring-plan.md",
+                "folder": "tools/twindash/docs"
+              },
+              {
+                "type": "page",
+                "title": "SCHEMA \u2014 tools/twindash",
+                "path": "bamr87/tools/twindash/SCHEMA.md",
+                "rel": "tools/twindash/SCHEMA.md"
               }
             ]
           }

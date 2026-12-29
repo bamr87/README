@@ -7,7 +7,7 @@ status: active
 generated: true
 generated_by: context_engine 1.0.0
 enrichment: heuristic
-source_fingerprint: 5cff892acab775ec
+source_fingerprint: d8c091c3fcc328f6
 tags:
   - calibration
   - company-registry
@@ -33,7 +33,7 @@ tags:
 | Kind | app |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/fredgar-ai` - 40 docs |
+| Corpus | `docs/fredgar-ai` - 41 docs |
 | External | no |
 
 ## Signals
@@ -43,14 +43,14 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~40,790 words across 40 indexed documents
+- ~42,801 words across 41 indexed documents
 - code samples in: bash, plaintext, python, json, mermaid, sql
 
 ## Navigation
 
-40 published pages in 6 sections (max depth 3) — [browse the full map](../../docs/browse/fredgar-ai.md) · [tree as JSON](../nav/fredgar-ai.json)
+41 published pages in 6 sections (max depth 3) — [browse the full map](../../docs/browse/fredgar-ai.md) · [tree as JSON](../nav/fredgar-ai.json)
 
-- **Documentation** (28 pages)
+- **Documentation** (29 pages)
 
 ## Key documents
 

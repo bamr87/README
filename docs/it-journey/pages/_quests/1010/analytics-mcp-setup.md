@@ -1,6 +1,6 @@
 ---
 attachments: ''
-author: Quest Master IT-Journey
+author: IT-Journey Team
 categories:
 - Quests
 - Monitoring & Observability
@@ -177,7 +177,7 @@ claude mcp add google-analytics --scope user \
 
 Restart your agent so the new tools (`runReport`, `getPageViews`, `getActiveUsers`, `getEvents`, `getUserBehavior`) load.
 
-## ✅ Validation
+## 🤝 Quest Completion Checklist
 
 Ask your agent to run a 28-day report, or test the chain directly:
 
@@ -188,7 +188,7 @@ Ask your agent to run a 28-day report, or test the chain directly:
 
 A successful run returns active users, sessions, and page views for your property. 🎉
 
-## 🏆 Rewards
+## 🏆 Quest Rewards & Achievements
 
 - 🏆 **MCP Connector** — your agent can now query live analytics
 - 🔐 **Key Keeper** — credentials secured outside the repo
@@ -196,3 +196,9 @@ A successful run returns active users, sessions, and page views for your propert
 ## ➡️ Next Quest
 
 Your agent can see the traffic — now learn to ask it the right questions. Continue to **[[it-journey/pages/_quests/1010/query-traffic-with-mcp|Query Your Traffic with the GA MCP Tools]]**.
+
+## 🕸️ Knowledge Graph
+
+*Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
+
+**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Unlocks:** [[it-journey/pages/_quests/1010/query-traffic-with-mcp|Query Your Traffic with the GA MCP Tools]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

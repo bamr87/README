@@ -17,7 +17,7 @@ title: Github Pages
 # Github Pages
 
 > [!abstract] Summary
-> 41 pages across 4 projects (Zer0 Mistakes, Zer0 CMS, IT Journey, Personal Site) cover this subject.
+> GitHub Pages serves as the primary static hosting target for the fleet's Jekyll-based projects, specifically Zer0 Mistakes and Zer0 CMS, enabling free publication of sites without requiring a dedicated server. The deployment workflow relies on GitHub Actions to automatically build and publish content authored in Obsidian or generated via AI tools directly to the repository's Pages domain, often utilizing a fork-and-deploy strategy or a remote-theme starter for rapid setup. To ensure security and offline capability, the projects vendored assets like Bootstrap 5.3.3 and icons directly into the codebase, while the overall architecture integrates CI/CD pipelines with AI agents for content generation and preview management.
 
 ## Across the fleet
 
@@ -55,10 +55,10 @@ title: Github Pages
 ### [[brain/projects/it-journey|IT Journey]] (5)
 
 - [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
+- [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
 - [[it-journey/pages/_quests/0001/github-pages-portal|The GitHub Pages Portal: Forging Your Digital Realm]]
 - [[it-journey/pages/_quests/0001/it-journey-stack-analysis|Stack Attack Analysis: IT-Journey]]
 - [[it-journey/pages/_quests/0001/personal-site|Build a Personal Website with GitHub Pages]]
-- [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 

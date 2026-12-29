@@ -17,7 +17,7 @@ title: Github
 # Github
 
 > [!abstract] Summary
-> 17 pages across 5 projects (Zer0 Mistakes, IT Journey, Zer0 CMS, BASH Consulting) cover this subject.
+> Across the fleet, GitHub serves as the foundational platform for the IT Journey project, where beginners learn to fork repositories, master Git workflows, and file platform bugs upstream while maintaining clean commit hygiene. The Zer0 Mistakes and Zer0 CMS projects leverage GitHub for deploying customized themes to GitHub Pages and integrating AI assistants like Claude and Copilot to enhance development productivity through structured tooling. Additionally, the Gitorio project utilizes GitHub as the underlying Git system for drafting documentation, while the IT Journey home page acts as a centralized dashboard syncing live repository activity and goals.
 
 ## Across the fleet
 
@@ -35,9 +35,9 @@ title: Github
 
 - [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]]
 - [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]]
+- [[it-journey/pages/_quests/0010/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 - [[it-journey/pages/_quests/0100/sourcery-code-methods|Quest: Mastering the Ancient Arts of Source Control Sorcery]]
-- [[it-journey/pages/_quests/tools/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 - [[it-journey/pages/home|IT-Journey — Home]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)

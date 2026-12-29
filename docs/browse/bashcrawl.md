@@ -11,11 +11,11 @@ nav_exclude: true
 
 Every published page in [`docs/bashcrawl/`](../bashcrawl/) as it appears in the sidebar: **86 pages** across **16 sections** (max depth 3).
 
+- [Bashcrawl (README)](../bashcrawl/README.md)
 - **Repository & tooling** <small>(2)</small>
   - **[Bashcrawl Help System](../bashcrawl/src/help/README.md)** <small>(2)</small>
     - [Bashcrawl Help System](../bashcrawl/src/help/README.md)
     - [🎯 Bashcrawl Help System Quick Reference](../bashcrawl/src/help/HELP_REFERENCE.md)
-- [Bashcrawl (README)](../bashcrawl/README.md)
 - [bashcrawl (AGENTS)](../bashcrawl/AGENTS.md)
 - [bashcrawl (CLAUDE)](../bashcrawl/CLAUDE.md)
 - [bashcrawl tools](../bashcrawl/tools/README.md)

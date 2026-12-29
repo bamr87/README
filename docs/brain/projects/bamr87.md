@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 329
+pages: 378
 repo: bamr87/bamr87
 tags:
 - brain/project
@@ -16,38 +16,39 @@ title: Fleet Hub
 > [!info] hub: `bamr87/bamr87`
 > Amr's profile README and fleet control-plane monorepo: ~40 project submodules, shared standards, CI and dashboards.
 
-**329** pages collected from commit `ae88c539ec40` (2026-12-14).
+**378** pages collected from commit `6a7269f10411` (2026-12-26).
 
 ## Most connected pages
 
 - [[bamr87/docs/amendments/README|Amendments — bamr87]]
-- [[bamr87/docs/SDLC|SDLC]]
-- [[bamr87/AGENTS|bamr87]]
-- [[bamr87/docs/adr/README|Architecture Decision Records]]
-- [[bamr87/tools/README|tools/]]
-- [[bamr87/tools/console/README|Harness Console]]
-- [[bamr87/docs/agentic-patterns/README|Agentic design patterns in the fleet]]
 - [[bamr87/docs/constitution|bamr87 — Constitution]]
-- [[bamr87/PRD|PRD — bamr87 (dash)]]
+- [[bamr87/docs/SDLC|SDLC]]
+- [[bamr87/docs/LOOPS|The loops and surfaces]]
+- [[bamr87/docs/adr/README|Architecture Decision Records]]
+- [[bamr87/tools/console/README|Harness Console]]
+- [[bamr87/tools/README|tools/]]
+- [[bamr87/docs/agentic-patterns/README|Agentic design patterns in the fleet]]
 - [[bamr87/docs/JEV|JEV — the agent logic engine]]
+- [[bamr87/PRD|PRD — bamr87 (dash)]]
 - [[bamr87/docs/adr/0027-freehand-in-the-harness|ADR 0027 — FreeHand on the local model: every agent run moves to the x870e node, a class of work leaves Claude when its eval set passes locally, and the rules that assumed a Claude login are revised]]
-- [[bamr87/docs/AI-INTEGRATION|AI Integration — surfaces, auth, and the loops]]
+- [[bamr87/tools/console/docs/mcp-layer|Harness Console MCP layer]]
 
 ## Concepts
 
-- [[brain/concepts/claude-code|Claude Code]] (3)
+- [[brain/concepts/claude-code|Claude Code]] (4)
+- [[brain/concepts/code-review|Code Review]] (2)
+- [[brain/concepts/github-actions|Github Actions]] (2)
 - [[brain/concepts/governance|Governance]] (2)
-- [[brain/concepts/code-review|Code Review]] (1)
-- [[brain/concepts/github-actions|Github Actions]] (1)
+- [[brain/concepts/ci-cd|CI CD]] (1)
 - [[brain/concepts/jekyll|Jekyll]] (1)
 - [[brain/concepts/observability|Observability]] (1)
 - [[brain/concepts/security|Security]] (1)
 
 ## Shares concepts with
 
-- [[brain/projects/it-journey|IT Journey]] (7)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (6)
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (6)
+- [[brain/projects/it-journey|IT Journey]] (8)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (7)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (7)
 - [[brain/projects/bash-365.com|BASH Consulting]] (4)
 - [[brain/projects/lifehacker.dev|Lifehacker]] (4)
 - [[brain/projects/bamr87.github.io|Personal Site]] (2)

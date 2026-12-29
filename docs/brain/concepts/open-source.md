@@ -16,7 +16,7 @@ title: Open Source
 # Open Source
 
 > [!abstract] Summary
-> 16 pages across 7 projects (IT Journey, Zer0 Mistakes, Personal Site, BASH Consulting) cover this subject.
+> Open source serves as the foundational philosophy for the IT-Journey platform, which provides free, gamified education on building AI-powered CMS systems, gaming rigs, and agent appliances while adhering to seven guiding principles. Projects like the Zer0 CMS and bashOS leverage this approach to promote transparency, ethical engineering, and reproducible architectures, whereas the BASH Consulting path emphasizes qualifying as a partner through actual open-source contributions rather than claims. The fleet also highlights the broader impact of this model by referencing the crowdsourced success of Wikipedia and detailing specific workflows for maintaining licenses, triaging issues, and contributing code to the community.
 
 ## Across the fleet
 
@@ -62,5 +62,6 @@ title: Open Source
 - [[brain/concepts/about|About]] (4 shared pages)
 - [[brain/concepts/ethics|Ethics]] (3 shared pages)
 - [[brain/concepts/fintech|Fintech]] (3 shared pages)
+- [[brain/concepts/satire|Satire]] (3 shared pages)
 - [[brain/concepts/architecture|Architecture]] (2 shared pages)
 - [[brain/concepts/collaboration|Collaboration]] (2 shared pages)
