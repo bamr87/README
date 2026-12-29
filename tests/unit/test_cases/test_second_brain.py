@@ -959,6 +959,61 @@ class TestPagesThatShowedNothing(unittest.TestCase):
 
 
 @unittest.skipIf(HOOK is None, "mkdocs is not installed")
+class TestHomeNav(unittest.TestCase):
+    """Home is one page, so the theme's sidebar beside it had nothing to list."""
+
+    @staticmethod
+    def nav(tree):
+        from mkdocs.config.defaults import MkDocsConfig
+        from mkdocs.structure.files import File, Files
+        from mkdocs.structure.nav import get_navigation
+        paths = []
+
+        def walk(node):
+            for child in node if isinstance(node, list) else node.values():
+                walk(child) if isinstance(child, (dict, list)) else paths.append(child)
+        walk(tree)
+        config = MkDocsConfig()
+        config.load_dict({"site_name": "t", "nav": tree})
+        config.validate()
+        return get_navigation(Files([File(p, "docs", "site", True) for p in paths]), config)
+
+    def setUp(self):
+        self.before = self.nav([
+            {"Home": "index.md"},
+            {"Second Brain": [{"Second Brain": "brain/index.md"}, {"Graph": "brain/graph.md"},
+                              {"Concepts": [{"About": "brain/concepts/about.md"}]}]},
+            {"One": [{"README": "one/README.md"}, {"Docs": [{"A": "one/docs/a.md"}]}]},
+            {"Fleet": [{"Two": [{"Notes": [{"N": "two/n.md"}]}, {"README": "two/README.md"}]},
+                       {"Three": [{"Guide": [{"G": "three/g.md"}]}]}]},
+            {"Browse": [{"Content map": "browse/index.md"}, {"One": "browse/one.md"}]}])
+        self.after = HOOK.home_nav(self.before, ["one", "two", "three"])
+
+    def test_the_sidebar_lists_every_tab(self):
+        home = self.after.items[0]
+        self.assertTrue(home.active)
+        self.assertIs(home.children[0], self.before.homepage)
+        listed = {g.title: [(c.title, c.url) for c in g.children] for g in home.children[1:]}
+        self.assertEqual(listed, {
+            "Second Brain": [("Second Brain", "brain/"), ("Graph", "brain/graph/")],
+            "Projects": [("One", "one/")],
+            # A project opens on its own page, or on its first when it has none.
+            "Fleet": [("Two", "two/"), ("Three", "three/g/")],
+            "Browse": [("Content map", "browse/")]})
+
+    def test_the_tabs_and_other_pages_keep_theirs(self):
+        self.assertEqual([i.title for i in self.after.items], [i.title for i in self.before.items])
+        self.assertIs(self.after.homepage, self.before.homepage)
+        for old, new in zip(self.before.items[1:], self.after.items[1:]):
+            self.assertIs(old, new)
+        self.assertIsNone(self.before.homepage.parent)
+        HOOK.state["navs"] = [("one", {})]
+        context = {"nav": self.before}
+        other = next(p for p in self.before.pages if not p.is_homepage)
+        self.assertIs(HOOK.on_page_context(context, other, None, self.before)["nav"], self.before)
+
+
+@unittest.skipIf(HOOK is None, "mkdocs is not installed")
 class TestSiteHook(unittest.TestCase):
     def setUp(self):
         self.r = resolver({"p/a.md": "---\ntitle: A\n---\n", "q/deep/b.md": "---\ntitle: B\n---\n"})

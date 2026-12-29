@@ -13,7 +13,7 @@ This repo (`bamr87/README`) builds a standalone [MkDocs Material](https://squidf
 | [`mkdocs.yml`](mkdocs.yml) | Site config — theme, extensions, `docs_dir: docs`, `site_url`; pulls the nav in with `INHERIT: ./nav.yml` |
 | [`nav.yml`](nav.yml) | **Generated** — the `nav` tree and the `exclude_docs` rules, rendered by the context engine's navigator |
 | [`overrides/`](overrides/) | Hand-written theme overrides wired by `theme.custom_dir`: `main.html` (SEO and Open Graph meta, skip link, the development-only page bridge), `404.html`, `assets/fleet-tokens.css` (design tokens, registered under `extra_css`) |
-| [`brain_site/hook.py`](brain_site/hook.py) | MkDocs hook: resolves `[[wikilinks]]`, callouts and Jekyll's Liquid links (`{{ '/path/' \| relative_url }}`), says so on a page that moved (`redirect_to`) or that its own site fills from a layout, publishes a `README.md` at `…/README/` when another page holds its address, adds backlinks, draws the Atlas and the project emblems, and publishes the graph and the browser assets in [`brain_site/assets/`](brain_site/assets/) (the views in `brain.js`, the graph's arithmetic in `graph-logic.js`, the workspace in `workspace.js`) |
+| [`brain_site/hook.py`](brain_site/hook.py) | MkDocs hook: resolves `[[wikilinks]]`, callouts and Jekyll's Liquid links (`{{ '/path/' \| relative_url }}`), says so on a page that moved (`redirect_to`) or that its own site fills from a layout, publishes a `README.md` at `…/README/` when another page holds its address, lists the projects beside the home page, adds backlinks, draws the Atlas and the project emblems, and publishes the graph and the browser assets in [`brain_site/assets/`](brain_site/assets/) (the views in `brain.js`, the graph's arithmetic in `graph-logic.js`, the workspace in `workspace.js`) |
 | [`brain_site/views.py`](brain_site/views.py) | Build-time pictures: repository colours, the constellation layout the graph opens on, and the Atlas SVG (no MkDocs import, unit-tested) |
 | [`brain_site/VENDOR.md`](brain_site/VENDOR.md) | How `assets/graph-engine.bundle.js` (sigma and graphology) is built and updated |
 | [`requirements-docs.txt`](requirements-docs.txt) | Site build deps (`mkdocs`, `mkdocs-material`, `pymdown-extensions`); the hook also needs `requirements.txt` |
@@ -114,7 +114,7 @@ Deployment is automated by [`.github/workflows/deploy-pages.yaml`](.github/workf
 
 - **Material theme** with light/dark palette toggle.
 - **Search** across all aggregated docs (client-side).
-- **Navigation:** tabs (one per corpus), sections, `navigation.indexes` (a folder's `README.md`/`index.md` acts as the section landing page — the navigator emits it as the section's first child), `navigation.prune` (only the active branch is rendered, which is what keeps a 3,100-page nav fast), back-to-top.
+- **Navigation:** tabs (one per corpus), sections, `navigation.indexes` (a folder's `README.md`/`index.md` acts as the section landing page — the navigator emits it as the section's first child, ahead of the registry's groups, because a tab opens its section's first entry), `navigation.prune` (only the active branch is rendered, which is what keeps a 3,100-page nav fast), back-to-top. The home page belongs to no tab's section, so `home_nav` in `brain_site/hook.py` gives its sidebar the tabs themselves: the second brain's pages, then every project under its tab.
 - **Markdown extensions:** admonitions, footnotes, `pymdownx.superfences` (incl. Mermaid), tabbed content, task lists, syntax highlighting with copy button, emoji.
 
 ## Authoring conventions

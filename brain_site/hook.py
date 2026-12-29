@@ -5,8 +5,8 @@ docs/ stays a plain Obsidian vault; this hook makes the published site read it
 the same way. It reads the graph the engine wrote (context/vault/graph.json) and
 resolves links with the engine's Resolver, so the site cannot disagree with the
 vault. It converts [[wikilinks]], callouts and Jekyll's Liquid links, says so on
-a page that moved or has no text of its own, gives every page an address, adds a
-backlinks panel to each, and publishes the graph and the browser assets: the views in brain.js
+a page that moved or has no text of its own, gives every page an address, lists
+the projects beside the home page, adds a backlinks panel to each page, and publishes the graph and the browser assets: the views in brain.js
 and the workspace in workspace.js, which reads the same graph and the pages
 this hook renders.
 """
@@ -20,12 +20,13 @@ from pathlib import Path
 from typing import Dict, Iterable, List, Optional
 
 from mkdocs.structure.files import File, InclusionLevel
+from mkdocs.structure.nav import Link, Navigation, Section
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from brain_site import views  # noqa: E402
-from scripts.context_engine.config import GRAPH_PATH, NAV_DIR, NAV_FLEET_PATH  # noqa: E402
+from scripts.context_engine.config import BROWSE_DIR, GRAPH_PATH, NAV_DIR, NAV_FLEET_PATH  # noqa: E402
 from scripts.context_engine.registry import Registry, load_registry  # noqa: E402
 from scripts.context_engine.vault import (  # noqa: E402
     LIQUID, MD_LINK, Resolver, WIKILINK, looks_like_link, map_prose, notes_from_graph, parse_wikilink,
@@ -346,6 +347,57 @@ def _illustrate(content: str, page) -> str:
                       "Select one to open it.</figcaption></figure>")
             return content.replace("</h1>", "</h1>" + figure, 1)
     return content
+
+
+def _landing(item):
+    """The page a nav entry opens: itself, its section's own page, or the first page under it."""
+    if item.is_page:
+        return item
+    children = item.children or []
+    return (next((c for c in children if c.is_page and c.is_index), None)
+            or next((page for page in map(_landing, children) if page), None))
+
+
+def home_nav(nav: Navigation, projects: Iterable[str]) -> Navigation:
+    """The nav as the home page shows it: Home becomes a section that lists every tab.
+
+    The theme's sidebar holds the current tab's section, and Home is one page, so
+    the sidebar beside it was empty. A tab that is one project joins "Projects";
+    any other is a group of links to what it holds. The tabs stay as they are.
+    """
+    projects, groups, single = set(projects), [], Section("Projects", [])
+    for tab in nav.items:
+        if not tab.is_section:
+            continue
+        landing = _landing(tab)
+        if landing is None:
+            continue
+        own = landing if landing in tab.children else None
+        corpora = {_landing(c).file.src_uri.split("/")[0] for c in tab.children if _landing(c)}
+        if len(corpora) == 1 and corpora <= projects:
+            if not single.children:
+                groups.append(single)
+            single.children.append(Link(tab.title, landing.url))
+            continue
+        children = tab.children
+        if corpora == {BROWSE_DIR.name} and own:
+            children = [own]                    # it repeats every project; its first page lists them
+        links = []
+        for child in children:
+            page = _landing(child)
+            # A folder without a page of its own is listed on the tab's page, when there is one.
+            if page and (child.is_page or page.is_index or not own):
+                links.append(Link(child.title, page.url))
+        groups.append(Section(tab.title, links))
+    home = Section(nav.homepage.title, [nav.homepage, *groups])
+    home.active = True
+    return Navigation([home if item is nav.homepage else item for item in nav.items], nav.pages)
+
+
+def on_page_context(context, page, config, nav):
+    if page.is_homepage and page in nav.items:
+        context["nav"] = home_nav(nav, (name for name, _ in state["navs"]))
+    return context
 
 
 def on_page_content(content, page, config, files):
