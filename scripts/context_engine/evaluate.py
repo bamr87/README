@@ -3,7 +3,8 @@ Eval harness for the context pyramid.
 
 Three scores, kept apart so a failure names its layer:
 
-  retrieval     a gold question's expected page is in the top search hits
+  retrieval     a gold question's expected page is in the top search hits: of
+                the cards, or for `scope: corpus` of its project's sections
   faithfulness  a card states only numbers, paths and identity the facts carry
   agent         a recorded answer, or one a completer just produced, is
                 attributed from the tool trace: the dataset supplied the page,
@@ -40,6 +41,7 @@ QUESTIONS_PATH = ROOT / "evals" / "questions.yml"
 PATH_RE = re.compile(r"(?:docs|context)/[A-Za-z0-9._/-]+\.md")
 LINK_RE = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 QUERY_HEADING = "## Query this context"
+QUESTION_SCOPES = ("cards", "corpus")
 
 AGENT_SYSTEM = (
     "You answer one question about a bamr87 repository. Cite only page paths "
@@ -113,12 +115,16 @@ def load_questions(path: Path = QUESTIONS_PATH) -> Dict:
         if not qid or not project or not question or not expected:
             raise ValueError(
                 f"{path}: each question needs id, project, question and expected_paths")
+        scope = str(row.get("scope") or "cards")
+        if scope not in QUESTION_SCOPES:
+            raise ValueError(f"{path}: {qid}: scope must be one of {', '.join(QUESTION_SCOPES)}")
         if qid in seen:
             raise ValueError(f"{path}: duplicate question id {qid}")
         seen.add(qid)
         questions.append({
             "id": qid,
             "project": project,
+            "scope": scope,
             "question": question,
             "expected_paths": expected,
         })
@@ -147,10 +153,22 @@ def retrieval_rank(question: Dict, results: Sequence[Dict], k: int) -> Optional[
     return None
 
 
-def score_retrieval(questions: Sequence[Dict], index: Dict, k: int) -> Dict:
+def _search(question: Dict, index: Dict, sections_path: Optional[Path], k: int) -> List[Dict]:
+    """
+    The hits for one question, as a client gets them: cards from the whole
+    fleet, or for `scope: corpus` the sections of the question's project.
+    """
+    if question.get("scope") == "corpus":
+        return section_index.search(question["question"], sections_path,
+                                    project=question["project"], limit=k)
+    return search(_terms(question["question"]), index=index, limit=k)
+
+
+def score_retrieval(questions: Sequence[Dict], index: Dict, k: int,
+                    sections_path: Optional[Path] = None) -> Dict:
     rows = []
     for question in questions:
-        results = search(_terms(question["question"]), index=index, limit=k)
+        results = _search(question, index, sections_path, k)
         rank = retrieval_rank(question, results, k)
         rows.append({"id": question["id"], "rank": rank, "hit": rank is not None})
     hits = sum(1 for row in rows if row["hit"])
@@ -321,22 +339,24 @@ def score_trace(question: Dict, trace: Dict) -> Dict:
 
 
 def context_for(question: Dict, results: Sequence[Dict], k: int) -> List[str]:
-    """Key documents from hits on this project, in rank order."""
+    """Key documents and pages from hits on this project, in rank order."""
     paths: List[str] = []
     for hit in results[:k]:
         if hit.get("project") != question["project"]:
             continue
-        for path in hit.get("key_docs") or []:
+        page = [hit["path"]] if hit.get("type") == "section" else []
+        for path in [*page, *(hit.get("key_docs") or [])]:
             if path not in paths:
                 paths.append(path)
     return paths
 
 
-def score_agent(questions: Sequence[Dict], index: Dict, completer, k: int) -> Dict:
+def score_agent(questions: Sequence[Dict], index: Dict, completer, k: int,
+                sections_path: Optional[Path] = None) -> Dict:
     """Both arms of each question. ``context_helped`` is the paired delta."""
     rows = []
     for question in questions:
-        results = search(_terms(question["question"]), index=index, limit=k)
+        results = _search(question, index, sections_path, k)
         given = context_for(question, results, k)
         with_trace = {
             "arm": "with_context",
@@ -479,22 +499,30 @@ def run_eval(questions_path: Optional[Path] = None,
     spec = load_questions(questions_path or QUESTIONS_PATH)
     k = spec["gate"]["recall_at"]
     index = index if index is not None else load_index()
-    retrieval = score_retrieval(spec["questions"], index, k)
+    path, source = eval_section_index() if sections else (None, "turned off")
+    # Without a section index the corpus questions cannot be asked: the report
+    # names them, and the cards alone are gated.
+    asked = [q for q in spec["questions"] if q["scope"] == "cards" or path is not None]
+    skipped = [q["id"] for q in spec["questions"] if q not in asked]
+    retrieval = score_retrieval(asked, index, k, path)
+    if skipped:
+        retrieval["not_scored"] = skipped
     faithful = score_faithfulness()
     report: Dict = {
         "retrieval": retrieval,
         "faithfulness": faithful,
     }
     if sections:
-        path, source = eval_section_index()
-        report["sections"] = ({**score_sections(spec["questions"], path, k), "index": source,
+        card_questions = [q for q in asked if q["scope"] == "cards"]
+        report["sections"] = ({**score_sections(card_questions, path, k), "index": source,
                                "gated": False}
-                              if path is not None else {"index": source, "gated": False})
+                              if path is not None and card_questions
+                              else {"index": source, "gated": False})
     passed = (retrieval["recall"] + 1e-9 >= spec["gate"]["min_recall"]
               and faithful["unsupported"] == 0)
     completer = _completer(agent)
     if completer is not None:
-        agent_score = score_agent(spec["questions"], index, completer, k)
+        agent_score = score_agent(asked, index, completer, k, path)
         gated = agent == "cite-context" or strict_agent
         agent_score["gated"] = gated
         report["agent"] = agent_score
@@ -519,6 +547,8 @@ def render(report: Dict) -> str:
     for row in retrieval["rows"]:
         rank = str(row["rank"]) if row["rank"] else "miss"
         lines.append(f"  {row['id']}: rank {rank}")
+    for qid in retrieval.get("not_scored", []):
+        lines.append(f"  {qid}: not scored, no section index")
     found = report.get("sections")
     if found and "rows" in found:
         n, k = found["questions"], found["k"]

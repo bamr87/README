@@ -186,6 +186,29 @@ class TestSectionScores(unittest.TestCase):
                          (0, 1, 1))
         self.assertEqual(scored["mrr"], 0.5)
 
+    def test_a_corpus_question_is_asked_of_its_projects_sections(self):
+        from scripts.context_engine.chunk import Section
+        from scripts.context_engine.registry import ChunkRules
+        from scripts.context_engine import sections
+
+        def section(project):
+            return Section(path=f"{project}/docs/ledger.md", anchor="", ordinal=0, project=project,
+                           title="t", heading="t", breadcrumb=("p", "t"), doc_type="page",
+                           tier="authored", commit=None, text="double-entry accounting")
+
+        page = "docs/djangoerp/docs/ledger.md"
+        question = {**_question(), "scope": "corpus", "expected_paths": [page]}
+        empty = {"documents": [], "terms": {}}
+        with tempfile.TemporaryDirectory() as tmp:
+            db = Path(tmp) / "k.db"
+            sections.build([section("a-rival"), section("djangoerp")], ChunkRules(), db)
+            scored = score_retrieval([question], empty, 1, db)
+            missed = score_retrieval([{**question, "expected_paths": ["docs/djangoerp/x.md"]}],
+                                     empty, 1, db)
+            agent = score_agent([question], empty, CiteContext(), 1, db)
+        self.assertEqual((scored["rows"][0]["rank"], missed["recall"]), (1, 0.0))
+        self.assertEqual(agent["rows"][0]["with"], "retrieval_hit")
+
 
 class TestGate(unittest.TestCase):
     def test_committed_pyramid_meets_the_gate(self):
@@ -198,8 +221,28 @@ class TestGate(unittest.TestCase):
             # Reported, never gated (ADR 0005 P2): the numbers are on stdout.
             found = report["sections"]
             self.assertFalse(found["gated"])
-            self.assertEqual(found["questions"], len(report["retrieval"]["rows"]))
+            corpus = [q["id"] for q in load_questions()["questions"] if q["scope"] == "corpus"]
+            self.assertTrue(corpus)
+            self.assertLessEqual(set(corpus), {row["id"] for row in report["retrieval"]["rows"]})
+            self.assertEqual(found["questions"], len(report["retrieval"]["rows"]) - len(corpus))
             self.assertIn("Sections (report only", render(report))
+
+    def test_corpus_questions_are_named_when_they_cannot_be_asked(self):
+        report = run_eval(agent="cite-context", sections=False)
+        self.assertTrue(report["passed"], render(report))
+        self.assertIn("readme-mcp-registration", report["retrieval"]["not_scored"])
+        self.assertIn("readme-mcp-registration: not scored", render(report))
+
+    def test_a_question_file_rejects_an_unknown_scope(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "questions.yml"
+            row = "{id: a, project: p, question: q, expected_paths: [docs/p/README.md]"
+            path.write_text(f"schema: evals/v1\nquestions:\n  - {row}, scope: pages}}\n",
+                            encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "scope"):
+                load_questions(path)
+            path.write_text(f"schema: evals/v1\nquestions:\n  - {row}}}\n", encoding="utf-8")
+            self.assertEqual(load_questions(path)["questions"][0]["scope"], "cards")
 
     def test_a_question_file_rejects_a_duplicate_id(self):
         with tempfile.TemporaryDirectory() as tmp:
