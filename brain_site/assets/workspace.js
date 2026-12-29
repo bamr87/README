@@ -883,7 +883,8 @@
       } else if (tab.kind === "home") {
         tab.el = el("div", { class: "brain-ws-home", "data-brain-preview": true });
       } else {
-        tab.el = el("div", { class: "brain-ws-view", "data-view": tab.kind });
+        // The graph's controls and note card are styled under .md-typeset, as on /brain/graph/.
+        tab.el = el("div", { class: tab.kind === "graph" ? "brain-ws-view md-typeset" : "brain-ws-view", "data-view": tab.kind });
         const host = tab.el;
         Promise.resolve().then(() => api.views[tab.kind](host, { embedded: true })).then((handle) => {
           if (!handle) return;

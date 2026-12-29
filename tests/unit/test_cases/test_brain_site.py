@@ -21,7 +21,7 @@ from scripts.context_engine import brain  # noqa: E402
 from scripts.context_engine.registry import BrainConfig, Project, Registry  # noqa: E402
 
 ASSETS = ROOT / "brain_site" / "assets"
-SCRIPTS = ("brain.js", "workspace.js")
+SCRIPTS = ("graph-logic.js", "brain.js", "workspace.js")
 NODE = shutil.which("node")
 HOST = re.compile(r'data-brain-view="([\w-]+)"')
 # brain.js adds its views as `api.views.<name> =`; a later script registers one.
@@ -52,6 +52,10 @@ class TestBrowserScripts(unittest.TestCase):
 
     def test_the_workspace_logic_suite_passes(self):
         result = _node("--test", str(ROOT / "tests" / "js" / "workspace.test.cjs"))
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_the_graph_logic_suite_passes(self):
+        result = _node("--test", str(ROOT / "tests" / "js" / "graph.test.cjs"))
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     def test_workspace_logic_loads_without_a_browser(self):

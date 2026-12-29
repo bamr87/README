@@ -33,8 +33,11 @@ _FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 _INLINE_CODE = re.compile(r"(`+)(?:(?!\1).)+?\1")
 # `\|` is how a wikilink's alias is written inside a table row.
 WIKILINK = re.compile(r"(!?)\[\[([^\[\]\n]+?)\]\]")
-MD_LINK = re.compile(r"(?<!!)\[([^\[\]\n]*)\]\(\s*<?([^()\s>]+(?:\([^()\s]*\)[^()\s>]*)*)>?(?:\s+\"[^\"]*\")?\s*\)")
-_LIQUID = re.compile(r"\{\{.*?\}\}|\{%.*?%\}")
+# A target is one word, except that a Liquid tag in it carries spaces: `{{ '/a/' | relative_url }}`.
+_TAG = r"\{\{[^{}\n]*\}\}|\{%[^{}\n]*%\}"
+MD_LINK = re.compile(r"(?<!!)\[([^\[\]\n]*)\]\(\s*<?((?:" + _TAG + r"|(?!\{[{%])[^()\s>])+(?:\([^()\s]*\)[^()\s>]*)*)>?(?:\s+\"[^\"]*\")?\s*\)")
+LIQUID = re.compile(r"\{\{.*?\}\}|\{%.*?%\}")
+_LIQUID_PATH = re.compile(r"""\{\{-?\s*(['"])(.*?)\1\s*\|\s*(?:relative|absolute)_url\s*-?\}\}""")
 _SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 _INDEX_STEMS = {"index", "readme", "home"}
 
@@ -96,8 +99,13 @@ def looks_like_link(target: str) -> bool:
     return not re.search(r"[$\"'=<>`{}]|^\s*-[a-z]\b|\s(?:-eq|-ne|-gt|-lt|&&|\|\|)\s", target)
 
 
+def plain_url(url: str) -> str:
+    """A link target without its Liquid: the path a URL filter is given stays, other tags go."""
+    return LIQUID.sub("", _LIQUID_PATH.sub(lambda m: m.group(2), url)).strip()
+
+
 def _permalink_key(url: str) -> str:
-    url = _LIQUID.sub("", unquote(url)).split("#")[0].split("?")[0]
+    url = plain_url(unquote(url)).split("#")[0].split("?")[0]
     url = re.sub(r"(index)?\.html?$", "", url)
     return url.strip("/ ").casefold()
 
@@ -220,11 +228,11 @@ class Resolver:
 
     def resolve_url(self, url: str, source: Optional[str] = None) -> Optional[str]:
         """A Markdown link target -> note path, or None when it leaves the vault."""
-        raw = url.strip()
+        raw = plain_url(url)
         if _SCHEME.match(raw) or raw.startswith("#"):
             return None
-        liquid = bool(_LIQUID.search(raw))
-        path = _LIQUID.sub("", unquote(raw)).split("#")[0].split("?")[0]
+        liquid = bool(LIQUID.search(url))
+        path = unquote(raw).split("#")[0].split("?")[0]
         if raw.startswith("/") or liquid:
             candidates = self.permalinks.get(_permalink_key(raw))
             if candidates:
@@ -279,21 +287,21 @@ def weave_text(path: str, text: str, resolver: Resolver) -> Tuple[str, int]:
     def md_link(match: "re.Match[str]", in_table: bool) -> str:
         nonlocal count
         label, url = match.group(1), match.group(2)
-        if not (url.startswith("/") or _LIQUID.search(url)) or "|" in label or not label.strip():
+        if not (url.startswith("/") or LIQUID.search(url)) or "|" in label or not label.strip():
             return match.group(0)
         found = resolver.resolve_url(url, path)
         if not found:
             return match.group(0)
         count += 1
-        anchor = url.split("#", 1)[1] if "#" in url else ""
+        anchor = plain_url(url).partition("#")[2]
         return wikilink_for(found, label.strip(), anchor, in_table)
 
     def prose(block: str) -> str:
         lines = []
         for line in block.splitlines(keepends=True):
             in_table = line.lstrip().startswith("|")
-            line = WIKILINK.sub(lambda m: wikilink(m, in_table), line)
-            lines.append(MD_LINK.sub(lambda m: md_link(m, in_table), line))
+            line = WIKILINK.sub(lambda m, t=in_table: wikilink(m, t), line)
+            lines.append(MD_LINK.sub(lambda m, t=in_table: md_link(m, t), line))
         return "".join(lines)
 
     return head + map_prose(body, prose), count
