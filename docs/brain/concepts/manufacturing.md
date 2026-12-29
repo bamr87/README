@@ -23,13 +23,13 @@ title: Manufacturing
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (7)
 
+- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/economics/1778-01-01-sartine-naval-reforms|Sartine's Naval Reforms & French Naval Administration]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/economics/1776-01-01-textile-manufacturing-1776|Textile Manufacturing and Trade Disruption in 1776]]
+- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-05-26-foxconn-labor-crisis-apple-supply-chain|Foxconn Labor Crisis and Apple Supply Chain Scrutiny]]
+- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/economics/1778-01-01-industrialization-1778|Industrialization & Innovation in 1778]]
+- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/economics/1778-01-01-trade-1778|Wartime Trade & Commerce in 1778]]
 - [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-04-24-rana-plaza-building-collapse|Rana Plaza Building Collapse]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/economics/1776-06-01-milling-water-power-1776|Water Mills and Industrial Power in 1776 — The Pre-Steam Economy]]
-- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/economics/1778-01-01-industrialization-1778|Industrialization & Innovation in 1778]]
-- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/economics/1778-01-01-sartine-naval-reforms|Sartine's Naval Reforms & French Naval Administration]]
-- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/economics/1778-01-01-trade-1778|Wartime Trade & Commerce in 1778]]
-- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-05-26-foxconn-labor-crisis-apple-supply-chain|Foxconn Labor Crisis and Apple Supply Chain Scrutiny]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (6)
 

@@ -338,6 +338,7 @@ class Project:
     topics: List[str] = field(default_factory=list)
     aggregate: bool = True
     external: bool = False
+    is_self: bool = False              # `self:`: this repository, read from its own checkout
     nav: NavSpec = field(default_factory=NavSpec)
     collect: CollectRules = field(default_factory=CollectRules)
 
@@ -378,6 +379,10 @@ class Registry:
 
     def active(self) -> List[Project]:
         return [p for p in self.projects if p.is_active]
+
+    def self_project(self) -> Optional[Project]:
+        """The entry for the repository the engine runs from, when it has one."""
+        return next((p for p in self.active() if p.is_self), None)
 
     def get(self, name: str) -> Optional[Project]:
         for project in self.projects:
@@ -427,10 +432,15 @@ def load_registry(path: Path = REGISTRY_PATH) -> Registry:
             topics=[str(t) for t in (merged.get("topics") or [])],
             aggregate=bool(merged.get("aggregate", True)),
             external=bool(merged.get("external", False)),
+            is_self=bool(merged.get("self", False)),
             nav=_parse_nav_spec(merged.get("nav"), f"project {merged['name']!r}"),
             collect=_parse_collect(merged.get("collect"),
                                    f"project {merged['name']!r}: `collect`"),
         ))
+
+    own = [p.name for p in projects if p.is_self]
+    if len(own) > 1:
+        raise RegistryError(f"only one project can be `self: true`, not {', '.join(own)}")
 
     return Registry(hub=data.get("hub") or {}, projects=projects,
                     version=int(data.get("version", 1)),
@@ -452,6 +462,9 @@ def render_repos_txt(registry: Registry) -> str:
     for project in registry.active():
         if not project.aggregate:
             lines.append(f"# skipped (aggregate: false): {project.clone_spec}")
+            continue
+        if project.is_self:
+            lines.append(f"# read from this checkout, not cloned: {project.clone_spec}")
             continue
         lines.append(project.clone_spec)
     return "\n".join(lines) + "\n"

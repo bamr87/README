@@ -27,6 +27,7 @@ from pathlib import Path
 from typing import Dict, Iterable, List, Optional, Tuple
 
 from .redact import redact
+from .terms import STOPWORDS
 
 SCHEMA = "fleet-features/v1"
 FEATURE_FILES = ("features/features.yml", "docs/features/features.yml", "_data/features.yml")
@@ -132,7 +133,8 @@ def search(catalog: Dict, terms: List[str], *, status: Optional[str] = None, pro
            limit: int = 10) -> List[Dict]:
     """Features whose id, title, tags or description carry the terms, best first. A title or tag hit weighs 3, an id
     hit 3, a description hit 1; every term must hit somewhere."""
-    want = [t for t in (w for term in terms for w in _words(term)) if t]
+    asked = [t for t in (w for term in terms for w in _words(term)) if t]
+    want = [t for t in asked if t not in STOPWORDS] or asked      # "what serves MCP" asks for two words
     if not want:
         return []
     rows: List[Dict] = []

@@ -26,17 +26,17 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "CODE_OF_CONDUCT.md",
+    "scripts/ai/README.md",
+    "docs/constitution.md",
+    "docs/README.md",
+    "docs/reference/make-targets.md",
     "docs/quests/QUEST_OVERHAUL_PLAN.md"
   ],
   "navigation": {
     "browse": "docs/browse/it-journey.md",
-    "fingerprint": "617cf61bcf9b8d7a",
+    "fingerprint": "37f9d71884fa2651",
     "index": "it-journey/README.md",
     "max_depth": 5,
     "pages": 578,

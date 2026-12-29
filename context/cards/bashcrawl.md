@@ -48,13 +48,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/bashcrawl/README.md)
-- [`CLAUDE.md`](../../docs/bashcrawl/CLAUDE.md)
 - [`AGENTS.md`](../../docs/bashcrawl/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/bashcrawl/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/bashcrawl/SECURITY.md)
 - [`docs/ARCHITECTURE.md`](../../docs/bashcrawl/docs/ARCHITECTURE.md)
-- [`docs/walkthrough.md`](../../docs/bashcrawl/docs/walkthrough.md)
 - [`docs/deploy.md`](../../docs/bashcrawl/docs/deploy.md)
+- [`docs/termforge/architecture.md`](../../docs/bashcrawl/docs/termforge/architecture.md)
+- [`docs/analytics.md`](../../docs/bashcrawl/docs/analytics.md)
+- [`docs/constitution.md`](../../docs/bashcrawl/docs/constitution.md)
+- [`docs/PLATFORM.md`](../../docs/bashcrawl/docs/PLATFORM.md)
 
 ## Query this context
 

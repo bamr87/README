@@ -15,8 +15,8 @@ MkDocs uses), a breadcrumb (project, page, heading trail), the page's
 document type and tier, and the commit the page was crawled at.
 
 Indexed: the corpus of every active registry project, and this repository's
-own records (`docs/README.md`, the constitution, `adr/`, `amendments/`). Not
-indexed: the pages the build writes (`brain/`, `browse/`, `results/`,
+own records (`docs/README.md`, the constitution, `adr/`, `amendments/`), which
+count as pages of the registry's `self: true` project. Not indexed: the pages the build writes (`brain/`, `browse/`, `results/`,
 `index.md`) and folders the registry does not name.
 """
 
@@ -32,9 +32,15 @@ from .config import COLLECT_MANIFEST_PATH
 from .pages import Page, PageStore
 from .registry import ChunkRules, Registry
 
-# This repository's own pages: first-party, and not a corpus of any project.
+# This repository's own pages: first-party, written in docs/ rather than crawled into it.
 OWN_RECORDS = ("README.md", "constitution.md")
 OWN_FOLDERS = ("adr/", "amendments/")
+
+
+def own_record(path: str) -> bool:
+    """Is `path` (relative to docs/) a page this repository wrote in docs/ itself?"""
+    return path in OWN_RECORDS or path.startswith(OWN_FOLDERS)
+
 
 _FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 # A CommonMark ATX heading: up to three spaces, 1-6 `#`, then a space or the end.
@@ -61,7 +67,7 @@ class Section:
     path: str                       # the page, relative to docs/
     anchor: str                     # the heading's id on the site; "" above the first heading
     ordinal: int                    # position on the page, from 0
-    project: Optional[str]          # None for this repository's own records
+    project: Optional[str]          # None for own records when no project is `self: true`
     title: str                      # the page's title
     heading: str                    # the heading the text sits under (the title above the first)
     breadcrumb: Tuple[str, ...]     # project, page, heading trail
@@ -183,7 +189,7 @@ def _cut(text: str, limit: int) -> List[str]:
 
 def doc_type(path: str, project: Optional[str]) -> str:
     """A page's kind from where it sits; ranking leans on it (sections.PRIORS)."""
-    rel = path[len(project) + 1:] if project else path
+    rel = path[len(project) + 1:] if project and path.startswith(f"{project}/") else path
     parts = rel.lower().split("/")
     name, folders = parts[-1], parts[:-1]
     if name in ("agents.md", "claude.md", "gemini.md", "copilot-instructions.md"):
@@ -247,26 +253,33 @@ def chunk_page(page: Page, project: Optional[str], project_title: str,
 
 
 def indexed_pages(store: PageStore, registry: Registry) -> Iterator[Tuple[Page, Optional[str]]]:
-    """Every page the section index covers, with its project (None: this repo's own)."""
+    """Every page the section index covers, with its project. This repository's
+    own records belong to the `self: true` project, or to none without one."""
     names = {project.name for project in registry.active()}
+    own = registry.self_project()
     for page in store:
         top = page.path.split("/", 1)[0]
         if "/" in page.path and top in names:
             yield page, top
-        elif page.path in OWN_RECORDS or page.path.startswith(OWN_FOLDERS):
-            yield page, None
+        elif own_record(page.path):
+            yield page, own.name if own else None
 
 
-def crawled_commits(path: Path = COLLECT_MANIFEST_PATH) -> Dict[str, str]:
-    """Each project's crawled commit, from collect's manifest; {} before a crawl."""
+def crawled_sources(path: Path = COLLECT_MANIFEST_PATH) -> Dict[str, Dict]:
+    """Collect's manifest: project -> what its last crawl read; {} before a crawl."""
     try:
         manifest = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return {}
     if not isinstance(manifest, dict):
         return {}
-    return {name: entry["commit"] for name, entry in manifest.items()
-            if isinstance(entry, dict) and isinstance(entry.get("commit"), str)}
+    return {name: entry for name, entry in manifest.items() if isinstance(entry, dict)}
+
+
+def crawled_commits(path: Path = COLLECT_MANIFEST_PATH) -> Dict[str, str]:
+    """Each project's crawled commit, from collect's manifest; {} before a crawl."""
+    return {name: entry["commit"] for name, entry in crawled_sources(path).items()
+            if isinstance(entry.get("commit"), str)}
 
 
 def chunk_corpus(store: PageStore, registry: Registry,

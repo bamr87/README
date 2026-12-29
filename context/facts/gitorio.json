@@ -26,11 +26,11 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
+    "docs/reference/machines.md",
+    "docs/ROADMAP.md",
+    "docs/constitution.md",
     "docs/DECISIONS.md",
     "BACKLOG.md"
   ],

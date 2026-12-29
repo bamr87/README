@@ -51,7 +51,7 @@ from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 from . import ENGINE_VERSION
 from .config import (
     BROWSE_DIR, DOCS_DIR, GENERATED_NOTICE, MKDOCS_NAV_PATH, NAV_DIR,
-    NAV_FLEET_PATH, ROOT,
+    NAV_FLEET_PATH, ROOT, page_stem,
 )
 from .pages import Page, PageStore, read_page
 from .registry import NavDefaults, NavSpec, Project, Registry
@@ -684,7 +684,7 @@ def render_mkdocs_nav(fleet: Dict, registry: Registry,
         if not nav["counts"]["pages"]:
             continue
         lines.append(
-            f"      - {_yaml_scalar(nav['title'])}: browse/{nav['project']}.md")
+            f"      - {_yaml_scalar(nav['title'])}: browse/{page_stem(nav['project'])}.md")
     lines.append("")
     return "\n".join(lines)
 
@@ -775,7 +775,7 @@ def render_browse_index(fleet: Dict, registry: Registry) -> str:
             child["title"] for child in nav["tree"]["children"]
             if child["type"] != "page")[:120] or "—"
         lines.append(
-            f"| [{nav['title']}]({nav['project']}.md) | {nav['counts']['pages']:,} "
+            f"| [{nav['title']}]({page_stem(nav['project'])}.md) | {nav['counts']['pages']:,} "
             f"| {nav['counts']['sections']} | {tops} |")
     lines.append("")
 
@@ -844,7 +844,7 @@ def _fleet_manifest(fleet: Dict) -> Dict:
                 "title": nav["title"],
                 "corpus": nav["corpus"],
                 "tree": f"context/nav/{nav['project']}.json",
-                "browse": f"docs/browse/{nav['project']}.md",
+                "browse": f"docs/browse/{page_stem(nav['project'])}.md",
                 "registered": nav.get("registered", True),
                 **nav["counts"],
                 "fingerprint": nav["fingerprint"],
@@ -888,7 +888,7 @@ def write_browse_pages(fleet: Dict, registry: Registry,
     for nav in list(fleet["projects"].values()) + fleet["extras"]:
         if not nav["counts"]["pages"]:
             continue
-        name = f"{nav['project']}.md"
+        name = f"{page_stem(nav['project'])}.md"
         _write_if_changed(browse_dir / name, render_browse_project(nav))
         written.append(name)
     _prune(browse_dir, written, ".md")
@@ -907,7 +907,7 @@ def nav_surfaces(fleet: Dict, registry: Registry) -> Dict[Path, str]:
         surfaces[NAV_DIR / f"{nav['project']}.json"] = \
             json.dumps(nav, indent=2, sort_keys=False) + "\n"
         if nav["counts"]["pages"]:
-            surfaces[BROWSE_DIR / f"{nav['project']}.md"] = render_browse_project(nav)
+            surfaces[BROWSE_DIR / f"{page_stem(nav['project'])}.md"] = render_browse_project(nav)
     return surfaces
 
 

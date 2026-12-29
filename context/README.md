@@ -47,6 +47,7 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 | [vs-sonic-pi](cards/vs-sonic-pi.md) | tooling | active | 121 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
 | [zer0-CMS](cards/zer0-CMS.md) | app | active | 749 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
+| [README](cards/README.md) | tooling | active | 30 | 5 | Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidate… |
 | [bash-365.com](cards/bash-365.com.md) | site | active | 129 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
 | [bash-365-apex](cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
 | [csv-vscoode](cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |
@@ -253,6 +254,16 @@ Label Studio: offline VS Code extension to read, preview, create, merge and depl
 - Corpus: [`docs/zpl-viewer/`](../docs/zpl-viewer/) (34 documents)
 - Navigation: [tree](nav/zpl-viewer.json) · [content map](../docs/browse/zpl-viewer.md) — 34 pages in 4 sections
 
+### README — the bamr87 context engine
+
+Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidated README, and serves it to AI agents over a read-only MCP server, a CLI and a searchable site.
+
+- Repository: [bamr87/README](https://github.com/bamr87/README) (branch `main`)
+- Card: [context/cards/README.md](cards/README.md) · Facts: [context/facts/README.json](facts/README.json)
+- Corpus: [`docs/README/`](../docs/README/) (30 documents)
+- Navigation: [tree](nav/README.json) · [content map](../docs/browse/README-repo.md) — 30 pages in 5 sections
+- Topics: context-engine, mcp, documentation, knowledge-base, retrieval
+
 ### bash-365.com
 
 BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension.
@@ -286,10 +297,11 @@ CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet gr
 ## Query this context
 
 ```bash
-python3 -m scripts.context_engine query <term>     # search the pyramid
+python3 -m scripts.context_engine query <terms>    # which project (cards)
+python3 -m scripts.context_engine query <terms> --scope corpus --project <project>   # which section answers
 python3 -m scripts.context_engine card <project>   # print a card
 python3 -m scripts.context_engine nav <project>    # navigation tree
 python3 -m scripts.context_engine status           # freshness manifest
 ```
 
-AI clients connect through the MCP server (`mcp/server.py`, registered in `.mcp.json`): tools `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`.
+AI clients connect through the read-only MCP server (`mcp/server.py`, registered in `.mcp.json`). Find a project with `list_projects` or `search_context`; read it with `get_project`, `get_nav` and `get_doc`; follow links with `get_note` and `get_neighbours`; ask who already built something with `find_features`; check currency with `context_status`, `get_hot` and `vault_lint`. `get_readme` returns this page and `get_schema` a directory's structure contract.

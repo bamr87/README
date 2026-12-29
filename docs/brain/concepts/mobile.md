@@ -22,12 +22,12 @@ title: Mobile
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (7)
 
-- [[lifehacker.dev/agencies/year-of-ai/2008/_posts/science-technology/2008-07-10-apple-app-store-launch|Apple App Store Launch]]
-- [[lifehacker.dev/agencies/year-of-ai/2008/_posts/science-technology/2008-09-23-htc-dream-android-launch|HTC Dream and the Launch of Android]]
-- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-06-19-iphone-3gs-launch-2009|iPhone 3GS Launch]]
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-06-15-smartphone-platform-wars|Smartphone Platform Wars — Android Ascendant in 2010]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-09-12-snapchat-founding|Snapchat Founded (September 2011)]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-06-19-iphone-3gs-launch-2009|iPhone 3GS Launch]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-10-14-iphone-4s-siri|iPhone 4S & Siri Introduction]]
+- [[lifehacker.dev/agencies/year-of-ai/2008/_posts/science-technology/2008-07-10-apple-app-store-launch|Apple App Store Launch]]
+- [[lifehacker.dev/agencies/year-of-ai/2008/_posts/science-technology/2008-09-23-htc-dream-android-launch|HTC Dream and the Launch of Android]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-12-31-android-mobile-rise|Android Mobile Platform Rise (2011)]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)

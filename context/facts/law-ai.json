@@ -23,13 +23,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
     "BACKLOG.md",
-    "specs/052-backlog-zero/tasks.md",
-    "docs/prd.md"
+    "docs/prd.md",
+    "docs/data-model.md",
+    "docs/architecture.md",
+    "docs/ui-ux.md",
+    "docs/constitution.md"
   ],
   "navigation": {
     "browse": "docs/browse/law-ai.md",

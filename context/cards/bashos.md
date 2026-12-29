@@ -58,13 +58,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/bashos/README.md)
-- [`CLAUDE.md`](../../docs/bashos/CLAUDE.md)
 - [`AGENTS.md`](../../docs/bashos/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/bashos/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/bashos/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/bashos/SECURITY.md)
-- [`amrchy/docs/elsewhen.md`](../../docs/bashos/amrchy/docs/elsewhen.md)
-- [`amrchy/docs/file-layout.md`](../../docs/bashos/amrchy/docs/file-layout.md)
+- [`docs/ARCHITECTURE.md`](../../docs/bashos/docs/ARCHITECTURE.md)
+- [`docs/OS.md`](../../docs/bashos/docs/OS.md)
+- [`docs/OPENCODE.md`](../../docs/bashos/docs/OPENCODE.md)
+- [`docs/DESKTOP-TOUR.md`](../../docs/bashos/docs/DESKTOP-TOUR.md)
+- [`docs/DESKTOP.md`](../../docs/bashos/docs/DESKTOP.md)
 
 ## Query this context
 

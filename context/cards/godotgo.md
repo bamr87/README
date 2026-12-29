@@ -45,13 +45,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/godotgo/README.md)
-- [`CLAUDE.md`](../../docs/godotgo/CLAUDE.md)
 - [`AGENTS.md`](../../docs/godotgo/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/godotgo/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/godotgo/SECURITY.md)
 - [`docs/reference/framework-api.md`](../../docs/godotgo/docs/reference/framework-api.md)
 - [`docs/framework.md`](../../docs/godotgo/docs/framework.md)
 - [`docs/verification.md`](../../docs/godotgo/docs/verification.md)
+- [`docs/ai-development.md`](../../docs/godotgo/docs/ai-development.md)
+- [`docs/authoring-games.md`](../../docs/godotgo/docs/authoring-games.md)
+- [`docs/retro-studio.md`](../../docs/godotgo/docs/retro-studio.md)
 
 ## Query this context
 

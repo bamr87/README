@@ -43,13 +43,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/djangoerp/README.md)
-- [`CLAUDE.md`](../../docs/djangoerp/CLAUDE.md)
 - [`AGENTS.md`](../../docs/djangoerp/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/djangoerp/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/djangoerp/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/djangoerp/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/djangoerp/CODE_OF_CONDUCT.md)
 - [`docs/reference/api-routes.md`](../../docs/djangoerp/docs/reference/api-routes.md)
+- [`docs/ARCHITECTURE.md`](../../docs/djangoerp/docs/ARCHITECTURE.md)
+- [`docs/plan/production-grade.md`](../../docs/djangoerp/docs/plan/production-grade.md)
+- [`simulation/README.md`](../../docs/djangoerp/simulation/README.md)
+- [`docs/constitution.md`](../../docs/djangoerp/docs/constitution.md)
 
 ## Query this context
 

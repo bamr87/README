@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-26T06:27:03+00:00",
+  "generated_at": "2026-12-29T21:40:18+00:00",
   "engine_version": "1.0.0",
-  "enrichment": "ai:local",
+  "enrichment": "heuristic",
   "project_enrichment": {
+    "README": "heuristic",
     "SCHEMA": "heuristic",
     "bamr87": "heuristic",
     "bamr87.github.io": "heuristic",
@@ -10,7 +11,7 @@
     "bash-365.com": "heuristic",
     "bashcrawl": "heuristic",
     "bashos": "heuristic",
-    "csv-vscoode": "ai:local",
+    "csv-vscoode": "heuristic",
     "cv-pro": "heuristic",
     "djangoerp": "heuristic",
     "fredgar-ai": "heuristic",
@@ -21,15 +22,15 @@
     "law-ai": "heuristic",
     "lifehacker.dev": "heuristic",
     "ocrmd": "heuristic",
-    "outbox": "ai:local",
+    "outbox": "heuristic",
     "rewind-arcade": "heuristic",
     "scripts": "heuristic",
     "vs-sonic-pi": "heuristic",
     "zer0-CMS": "heuristic",
     "zer0-mistakes": "heuristic",
-    "zpl-viewer": "ai:local"
+    "zpl-viewer": "heuristic"
   },
-  "project_count": 25,
+  "project_count": 26,
   "fingerprints": {
     "scripts": "46501ffd4aeb7b72",
     "bashcrawl": "0348ed0ae08cc2d6",
@@ -53,27 +54,28 @@
     "vs-sonic-pi": "6991157b889c2de9",
     "zer0-CMS": "7cf25fbb17804c87",
     "zpl-viewer": "764db7217d4928f5",
+    "README": "59339b4ea9a4b933",
     "bash-365.com": "30b107ba18442a2b",
     "bash-365-apex": "853dc07a8d9aa7ee",
     "csv-vscoode": "144a9841152b491c"
   },
   "corpus": {
-    "pages": 8582,
-    "words": 9655644
+    "pages": 8612,
+    "words": 9701796
   },
   "sections": {
     "schema_version": 1,
-    "fingerprint": "be60a30f0c27d25a",
-    "sections": 75198,
-    "pages": 8514
+    "fingerprint": "fdab204ac0b81458",
+    "sections": 75523,
+    "pages": 8545
   },
   "navigation": {
-    "pages": 8772,
-    "corpora": 25,
+    "pages": 8804,
+    "corpora": 26,
     "fingerprints": {
-      "it-journey": "617cf61bcf9b8d7a",
-      "zer0-mistakes": "d7cb7bd0bc464705",
-      "bashcrawl": "e04d26c0a552784f",
+      "it-journey": "37f9d71884fa2651",
+      "zer0-mistakes": "f998b55a3cca179b",
+      "bashcrawl": "fd6639ec471d275f",
       "scripts": "e3d3face0a2e07dd",
       "bamr87": "80029ae2309f3bd4",
       "bamr87.github.io": "069129c6bbd9b180",
@@ -93,6 +95,7 @@
       "vs-sonic-pi": "a5ae56e906af95a5",
       "zer0-CMS": "9772db88a338f28d",
       "zpl-viewer": "d8d83296055b5bc5",
+      "README": "cfb879891ccacefd",
       "bash-365.com": "5e91eceb231a8745",
       "bash-365-apex": "ead5f17231981f4c",
       "csv-vscoode": "eb93bf97dcb23483"

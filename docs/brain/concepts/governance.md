@@ -43,8 +43,8 @@ title: Governance
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
 
-- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/politics/1776-09-17-albany-plan-legacy-1776|The Albany Plan of Union and Its 1776 Constitutional Legacy]]
 - [[lifehacker.dev/agencies/year-of-ai/1778/_posts/politics/1778-01-01-women-agency-1778|Women's Agency and Influence in 1778 — Across Revolution and Court]]
+- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/politics/1776-09-17-albany-plan-legacy-1776|The Albany Plan of Union and Its 1776 Constitutional Legacy]]
 - [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-11-01-thailand-military-coup|Thailand's Political Crisis and 2014 Military Coup]]
 
 ### [[brain/projects/bamr87|Fleet Hub]] (2)

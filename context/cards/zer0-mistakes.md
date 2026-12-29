@@ -64,13 +64,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/zer0-mistakes/README.md)
-- [`CLAUDE.md`](../../docs/zer0-mistakes/CLAUDE.md)
 - [`AGENTS.md`](../../docs/zer0-mistakes/AGENTS.md)
+- [`CLAUDE.md`](../../docs/zer0-mistakes/CLAUDE.md)
 - [`CONTRIBUTING.md`](../../docs/zer0-mistakes/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/zer0-mistakes/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/zer0-mistakes/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/zer0-mistakes/CODE_OF_CONDUCT.md)
-- [`docs/architecture/ui-components.md`](../../docs/zer0-mistakes/docs/architecture/ui-components.md)
+- [`docs/architecture/prd-requirements.md`](../../docs/zer0-mistakes/docs/architecture/prd-requirements.md)
+- [`docs/development/troubleshooting.md`](../../docs/zer0-mistakes/docs/development/troubleshooting.md)
+- [`docs/ui/components.md`](../../docs/zer0-mistakes/docs/ui/components.md)
+- [`docs/ui/design-system.md`](../../docs/zer0-mistakes/docs/ui/design-system.md)
 
 ## Query this context
 

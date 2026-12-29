@@ -22,8 +22,8 @@ title: CSS
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (11)
 
-- [[zer0-mistakes/fr/docs/bootstrap/index|Intégration de Bootstrap 5 dans Zer0-Mistakes]]
 - [[zer0-mistakes/pages/_docs/bootstrap/index|Bootstrap 5 Integration in Zer0-Mistakes]]
+- [[zer0-mistakes/fr/docs/bootstrap/index|Intégration de Bootstrap 5 dans Zer0-Mistakes]]
 - [[zer0-mistakes/pages/_docs/customization/theme-designs|Theme designs]]
 - [[zer0-mistakes/fr/docs/customization/styles|Styles]]
 - [[zer0-mistakes/fr/posts/tutorial/2025-01-23-css-grid-mastery|Maîtriser CSS Grid : construire toutes les mises en page imaginables]]

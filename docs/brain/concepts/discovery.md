@@ -24,6 +24,7 @@ title: Discovery
 
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-12-31-scientific-discoveries-2011|Scientific Discoveries & Breakthroughs of 2011]]
 - [[lifehacker.dev/agencies/year-of-ai/2013/_posts/science-technology/2013-03-14-higgs-boson-confirmation|CERN Confirms Discovery of Higgs Boson]]
+- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/science-technology/2013-11-28-comet-ison|Comet ISON's Perihelion Passage]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-01-01-buffon-natural-history|Buffon's Natural History: Revolutionizing Scientific Classification]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-07-12-captain-cook-third-voyage|Captain Cook's Third Voyage]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-09-07-bushnells-turtle-1776|David Bushnell's Turtle: The First Submarine Used in Combat]]
@@ -33,7 +34,6 @@ title: Discovery
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-08-31-kepler-9-exoplanet-discovery|Kepler-9b and Kepler-9c — First Confirmed Multi-Planet Transiting System]]
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-09-29-gliese-581g-exoplanet|Gliese 581g Discovery]]
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-10-05-graphene-nobel-prize-physics-2010|Graphene and the 2010 Nobel Prize in Physics]]
-- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/science-technology/2013-11-28-comet-ison|Comet ISON's Perihelion Passage]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 

@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "CODE_OF_CONDUCT.md",
-    "docs/automation.md"
+    "docs/automation.md",
+    "pages/_toolkit/google-workspace-to-microsoft-365.md",
+    "pages/_toolkit/engagement-method.md",
+    "pages/_toolkit/preview-image-pipeline.md",
+    "pages/_toolkit/security-architecture.md"
   ],
   "navigation": {
     "browse": "docs/browse/bash-365.com.md",

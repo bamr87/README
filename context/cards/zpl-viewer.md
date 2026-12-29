@@ -6,15 +6,14 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
+enrichment: heuristic
 source_fingerprint: 764db7217d4928f5
 tags:
 ---
 
 # Label Studio
 
-> The zpl-viewer project is an offline VS Code extension designed to read, preview, create, merge, and deploy ZPL II and EPL2 thermal labels as part of Label Studio's broader mission. It contains 34 files organized into documentation, source code, and tooling directories, providing developers with a dedicated environment for thermal label workflows. Someone would open this project to access its comprehensive documentation and tools for managing thermal label data without requiring an internet connection.
+> Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels. Label Studio's direction is to become the ultimate open home for all things thermal labels: data, tools, resources and transparency, with offline ZPL II and EPL2 preview, authoring, analysis, merge and deploy for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -44,13 +43,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/zpl-viewer/README.md)
-- [`CLAUDE.md`](../../docs/zpl-viewer/CLAUDE.md)
 - [`AGENTS.md`](../../docs/zpl-viewer/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/zpl-viewer/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/zpl-viewer/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/zpl-viewer/SECURITY.md)
 - [`src/README.md`](../../docs/zpl-viewer/src/README.md)
-- [`PRD.md`](../../docs/zpl-viewer/PRD.md)
+- [`docs/constitution.md`](../../docs/zpl-viewer/docs/constitution.md)
+- [`docs/reference/settings.md`](../../docs/zpl-viewer/docs/reference/settings.md)
+- [`docs/RELEASING.md`](../../docs/zpl-viewer/docs/RELEASING.md)
+- [`docs/README.md`](../../docs/zpl-viewer/docs/README.md)
 
 ## Query this context
 

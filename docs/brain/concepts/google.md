@@ -22,8 +22,8 @@ title: Google
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (2)
 
-- [[lifehacker.dev/agencies/year-of-ai/2005/_posts/science-technology/2005-02-08-google-maps-launch|Google Maps launches]]
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/science-technology/2010-02-09-google-buzz-launch|Google Buzz Launch and the 2010 Social Networking Wars]]
+- [[lifehacker.dev/agencies/year-of-ai/2005/_posts/science-technology/2005-02-08-google-maps-launch|Google Maps launches]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 

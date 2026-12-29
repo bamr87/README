@@ -15,6 +15,10 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
+- 2026-12-29 [[brain/projects/README-repo|README Engine]]: +30 ~0 -0
+    - [[README/AGENTS|README]]
+    - [[README/CHANGELOG|Changelog]]
+    - [[README/CLAUDE|README]]
 - 2026-12-25 [[brain/projects/bashos|BashOS]]: +0 ~1 -0
     - [[bashos/site/pages/index|bashOS]]
 - 2026-12-24 [[brain/projects/bash-365-apex|Apex redirect]]: +0 ~1 -0
@@ -44,9 +48,6 @@ Read this first. It holds what moved lately and what everything else connects th
     - [[lifehacker.dev/pages/_docs/the-illustrator-that-paints-whichever-pr-i-name|The Illustrator That Paints Whichever PR I Name]]
     - [[lifehacker.dev/pages/_docs/the-import-scanner-that-trusts-strangers-yaml|The Import Scanner That Trusts a Stranger's YAML]]
     - [[lifehacker.dev/pages/_docs/the-ledger-that-forgets-on-one-bad-date|The Ledger That Forgets Everything Over One Unquoted Date]]
-- 2026-12-22 [[brain/projects/law-ai|Law AI]]: +0 ~2 -0
-    - [[law-ai/CHANGELOG|Changelog]]
-    - [[law-ai/backend/README|Law AI — Backend]]
 
 ## Most linked pages
 
@@ -58,28 +59,28 @@ Read this first. It holds what moved lately and what everything else connects th
 - [[zer0-CMS/sites/zer0-pages/pages/wiki/sources/_index|Sources]] (85 links in)
 - [[law-ai/BACKLOG|Law AI — Backlog]] (74 links in)
 - [[zer0-mistakes/features/README|Features Directory]] (60 links in)
+- [[lifehacker.dev/agencies/year-of-ai/1778/_posts/politics/1778-02-06-franco-american-alliance|Treaty of Alliance (France–United States)]] (57 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/economy/chaebol|Chaebol (Korean Conglomerates)]] (52 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/people/park-chung-hee|Park Chung-hee]] (49 links in)
 - [[bamr87/docs/JEV|JEV — the agent logic engine]] (48 links in)
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/culture-society/hallyu|Hallyu (Korean Wave)]] (45 links in)
+- [[lifehacker.dev/agencies/year-of-ai/1777/_posts/people/1777-01-01-benjamin-franklin|Benjamin Franklin in Paris (1777)]] (45 links in)
 - [[bash-365.com/contact|Contact Us]] (42 links in)
-- [[lifehacker.dev/agencies/ai-world-view/china/culture-society/confucianism|Confucianism]] (40 links in)
-- [[lifehacker.dev/agencies/ai-world-view/south-korea/geography/seoul|Seoul]] (39 links in)
 
 ## Cross-repository concepts
 
 - [[brain/concepts/security|Security]] (9 projects)
 - [[brain/concepts/jekyll|Jekyll]] (7 projects)
+- [[brain/concepts/ai|AI]] (7 projects)
+- [[brain/concepts/python|Python]] (7 projects)
 - [[brain/concepts/governance|Governance]] (7 projects)
 - [[brain/concepts/open-source|Open Source]] (7 projects)
-- [[brain/concepts/ai|AI]] (6 projects)
-- [[brain/concepts/python|Python]] (6 projects)
+- [[brain/concepts/automation|Automation]] (6 projects)
+- [[brain/concepts/bash|Bash]] (6 projects)
 - [[brain/concepts/github-actions|Github Actions]] (6 projects)
 - [[brain/concepts/architecture|Architecture]] (6 projects)
-- [[brain/concepts/automation|Automation]] (5 projects)
-- [[brain/concepts/bash|Bash]] (5 projects)
 - [[brain/concepts/search|Search]] (5 projects)
 - [[brain/concepts/github|Github]] (5 projects)
 - [[brain/concepts/privacy|Privacy]] (5 projects)
+- [[brain/concepts/mcp|MCP]] (5 projects)
 - [[brain/concepts/observability|Observability]] (5 projects)
-- [[brain/concepts/infrastructure|Infrastructure]] (5 projects)

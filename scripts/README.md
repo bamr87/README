@@ -110,6 +110,7 @@ scripts/
 │   ├── assembler.py        # Apex README, AUTO span, site index (L0)
 │   ├── chunk.py            # Pages -> sections at H1-H3 (breadcrumb, anchor, doc_type, tier, commit)
 │   ├── sections.py         # Section index: SQLite FTS5 + BM25 in .cache/knowledge.db
+│   ├── terms.py            # One tokenizer and stopword list for indexed text and queries
 │   ├── indexer.py          # Query index + freshness manifest
 │   ├── query.py            # Read-side API (shared by CLI and MCP)
 │   ├── ai.py               # Provider-agnostic enrichment (Anthropic/xAI/local/mock)
@@ -219,6 +220,7 @@ Front matter is read with the engine's parser (`context_engine/pages.py`).
 
 - Reads `_data/projects.yml`; a project's `collect:` rules, plus the fleet-wide ones, say what counts as official documentation
 - Takes only git-tracked Markdown, so ignored build output never enters the corpus
+- Reads the project marked `self: true` (this repository) from the running checkout instead of a clone. Its records in `docs/` stay where they are and its links into `docs/` point at them; the fleet table a build injects into the root README is left out
 - Drops hidden carriers (`hidden.py`: HTML comments in prose, zero-width and bidi controls), then screens every page for credentials (`redact.py`): a GitHub, Anthropic, xAI, AWS or Slack token, or a PEM private key, becomes `[REDACTED:<kind>]`; the run writes `docs/results/secret_screen.json` (project, path, line, kind, never the value), finishes the corpus, and exits 1 so the scheduled crawl stops before its commit. A clean run removes a stale report
 - Normalizes in memory: front matter, provenance (`source_repo`, `source_file`, `source_url`), icons, `template:` (an upstream theme's file, kept as `source_template`; left in, it stops the site build), tags, one paragraph per line
 - Renames dot-directories with `collect.hidden_prefix`, since neither GitHub Pages nor Obsidian shows them
@@ -247,7 +249,7 @@ A second run over unchanged sources changes nothing.
 
 **Purpose**: Read `docs/` as one Obsidian vault and write the notes that connect it.
 
-`vault.py` is the single definition of a note and of what a link points at, a Jekyll link (`{{ '/path/' | relative_url }}`) included. The crawl, the generator, the query layer and the MkDocs hook all resolve links through its `Resolver`, so Obsidian, the site and MCP clients agree. Its weave step rewrites Jekyll permalink links and title wikilinks into path-qualified wikilinks; what it cannot resolve stays as written and shows up in `lint`.
+`vault.py` is the single definition of a note and of what a link points at, a Jekyll link (`{{ '/path/' | relative_url }}`) included. The crawl, the generator, the query layer and the MkDocs hook all resolve links through its `Resolver`, so Obsidian, the site and MCP clients agree. Its weave step rewrites Jekyll permalink links and title wikilinks into path-qualified wikilinks; what it cannot resolve stays as written and shows up in `lint`. A note's `summary`, which hover cards, `get_note` and `get_neighbours` show, is the page's `description`, else the `>` line under its title, else its first paragraph.
 
 `brain.py` regenerates `docs/brain/` on each build: concept notes (from shared tags and from links nothing answers), project notes, the hot cache, the change log, vault health, the tag index, `fleet.canvas`, `pages.base` and `docs/.obsidian/`. Tune it with the `brain:` block in the registry. Concept summaries are spent first from the build's AI budget, at most `brain.ai_budget` per build, and stop when the budget runs out. They are cached in `context/vault/synthesis.json`, so a build without a key reproduces the last one.
 
@@ -451,11 +453,15 @@ python3 scripts/generate_docs_report.py
 
 **Purpose**: Distill the aggregated corpus into the context pyramid — the machinery behind the repo's identity as the monorepo's consolidated README. See `PRD.md` for the product spec and `AGENTS.md` for architecture notes.
 
-**Pipeline** (one `build` run): `registry` → `extractor` (facts, L2) → `navigator` (navigation tree + published surfaces) → `synthesizer` (cards, L1) → `assembler` (apex + root README `AUTO:projects` span + `docs/index.md`, L0) → `indexer` (query index + manifest), with `hooks.d/<stage>/` executables fired between stages.
+**Pipeline** (one `build` run): `registry` → `extractor` (facts, L2) → `navigator` (navigation tree + published surfaces) → `synthesizer` (cards, L1) → `assembler` (apex + root README `AUTO:projects` span + `docs/index.md`, L0) → `chunk` and `sections` (the section index) → `indexer` (query index + manifest), with `hooks.d/<stage>/` executables fired between stages.
 
 **Page store** (`pages.py`): `build` opens one `PageStore` over `docs/` and refreshes it before each stage that reads the corpus (extract, brain, navigate, graph). A refresh lists the tree and re-reads only the pages whose size or modification time moved, or that were read within two seconds of being written (a filesystem that keeps whole seconds cannot show a second change inside that window), so every stage sees what the stages and hooks before it wrote while a page nobody changed is read and parsed once. The build's last line says so: `[pages] 8890 pages, 9266 file reads`. A page's text is what `Path.read_text(encoding="utf-8", errors="replace")` gives. `parse_front_matter` is the one reading of a page's `---` block, for the engine and for `check_frontmatter.py`, `mkdocs_quality_report.py` and `fix_frontmatter_icons.py`: the block ends at the first line that is `---` alone, a value of `'---'` does not end it, a block that is not a YAML mapping is not front matter and stays in the body (its `error` says why), and an empty block is front matter with no keys. It parses with libyaml and falls back to the pure-Python loader when libyaml refuses a block, so a page reads as `yaml.safe_load` reads it on any machine. PyYAML is imported where a block is parsed, never when the module loads, because the MCP server imports this module and runs without it; `page_body`, the body alone, is what `get_doc` reads. Readers given no store (the CLI, `navcheck`, tests) open their own.
 
-**Section index** (`chunk.py`, `sections.py`; ADR 0005 P2, ADR 0003 K1): after `assemble`, `build` cuts every page of the registered corpora, plus this repository's own records (`docs/README.md`, the constitution, `adr/`, `amendments/`), into sections. A heading at a `processing.chunk.split_at` level (H1–H3) starts one; a longer one is cut at paragraph breaks to `max_chars` (2,400), and one shorter than `min_chars` (120) joins the section before it. Headings inside fenced code are text. Each section carries its page, its heading's anchor as the site renders it (Python-Markdown's slugs; on 400 sampled pages, 3,592 of 3,594 anchors exist on the rendered page), a breadcrumb, a document type (`agents`, `readme`, `docs`, `adr`, `page`, `post`, `quest`, `changelog`, from where the page sits), a tier (`authored`, or `derived` under `_derived/`) and the commit collect crawled it at. They go into one SQLite FTS5 table (`porter unicode61` tokenizer) in `.cache/knowledge.db`, written whole to a temporary file and renamed, never committed: 74,044 sections of 8,586 pages, 164 MB, about 5 s. A query's words become quoted phrases ORed together (`release-please` matches the two words side by side; FTS5 syntax in a query is only text), common English words drop out, and ranking is BM25 weighted 5/3/2/1 over title, heading trail, path and text, times a document-type prior (agents 1.6, readme 1.5, docs 1.2 … changelog 0.5). Each section answers once, by its best part. The manifest records the index's fingerprint, so `status` and MCP `context_status` say whether the local index matches the build that wrote the committed pyramid. `query --scope corpus|all [--project P] [--doc-type T]` and MCP `search_context` read it read-only; the default scope stays `cards`.
+**Section index** (`chunk.py`, `sections.py`; ADR 0005 P2, ADR 0003 K1): after `assemble`, `build` cuts every page of the registered corpora, plus this repository's own records (`docs/README.md`, the constitution, `adr/`, `amendments/`), into sections. Those records belong to the `self: true` project, so `--project README` searches them too. A heading at a `processing.chunk.split_at` level (H1–H3) starts one; a longer one is cut at paragraph breaks to `max_chars` (2,400), and one shorter than `min_chars` (120) joins the section before it. Headings inside fenced code are text. Each section carries its page, its heading's anchor as the site renders it (Python-Markdown's slugs; on 400 sampled pages, 3,592 of 3,594 anchors exist on the rendered page), a breadcrumb, a document type (`agents`, `readme`, `docs`, `adr`, `page`, `post`, `quest`, `changelog`, from where the page sits), a tier (`authored`, or `derived` under `_derived/`) and the commit collect crawled it at. They go into one SQLite FTS5 table (`porter unicode61` tokenizer) in `.cache/knowledge.db`, written whole to a temporary file and renamed, never committed: 75,515 sections of 8,544 pages, 171 MB, about 4 s (2026-12-29). A query's words become quoted phrases ORed together (`release-please` matches the two words side by side; FTS5 syntax in a query is only text), common English words drop out, and ranking is BM25 weighted 5/3/2/1 over title, heading trail, path and text, times a document-type prior (agents 1.6, readme 1.5, docs 1.2 … changelog 0.5). Each section answers once, by its best part. The manifest records the index's fingerprint, so `status` and MCP `context_status` say whether the local index matches the build that wrote the committed pyramid. `query --scope corpus|all [--project P] [--doc-type T]` and MCP `search_context` read it read-only; the default scope stays `cards`. `index` runs this stage alone: it writes the database and no tracked file, which is what a fresh clone needs.
+
+**Card index** (`terms.py`, `indexer.py`): `context/index/context_index.json` holds the terms of the apex, the cards and the navigation trees. A card is indexed by what it says about its project, weighted: name, kind, title and registry description 4; topics, headings, tags, summary and essence 2; section titles, key documents and code languages 1. The keys of the fact sheet and the text every card shares are left out, because a term on every card ranks nothing. `query` scores with BM25: a rare word outweighs a common one, a query word counts once per document as its best match, and a word that only starts like the query's counts half. The index also records, per project, its description and the commit and date collect read it at, which is the `commit` in every answer's provenance.
+
+**Key documents** (`facts.key_docs`, at most 8): the README, then `AGENTS.md`, `CLAUDE.md` unless it only imports `AGENTS.md`, `SCHEMA.md` and `CONTRIBUTING.md`, then the pages the README links to and then the others, the largest first in each. A changelog, security policy or code of conduct takes no slot; `signals` records that they exist. To change a project's list, change what its README links to.
 
 **Rollups**: the extractor reads every page of a project in the same pass that lists them, and counts its words, front-matter tags and fenced-code languages into `facts.rollups`. There is no separate corpus index: `scripts/generate_docs_index.py` and the 25 MB `docs/docs_index.json` it committed were folded in here (ADR 0005 R2), and `get_doc` serves any Markdown page inside `docs/` instead of only the pages that index listed.
 
@@ -463,6 +469,7 @@ python3 scripts/generate_docs_report.py
 ```bash
 python3 -m scripts.context_engine build            # full rebuild (heuristic without keys)
 python3 -m scripts.context_engine build --ai off   # force-disable AI enrichment
+python3 -m scripts.context_engine index            # only the section index; no tracked file changes
 python3 -m scripts.context_engine sync             # _data/projects.yml -> repos.txt, .kilocodeignore
 python3 -m scripts.context_engine query mcp agent  # search the pyramid
 python3 -m scripts.context_engine query release-please --scope corpus   # search the corpus by section
@@ -476,7 +483,7 @@ python3 -m scripts.context_engine projects         # fleet roster
 python3 -m scripts.context_engine eval             # retrieval, faithfulness, agent rubric
 ```
 
-**Eval** (`evaluate.py`): scores the committed pyramid without an API key. Retrieval checks `evals/questions.yml` against the term index. Faithfulness checks every card against its fact sheet. The `cite-context` arm checks that the attribution rubric still separates a grounded answer from an empty one. `--trace FILE` attributes a recorded agent session. `--agent mock|anthropic|xai|local` runs a completion and reports it without failing the gate unless `--strict-agent` is set. See `../evals/README.md`.
+**Eval** (`evaluate.py`): scores the committed pyramid without an API key. Retrieval checks `evals/questions.yml` against the term index, and its `scope: corpus` questions against the section index. Faithfulness checks every card against its fact sheet. The `cite-context` arm checks that the attribution rubric still separates a grounded answer from an empty one. `--trace FILE` attributes a recorded agent session. `--agent mock|anthropic|xai|local` runs a completion and reports it without failing the gate unless `--strict-agent` is set. See `../evals/README.md`.
 
 **AI enrichment** (`ai.py`): provider-agnostic — `--ai auto` (default) uses Anthropic when a credential is present (`ANTHROPIC_API_KEY`, or **Claude Code OAuth** via `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` / `ANTHROPIC_AUTH_TOKEN`, sent as Bearer auth), else xAI when `XAI_API_KEY`/`GROK_API_KEY` is set, else pure heuristics; `--ai mock` exercises the AI path deterministically for tests. `--ai local` (never chosen by `auto`) uses an OpenAI-compatible model server at `OPENAI_BASE_URL`, the x870e node's llama-server ([ADR 0005](../docs/adr/0005-local-model-processing-plane.md), [OPERATIONS.md](../OPERATIONS.md) § 4): the build first reads the server's model list and stops unless the registry's `processing.roles.chat` model (`CONTEXT_LOCAL_CHAT_MODEL` overrides it) is served, and records the pinned revision it was loaded from; calls are greedy (`temperature: 0`), get `CONTEXT_LOCAL_TIMEOUT_S` (default `300`) each and a default deadline of `3600` s. The provider also offers embeddings, rerank and JSON-schema output for the later phases. Every call logs its tokens in and out, and the build prints a total per provider. Enrichment failures fall back to heuristic text — a build never fails because of an API. Every provider failure surfaces as `AIError`: 429/500/502/503/504/529 are retried up to 3 attempts, a `Retry-After` header (delay-seconds or HTTP-date) is honoured but clamped to 1–30 s, and malformed responses are wrapped rather than raised. Each build has an AI budget: `CONTEXT_AI_MAX_CALLS` caps the number of provider calls (unset means unlimited) and `CONTEXT_AI_DEADLINE_S` (default `600`) stops new requests that many seconds after the first one, keeping the weekly `aggregate-docs.yaml` inside its 30-minute timeout; once either is spent, the remaining cards and the apex use heuristic text, and the build summary (`ai_skipped`) and log name the cards that fell back.
 
@@ -500,7 +507,7 @@ Dot-directories are the one place published and navigable diverge: `publish_hidd
 
 Derivation rules: titles come from frontmatter `title` → first H1 → humanized filename (a section adopts its index page's title unless the registry names it); `index.md`/`README.md` become the section's landing page; ordering is landing page → pages → subsections, each by explicit frontmatter order (`nav_order`/`order`/`weight`/`sidebar_position`) then title; a folder holding a single page is collapsed into that page; pages below `max_depth` are flattened into the deepest allowed section rather than dropped; `nav_exclude: true` in a page's frontmatter keeps it out. Output carries a content fingerprint and no timestamps, so an unchanged corpus rebuilds to an empty diff.
 
-**Query surfaces**: the same `query.py` API backs the CLI and the MCP server (`../mcp/server.py`, registered in `../.mcp.json` with tools `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, and the vault reads `get_note`, `get_neighbours`, `get_hot`, `vault_lint`).
+**Query surfaces**: the same `query.py` API backs the CLI and the MCP server (`../mcp/server.py`, registered in `../.mcp.json`). Its tools are listed in [`../mcp/README.md`](../mcp/README.md#tools).
 
 ---
 
@@ -920,7 +927,7 @@ python3 scripts/generate_docs_report.py
 
 ### System Requirements
 
-- Python 3.9+ (the engine uses `str.removesuffix`; CI runs 3.12)
+- Python 3.9+ (CI runs 3.12; `tests/unit/test_cases/test_context_engine.py` parses the engine and the MCP server as 3.9)
 - Git
 - Bash (for shell scripts)
 
@@ -958,7 +965,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
       
       - name: Install dependencies
         run: pip install -r requirements.txt

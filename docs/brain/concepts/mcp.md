@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 11
-projects: 4
+pages: 12
+projects: 5
 tags:
 - brain/concept
 title: MCP
@@ -35,6 +35,10 @@ title: MCP
 - [[bash-365.com/pages/_toolkit/production-ai|Production AI: RAG, agents, guardrails, and evals]]
 - [[bash-365.com/pages/2026-09-10-open-company-data-master-list|There Is No Company Database. There Is a Spine and Some Satellites.]]
 
+### [[brain/projects/README-repo|README Engine]] (1)
+
+- [[README/scripts/README|Documentation Processing Scripts]]
+
 ### [[brain/projects/bashos|BashOS]] (1)
 
 - [[bashos/docs/ARCHITECTURE|bashOS: a reference architecture for the agent appliance]]
@@ -46,4 +50,5 @@ title: MCP
 ## Related concepts
 
 - [[brain/concepts/observability|Observability]] (3 shared pages)
+- [[brain/concepts/ai|AI]] (2 shared pages)
 - [[brain/concepts/the-agentic-codex-gh-600-study-hub|The Agentic Codex: GH-600 Study Hub]] (2 shared pages)

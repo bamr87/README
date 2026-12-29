@@ -38,7 +38,7 @@ from . import screen
 from .ai import AIError, BaseProvider
 from .config import (
     BRAIN_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, DOCS_DIR, GENERATED_NOTICE,
-    NOTES_DIR, OBSIDIAN_DIR, SYNTHESIS_PATH,
+    NOTES_DIR, OBSIDIAN_DIR, SYNTHESIS_PATH, page_stem,
 )
 from .pages import PageStore
 from .registry import Registry
@@ -80,6 +80,11 @@ class Concept:
     @property
     def path(self) -> str:
         return f"brain/concepts/{self.slug}.md"
+
+
+def project_note(name: str) -> str:
+    """The path of a repository's note."""
+    return f"brain/projects/{page_stem(name)}.md"
 
 
 def _display(tag: str) -> str:
@@ -279,7 +284,7 @@ def render_concept(concept: Concept, notes: Dict[str, Note], titles: Dict[str, s
     lines.append("## Across the fleet\n")
     for project in sorted(groups, key=lambda p: (-len(groups[p]), p)):
         members = sorted(groups[project], key=lambda m: (-len(notes[m].links), m))
-        lines.append(f"### {wikilink_for(f'brain/projects/{project}.md', titles.get(project, project))}"
+        lines.append(f"### {wikilink_for(project_note(project), titles.get(project, project))}"
                      f" ({len(members)})\n")
         lines += [f"- {_link(notes, m)}" for m in members[:MEMBERS_PER_PROJECT]]
         if len(members) > MEMBERS_PER_PROJECT:
@@ -322,7 +327,7 @@ def render_project(name: str, registry: Registry, notes: Dict[str, Note],
         lines.append("")
     if neighbours:
         lines.append("## Shares concepts with\n")
-        lines += [f"- {wikilink_for(f'brain/projects/{other}.md', titles.get(other, other))} "
+        lines += [f"- {wikilink_for(project_note(other), titles.get(other, other))} "
                   f"({count})" for other, count in neighbours]
         lines.append("")
     return "\n".join(lines)
@@ -357,7 +362,7 @@ def render_log(log: List[Dict], titles: Dict[str, str]) -> str:
              "|---|---|---|---:|---:|---:|"]
     for row in list(reversed(log))[:LOG_ROWS]:
         project = row["project"]
-        lines.append(f"| {row['date']} | {wikilink_for(f'brain/projects/{project}.md', titles.get(project, project), in_table=True)} "
+        lines.append(f"| {row['date']} | {wikilink_for(project_note(project), titles.get(project, project), in_table=True)} "
                      f"| `{row['commit']}` | {row.get('added', 0)} | {row.get('changed', 0)} "
                      f"| {row.get('removed', 0)} |")
     return "\n".join(lines) + "\n"
@@ -380,7 +385,7 @@ def render_hot(notes: Dict[str, Note], log: List[Dict], titles: Dict[str, str],
             continue
         seen.add(row["project"])
         project = row["project"]
-        lines.append(f"- {row['date']} {wikilink_for(f'brain/projects/{project}.md', titles.get(project, project))}: "
+        lines.append(f"- {row['date']} {wikilink_for(project_note(project), titles.get(project, project))}: "
                      f"+{row.get('added', 0)} ~{row.get('changed', 0)} -{row.get('removed', 0)}")
         for sample in row.get("sample", [])[:3]:
             path = f"{project}/{sample}"
@@ -440,7 +445,7 @@ def render_index(concepts: List[Concept], names: List[str], titles: Dict[str, st
              "| [[brain/log\\|Change log]] | Every crawl that changed a corpus |",
              "| [[brain/health\\|Vault health]] | Broken links, orphans, repeated titles |", "",
              "## Projects\n"]
-    lines += [f"- {wikilink_for(f'brain/projects/{n}.md', titles[n])}" for n in names]
+    lines += [f"- {wikilink_for(project_note(n), titles[n])}" for n in names]
     if own_notes:
         lines.append("\n## Notes\n")
         lines += [f"- {_link(notes, p)}" for p in own_notes]
@@ -482,7 +487,7 @@ def render_canvas(names: List[str], titles: Dict[str, str], concepts: List[Conce
     for i, name in enumerate(names):
         angle = 2 * math.pi * i / max(len(names), 1)
         nodes.append({"id": f"p-{slugify(name)}", "type": "file",
-                      "file": f"brain/projects/{name}.md", "color": "5",
+                      "file": project_note(name), "color": "5",
                       "x": round(1500 * math.cos(angle)) - width // 2,
                       "y": round(1100 * math.sin(angle)) - height // 2,
                       "width": width, "height": height})
@@ -653,7 +658,7 @@ def generate(registry: Registry, ai: Optional[BaseProvider] = None,
         files[f"concepts/{concept.slug}.md"] = render_concept(
             concept, notes, titles, related.get(concept.slug, []), by_slug)
     for name in names:
-        files[f"projects/{name}.md"] = render_project(
+        files[f"projects/{page_stem(name)}.md"] = render_project(
             name, registry, notes, concepts, titles, neighbours.get(name, []),
             manifest.get(name, {}))
     for rel, content in files.items():

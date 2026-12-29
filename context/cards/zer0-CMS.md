@@ -65,13 +65,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/zer0-CMS/README.md)
-- [`CLAUDE.md`](../../docs/zer0-CMS/CLAUDE.md)
 - [`AGENTS.md`](../../docs/zer0-CMS/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/zer0-CMS/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/zer0-CMS/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/zer0-CMS/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/zer0-CMS/CODE_OF_CONDUCT.md)
 - [`docs/plan/PLAN.md`](../../docs/zer0-CMS/docs/plan/PLAN.md)
+- [`docs/adr/0006-one-python-platform.md`](../../docs/zer0-CMS/docs/adr/0006-one-python-platform.md)
+- [`docs/adr/0012-content-lives-in-lifehacker.md`](../../docs/zer0-CMS/docs/adr/0012-content-lives-in-lifehacker.md)
+- [`docs/adr/0004-one-platform.md`](../../docs/zer0-CMS/docs/adr/0004-one-platform.md)
+- [`docs/adr/0005-theme-goes-home.md`](../../docs/zer0-CMS/docs/adr/0005-theme-goes-home.md)
 
 ## Query this context
 

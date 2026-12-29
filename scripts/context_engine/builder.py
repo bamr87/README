@@ -59,7 +59,7 @@ def _content_enrichment(project_enrichment: Dict[str, str]) -> str:
     return providers[0] if len(providers) == 1 else "ai:mixed"
 
 
-def _index_sections(registry: Registry, store: PageStore) -> Dict:
+def index_sections(registry: Registry, store: PageStore) -> Dict:
     """Chunk the corpus and write the section index; what the manifest records."""
     path = config.KNOWLEDGE_DB_PATH
     found = chunk_corpus(store, registry, crawled_commits(config.COLLECT_MANIFEST_PATH))
@@ -163,7 +163,7 @@ def build_all(ai_spec: str = "auto", registry: Optional[Registry] = None,
     hooks("post_assemble")
 
     store.refresh()
-    sections = _index_sections(registry, store)
+    sections = index_sections(registry, store)
     hooks("post_chunk")
 
     index = build_index(registry, facts_by_name, cards, apex_md, written,

@@ -44,13 +44,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/cv-pro/README.md)
-- [`CLAUDE.md`](../../docs/cv-pro/CLAUDE.md)
 - [`AGENTS.md`](../../docs/cv-pro/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/cv-pro/CHANGELOG.md)
-- [`cv/CV.md`](../../docs/cv-pro/cv/CV.md)
 - [`app/README.md`](../../docs/cv-pro/app/README.md)
-- [`app/PRD.md`](../../docs/cv-pro/app/PRD.md)
-- [`app/AGENTS.md`](../../docs/cv-pro/app/AGENTS.md)
+- [`cv/README.md`](../../docs/cv-pro/cv/README.md)
+- [`docs/constitution.md`](../../docs/cv-pro/docs/constitution.md)
+- [`docs/README.md`](../../docs/cv-pro/docs/README.md)
+- [`docs/adr/README.md`](../../docs/cv-pro/docs/adr/README.md)
+- [`cv/CV.md`](../../docs/cv-pro/cv/CV.md)
 
 ## Query this context
 

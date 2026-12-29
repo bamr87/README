@@ -67,8 +67,8 @@ title: Navigation
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (3)
 
-- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-03-24-john-harrison-marine-chronometer|John Harrison and the Marine Chronometer]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-07-12-astronomy-navigation-1776|Astronomy and Navigation in 1776: The Science of Finding Your Way at Sea]]
+- [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-03-24-john-harrison-marine-chronometer|John Harrison and the Marine Chronometer]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-07-12-captain-cook-third-voyage|Captain Cook's Third Voyage]]
 
 ## Related concepts

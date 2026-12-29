@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
     "docs/pipelines.md",
     "docs/FEATURE-PARITY.md",
-    "docs/grid-editor.md"
+    "docs/grid-editor.md",
+    "docs/settings.md",
+    "docs/filtering-and-search.md"
   ],
   "navigation": {
     "browse": "docs/browse/csv-vscoode.md",

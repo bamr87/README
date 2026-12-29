@@ -49,6 +49,7 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/projects/vs-sonic-pi|VS Sonic Pi]]
 - [[brain/projects/zer0-CMS|Zer0 CMS]]
 - [[brain/projects/zpl-viewer|ZPL Viewer]]
+- [[brain/projects/README-repo|README Engine]]
 - [[brain/projects/bash-365.com|BASH Consulting]]
 - [[brain/projects/bash-365-apex|Apex redirect]]
 - [[brain/projects/csv-vscoode|CSV Grid Editor]]
@@ -62,7 +63,7 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/concepts/about|About]] (7)
 - [[brain/concepts/accessibility|Accessibility]] (26)
 - [[brain/concepts/agents|Agents]] (8)
-- [[brain/concepts/ai|AI]] (51)
+- [[brain/concepts/ai|AI]] (52)
 - [[brain/concepts/ai-assisted-development|AI Assisted Development]] (9)
 - [[brain/concepts/analytics|Analytics]] (22)
 - [[brain/concepts/animation|Animation]] (7)
@@ -83,10 +84,10 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/concepts/article-pacing-and-time-management|article:pacing-and-time-management]] (7)
 - [[brain/concepts/article-rc-passage-types-and-mapping|article:rc-passage-types-and-mapping]] (3)
 - [[brain/concepts/authoring|Authoring]] (7)
-- [[brain/concepts/automation|Automation]] (79)
+- [[brain/concepts/automation|Automation]] (80)
 - [[brain/concepts/aws|AWS]] (5)
 - [[brain/concepts/azure|Azure]] (17)
-- [[brain/concepts/bash|Bash]] (30)
+- [[brain/concepts/bash|Bash]] (31)
 - [[brain/concepts/beginner|Beginner]] (21)
 - [[brain/concepts/bootstrap|Bootstrap]] (35)
 - [[brain/concepts/bootstrap-integration|Bootstrap Integration]] (16)
@@ -150,7 +151,7 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/concepts/manufacturing|Manufacturing]] (19)
 - [[brain/concepts/markdown|Markdown]] (16)
 - [[brain/concepts/mathjax|Mathjax]] (5)
-- [[brain/concepts/mcp|MCP]] (11)
+- [[brain/concepts/mcp|MCP]] (12)
 - [[brain/concepts/mermaid|Mermaid]] (6)
 - [[brain/concepts/meta|Meta]] (8)
 - [[brain/concepts/metrics|Metrics]] (5)
@@ -170,7 +171,7 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/concepts/privacy|Privacy]] (17)
 - [[brain/concepts/productivity|Productivity]] (9)
 - [[brain/concepts/public-health|Public Health]] (10)
-- [[brain/concepts/python|Python]] (30)
+- [[brain/concepts/python|Python]] (31)
 - [[brain/concepts/reference|Reference]] (20)
 - [[brain/concepts/research|Research]] (10)
 - [[brain/concepts/resilience|Resilience]] (5)

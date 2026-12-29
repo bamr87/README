@@ -51,13 +51,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/SCHEMA/README.md)
-- [`SCHEMA.md`](../../docs/SCHEMA/SCHEMA.md)
-- [`CLAUDE.md`](../../docs/SCHEMA/CLAUDE.md)
 - [`AGENTS.md`](../../docs/SCHEMA/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/SCHEMA/CHANGELOG.md)
+- [`SCHEMA.md`](../../docs/SCHEMA/SCHEMA.md)
+- [`docs/constitution.md`](../../docs/SCHEMA/docs/constitution.md)
+- [`docs/README.md`](../../docs/SCHEMA/docs/README.md)
 - [`docs/2026-09-03-the-copy-you-forgot-you-made.md`](../../docs/SCHEMA/docs/2026-09-03-the-copy-you-forgot-you-made.md)
 - [`spec/pyramid-schema-spec-v0.1.md`](../../docs/SCHEMA/spec/pyramid-schema-spec-v0.1.md)
-- [`docs/constitution.md`](../../docs/SCHEMA/docs/constitution.md)
+- [`docs/2026-07-15-pyramid-schema-schema-md-for-ai-agents.md`](../../docs/SCHEMA/docs/2026-07-15-pyramid-schema-schema-md-for-ai-agents.md)
 
 ## Query this context
 

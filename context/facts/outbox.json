@@ -26,11 +26,11 @@
   },
   "key_docs": [
     "README.md",
-    "SCHEMA.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
+    "SCHEMA.md",
+    "docs/constitution.md",
+    "docs/README.md",
+    "docs/reference/cli.md",
     "PRD.md",
     "e2e/README.md"
   ],

@@ -26,7 +26,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from brain_site import explorer, views  # noqa: E402
-from scripts.context_engine.config import BROWSE_DIR, GRAPH_PATH, NAV_DIR, NAV_FLEET_PATH  # noqa: E402
+from scripts.context_engine.config import (  # noqa: E402
+    BROWSE_DIR, GRAPH_PATH, NAV_DIR, NAV_FLEET_PATH, page_stem,
+)
 from scripts.context_engine.registry import Registry, load_registry  # noqa: E402
 from scripts.context_engine.vault import (  # noqa: E402
     LIQUID, MD_LINK, Resolver, WIKILINK, looks_like_link, map_prose, notes_from_graph, parse_wikilink,
@@ -342,7 +344,8 @@ def _illustrate(content: str, page) -> str:
         svg = views.fleet_atlas(state["navs"], state["colours"], link)
         return content.replace(ATLAS_SLOT, f'<div class="brain-view" data-brain-view="atlas">{svg}</div>')
     if page.meta.get("kind") == "project":
-        name = posixpath.splitext(posixpath.basename(page.file.src_uri))[0]
+        stem = posixpath.splitext(posixpath.basename(page.file.src_uri))[0]
+        name = next((known for known, _ in state["navs"] if page_stem(known) == stem), stem)
         nav = dict(state["navs"]).get(name)
         emblem = nav and views.project_emblem(nav, state["colours"].get(name, views.NEUTRAL), link)
         if emblem and "</h1>" in content:

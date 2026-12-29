@@ -26,17 +26,17 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
     "docs/ARCHITECTURE.md",
-    "docs/walkthrough.md",
-    "docs/deploy.md"
+    "docs/deploy.md",
+    "docs/termforge/architecture.md",
+    "docs/analytics.md",
+    "docs/constitution.md",
+    "docs/PLATFORM.md"
   ],
   "navigation": {
     "browse": "docs/browse/bashcrawl.md",
-    "fingerprint": "e04d26c0a552784f",
+    "fingerprint": "fd6639ec471d275f",
     "index": "bashcrawl/README.md",
     "max_depth": 3,
     "pages": 86,

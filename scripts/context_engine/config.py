@@ -45,6 +45,20 @@ CACHE_DIR = ROOT / ".cache" / "collect"     # shallow clones kept between crawls
 # The section index (chunk + FTS5, ADR 0005 P2): a build artifact, never committed.
 KNOWLEDGE_DB_PATH = ROOT / ".cache" / "knowledge.db"
 
+# A page with one of these names is its folder's landing page to MkDocs, GitHub
+# and the navigator, whatever it holds.
+INDEX_STEMS = frozenset({"index", "readme", "home"})
+
+
+def page_stem(name: str) -> str:
+    """
+    The file name, without `.md`, of a page about project `name` in a folder of
+    such pages (docs/browse/, docs/brain/projects/). A project whose own name
+    is a landing-page name gets a suffix: `README` -> `README-repo`.
+    """
+    return f"{name}-repo" if name.casefold() in INDEX_STEMS else name
+
+
 HOOKS_DIR = ROOT / "hooks.d"
 HOOK_STAGES = (
     "post_collect",     # after `collect` writes docs/ (its own command, not `build`)

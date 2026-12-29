@@ -11,7 +11,7 @@ title: Tags
 
 # Tags
 
-**2156** tags. A linked tag has a concept note.
+**2158** tags. A linked tag has a concept note.
 
 | Tag | Pages |
 |---|---:|
@@ -26,16 +26,16 @@ title: Tags
 | `walkthrough` | 131 |
 | [[brain/concepts/jekyll\|jekyll]] | 128 |
 | `hands-on` | 126 |
-| [[brain/concepts/automation\|automation]] | 79 |
+| [[brain/concepts/automation\|automation]] | 80 |
 | `warn` | 73 |
 | [[brain/concepts/docker\|docker]] | 58 |
 | [[brain/concepts/navigation\|navigation]] | 57 |
 | `fail` | 54 |
-| [[brain/concepts/ai\|ai]] | 51 |
+| [[brain/concepts/ai\|ai]] | 52 |
 | `level-0001` | 48 |
 | `web-fundamentals` | 48 |
 | `sports` | 46 |
-| `documentation` | 42 |
+| `documentation` | 43 |
 | [[brain/concepts/ci-cd\|ci-cd]] | 41 |
 | [[brain/concepts/devops\|devops]] | 40 |
 | [[brain/concepts/github-pages\|github-pages]] | 40 |
@@ -45,11 +45,11 @@ title: Tags
 | `united states` | 38 |
 | [[brain/concepts/bootstrap\|bootstrap]] | 35 |
 | `agentic-ai` | 33 |
+| [[brain/concepts/bash\|bash]] | 31 |
 | `elections` | 31 |
 | `music` | 31 |
+| [[brain/concepts/python\|python]] | 31 |
 | [[brain/concepts/setup\|setup]] | 31 |
-| [[brain/concepts/bash\|bash]] | 30 |
-| [[brain/concepts/python\|python]] | 30 |
 | [[brain/concepts/development\|development]] | 29 |
 | [[brain/concepts/obsidian\|obsidian]] | 29 |
 | [[brain/concepts/deployment\|deployment]] | 28 |
@@ -142,6 +142,7 @@ title: Tags
 | [[brain/concepts/copilot\|copilot]] | 12 |
 | [[brain/concepts/data-science\|data-science]] | 12 |
 | `government` | 12 |
+| [[brain/concepts/mcp\|mcp]] | 12 |
 | [[brain/concepts/observability\|observability]] | 12 |
 | `pop culture` | 12 |
 | [[brain/concepts/strategy\|strategy]] | 12 |
@@ -159,7 +160,6 @@ title: Tags
 | [[brain/concepts/javascript\|javascript]] | 11 |
 | `layouts` | 11 |
 | `level-1011` | 11 |
-| [[brain/concepts/mcp\|mcp]] | 11 |
 | `obituary` | 11 |
 | [[brain/concepts/performance\|performance]] | 11 |
 | [[brain/concepts/planning\|planning]] | 11 |
@@ -1235,6 +1235,7 @@ title: Tags
 | `content-metrics` | 1 |
 | `context` | 1 |
 | `context-drift` | 1 |
+| `context-engine` | 1 |
 | `context-engineering` | 1 |
 | `context-management` | 1 |
 | `continental cavalry` | 1 |
@@ -1874,6 +1875,7 @@ title: Tags
 | `pyspark` | 1 |
 | `qatar` | 1 |
 | `qualification` | 1 |
+| `quality-assurance` | 1 |
 | `quantifier` | 1 |
 | `quantitative methods` | 1 |
 | `quantum computing` | 1 |

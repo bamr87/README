@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "arcade/README.md",
-    "emulate/docs/ml-integration-plan.md",
-    "arcade/AGENTS.md"
+    "emulate/docs/commands.md",
+    "catalog/docs/data-dictionary.md",
+    "emulate/docs/debian.md",
+    "emulate/docs/steamos.md",
+    "docs/constitution.md",
+    "docs/systems/README.md"
   ],
   "navigation": {
     "browse": "docs/browse/rewind-arcade.md",

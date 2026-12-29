@@ -23,13 +23,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "CODE_OF_CONDUCT.md",
-    "docs/constitution.md"
+    "docs/constitution.md",
+    "PRD.md",
+    "docs/adr/0001-record-architecture-decisions.md",
+    "docs/amendments/0001-ratify-constitution.md",
+    "docs/adr/README.md"
   ],
   "navigation": {
     "browse": "docs/browse/bash-365-apex.md",

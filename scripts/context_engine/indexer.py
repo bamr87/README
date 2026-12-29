@@ -2,10 +2,16 @@
 Query layer: builds context/index/context_index.json and manifest.json.
 
 The index carries a compact inverted term index over the context layer
-(cards + apex + facts + the navigation trees) so the CLI and the MCP server
-can answer searches without re-reading the tree. Indexing section titles
-means a search lands on the part of the sidebar that holds the answer, not
-just on the project that owns it.
+(cards + apex + the navigation trees) so the CLI and the MCP server can
+answer searches without re-reading the tree. Indexing section titles means a
+search lands on the part of the sidebar that holds the answer, not just on
+the project that owns it.
+
+A card is indexed by what it says about its project (`_card_terms`): its
+name, description, essence, topics, headings, tags, sections and key
+documents, the first of them weighted. The rest of a card and the keys of its
+fact sheet are the same for every project, so they would only make every
+project match "engine", "server" or "schema".
 """
 
 import json
@@ -15,24 +21,19 @@ from datetime import datetime, timezone
 from typing import Dict, List, Optional
 
 from . import ENGINE_VERSION
-from .config import CONTEXT_INDEX_PATH, INDEX_DIR, MANIFEST_PATH
+from .chunk import crawled_sources
+from .config import CONTEXT_INDEX_PATH, INDEX_DIR, MANIFEST_PATH, page_stem
 from .registry import Registry
+from .terms import tokens
 
-_TOKEN = re.compile(r"[a-z0-9][a-z0-9_.-]{2,}")
-_STOPWORDS = {
-    "the", "and", "for", "with", "this", "that", "from", "are", "was",
-    "you", "your", "has", "have", "not", "its", "per", "all", "one",
-    "docs", "documentation", "file", "files", "generated",
-}
+# How often a card's text counts: what the project is, then what it covers.
+_IDENTITY_WEIGHT = 4
+_SUBJECT_WEIGHT = 2
+_ESSENCE = re.compile(r"^> (.+)$", re.M)
 
 
-def _tokens(text: str) -> Counter:
-    counts: Counter = Counter()
-    for token in _TOKEN.findall(text.lower()):
-        token = token.strip("._-")
-        if len(token) >= 3 and token not in _STOPWORDS:
-            counts[token] += 1
-    return counts
+def _tokens(text: str, weight: int = 1) -> Counter:
+    return Counter({token: count * weight for token, count in Counter(tokens(text)).items()})
 
 
 def _section_terms(node: Dict, out: List[str]) -> List[str]:
@@ -44,16 +45,40 @@ def _section_terms(node: Dict, out: List[str]) -> List[str]:
     return out
 
 
+def _card_terms(facts: Dict, card: str, sections: List[str]) -> Counter:
+    """The terms of one project's card, weighted by what they say about it."""
+    project = facts.get("project") or {}
+    identity = facts.get("identity") or {}
+    essence = _ESSENCE.search(card)
+    named = [project.get("name"), project.get("repo"), project.get("kind"),
+             project.get("registry_description"), identity.get("title")]
+    subjects = [*(project.get("topics") or []), *(identity.get("headings") or []),
+                *((facts.get("rollups") or {}).get("top_tags") or []),
+                identity.get("summary"), essence.group(1) if essence else None]
+    rest = [*sections, *(facts.get("key_docs") or []),
+            *((facts.get("rollups") or {}).get("code_languages") or [])]
+    counts: Counter = Counter()
+    for values, weight in ((named, _IDENTITY_WEIGHT), (subjects, _SUBJECT_WEIGHT), (rest, 1)):
+        counts += _tokens("\n".join(str(value) for value in values if value), weight)
+    return counts
+
+
 def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
                 cards: Dict[str, str], apex_md: str,
                 enrichment: str = "heuristic",
-                fleet_nav: Optional[Dict] = None) -> Dict:
+                fleet_nav: Optional[Dict] = None,
+                crawled: Optional[Dict[str, Dict]] = None) -> Dict:
+    """
+    The query index. `crawled` is collect's manifest, project -> the commit its
+    pages were read at; without it, the committed one.
+    """
+    crawled = crawled_sources() if crawled is None else crawled
     documents: List[Dict] = []
     term_index: Dict[str, Dict[str, int]] = defaultdict(dict)
 
-    def add_document(doc_id: str, doc: Dict, text: str) -> None:
+    def add_document(doc_id: str, doc: Dict, terms: Counter) -> None:
         documents.append({"id": doc_id, **doc})
-        for token, count in _tokens(text).items():
+        for token, count in terms.items():
             term_index[token][doc_id] = count
 
     add_document("apex", {
@@ -61,7 +86,7 @@ def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
         "path": "context/README.md",
         "title": "bamr87 - consolidated README",
         "project": None,
-    }, apex_md)
+    }, _tokens(apex_md))
 
     navs = (fleet_nav or {}).get("projects") or {}
     for project in registry.nav_ordered():
@@ -78,18 +103,18 @@ def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
                 "project": project.name,
                 "summary": f"{nav['counts']['pages']} pages in "
                            f"{nav['counts']['sections']} sections",
-                "browse": f"docs/browse/{project.name}.md",
-            }, "\n".join(sections))
+                "browse": f"docs/browse/{page_stem(project.name)}.md",
+            }, _tokens("\n".join(sections)))
         add_document(f"card:{project.name}", {
             "type": "card",
             "path": f"context/cards/{project.name}.md",
             "title": identity.get("title") or project.name,
             "project": project.name,
-            "summary": identity.get("summary") or project.description,
+            "summary": project.description or identity.get("summary"),
             "kind": project.kind,
             "topics": project.topics,
             "key_docs": [f"docs/{project.name}/{d}" for d in facts.get("key_docs") or []],
-        }, card_text + "\n" + json.dumps(facts) + "\n" + "\n".join(sections))
+        }, _card_terms(facts, card_text, sections))
 
     index = {
         "metadata": {
@@ -104,12 +129,17 @@ def build_index(registry: Registry, facts_by_name: Dict[str, Dict],
                 "repo": facts["project"]["repo"],
                 "kind": facts["project"]["kind"],
                 "status": facts["project"]["status"],
+                "description": facts["project"].get("registry_description")
+                               or (facts.get("identity") or {}).get("summary") or "",
+                **({"self": True} if facts["project"].get("self") else {}),
+                "commit": (crawled.get(name) or {}).get("commit") or None,
+                "commit_date": (crawled.get(name) or {}).get("commit_date") or None,
                 "corpus_files": (facts.get("corpus") or {}).get("file_count", 0),
                 "fingerprint": (facts.get("corpus") or {}).get("fingerprint"),
                 "card": f"context/cards/{name}.md",
                 "facts": f"context/facts/{name}.json",
                 "nav": f"context/nav/{name}.json",
-                "browse": f"docs/browse/{name}.md",
+                "browse": f"docs/browse/{page_stem(name)}.md",
                 "nav_pages": (facts.get("navigation") or {}).get("pages", 0),
                 "nav_sections": (facts.get("navigation") or {}).get("sections", 0),
             }

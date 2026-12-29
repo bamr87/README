@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 30
-projects: 5
+pages: 31
+projects: 6
 tags:
 - brain/concept
 title: Bash
@@ -53,6 +53,10 @@ title: Bash
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/scripts|Scripts]]
 - [[zer0-CMS/sites/zer0-pages/pages/_notes/bash-shortcuts|Bash Terminal Shortcuts]]
 
+### [[brain/projects/README-repo|README Engine]] (1)
+
+- [[README/scripts/README|Documentation Processing Scripts]]
+
 ### [[brain/projects/bash-365.com|BASH Consulting]] (1)
 
 - [[bash-365.com/index|Enterprise-grade IT for Denver small businesses]]
@@ -60,10 +64,10 @@ title: Bash
 ## Related concepts
 
 - [[brain/concepts/terminal|Terminal]] (16 shared pages)
-- [[brain/concepts/automation|Automation]] (8 shared pages)
+- [[brain/concepts/automation|Automation]] (9 shared pages)
 - [[brain/concepts/linux|Linux]] (4 shared pages)
 - [[brain/concepts/productivity|Productivity]] (4 shared pages)
 - [[brain/concepts/shortcuts|Shortcuts]] (4 shared pages)
 - [[brain/concepts/zsh|ZSH]] (4 shared pages)
 - [[brain/concepts/reference|Reference]] (3 shared pages)
-- [[brain/concepts/devops|Devops]] (2 shared pages)
+- [[brain/concepts/ai|AI]] (2 shared pages)

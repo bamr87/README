@@ -9,7 +9,7 @@ generated: true
 
 # Content map
 
-**8,773** published pages across **25** fleet corpora. The left sidebar mirrors this structure; each map below expands one corpus in full.
+**8,804** published pages across **26** fleet corpora. The left sidebar mirrors this structure; each map below expands one corpus in full.
 
 | Corpus | Pages | Sections | Top-level sections |
 |---|---:|---:|---|
@@ -35,6 +35,7 @@ generated: true
 | [VS Sonic Pi](vs-sonic-pi.md) | 121 | 6 | Documentation, Media |
 | [Zer0 CMS](zer0-CMS.md) | 746 | 135 | Apps, content/ — the platform, Documentation, media/ — the design system, Packages, Sites, Source, Tools, Verify, web/ — |
 | [ZPL Viewer](zpl-viewer.md) | 34 | 4 | Documentation |
+| [README Engine](README-repo.md) | 30 | 5 | Context eval, Context-engine hooks, Documentation Processing Scripts, MCP server — query the context engine, Notes |
 | [BASH Consulting](bash-365.com.md) | 128 | 18 | Data, Documentation, Dot Claude, GitHub, Pages, Prompt Orchestrator, Scripts |
 | [Apex redirect](bash-365-apex.md) | 16 | 3 | Documentation |
 | [CSV Grid Editor](csv-vscoode.md) | 21 | 2 | Documentation |
@@ -45,7 +46,7 @@ Corpora published from `docs/` that no registry entry claims — they navigate u
 
 - **Adr** — 8 pages (`docs/adr/`)
 - **Amendments** — 4 pages (`docs/amendments/`)
-- **Brain** — 186 pages (`docs/brain/`)
+- **Brain** — 187 pages (`docs/brain/`)
 - **Results** — 1 page (`docs/results/`)
 - **Setup** — 1 page (`docs/setup/`)
 - **Wargames** — 1 page (`docs/wargames/`)

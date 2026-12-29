@@ -155,7 +155,7 @@ These are the roles of README's row in the hub's `_data/hf_profiles.yml`. A run 
 | Pyramid, navigation, vault | `context/**`, `nav.yml`, `docs/brain/**`, `docs/browse/**` | 9.0 MB (`context/`), 1 MB (`nav.yml`) | yes | `build` | git |
 | Clone caches | `.cache/collect/`, `.cache/fleet/` | varies | no | `collect`, `survey` | none needed |
 | Page store (R1) | in memory, one per `build` (`scripts/context_engine/pages.py`) | the corpus text: a build peaks at 352 MB of memory, 32 MB more than before (2026-12-23, the Mac) | no | every `build` | none needed |
-| Section index (P2) | `.cache/knowledge.db` (SQLite FTS5): the sections themselves and their index, one file | 164 MB: 74,044 sections of 8,586 pages (2026-12-23); about 5 s of a build, which now takes 12.7 s and peaks at 510 MB of memory on the Mac | no | every `build` (written whole, then renamed) | none needed |
+| Section index (P2) | `.cache/knowledge.db` (SQLite FTS5): the sections themselves and their index, one file | 164 MB: 74,044 sections of 8,586 pages (2026-12-23); about 5 s of a build, which now takes 12.7 s and peaks at 510 MB of memory on the Mac | no | every `build`, or `index` alone (written whole, then renamed) | none needed |
 | Completion cache | `context/enrich/distill.json` | a few KB: one entry per card and the apex | yes | `build --ai local` (or a hosted provider) | git |
 | Enrichment caches (**planned**, P3) | `context/enrich/<project>.jsonl` | estimate about 5 MB | yes | `engine process` on x870e | git |
 | Vectors (**planned**, P4) | the hub's Qdrant on x870e, collection `readme-sections` | estimate a few hundred MB at 1,024 dimensions | no | `engine process` | none needed: rebuilt from chunks |
@@ -172,7 +172,7 @@ These are the roles of README's row in the hub's `_data/hf_profiles.yml`. A run 
 
 | Workflow | Trigger | Plane | Does |
 | --- | --- | --- | --- |
-| `aggregate-docs.yaml` | weekly cron (Mondays 03:23 UTC), manual; kill switch `AGGREGATE_DOCS_ENABLED=false` | control | sync → collect → corpus index → build (`XAI_API_KEY` if set) → schema lint → `navcheck` → tracked-surfaces check → commit |
+| `aggregate-docs.yaml` | weekly cron (Mondays 03:23 UTC), manual; kill switch `AGGREGATE_DOCS_ENABLED=false` | control | sync → collect → build (`XAI_API_KEY` if set) → schema lint → `navcheck` → tracked-surfaces check → commit |
 | `deploy-pages.yaml` | push to `main` on site paths, after `aggregate-docs`, manual | control → serving | build Gephi Lite (cached), `mkdocs build`, deploy to Pages |
 | `docs-quality-check.yaml` | pull requests | control | schema lint, `navcheck`, tracked surfaces, doc lint, PR comment |
 | `ci.yml`, `conformance.yml`, `verify.yml`, `pr-review.yml`, `release.yml` | pull requests, pushes | control | the hub's reusable gates and release-please |

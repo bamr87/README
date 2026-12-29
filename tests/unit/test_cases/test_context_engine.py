@@ -4,6 +4,7 @@ gate, and the MCP server dispatch. Everything runs offline against tempdir
 fixtures.
 """
 
+import ast
 import contextlib
 import importlib.util
 import io
@@ -14,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import tokenize
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -315,6 +317,134 @@ class TestExtractor(ContextEngineFixture):
         (docs / "alpha").mkdir(parents=True)
         facts = extractor.extract_facts(self.registry.get("alpha"), docs_dir=docs)
         self.assertEqual(facts["rollups"], {})
+
+
+class TestSummaries(unittest.TestCase):
+    """The sentence that stands for a page in a card, a note and a neighbour list."""
+
+    def test_names_keep_their_underscores(self):
+        from scripts.context_engine.vault import drop_emphasis
+        for text, plain in (
+                ("Run `tests/test_runner.py` and scripts/schema_lint.py", None),
+                ("See _config.yml and _data/ for __init__.py", None),
+                ("An _emphasised_ and __strong__ and **bold** word", "An emphasised and strong and bold word"),
+                ("Globs: `docs/**` and *this*", "Globs: docs/** and this")):
+            with self.subTest(text=text):
+                self.assertEqual(drop_emphasis(text), plain or text.replace("`", ""))
+
+    def test_the_line_under_the_title_is_the_summary(self):
+        from scripts.context_engine.vault import parse_note
+        line = "What this page is for, in one sentence of its own."
+        later = "A first paragraph that is longer than forty characters."
+        for body, expected in (
+                (f"# T\n\n> {line}\n\n{later}\n", line),
+                (f"# T\n\n> [!note] A callout, which is not a summary at all.\n\n{later}\n", later),
+                (f"# T\n\n## Part\n\n> {line}\n\n{later}\n", later),
+                (f"# T\n\n{later}\n\n> {line}\n", later)):
+            with self.subTest(body=body):
+                self.assertEqual(parse_note("a/b.md", body).summary, expected)
+        described = f"---\ndescription: Described.\n---\n# T\n\n> {line}\n"
+        self.assertEqual(parse_note("a/b.md", described).summary, "Described.")
+
+
+class TestKeyDocs(ContextEngineFixture):
+    """The list a client opens first (extractor._key_docs)."""
+
+    def _key_docs(self, **pages):
+        alpha = self.docs_dir / "alpha"
+        shutil.rmtree(alpha)
+        for name, text in {"README": "# A\n\nSee [use](docs/use.md).\n", **pages}.items():
+            path = alpha / f"{name}.md"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(text, encoding="utf-8")
+        return extractor.extract_facts(self.registry.get("alpha"),
+                                       docs_dir=self.docs_dir)["key_docs"]
+
+    def test_linked_pages_come_before_larger_ones(self):
+        found = self._key_docs(**{"docs/use": "u" * 600, "docs/big": "b" * 9000,
+                                  "docs/stub": "s", "AGENTS": "a"})
+        self.assertEqual(found, ["README.md", "AGENTS.md", "docs/use.md", "docs/big.md"])
+
+    def test_routine_files_and_an_import_only_claude_file_take_no_slot(self):
+        routine = {"CHANGELOG": "c" * 9000, "SECURITY": "s" * 900, "AGENTS": "a" * 900}
+        self.assertEqual(self._key_docs(CLAUDE="@AGENTS.md", **routine),
+                         ["README.md", "AGENTS.md"])
+        self.assertIn("CLAUDE.md", self._key_docs(CLAUDE="x" * 2000, **routine))
+        self.assertIn("CLAUDE.md", self._key_docs(CLAUDE="Read this first."))
+
+
+class TestSelfProject(ContextEngineFixture):
+    """`self: true`: this repository as one of its own projects."""
+
+    def _registry(self, *names):
+        lines = REGISTRY_YAML
+        for name in names:
+            lines = lines.replace(f"  - name: {name}\n", f"  - name: {name}\n    self: true\n")
+        path = self.tmp / "self.yml"
+        path.write_text(lines, encoding="utf-8")
+        return load_registry(path)
+
+    def test_at_most_one_project_is_this_repository(self):
+        self.assertIsNone(self.registry.self_project())
+        self.assertEqual(self._registry("alpha").self_project().name, "alpha")
+        with self.assertRaisesRegex(RegistryError, "self"):
+            self._registry("alpha", "gamma")
+
+    def test_repos_txt_says_it_is_not_cloned(self):
+        path = self.tmp / "repos.txt"
+        sync_repos_txt(self._registry("alpha"), path)
+        text = path.read_text(encoding="utf-8")
+        self.assertNotIn("\nhttps://github.com/owner/alpha", text)
+        self.assertIn("not cloned", text)
+
+    def test_it_is_read_from_this_checkout(self):
+        from scripts.context_engine import collect
+        project = self._registry("alpha").self_project()
+        with mock.patch.object(collect, "_git", return_value="abc") as git:
+            source = collect.fetch(project, cache_dir=self.tmp / "cache")
+        self.assertEqual(source.root, collect.SELF_ROOT)
+        self.assertFalse([call for call in git.call_args_list if "clone" in call.args])
+        self.assertFalse((self.tmp / "cache").exists())
+
+    def test_its_pages_link_to_the_records_where_they_live(self):
+        from scripts.context_engine import collect
+        project = self._registry("alpha").self_project()
+        body = ("[rules](docs/constitution.md#1) and [adr](./docs/adr/) and [x](MKDOCS.md)\n\n"
+                "```md\n[kept](docs/constitution.md)\n```\n")
+        self.assertEqual(collect._own_links(body, "README.md", project),
+                         "[rules](../constitution.md#1) and [adr](../adr/README.md) and [x](MKDOCS.md)\n\n"
+                         "```md\n[kept](docs/constitution.md)\n```\n")
+        self.assertEqual(collect._own_links("[a](../docs/adr/0001-x.md)", "mcp/README.md", project),
+                         "[a](../../adr/0001-x.md)")
+
+    def test_the_generated_fleet_table_is_not_read_back(self):
+        from scripts.context_engine import collect
+        from scripts.context_engine.config import AUTO_BEGIN, AUTO_END
+        text = collect._drop_auto_span(f"Before\n{AUTO_BEGIN}\n| t |\n{AUTO_END}\nAfter\n")
+        self.assertNotIn("| t |", text)
+        self.assertTrue(text.startswith("Before\n") and text.endswith("\nAfter\n"))
+        self.assertEqual(collect._drop_auto_span("No span.\n"), "No span.\n")
+
+    def test_its_records_in_docs_are_its_pages(self):
+        from scripts.context_engine.chunk import indexed_pages
+        for rel in ("constitution.md", "adr/0001-x.md", "index.md"):
+            path = self.docs_dir / rel
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("# X\n\nSome text.\n", encoding="utf-8")
+        found = {page.path: project for page, project in
+                 indexed_pages(pages.PageStore(self.docs_dir), self._registry("alpha"))}
+        self.assertEqual((found["constitution.md"], found["adr/0001-x.md"]), ("alpha", "alpha"))
+        self.assertNotIn("index.md", found)
+        projects = {"alpha": {"self": True}, "beta": {}}
+        for rel, owner in (("constitution.md", "alpha"), ("beta/README.md", "beta"),
+                           ("brain/hot.md", None), ("index.md", None)):
+            self.assertEqual(query.page_project(rel, projects), owner, rel)
+        self.assertIsNone(query.page_project("constitution.md", {"beta": {}}))
+
+    def test_a_landing_page_name_gets_a_file_name_of_its_own(self):
+        from scripts.context_engine.config import page_stem
+        self.assertEqual([page_stem(n) for n in ("README", "index", "alpha", "SCHEMA")],
+                         ["README-repo", "index-repo", "alpha", "SCHEMA"])
 
 
 class TestFrontMatter(unittest.TestCase):
@@ -704,7 +834,7 @@ class TestSectionIndex(unittest.TestCase):
 
     def test_a_missing_index_says_how_to_build_it(self):
         from scripts.context_engine import sections as index
-        with self.assertRaisesRegex(index.SectionsUnavailable, "context_engine build"):
+        with self.assertRaisesRegex(index.SectionsUnavailable, "context_engine index"):
             index.search("x", self.tmp / "none.db")
 
     def test_rank_fusion_interleaves_and_the_first_list_leads_a_tie(self):
@@ -1504,6 +1634,48 @@ class TestIndexAndQuery(ContextEngineFixture):
         self.assertTrue(query.search(["automat"], index=index))
         self.assertEqual(query.search(["zzzznope"], index=index), [])
 
+    @staticmethod
+    def _ranked(terms, words):
+        """Search a hand-made index: document -> {term: count}."""
+        index = {"documents": [{"id": doc, "path": doc} for doc in terms], "terms": {}}
+        for doc, counts in terms.items():
+            for term, count in counts.items():
+                index["terms"].setdefault(term, {})[doc] = count
+        return [row["id"] for row in query.search(words, index=index)]
+
+    def test_a_rare_word_outranks_one_every_document_uses(self):
+        docs = {"a": {"engine": 9, "theme": 1}, "b": {"engine": 1, "erp": 1}, "c": {"engine": 5}}
+        self.assertEqual(self._ranked(docs, ["engine", "erp"])[0], "b")
+
+    def test_a_word_counts_once_per_document_as_its_best_match(self):
+        docs = {"a": {"repo": 1}, "b": {"report": 3, "reporting": 3, "repository": 3},
+                "c": {"other": 1}}
+        self.assertEqual(self._ranked(docs, ["repo"])[0], "a")
+
+    def test_a_question_in_plain_english(self):
+        docs = {"game": {"game": 2, "theme": 1}, "site": {"theme": 4, "issue": 1}}
+        self.assertEqual(self._ranked(docs, ["which is the game".replace(" ", "  ")]), ["game"])
+        self.assertEqual(self._ranked(docs, ["games"]), ["game"])       # a plural finds the singular
+        self.assertEqual(self._ranked(docs, ["the", "is", "a"]), [])    # nothing was asked
+
+    def test_card_terms_leave_out_what_every_card_says(self):
+        index = self._index()
+        for word in ("corpus", "fingerprint", "has_agents_md", "registered"):
+            self.assertNotIn("card:alpha", index["terms"].get(word, {}), word)
+        self.assertGreater(index["terms"]["automation"]["card:alpha"], 1)
+
+    def test_the_index_records_the_crawled_commit_and_what_a_project_is(self):
+        facts = {"alpha": extractor.extract_facts(self.registry.get("alpha"),
+                                                  docs_dir=self.docs_dir)}
+        registry = Registry(hub=self.registry.hub, projects=[self.registry.get("alpha")])
+        index = indexer.build_index(registry, facts, {"alpha": build_card(facts["alpha"])}, "",
+                                    crawled={"alpha": {"commit": ALPHA_SHA,
+                                                       "commit_date": "2026-11-18"}})
+        alpha = index["projects"]["alpha"]
+        self.assertEqual((alpha["commit"], alpha["commit_date"], alpha["description"]),
+                         (ALPHA_SHA, "2026-11-18", "Alpha automation tools."))
+        self.assertNotIn("self", alpha)
+
     def test_list_projects(self):
         projects = query.list_projects(index=self._index())
         self.assertEqual(projects[0]["name"], "alpha")
@@ -1805,8 +1977,26 @@ class TestMCPServer(unittest.TestCase):
     def test_list_projects_over_built_context(self):
         response = self._call("tools/call", {"name": "list_projects", "arguments": {}})
         self.assertFalse(response["result"].get("isError"))
-        projects = json.loads(response["result"]["content"][0]["text"])
-        self.assertTrue(any(p["name"] == "bashcrawl" for p in projects))
+        projects = {p["name"]: p for p in json.loads(response["result"]["content"][0]["text"])}
+        self.assertIn("bashcrawl", projects)
+        self.assertTrue(projects["README"]["self"])
+        for name, project in projects.items():
+            with self.subTest(project=name):
+                self.assertTrue(project["description"])
+                self.assertRegex(project["commit"], r"^[0-9a-f]{40}$")
+                self.assertNotIn("card", project)       # get_project's to give
+
+    def test_every_tool_is_named_in_the_documents_that_list_them(self):
+        """A client learns the tools from these; a list that misses one hides it."""
+        from scripts.context_engine.assembler import build_apex
+        names = {tool["name"] for tool in self.server.TOOLS}
+        registry = load_registry()
+        texts = {"apex": build_apex(Registry(hub=registry.hub, projects=[]), {})}
+        for rel in ("README.md", "mcp/README.md"):
+            texts[rel] = (PROJECT_ROOT / rel).read_text(encoding="utf-8")
+        for where, text in texts.items():
+            with self.subTest(document=where):
+                self.assertEqual({name for name in names if f"`{name}`" not in text}, set())
 
 
 PROVENANCE_KEYS = {"source", "repo", "commit", "path", "enrichment", "trust"}
@@ -1835,9 +2025,10 @@ class TestMCPProvenance(unittest.TestCase):
         (context / "facts" / "alpha.json").write_text(json.dumps({
             "project": {"name": "alpha", "repo": "owner/alpha"},
             "identity": {"summary": self.summary}}), encoding="utf-8")
+        # The survey's own record of the repository, at another commit: a decoy.
         (context / "sources" / "alpha.json").write_text(json.dumps({
             "name": "alpha", "repo": "owner/alpha",
-            "head": {"sha": ALPHA_SHA, "date": "2026-11-01T00:00:00Z"},
+            "head": {"sha": "f" * 40, "date": "2026-11-01T00:00:00Z"},
             "fingerprint": "feedfacefeedface"}), encoding="utf-8")
         (context / "README.md").write_text(
             "# testhub - consolidated README\n\n> Engine overview.\n\n## The fleet\n\n"
@@ -1854,7 +2045,8 @@ class TestMCPProvenance(unittest.TestCase):
                                                        "pages": 1, "sections": 1}}}),
             encoding="utf-8")
         index = {
-            "projects": {"alpha": {"repo": "owner/alpha", "fingerprint": "feedfacefeedface"}},
+            "projects": {"alpha": {"repo": "owner/alpha", "fingerprint": "feedfacefeedface",
+                                   "commit": ALPHA_SHA, "commit_date": "2026-11-18"}},
             "documents": [
                 {"id": "apex", "type": "apex", "path": "context/README.md",
                  "title": "testhub - consolidated README", "project": None},
@@ -1873,13 +2065,14 @@ class TestMCPProvenance(unittest.TestCase):
         }
         self.manifest_path = context / "index" / "manifest.json"
         self._write_manifest()
+        self.index_path = context / "index" / "context_index.json"
+        self.crawl_path = context / "collect.json"
         targets = {
-            "CONTEXT_INDEX_PATH": context / "index" / "context_index.json",
+            "CONTEXT_INDEX_PATH": self.index_path, "COLLECT_MANIFEST_PATH": self.crawl_path,
             "MANIFEST_PATH": self.manifest_path,
             "APEX_PATH": context / "README.md",
             "CARDS_DIR": context / "cards", "FACTS_DIR": context / "facts",
             "NAV_DIR": context / "nav", "NAV_FLEET_PATH": context / "nav" / "index.json",
-            "SOURCES_DIR": context / "sources",
             "SECRET_SCREEN_PATH": self.docs / "results" / "secret_screen.json",
         }
         patcher = patch.multiple(query, **targets)
@@ -1989,9 +2182,13 @@ class TestMCPProvenance(unittest.TestCase):
 
     def test_context_status_reports_screen_and_enrichment_per_project(self):
         status = json.loads(self._call("context_status")["content"][0]["text"])
+        crawled = {"commit": ALPHA_SHA, "commit_date": "2026-11-18",
+                   "fingerprint": "feedfacefeedface"}
         self.assertEqual(status["projects"], {"alpha": {
-            "enrichment": "ai:mock",
+            **crawled, "enrichment": "ai:mock",
             "screen": {"status": "clean", "q4_hits": [], "redactions": 0}}})
+        # Each per-project fact is reported once, in `projects`.
+        self.assertFalse({"fingerprints", "project_enrichment"} & set(status))
 
         self.manifest["project_enrichment"] = {"alpha": "quarantined"}
         self.manifest["quarantined"] = {"alpha": ["override attempt in identity.summary"]}
@@ -2002,7 +2199,7 @@ class TestMCPProvenance(unittest.TestCase):
             encoding="utf-8")
         status = json.loads(self._call("context_status")["content"][0]["text"])
         self.assertEqual(status["projects"]["alpha"], {
-            "enrichment": "quarantined",
+            **crawled, "enrichment": "quarantined",
             "screen": {"status": "quarantined",
                        "q4_hits": ["override attempt in identity.summary"],
                        "redactions": 1}})
@@ -2014,23 +2211,60 @@ class TestMCPProvenance(unittest.TestCase):
         self._write_manifest()
         status = json.loads(self._call("context_status")["content"][0]["text"])
         self.assertEqual(status["projects"], {"alpha": {
+            "commit": ALPHA_SHA, "commit_date": "2026-11-18", "fingerprint": "feedfacefeedface",
             "enrichment": "ai:mock", "screen": {"status": "not screened"}}})
 
-    def test_commit_falls_back_to_the_corpus_fingerprint(self):
-        (query.SOURCES_DIR / "alpha.json").unlink()
-        source = query.provenance("alpha", "context/cards/alpha.md")
-        self.assertEqual(source["commit"], "feedfacefeedface")
-        self.assertEqual(source["repo"], "owner/alpha")
+    def _edit_alpha(self, changes):
+        index = json.loads(self.index_path.read_text(encoding="utf-8"))
+        alpha = index["projects"]["alpha"]
+        alpha.update(changes)
+        index["projects"]["alpha"] = {k: v for k, v in alpha.items() if v is not None}
+        self.index_path.write_text(json.dumps(index), encoding="utf-8")
+
+    def test_commit_is_the_crawled_one_or_null(self):
+        """Never the survey's head and never a fingerprint: neither names what was read."""
+        def commit():
+            return query.provenance("alpha", "context/cards/alpha.md")["commit"]
+        self.assertEqual(commit(), ALPHA_SHA)
+        self._edit_alpha({"commit": None})
+        self.assertIsNone(commit())
+        self.crawl_path.write_text(json.dumps({"alpha": {"commit": "c" * 40}}), encoding="utf-8")
+        self.assertEqual(commit(), "c" * 40)
+
+    def test_this_repositorys_own_project_is_first_party(self):
+        self._edit_alpha({"self": True})
+        text = self._call("get_project", {"name": "alpha"})
+        for source in self._sources(text):
+            self.assertEqual((source["source"], source["trust"], source["repo"], source["commit"]),
+                             ("engine", "first-party", "owner/alpha", ALPHA_SHA))
+        self.assertFalse(text["content"][0]["text"].startswith("<untrusted-doc"))
+        (row,) = json.loads(self._call("search_context", {"query": "chores"})["content"][0]["text"])
+        self.assertEqual((row["title"], row["summary"]), ("Alpha Tools", self.summary))
+        self.assertIn("\n### Alpha Tools\n", self._call("get_readme")["content"][0]["text"])
+
+    def test_freshness_says_when_and_why_to_rebuild(self):
+        from datetime import datetime, timezone
+        built = {"generated_at": "2026-11-19T00:00:00+00:00", "engine_version": ENGINE_VERSION}
+        soon = datetime(2026, 11, 26, tzinfo=timezone.utc)
+        self.assertEqual(query.freshness(built, soon),
+                         {"age_days": 7, "stale": False, "reasons": []})
+        late = query.freshness(built, datetime(2026, 12, 25, tzinfo=timezone.utc))
+        self.assertEqual((late["age_days"], late["stale"]), (36, True))
+        self.assertRegex(late["reasons"][0], "36 days ago.*collect")    # a build alone reads no repository
+        self.assertRegex(query.freshness({**built, "engine_version": "0.1"}, soon)["reasons"][0],
+                         "engine 0.1.*build")
+        self.assertTrue(query.freshness({}, soon)["stale"])
+        self.assertIn("freshness", json.loads(
+            self._call("context_status")["content"][0]["text"]))
 
     def test_cli_query_text_is_unchanged_and_json_gains_provenance(self):
         from scripts.context_engine import cli
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
             self.assertEqual(cli.main(["query", "chores"]), 0)
-        self.assertEqual(out.getvalue(),
-                         "   4  card  context/cards/alpha.md\n"
-                         f"      {self.summary[:120]}\n"
-                         "      -> docs/alpha/README.md\n")
+        self.assertRegex(out.getvalue(), r"\A +\d+\.\d\d  card    context/cards/alpha\.md\n")
+        self.assertTrue(out.getvalue().endswith(f"\n      {self.summary[:120]}\n"
+                                                "      -> docs/alpha/README.md\n"))
         out = io.StringIO()
         with contextlib.redirect_stdout(out):
             self.assertEqual(cli.main(["query", "chores", "--json"]), 0)
@@ -2322,7 +2556,7 @@ class TestMCPSearchScope(unittest.TestCase):
         self.db.unlink()
         result = self.call(query="release-please", scope="corpus")
         self.assertTrue(result["isError"])
-        self.assertIn("context_engine build", result["content"][0]["text"])
+        self.assertIn("context_engine index", result["content"][0]["text"])
         self.assertNotIn(str(self.tmp), result["content"][0]["text"])
 
     def test_context_status_reports_the_section_index(self):
@@ -2502,6 +2736,49 @@ class TestMCPGetDocOverCorpus(unittest.TestCase):
         self.assertIn(f"path: docs/{pages[0]['path']}", result["content"][0]["text"])
 
 
+@unittest.skipUnless(CONTEXT_BUILT, "context pyramid not built")
+class TestMCPVaultReads(unittest.TestCase):
+    """get_note and get_neighbours: bounded, fenced and attributed like every answer."""
+
+    def setUp(self):
+        self.server = _load_mcp_server()
+
+    def _call(self, tool, **arguments):
+        return self.server.handle_request(
+            {"jsonrpc": "2.0", "id": 1, "method": "tools/call",
+             "params": {"name": tool, "arguments": arguments}})["result"]
+
+    def test_an_upstream_note_is_fenced_cut_and_attributed(self):
+        result = self._call("get_note", target="bashcrawl/README.md", max_chars=200)
+        note = json.loads(result["content"][0]["text"])
+        self.assertTrue(note["truncated"])
+        self.assertTrue(note["text"].startswith('<untrusted-doc repo="bamr87/bashcrawl">'))
+        self.assertLess(len(note["text"]), 400)
+        self.assertEqual(result["_meta"][self.server.PROVENANCE_META_KEY], [note["provenance"]])
+        self.assertEqual(note["provenance"]["path"], "docs/bashcrawl/README.md")
+        self.assertGreaterEqual(note["backlinks_total"], len(note["backlinks"]))
+        self.assertLessEqual(len(note["backlinks"]), self.server.NOTE_LINKS)
+
+    def test_a_generated_note_is_first_party(self):
+        note = json.loads(self._call("get_note", target="brain/hot.md")["content"][0]["text"])
+        self.assertNotIn("<untrusted-doc", note["text"])
+        self.assertEqual(note["provenance"]["trust"], "first-party")
+
+    def test_neighbours_are_bounded(self):
+        far = json.loads(self._call("get_neighbours", target="bashcrawl/README.md", depth=99,
+                                    limit=5)["content"][0]["text"])
+        near = json.loads(self._call("get_neighbours", target="bashcrawl/README.md", depth=3,
+                                     limit=5)["content"][0]["text"])
+        self.assertEqual(far, near)
+        self.assertEqual((far["returned"], len(far["neighbours"])), (5, 5))
+        self.assertGreater(far["total"], 5)
+        self.assertTrue(far["neighbours"][0]["title"].startswith("<untrusted-doc"))
+
+    def test_an_unknown_note_is_an_error(self):
+        for tool in ("get_note", "get_neighbours"):
+            self.assertTrue(self._call(tool, target="no such note anywhere")["isError"], tool)
+
+
 class TestStdlibOnlyReads(unittest.TestCase):
     """The MCP server needs the standard library alone (PRD NFR3, mcp/README.md)."""
 
@@ -2537,6 +2814,35 @@ class TestStdlibOnlyReads(unittest.TestCase):
             with self.subTest(tool=request["params"]["name"]):
                 self.assertFalse(reply["result"]["isError"], reply)
                 self.assertEqual(reply, server.handle_request(request))
+
+    @unittest.skipUnless(hasattr(tokenize, "FSTRING_START"), "Python 3.12+ splits f-strings")
+    def test_the_engine_parses_on_python_3_9(self):
+        """CI runs 3.12, whose f-strings allow what 3.9 to 3.11 refuse to parse."""
+        engine = PROJECT_ROOT / "scripts" / "context_engine"
+        for path in (PROJECT_ROOT / "mcp" / "server.py", *sorted(engine.rglob("*.py"))):
+            with self.subTest(module=path.relative_to(PROJECT_ROOT).as_posix()):
+                source = path.read_text(encoding="utf-8")
+                ast.parse(source, feature_version=(3, 9))
+                self.assertEqual(self._new_fstrings(source), [])
+        self.assertEqual(self._new_fstrings("x = f\"{'a' if y else '\\\\|'}\"\n"), [1])
+
+    @staticmethod
+    def _new_fstrings(source):
+        """Lines whose f-string holds a backslash, a comment or its own quote in a field."""
+        lines, open_quotes = [], []
+        for token in tokenize.generate_tokens(io.StringIO(source).readline):
+            if token.type == tokenize.FSTRING_START:
+                quote = token.string.lstrip("rRbBfFuU")
+                if quote in open_quotes:
+                    lines.append(token.start[0])
+                open_quotes.append(quote)
+            elif token.type == tokenize.FSTRING_END:
+                open_quotes.pop()
+            elif open_quotes and token.type != tokenize.FSTRING_MIDDLE and (
+                    "\\" in token.string or token.type == tokenize.COMMENT
+                    or token.type == tokenize.STRING and open_quotes[-1] in token.string):
+                lines.append(token.start[0])
+        return lines
 
     def test_page_body_without_pyyaml(self):
         cases = {

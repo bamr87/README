@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "ai-seed/docs/ARCHITECTURE.md",
-    "ai-seed/docs/PATTERNS.md",
-    "ai-seed/README.md"
+    "docs/reference/workflows.md",
+    "docs/workflows.md",
+    "app/README.md",
+    "app/identity/README.md",
+    "docs/constitution.md",
+    "docs/architecture.md"
   ],
   "navigation": {
     "browse": "docs/browse/githubai.md",

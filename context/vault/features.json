@@ -1,8 +1,394 @@
 {
   "schema": "fleet-features/v1",
-  "projects_with_index": 24,
-  "features": 653,
+  "projects_with_index": 25,
+  "features": 678,
   "projects": {
+    "README": {
+      "file": "features/features.yml",
+      "commit": "33115500acf4",
+      "features": [
+        {
+          "id": "README-001",
+          "title": "Crawl",
+          "description": "Aggregate markdown from every active registry project (clone/pull, branch pins, external repos).",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR1"
+          ],
+          "tags": [],
+          "link": "scripts",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-002",
+          "title": "Extract",
+          "description": "Derive per-project facts offline: identity, governance signals, structure, rollups, key documents, corpus fingerprint.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR2"
+          ],
+          "tags": [],
+          "link": "context",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-003",
+          "title": "Navigate",
+          "description": "Turn each corpus's folder hierarchy into one canonical navigation tree.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR3"
+          ],
+          "tags": [],
+          "link": "context",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-004",
+          "title": "Synthesize",
+          "description": "Render facts into per-project cards with a frontmatter contract; optional AI essence.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR4"
+          ],
+          "tags": [],
+          "link": "context",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-005",
+          "title": "Assemble",
+          "description": "Build the apex README, inject the fleet table into the root README AUTO:projects span, mirror to docs/index.md.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR5"
+          ],
+          "tags": [],
+          "link": "context",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-006",
+          "title": "Index",
+          "description": "Build a term index + manifest so queries need no rescan: BM25 over what each card says about its project, with the commit each project was crawled at.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR6"
+          ],
+          "tags": [],
+          "link": "context",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-007",
+          "title": "Serve",
+          "description": "Answer queries about the fleet via CLI (query/card/facts/nav/apex/status/projects/features/index) and a read-only MCP server (mcp/server.py): 13 tools and context:// resources, Python 3.9+ standard library alone.",
+          "status": "shipped",
+          "surface": "api",
+          "prd": [
+            "FR7"
+          ],
+          "tags": [],
+          "link": "mcp",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-008",
+          "title": "Evolve",
+          "description": "Scheduled CI re-crawls, rebuilds, schema-lints and commits; hooks let agents extend builds.",
+          "status": "shipped",
+          "surface": "infra",
+          "prd": [
+            "FR8"
+          ],
+          "tags": [],
+          "link": "hooks.d",
+          "docs": "PRD.md"
+        },
+        {
+          "id": "README-009",
+          "title": "Published fleet documentation site",
+          "description": "Browse the aggregated fleet corpus on bamr87.github.io/README: the generated fleet overview is the home page and the sidebar is derived from each project's folder hierarchy.",
+          "status": "shipped",
+          "surface": "ui",
+          "prd": [
+            "FR3",
+            "FR5"
+          ],
+          "tags": [
+            "site",
+            "mkdocs",
+            "navigation"
+          ],
+          "link": "/",
+          "docs": "MKDOCS.md"
+        },
+        {
+          "id": "README-010",
+          "title": "MCP get_doc tool",
+          "description": "Read one corpus page by path over MCP, confined to Markdown pages inside docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59.",
+          "status": "shipped",
+          "surface": "api",
+          "prd": [
+            "FR9"
+          ],
+          "tags": [
+            "mcp",
+            "retrieval"
+          ],
+          "link": "mcp/server.py",
+          "docs": "mcp/README.md"
+        },
+        {
+          "id": "README-011",
+          "title": "MCP provenance and trust markers",
+          "description": "Every MCP answer with corpus text carries source, repo, crawled commit, path, enrichment mode and a trust marker; upstream text is fenced as data, this repository's own is first-party. Issue #60.",
+          "status": "shipped",
+          "surface": "api",
+          "prd": [
+            "FR10"
+          ],
+          "tags": [
+            "mcp",
+            "security",
+            "provenance"
+          ],
+          "link": "mcp/server.py",
+          "docs": "mcp/README.md"
+        },
+        {
+          "id": "README-012",
+          "title": "Fleet survey and docs review",
+          "description": "Survey every repository in _data/fleet.yml on its default branch and write the scored fleet_health report and the docs_review (every repository's documents checked against the hub's documentation framework); --workspace reviews local checkouts and writes only the docs review, --local checks one working tree and writes nothing.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR11"
+          ],
+          "tags": [
+            "survey",
+            "docs-review"
+          ],
+          "link": "scripts/context_engine/survey.py",
+          "docs": "README.md"
+        },
+        {
+          "id": "README-013",
+          "title": "Missions in constitution §1",
+          "description": "Three product missions under one direction statement, ratified through amendment 0002.",
+          "status": "planned",
+          "surface": "docs",
+          "prd": [
+            "§1.1"
+          ],
+          "tags": [],
+          "link": null,
+          "docs": "docs/constitution.md"
+        },
+        {
+          "id": "README-014",
+          "title": "Collect",
+          "description": "One stage replaces the crawl scripts: select official documentation with the registry's collect rules, normalize, weave links, write docs/, and remove what upstream dropped. This repository (self: true) is read from its own checkout.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR1"
+          ],
+          "tags": [],
+          "link": "scripts/context_engine/collect.py",
+          "docs": "scripts/README.md"
+        },
+        {
+          "id": "README-015",
+          "title": "Obsidian vault",
+          "description": "docs/ opens as an Obsidian vault with one link resolver shared by the crawl, the site and MCP, plus graph colour groups, a canvas and a Bases view.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR12"
+          ],
+          "tags": [],
+          "link": "scripts/context_engine/vault.py",
+          "docs": "README.md"
+        },
+        {
+          "id": "README-016",
+          "title": "Second brain notes",
+          "description": "Each build regenerates concept and project notes, a hot cache, a change log and vault health in docs/brain/, and publishes hand-written notes from notes/.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR13"
+          ],
+          "tags": [],
+          "link": "scripts/context_engine/brain.py",
+          "docs": "README.md"
+        },
+        {
+          "id": "README-017",
+          "title": "Obsidian views on the site",
+          "description": "The published site shows wikilinks, callouts, backlinks, hover previews, a quick switcher, a canvas, a table of every note, and a WebGL graph explorer: repositories laid out as labelled constellations or relaxed by their links, a note's links lit on hover, a summary card on selection, several notes picked at once and shown with their neighbourhood, find-and-fly, filters, repositories switched on and off singly, all together or by group, a shortest-path finder and a two-depth local graph on every note that has links.",
+          "status": "shipped",
+          "surface": "ui",
+          "prd": [
+            "FR14"
+          ],
+          "tags": [
+            "site",
+            "mkdocs",
+            "obsidian",
+            "graph"
+          ],
+          "link": "/brain/",
+          "docs": "MKDOCS.md"
+        },
+        {
+          "id": "README-018",
+          "title": "Vault reads for agents",
+          "description": "CLI commands and read-only MCP tools for a note, its neighbours, the hot cache and vault health, plus a Claude Code skill and a save command for durable notes.",
+          "status": "shipped",
+          "surface": "api",
+          "prd": [
+            "FR7"
+          ],
+          "tags": [],
+          "link": "mcp/server.py",
+          "docs": "mcp/README.md"
+        },
+        {
+          "id": "README-019",
+          "title": "Vault workspace",
+          "description": "The published site opens the vault in one window at /brain/workspace/: a file explorer, tabs and split panes, search, backlinks, an outline, a local graph and a command palette, read from the graph and the pages the site already serves.",
+          "status": "shipped",
+          "surface": "ui",
+          "prd": [
+            "FR15"
+          ],
+          "tags": [
+            "site",
+            "mkdocs",
+            "obsidian",
+            "workspace"
+          ],
+          "link": "/brain/workspace/",
+          "docs": "MKDOCS.md"
+        },
+        {
+          "id": "README-020",
+          "title": "Atlas and project emblems",
+          "description": "A sunburst of every corpus's navigation drawn as SVG at build time (repositories inside, their sections and sub-sections outside, each wedge sized by pages and linked to its section), and a smaller emblem of the same kind on each repository's project note.",
+          "status": "shipped",
+          "surface": "ui",
+          "prd": [
+            "FR14"
+          ],
+          "tags": [
+            "site",
+            "mkdocs",
+            "navigation",
+            "illustration"
+          ],
+          "link": "/brain/atlas/",
+          "docs": "MKDOCS.md"
+        },
+        {
+          "id": "README-021",
+          "title": "Fleet feature catalog (find_features)",
+          "description": "The crawl also reads every project's feature index (features/features.yml) from the checkout it collects, screens it for credentials and writes context/vault/features.json; `features <terms>` on the CLI and the MCP tool `find_features` answer which fleet repositories already do something, with each feature's status, PRD trace and provenance, its text fenced as untrusted. The hub's weekly feature review judges the same indexes.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR1",
+            "FR7"
+          ],
+          "tags": [
+            "collect",
+            "mcp",
+            "query",
+            "features"
+          ],
+          "link": "scripts/context_engine/features.py",
+          "docs": "scripts/README.md"
+        },
+        {
+          "id": "README-022",
+          "title": "Context eval",
+          "description": "Score the committed pyramid with no API key: retrieval against the gold questions, faithfulness of each card to its facts, and attribution of an agent trace from the pages the tools returned.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR16"
+          ],
+          "tags": [
+            "eval",
+            "retrieval"
+          ],
+          "link": "scripts/context_engine/evaluate.py",
+          "docs": "evals/README.md"
+        },
+        {
+          "id": "README-023",
+          "title": "Local-model enrichment and the completion cache",
+          "description": "`build --ai local` writes card essences, the apex overview and concept summaries with a model on the x870e node's OpenAI-compatible server (OPENAI_BASE_URL), chosen by role in the registry's `processing.roles` and recorded with its pinned revision; the provider also offers embeddings, rerank and JSON-schema output for the later phases. Every model-written paragraph is kept in context/enrich/distill.json under the hash of its input, so a build with no provider reproduces it, a changed fact falls back to heuristic text, and cached text is screened like fresh text. A completion that states a numb",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR4",
+            "NFR7"
+          ],
+          "tags": [
+            "ai",
+            "local-model",
+            "cache",
+            "enrichment"
+          ],
+          "link": "scripts/context_engine/ai.py",
+          "docs": "scripts/README.md"
+        },
+        {
+          "id": "README-024",
+          "title": "Corpus search by section",
+          "description": "Every build cuts each page of the registered corpora at its H1-H3 headings into sections (at most 2,400 characters, with breadcrumb, heading anchor, document type, tier and crawled commit) and indexes them with SQLite FTS5 and BM25 in .cache/knowledge.db, never committed. `query --scope corpus|all` and MCP `search_context` with `scope`, `project` and `doc_type` return the section that answers with a snippet, fenced as untrusted upstream text with its provenance; the eval reports section hit@1 and hit@5 (ADR 0005 P2, ADR 0003 K1).",
+          "status": "shipped",
+          "surface": "api",
+          "prd": [
+            "FR17"
+          ],
+          "tags": [
+            "retrieval",
+            "search",
+            "mcp",
+            "fts5"
+          ],
+          "link": "scripts/context_engine/sections.py",
+          "docs": "scripts/README.md"
+        },
+        {
+          "id": "README-025",
+          "title": "Graph explorer (Gephi Lite)",
+          "description": "A prototype beside the graph view: the vault's graph opened in a self-hosted Gephi Lite, with filters by repository, kind, tag and type of link, community detection, centrality, layouts and a table of every note that links to its page, plus the graph as a GEXF download for desktop Gephi. The app is built from pinned upstream source when the site deploys, and the site builds without it.",
+          "status": "partial",
+          "surface": "ui",
+          "prd": [
+            "FR14"
+          ],
+          "tags": [
+            "site",
+            "mkdocs",
+            "graph",
+            "gephi"
+          ],
+          "link": "/brain/explorer/",
+          "docs": "MKDOCS.md"
+        }
+      ]
+    },
     "SCHEMA": {
       "file": "features/features.yml",
       "commit": "be3037ac532d",

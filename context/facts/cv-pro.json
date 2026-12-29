@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "cv/CV.md",
     "app/README.md",
-    "app/PRD.md",
-    "app/AGENTS.md"
+    "cv/README.md",
+    "docs/constitution.md",
+    "docs/README.md",
+    "docs/adr/README.md",
+    "cv/CV.md"
   ],
   "navigation": {
     "browse": "docs/browse/cv-pro.md",

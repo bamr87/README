@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "CODE_OF_CONDUCT.md",
-    "docs/plan/PLAN.md"
+    "docs/plan/PLAN.md",
+    "docs/adr/0006-one-python-platform.md",
+    "docs/adr/0012-content-lives-in-lifehacker.md",
+    "docs/adr/0004-one-platform.md",
+    "docs/adr/0005-theme-goes-home.md"
   ],
   "navigation": {
     "browse": "docs/browse/zer0-CMS.md",

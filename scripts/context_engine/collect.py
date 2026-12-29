@@ -15,6 +15,12 @@ Provenance sits in front matter as a repo, a path and a branch-based URL, never
 a commit: a commit there would rewrite every page on every upstream change.
 The commit a crawl read is recorded once per project in context/vault/collect.json.
 
+The project marked `self: true` is this repository. It is read from the checkout
+the engine runs from, never cloned. What it keeps under docs/ (the constitution,
+ADRs, amendments) is already in the vault, so it is not copied: a link into docs/
+is pointed at the page where it lives, and the generated fleet table in the root
+README is left out, because a crawl must not read back what a build wrote.
+
 Every page loses its hidden carriers (hidden.py: HTML comments in prose,
 zero-width and bidi controls) and passes the secret screen (redact.py) before
 anything else reads it:
@@ -26,6 +32,7 @@ stops before its commit. A clean run removes a stale report.
 
 import json
 import os
+import posixpath
 import re
 import shutil
 import subprocess
@@ -36,8 +43,10 @@ from typing import Dict, List, Optional
 
 import yaml
 
+from .chunk import OWN_FOLDERS
 from .config import (
-    CACHE_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, FEATURES_PATH, DOCS_DIR, ROOT,
+    AUTO_BEGIN, AUTO_END, CACHE_DIR, CHANGE_LOG_PATH, COLLECT_MANIFEST_PATH, DOCS_DIR,
+    FEATURES_PATH, ROOT,
 )
 from .features import read_index, update_catalog
 from .hidden import strip_hidden, strip_hidden_values
@@ -45,7 +54,7 @@ from .navigator import GlobSet
 from .pages import PageStore, split_front_matter
 from .redact import redact
 from .registry import CollectRules, Project, Registry
-from .vault import weave_pages
+from .vault import map_prose, weave_pages
 
 sys.path.insert(0, str(ROOT / "scripts"))
 from fix_frontmatter_icons import normalize_frontmatter  # noqa: E402
@@ -57,6 +66,7 @@ GIT_ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
 # A project name becomes docs/<name>/ and a cache directory.
 SAFE_NAME = re.compile(r"[A-Za-z0-9._-]+")
 SECRET_SCREEN_NAME = "results/secret_screen.json"
+SELF_ROOT = ROOT                       # the checkout a `self: true` project is read from
 
 
 class SecretScreenError(RuntimeError):
@@ -104,7 +114,10 @@ def _describe(root: Path, project: Project) -> Source:
 
 def fetch(project: Project, cache_dir: Path = CACHE_DIR,
           workspace: Optional[Path] = None) -> Source:
-    """Extract: a local checkout when a workspace has one, else a shallow clone."""
+    """Extract: this checkout for the self project, a local checkout when a
+    workspace has one, else a shallow clone."""
+    if project.is_self:
+        return _describe(SELF_ROOT, project)
     if workspace is not None:
         local = workspace / project.name
         if (local / ".git").exists():
@@ -156,6 +169,35 @@ def _rename_link_targets(body: str, hidden_prefix: str) -> str:
     return _LINK_TARGET.sub(repl, body)
 
 
+def _own_links(body: str, rel: str, project: Project) -> str:
+    """
+    This repository's page `rel`, with its links into docs/ pointed at the pages
+    there: docs/ is the vault itself, so they are not copied under docs/<name>/.
+    """
+    here = posixpath.dirname(f"{project.name}/{rel}")
+
+    def repl(match: "re.Match[str]") -> str:
+        target, mark, anchor = match.group(2).partition("#")
+        path = posixpath.normpath(posixpath.join(posixpath.dirname(rel), target))
+        if not path.startswith("docs/"):
+            return match.group(0)
+        path = path[len("docs/"):]
+        if f"{path}/" in OWN_FOLDERS:       # a folder is no page: name its landing page
+            path += "/README.md"
+        moved = posixpath.relpath(path, here)
+        return f"{match.group(1)}{moved}{mark}{anchor}"
+    return map_prose(body, lambda prose: _LINK_TARGET.sub(repl, prose))
+
+
+def _drop_auto_span(body: str) -> str:
+    """The root README without the fleet table a build injects into it."""
+    begin, end = body.find(AUTO_BEGIN), body.find(AUTO_END)
+    if begin == -1 or end < begin:
+        return body
+    return (body[:begin] + "The fleet table is generated: see the [documentation home](docs/index.md)."
+            + body[end + len(AUTO_END):])
+
+
 def _title(meta: Dict, body: str, rel: str) -> str:
     title = meta.get("title")
     if title not in (None, ""):
@@ -183,6 +225,8 @@ def transform(text: str, rel: str, project: Project, source: Source,
     """Transform: one upstream page -> one corpus page. Pure and idempotent."""
     # A leading BOM is an encoding signature; left in, it hides the front matter.
     meta, body = split_front_matter(text.lstrip("\ufeff"))
+    if project.is_self:
+        body = _own_links(_drop_auto_span(body), rel, project)
     # Hidden carriers are third-party text no reader sees: drop them before
     # anything reads the page.
     body = strip_hidden(body)

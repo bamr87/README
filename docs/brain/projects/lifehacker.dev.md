@@ -23,15 +23,15 @@ title: Lifehacker
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/INDEX|Index]]
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/README|the country south korea]]
 - [[lifehacker.dev/agencies/ai-world-view/south-korea/TIMELINE|Timeline]]
+- [[lifehacker.dev/agencies/year-of-ai/2011/TIMELINE|Timeline of 2011]]
+- [[lifehacker.dev/agencies/year-of-ai/2011/README|The Year 2011 — Knowledge Index]]
+- [[lifehacker.dev/agencies/year-of-ai/2010/README|The Year 2010 — Knowledge Index]]
+- [[lifehacker.dev/agencies/year-of-ai/2012/README|The Year 2012 — Knowledge Index]]
+- [[lifehacker.dev/agencies/year-of-ai/1776/README|The Year 1776 — Knowledge Index]]
+- [[lifehacker.dev/agencies/year-of-ai/1776/TIMELINE|Timeline of 1776]]
+- [[lifehacker.dev/agencies/year-of-ai/2012/TIMELINE|Timeline — the year 2012]]
+- [[lifehacker.dev/agencies/year-of-ai/2010/TIMELINE|Timeline of 2010]]
 - [[lifehacker.dev/agencies/ai-world-view/china/INDEX|Master Index]]
-- [[lifehacker.dev/agencies/ai-world-view/china/TIMELINE|Timeline]]
-- [[lifehacker.dev/agencies/ai-world-view/china/README|the country china]]
-- [[lifehacker.dev/agencies/ai-world-view/japan/INDEX|Index]]
-- [[lifehacker.dev/agencies/ai-world-view/japan/README|the country japan]]
-- [[lifehacker.dev/agencies/ai-world-view/japan/TIMELINE|Timeline]]
-- [[lifehacker.dev/agencies/year-of-ai/hub/lineage/seeds/1778|seed.md — Repository DNA for "the year 1778"]]
-- [[lifehacker.dev/agencies/irony-works/vault/Home|Home]]
-- [[lifehacker.dev/agencies/ai-world-view/north-korea/INDEX|Index]]
 
 ## Concepts
 

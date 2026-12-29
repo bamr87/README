@@ -62,13 +62,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/bamr87/README.md)
-- [`SCHEMA.md`](../../docs/bamr87/SCHEMA.md)
-- [`CLAUDE.md`](../../docs/bamr87/CLAUDE.md)
 - [`AGENTS.md`](../../docs/bamr87/AGENTS.md)
+- [`SCHEMA.md`](../../docs/bamr87/SCHEMA.md)
 - [`CONTRIBUTING.md`](../../docs/bamr87/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/bamr87/CHANGELOG.md)
 - [`PRD.md`](../../docs/bamr87/PRD.md)
-- [`CATALOG.md`](../../docs/bamr87/CATALOG.md)
+- [`docs/constitution.md`](../../docs/bamr87/docs/constitution.md)
+- [`docs/DASH.md`](../../docs/bamr87/docs/DASH.md)
+- [`docs/FLEET.md`](../../docs/bamr87/docs/FLEET.md)
 
 ## Query this context
 

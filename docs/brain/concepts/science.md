@@ -22,6 +22,11 @@ title: Science
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (12)
 
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-11-23-lhc-first-proton-collisions-2009|Large Hadron Collider First Proton Collisions]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-04-01-h1n1-swine-flu-pandemic|2009 H1N1 Swine Flu Pandemic]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-10-01-ardipithecus-ramidus-2009|Ardi (Ardipithecus ramidus) Unveiled]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-10-16-spacex-falcon-9-first-flight-2009|SpaceX Falcon 9: Development and First Flight]]
+- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-11-13-water-on-the-moon-2009|Water Discovered on the Moon]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/science-technology/2011-12-31-scientific-discoveries-2011|Scientific Discoveries & Breakthroughs of 2011]]
 - [[lifehacker.dev/agencies/year-of-ai/1776/_posts/science/1776-01-01-index|Science & Discovery]]
 - [[lifehacker.dev/agencies/year-of-ai/1777/_posts/science/1777-01-01-index|Science & Discovery]]
@@ -29,11 +34,6 @@ title: Science
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/science-technology/2006-01-19-new-horizons-launch-2006|New Horizons Launch to Pluto and the Kuiper Belt]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/science-technology/2006-06-01-h5n1-avian-influenza-2006|H5N1 Avian Influenza Global Spread and Pandemic Alarm]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/science-technology/2006-08-24-pluto-dwarf-planet|Pluto Reclassified as a Dwarf Planet]]
-- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-04-01-h1n1-swine-flu-pandemic|2009 H1N1 Swine Flu Pandemic]]
-- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-10-01-ardipithecus-ramidus-2009|Ardi (Ardipithecus ramidus) Unveiled]]
-- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-10-16-spacex-falcon-9-first-flight-2009|SpaceX Falcon 9: Development and First Flight]]
-- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-11-13-water-on-the-moon-2009|Water Discovered on the Moon]]
-- [[lifehacker.dev/agencies/year-of-ai/2009/_posts/science-technology/2009-11-23-lhc-first-proton-collisions-2009|Large Hadron Collider First Proton Collisions]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 

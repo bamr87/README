@@ -18,12 +18,13 @@ import posixpath
 import re
 from collections import Counter
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, FrozenSet, Iterable, List, Optional, Tuple
 
 from . import ENGINE_VERSION
-from .config import DOCS_DIR
+from .config import DOCS_DIR, page_stem
 from .pages import Page, PageStore
 from .registry import Project
+from .vault import Note, Resolver, drop_emphasis, extract_links
 
 FACTS_SCHEMA_VERSION = "1.0"
 
@@ -32,6 +33,15 @@ SIGNAL_FILES = (
     "SCHEMA.md", "CLAUDE.md", "AGENTS.md", "CONTRIBUTING.md",
     "CHANGELOG.md", "SECURITY.md", "CODE_OF_CONDUCT.md",
 )
+
+# What to read first after the README, in this order. A CLAUDE.md that only
+# imports AGENTS.md (nearly all of the fleet's) says nothing of its own.
+LEAD_DOCS = ("AGENTS.md", "CLAUDE.md", "SCHEMA.md", "CONTRIBUTING.md")
+CLAUDE_STUB_BYTES = 1000
+# Every repository has these and they say little about the project; `signals`
+# records that they exist, so they do not take a key-document slot.
+ROUTINE_DOCS = frozenset({"CHANGELOG.md", "CLAUDE.md", "CODE_OF_CONDUCT.md", "SECURITY.md"})
+KEY_DOCS_MAX = 8
 
 README_CANDIDATES = ("README.md", "readme.md", "index.md", "home.md")
 
@@ -60,7 +70,7 @@ def _extract_summary(body: str, limit: int = 320) -> str:
         text = " ".join(lines)
         text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)          # images
         text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)       # links -> text
-        text = re.sub(r"[*_`>]", "", text)
+        text = drop_emphasis(text).replace(">", "")
         text = " ".join(text.split())
         if len(text) >= 20:
             return text[: limit - 1] + "…" if len(text) > limit else text
@@ -121,6 +131,39 @@ def _rollups(name: str, stats: Dict[str, PageStats]) -> Dict:
     }
 
 
+def _linked_from(page: Page, pages: Iterable[Page]) -> FrozenSet[str]:
+    """The paths of the project's own pages that `page` links to."""
+    def bare(each: Page) -> Note:
+        return Note(path=each.path, title="", project=each.path.split("/")[0],
+                    permalink=str(each.meta.get("permalink") or ""))
+    note = bare(page)
+    extract_links(note, page.body, Resolver(map(bare, pages)))
+    return frozenset(note.links)
+
+
+def _key_docs(readme: Optional[str], entries: List[Tuple[str, int]],
+              linked: FrozenSet[str] = frozenset()) -> List[str]:
+    """
+    What to open first: the README, the lead documents, then the pages the
+    README links to and the rest, the largest first in each. A project changes
+    its list by what its README points at.
+    """
+    sizes = dict(entries)
+    found = [readme] if readme is not None else []
+    for rel in LEAD_DOCS:
+        stub = rel == "CLAUDE.md" and "AGENTS.md" in sizes and sizes.get(rel, 0) < CLAUDE_STUB_BYTES
+        if rel in sizes and rel not in found and not stub:
+            found.append(rel)
+    for rel, size in sorted(entries, key=lambda item: (item[0] not in linked, -item[1], item[0])):
+        if len(found) >= KEY_DOCS_MAX:
+            break
+        if (size < 500 or rel in found or rel.count("/") > 2
+                or posixpath.basename(rel) in ROUTINE_DOCS):
+            continue
+        found.append(rel)
+    return found[:KEY_DOCS_MAX]
+
+
 def extract_facts(project: Project, docs_dir: Path = DOCS_DIR,
                   store: Optional[PageStore] = None) -> Dict:
     """
@@ -143,6 +186,7 @@ def extract_facts(project: Project, docs_dir: Path = DOCS_DIR,
             "status": project.status,
             "kind": project.kind,
             "external": project.external,
+            **({"self": True} if project.is_self else {}),
             "registry_description": project.description,
             "topics": list(project.topics),
         },
@@ -202,7 +246,10 @@ def extract_facts(project: Project, docs_dir: Path = DOCS_DIR,
     }
 
     readme = _find_readme(pages)
+    linked: FrozenSet[str] = frozenset()
     if readme is not None:
+        linked = frozenset(path[len(prefix):] for path in
+                           _linked_from(pages[readme], pages.values()))
         fm, body = pages[readme].meta, pages[readme].body
         facts["identity"] = {
             "readme": readme,
@@ -211,22 +258,7 @@ def extract_facts(project: Project, docs_dir: Path = DOCS_DIR,
             "headings": re.findall(r"^##\s+(.+)$", body, re.MULTILINE)[:10],
         }
 
-    # Key documents: root-level signal files and the largest substantive docs.
-    ranked = sorted(entries, key=lambda item: item[1], reverse=True)
-    key_docs: List[str] = []
-    if readme is not None:
-        key_docs.append(readme)
-    for signal in SIGNAL_FILES:
-        rel = signal
-        if signals[signal] and rel not in key_docs and rel in pages:
-            key_docs.append(rel)
-    for rel, size in ranked:
-        if len(key_docs) >= 8:
-            break
-        if size < 500 or rel in key_docs or rel.count("/") > 2:
-            continue
-        key_docs.append(rel)
-    facts["key_docs"] = key_docs[:8]
+    facts["key_docs"] = _key_docs(readme, entries, linked)
 
     facts["rollups"] = _rollups(project.name, stats)
     return facts
@@ -260,7 +292,7 @@ def attach_nav_facts(facts: Dict, nav: Optional[Dict]) -> Dict:
         "index": ((nav.get("tree") or {}).get("index")
                   or (nav.get("tree") or {}).get("children", [{}])[0].get("path")),
         "tree": f"context/nav/{nav.get('project')}.json",
-        "browse": f"docs/browse/{nav.get('project')}.md",
+        "browse": f"docs/browse/{page_stem(str(nav.get('project')))}.md",
         "top_sections": sections[:12],
     }
     return facts

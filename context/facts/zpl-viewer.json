@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
     "src/README.md",
-    "PRD.md"
+    "docs/constitution.md",
+    "docs/reference/settings.md",
+    "docs/RELEASING.md",
+    "docs/README.md"
   ],
   "navigation": {
     "browse": "docs/browse/zpl-viewer.md",

@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
+    "docs/README.md",
     "pages/_notes/html_md_doc_scrapper.md",
     "pages/_notebooks/html_md_doc_scrapper.md",
     "pages/_hobbies/music.md",
-    "pages/_about/about.md"
+    "pages/_about/about.md",
+    "pages/_notebooks/JeykLLM-create.md"
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.github.io.md",

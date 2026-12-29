@@ -1,6 +1,8 @@
 schema: evals/v1
 # A question stays here only when a person has confirmed that expected_paths
 # is a page that answers it. recall_at is the cutoff; min_recall is the gate.
+# scope: which index answers it. cards (default) finds the project, over every
+# card; corpus finds the section, over that project's pages.
 gate:
   recall_at: 5
   min_recall: 1.0
@@ -45,3 +47,21 @@ questions:
     question: pyramid schema
     expected_paths:
       - docs/SCHEMA/README.md
+  - id: readme-mcp-registration
+    project: README
+    scope: corpus
+    question: register the MCP server in a client
+    expected_paths:
+      - docs/README/mcp/README.md
+  - id: readme-hook-environment
+    project: README
+    scope: corpus
+    question: environment variables a build hook receives
+    expected_paths:
+      - docs/README/hooks.d/README.md
+  - id: readme-constitution-amendment
+    project: README
+    scope: corpus
+    question: how is the constitution amended
+    expected_paths:
+      - docs/amendments/README.md

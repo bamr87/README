@@ -23,12 +23,12 @@ title: Finance
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (7)
 
 - [[lifehacker.dev/agencies/year-of-ai/1777/_posts/economics/1777-01-01-robert-morris-finance|Robert Morris and the Financing of the Continental Army in 1777]]
+- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-05-06-flash-crash|Flash Crash]]
+- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-11-29-bitcoin-price-surge|Bitcoin's Dramatic Price Rise to $1,000]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-04-30-2006-housing-market-peak|2006 Housing Market Peak & Subprime Warning Signs]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-05-25-enron-verdict-2006|Enron Verdict: Kenneth Lay and Jeffrey Skilling Convicted]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-06-25-buffett-philanthropy-pledge|Warren Buffett Pledges His Fortune to Charity]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-10-13-grameen-yunus-nobel-2006|Muhammad Yunus and Grameen Bank Win the Nobel Peace Prize]]
-- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-05-06-flash-crash|Flash Crash]]
-- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-11-29-bitcoin-price-surge|Bitcoin's Dramatic Price Rise to $1,000]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 

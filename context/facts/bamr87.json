@@ -25,13 +25,13 @@
   },
   "key_docs": [
     "README.md",
-    "SCHEMA.md",
-    "CLAUDE.md",
     "AGENTS.md",
+    "SCHEMA.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
     "PRD.md",
-    "CATALOG.md"
+    "docs/constitution.md",
+    "docs/DASH.md",
+    "docs/FLEET.md"
   ],
   "navigation": {
     "browse": "docs/browse/bamr87.md",

@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "amrchy/docs/elsewhen.md",
-    "amrchy/docs/file-layout.md"
+    "docs/ARCHITECTURE.md",
+    "docs/OS.md",
+    "docs/OPENCODE.md",
+    "docs/DESKTOP-TOUR.md",
+    "docs/DESKTOP.md"
   ],
   "navigation": {
     "browse": "docs/browse/bashos.md",

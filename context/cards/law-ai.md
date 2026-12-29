@@ -57,13 +57,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/law-ai/README.md)
-- [`CLAUDE.md`](../../docs/law-ai/CLAUDE.md)
 - [`AGENTS.md`](../../docs/law-ai/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/law-ai/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/law-ai/SECURITY.md)
 - [`BACKLOG.md`](../../docs/law-ai/BACKLOG.md)
-- [`specs/052-backlog-zero/tasks.md`](../../docs/law-ai/specs/052-backlog-zero/tasks.md)
 - [`docs/prd.md`](../../docs/law-ai/docs/prd.md)
+- [`docs/data-model.md`](../../docs/law-ai/docs/data-model.md)
+- [`docs/architecture.md`](../../docs/law-ai/docs/architecture.md)
+- [`docs/ui-ux.md`](../../docs/law-ai/docs/ui-ux.md)
+- [`docs/constitution.md`](../../docs/law-ai/docs/constitution.md)
 
 ## Query this context
 
