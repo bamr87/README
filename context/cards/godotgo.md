@@ -6,15 +6,14 @@ kind: game
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: e54418fe93edcf7d
+enrichment: heuristic
+source_fingerprint: e5edda0b32554c1b
 tags:
 ---
 
 # GodotGo
 
-> GodotGo is an active Godot 4 game workspace that serves as an open home for game-making data, tools, and resources centered around one reusable framework and five sample games. It provides identical tooling for every project and an agent-ready build-and-test loop, containing documentation, verification guides, and security policies alongside the core framework and game assets. Developers should open this repository to access the framework API, explore the sample games, or utilize the standardized development environment designed for transparency and consistency.
+> Godot 4 game workspace: one reusable framework, five sample games and tooling that treats every project the same. GodotGo's direction is to become the ultimate open home for all things Godot game-making: data, tools, resources and transparency, with one reusable framework, identical tooling for every game, and an agent-ready build-and-test loop for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -22,7 +21,7 @@ tags:
 | Kind | game |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/godotgo` - 35 docs |
+| Corpus | `docs/godotgo` - 39 docs |
 | External | no |
 
 ## Signals
@@ -32,15 +31,16 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~28,223 words across 35 indexed documents
+- ~31,494 words across 39 indexed documents
 - code samples in: bash, gdscript, plaintext, text, json, python
 
 ## Navigation
 
-35 published pages in 7 sections (max depth 4) — [browse the full map](../../docs/browse/godotgo.md) · [tree as JSON](../nav/godotgo.json)
+39 published pages in 8 sections (max depth 4) — [browse the full map](../../docs/browse/godotgo.md) · [tree as JSON](../nav/godotgo.json)
 
-- **Documentation** (16 pages)
+- **Documentation** (19 pages)
 - **Games** (10 pages)
+- **Templates** (2 pages)
 
 ## Key documents
 

@@ -23,17 +23,17 @@ title: GIT
 
 ### [[brain/projects/it-journey|IT Journey]] (17)
 
-- [[it-journey/pages/_quests/0001/forge-your-character|Forge Your Character: Crafting Your Contributor Identity]]
-- [[it-journey/pages/_quests/tools/README|Tools Collection - Development Tools & Workflows]]
-- [[it-journey/pages/_quests/1111/open-source-contribution|Open Source Contribution: Maintaining and Licensing]]
-- [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]]
-- [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
-- [[it-journey/pages/_quests/tools/mastering-version-control-workflows|Mastering Version Control Workflows: The Grand Merge Ritual]]
+- [[it-journey/pages/_quests/1100/mastering-version-control-workflows|Mastering Version Control Workflows: The Grand Merge Ritual]]
 - [[it-journey/pages/_quests/0000/git-basics|Git Basics: Version Control Introduction]]
+- [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]]
+- [[it-journey/pages/_quests/0001/forge-your-character|Forge Your Character: Crafting Your Contributor Identity]]
+- [[it-journey/pages/_quests/1111/open-source-contribution|Open Source Contribution: Maintaining and Licensing]]
+- [[it-journey/pages/_quests/tools/README|Tools Collection - Development Tools & Workflows]]
+- [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]]
+- [[it-journey/pages/_quests/0010/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
+- [[it-journey/pages/_quests/0010/django-and-git|Conjure a Django Project into a GitHub Vault]]
 - [[it-journey/pages/_quests/0100/sourcery-code-methods|Quest: Mastering the Ancient Arts of Source Control Sorcery]]
-- [[it-journey/pages/_quests/tools/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
-- [[it-journey/pages/_quests/tools/django-and-git|Conjure a Django Project into a GitHub Vault]]
 - [[it-journey/pages/_notes/2026-11-21-a-repository-chronicle|Replaying a repository's whole history]]
 - and 5 more
 

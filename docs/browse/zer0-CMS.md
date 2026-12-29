@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Zer0 CMS - content map
 
-Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the sidebar: **744 pages** across **135 sections** (max depth 6).
+Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the sidebar: **746 pages** across **135 sections** (max depth 6).
 
 - [zer0-CMS (README)](../zer0-CMS/README.md)
 - [Attribution](../zer0-CMS/ATTRIBUTION.md)
@@ -386,10 +386,11 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
       - [Fact Checker](../zer0-CMS/content/research/data/fact_checker.md)
       - [Research Brief](../zer0-CMS/content/research/data/research_brief.md)
       - [Summarizer](../zer0-CMS/content/research/data/summarizer.md)
-- **[Documentation](../zer0-CMS/docs/README.md)** <small>(36)</small>
+- **[Documentation](../zer0-CMS/docs/README.md)** <small>(38)</small>
   - [zer0-CMS documentation](../zer0-CMS/docs/README.md)
   - [Architecture](../zer0-CMS/docs/ARCHITECTURE.md)
   - [Configuration](../zer0-CMS/docs/CONFIG.md)
+  - [Content pipelines](../zer0-CMS/docs/PIPELINES.md)
   - [Distribution](../zer0-CMS/docs/DISTRIBUTION.md)
   - [Releasing zer0-CMS](../zer0-CMS/docs/RELEASING.md)
   - [SDLC / CI](../zer0-CMS/docs/CICD.md)
@@ -403,7 +404,7 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
     - [0002 — Retire the Rails invariants](../zer0-CMS/docs/amendments/0002-retire-the-rails-invariants.md)
     - [0003 — Missions](../zer0-CMS/docs/amendments/0003-mission-statement.md)
     - [NNNN — Title of the amendment](../zer0-CMS/docs/amendments/0000-template.md)
-  - **[Architecture decision records](../zer0-CMS/docs/adr/README.md)** <small>(14)</small>
+  - **[Architecture decision records](../zer0-CMS/docs/adr/README.md)** <small>(15)</small>
     - [Architecture decision records](../zer0-CMS/docs/adr/README.md)
     - [ADR 0001 — Target architecture: a content plane, an experience plane…](../zer0-CMS/docs/adr/0001-target-architecture.md)
     - [ADR 0002 — One home: zer0-CMS is where the zer0 stack lives, and…](../zer0-CMS/docs/adr/0002-one-home-cutover.md)
@@ -418,6 +419,7 @@ Every published page in [`docs/zer0-CMS/`](../zer0-CMS/) as it appears in the si
     - [ADR 0012 — Content lives in lifehacker.dev: five content sites leave…](../zer0-CMS/docs/adr/0012-content-lives-in-lifehacker.md)
     - [ADR 0013 — Content switches: the platform holds a credential that…](../zer0-CMS/docs/adr/0013-content-switches.md)
     - [ADR 0014 — Reputation: a site's Google Business Profile, its reviews…](../zer0-CMS/docs/adr/0014-reputation.md)
+    - [ADR 0015 — Content pipelines: every site's generate, review and lineage…](../zer0-CMS/docs/adr/0015-content-pipelines.md)
   - **Plan** <small>(7)</small>
     - [Agent-Native Headless CMS: Rails + Django/Wagtail](../zer0-CMS/docs/plan/agent-native-design.md)
     - [Business packages: zer0-CMS for a business's whole online presence](../zer0-CMS/docs/plan/business-packages.md)

@@ -335,7 +335,7 @@ Every chapter of this campaign is anchored to a real merged branch in the refere
 - **bamr87/lifehacker.dev#36** (`bamr87/lifehacker.dev@e4c7917a9`) — added the smuggle guard so a content PR cannot carry workflow/infrastructure changes through the trusted content lane.
 - **bamr87/lifehacker.dev#49** (`bamr87/lifehacker.dev@b20fa3fdc`) — the boss: fixed the `synchronize` self-retrigger loop with a loop-breaker guard so the editor never re-reviews its own bot commit.
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Stand up a working in-place content reviewer in your own repo and prove the dragon cannot hatch.
 
@@ -343,7 +343,7 @@ Every chapter of this campaign is anchored to a real merged branch in the refere
 - [ ] Push a PR that smuggles a `.github/workflows/**` change and confirm the smuggle guard **fails the run** before any editorial commit
 - [ ] Temporarily remove the loop-breaker, watch (briefly!) the run list grow on `synchronize`, then restore it and confirm the loop stops — and cancel the runaway runs so you don't burn minutes
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - **Badge earned:** 🐉 Loop Breaker — broke the self-retrigger loop
 - **Skills unlocked:**
@@ -365,13 +365,13 @@ graph LR
     click C "/quests/1101/self-operating-website-07-the-named-familiars/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - ➡️ **Next chapter:** [[it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars|The Named Familiars]] — give each agent a name, a role file, and least-privilege scope.
 - 🏰 **Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|The Self-Operating Website]] — return to the epic's table of contents.
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge]] — where the drafts your editor reviews are born.
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GitHub Actions: Events that trigger workflows (`pull_request`, `synchronize`)](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#pull_request)
 - [GitHub Actions: Assigning permissions to jobs (`GITHUB_TOKEN`)](https://docs.github.com/en/actions/security-guides/automatic-token-authentication)
@@ -382,4 +382,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[The Content Forge]] **Next:** [[The Named Familiars]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]] **Next:** [[it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars|The Named Familiars: Agents, Skills, and a Self-Review Loop]] **Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge|The Content Forge: Autonomous Generation That Refuses to Lie]] **Unlocks:** [[it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars|The Named Familiars: Agents, Skills, and a Self-Review Loop]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

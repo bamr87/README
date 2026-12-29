@@ -9,7 +9,7 @@ nav_exclude: true
 
 # VS Sonic Pi - content map
 
-Every published page in [`docs/vs-sonic-pi/`](../vs-sonic-pi/) as it appears in the sidebar: **118 pages** across **6 sections** (max depth 3).
+Every published page in [`docs/vs-sonic-pi/`](../vs-sonic-pi/) as it appears in the sidebar: **121 pages** across **6 sections** (max depth 3).
 
 - [Sonic Pi for VS Code](../vs-sonic-pi/README.md)
 - [Changelog](../vs-sonic-pi/CHANGELOG.md)
@@ -19,7 +19,7 @@ Every published page in [`docs/vs-sonic-pi/`](../vs-sonic-pi/) as it appears in 
 - [vs-sonic-pi (AGENTS)](../vs-sonic-pi/AGENTS.md)
 - [vs-sonic-pi (CLAUDE)](../vs-sonic-pi/CLAUDE.md)
 - [vs-sonic-pi tools](../vs-sonic-pi/tools/README.md)
-- **[Documentation](../vs-sonic-pi/docs/README.md)** <small>(25)</small>
+- **[Documentation](../vs-sonic-pi/docs/README.md)** <small>(28)</small>
   - [vs-sonic-pi documentation](../vs-sonic-pi/docs/README.md)
   - [10. Codespaces Support and Remote Audio Streaming](../vs-sonic-pi/docs/10-codespaces-support.md)
   - [Command Handler](../vs-sonic-pi/docs/03-command-handler.md)
@@ -27,13 +27,16 @@ Every published page in [`docs/vs-sonic-pi/`](../vs-sonic-pi/) as it appears in 
   - [Connection Manager](../vs-sonic-pi/docs/02-connection-manager.md)
   - [Daemon Spawner & Port Discovery](../vs-sonic-pi/docs/08-daemon-spawner.md)
   - [Language Provider](../vs-sonic-pi/docs/04-language-provider.md)
+  - [Local Sonic Pi from source (Podman)](../vs-sonic-pi/docs/11-local-sonic-pi.md)
   - [Log Manager](../vs-sonic-pi/docs/05-log-manager.md)
   - [OSC Transport Layer](../vs-sonic-pi/docs/01-osc-transport.md)
   - [Product Requirements Document: Sonic Pi VS Code Extension](../vs-sonic-pi/docs/PRD.md)
+  - [Run Effects](../vs-sonic-pi/docs/12-run-effects.md)
   - [Sonic Pi Codebase Analysis — Libraries & Components for Extension…](../vs-sonic-pi/docs/09-sonic-pi-codebase-analysis.md)
   - [Sonic Pi for VS Code — User Manual](../vs-sonic-pi/docs/user-manual.md)
   - [Sonic Pi VS Code Extension — Architecture Overview](../vs-sonic-pi/docs/00-architecture.md)
   - [Status Bar Manager](../vs-sonic-pi/docs/06-status-bar.md)
+  - [Visuals Panel](../vs-sonic-pi/docs/13-visuals-panel.md)
   - [vs-sonic-pi — Constitution](../vs-sonic-pi/docs/constitution.md)
   - **[Amendments — vs-sonic-pi](../vs-sonic-pi/docs/amendments/README.md)** <small>(4)</small>
     - [Amendments — vs-sonic-pi](../vs-sonic-pi/docs/amendments/README.md)

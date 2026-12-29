@@ -22,9 +22,9 @@ title: Navigation
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (31)
 
+- [[zer0-mistakes/pages/_docs/customization/index|Customization]]
 - [[zer0-mistakes/fr/docs/customization/index|Personnalisation]]
 - [[zer0-mistakes/fr/docs/features/navigation-architecture|Architecture de navigation modulaire ES6]]
-- [[zer0-mistakes/pages/_docs/customization/index|Customization]]
 - [[zer0-mistakes/pages/_docs/features/navigation-architecture|ES6 Modular Navigation Architecture]]
 - [[zer0-mistakes/fr/docs/features/breadcrumbs|Navigation par fil d'Ariane]]
 - [[zer0-mistakes/fr/docs/features/sidebar-navigation|Système de navigation par barre latérale]]

@@ -432,5 +432,5 @@ CREATE INDEX CONCURRENTLY idx_users_handle ON users(handle);
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 0110 - Database Mastery]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0110/data-modeling|Data Modeling: Schema Design and Database Relationships]] **Unlocks:** [[Backup and Recovery: Data Protection Strategies for Databases]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0110/README|Level 0110 (6) - Database Mastery]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0110/data-modeling|Data Modeling: Schema Design and Database Relationships]] **Unlocks:** [[it-journey/pages/_quests/0110/backup-recovery|Backup and Recovery: Data Protection for Databases]] **Recommended:** [[it-journey/pages/_quests/0110/sql-mastery|SQL Mastery: Query Language Proficiency]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 </content>

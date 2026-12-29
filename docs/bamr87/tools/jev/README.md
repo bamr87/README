@@ -153,6 +153,18 @@ Every tier resolves the same way: **merge the base into the head** with a merge 
 
 Validation proves a resolution is sound, not that it kept both sides: a resolution that silently drops one side's line passes it. [`judge.py`](judge.py) is the merge-intent judge that asks that question, on the node's pinned local model (§ 30.3, in shadow until `test/evals/jev-merge-judge` passes). Today it judges eval runs (`tools/evals.py run jev-tier1-local --judge`); its verdicts are recorded in Phoenix ([OBSERVABILITY.md](../../docs/OBSERVABILITY.md#evaluators-in-phoenix)). Every model attempt's ledger row also records its Claude `session`, which `tools/dash observe evaluate` joins to the attempt's trace in Phoenix.
 
+## Typed questions and what a loop is worth
+
+[`typed/`](typed/SCHEMA.md) asks a decision model a yes/no, a choice or a score, and gets a probability for each allowed answer. The provider is a setting. [`triage.py`](triage.py) is its first standing question, in shadow: which issues need the owner before an agent. [`value/`](value/SCHEMA.md) is `jevv`: what each loop achieved and what one accepted result cost, with no model call. [`decide/`](decide/SCHEMA.md) is `jevv`'s direction: who should act next on a prompt, a command, a CI failure or an issue, and which skill fits, from rules. All of it is advice, the three packages are also on the console's API, and all are described in [JEV.md](../../docs/JEV.md#typed-decisions).
+
+```bash
+python3 -m tools.jev value                              # each loop's outcomes, model cost and cost per accepted result
+python3 -m tools.jev decide queue --to person           # who should take each open issue; also ask, skills, report, replay
+python3 -m tools.jev typed status                       # would a typed question be answered now, and why not
+python3 -m tools.jev typed ask request.json             # {"state": …, "questions": {…}}
+python3 -m tools.jev typed triage                       # in shadow: which issues the rules give an agent need the owner first
+```
+
 ## What JEV will not do
 
 - **Never merges a pull request.** `common.assert_no_admin`, which every `gh` call JEV makes itself goes through, is an allowlist of the `gh <noun> <verb>` commands JEV issues, named by the argv's first two words: `gh pr merge`, any `--admin`, an issue close, a secret or variable write or delete (the `remove` alias included), a `repo sync`, a flag before the verb (`gh pr -R o/r merge`) and any unlisted command are refused, and so is every `gh api` call but a GET or an inline GraphQL query (no mutation, no `--input` or `@file` body; a shorthand bundle such as `-iXPUT` is read as gh reads it). `common.assert_safe_git` is an allowlist of the subcommands, global options and `-c` keys JEV uses (no alias, autocorrect, `send-pack`, `--config-env`, `remote.*`/`push.*`/`alias.*` key or override of the hook, fsmonitor and pager settings the wrapper pins, and through `env` only the `GIT_*` names JEV hands git, with `HOME` and `XDG_CONFIG_HOME` moved only when the global config is `/dev/null`), holds `clone` (and `gh repo clone`'s passthrough), `init`, `fetch`, `remote` and `git config` writes to the options and keys JEV uses, so no call plants a delete refspec, mirror flag or include, and refuses a force-push, a mirror push and a remote ref delete in any flag spelling (bundled short flags, long-option prefixes); a push names an explicit `<src>:<dst>` refspec, and every push and fetch names git's own pack program, so config never steers it, in every `common.git` call. The loop runner's planner and filer are `tools/dash-gen` subprocesses outside these guards, bounded by the spec's pinned argv and the § 13.6 gate.
@@ -166,12 +178,18 @@ Validation proves a resolution is sound, not that it kept both sides: a resoluti
 
 Each attempt is appended to `_data/jev_resolutions.yml` with its tier, model, outcome and `cost_usd`, and whether that figure was **reported** by the CLI (`total_cost_usd`) or **estimated** — the ledger reports the estimated share separately rather than presenting a measured half as a whole (the lesson of HUB-032 / NFR10). The same records carry `call_site: jev-conflicts` so the fleet's wider Claude accounting can read them.
 
+A CI deferral is recorded only when tier 0's resolution failed validation on a runner, as an `outcome: deferred` row with `head_sha`, `memo_key` (a digest of the base-side blob ids of the conflicted paths, `conflicts.memo_key`) and `memo_paths`. The next scheduled run recomputes the key through the contents API and, at the same head and key, defers before `trial_merge` clones anything (`conflicts.memoised_deferral`, [#1131](https://github.com/bamr87/bamr87/issues/1131)). The fields are additive (`schema: jev-resolutions/v1` is unchanged, and `append()` drops them when empty). `attempts()` ignores `deferred` rows, and local sessions never consult the memo.
+
 Swapping the model is a one-line change in `_data/fleet.yml` `jev.tiers.<tier>.model`; [`docs/JEV.md`](../../docs/JEV.md) lists the alternatives that fit each tier's envelope, including local inference.
 
 ## Tests
 
 ```bash
 python3 tools/test_jev_number.py      # the compiler: assignment, slug refs, consumption, the lint
+python3 tools/test_jev_typed.py       # typed questions: malformed both ways, one confidence, the pin, the record, the wire, mypy
+python3 tools/test_jev_triage.py      # the owner question: who is asked about, what is sent, asked once, no text kept, its eval role
+python3 tools/test_jev_decide.py      # direction: each rule, the skill router, the record, the real hook and its time, the replay
+python3 tools/test_jev_value.py       # jevv: clean-ups, estimated spend, shared items, periods from git, no reach to a model
 python3 tools/test_jev_ratify.py      # ratify: triggers, skips, accept/complete, bytes, apply, check-diff, select, every guard branch, the PR body, the job
 python3 tools/test_jev_classify.py    # the tier ladder and the file-kind rules
 python3 tools/test_jev_adapter_fleet_pulse_doctor.py   # the doctor's adapter (P3): the planner's plan mode, the patch + filing document, the filer

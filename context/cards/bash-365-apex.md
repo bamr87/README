@@ -6,9 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: 33673a7eba1e17b6
+enrichment: heuristic
+source_fingerprint: 853dc07a8d9aa7ee
 tags:
   - dns
   - github-pages
@@ -16,7 +15,7 @@ tags:
 
 # bash-365-apex
 
-> The bash-365-apex project is a client-side redirect site that directs traffic from the bash-365.com apex domain to the www subdomain, hosted on GitHub Pages to work around Microsoft 365 DNS limitations. It contains 16 documentation pages and includes standard governance files like SECURITY.md and CONTRIBUTING.md alongside an AGENTS.md for automation guidance. Developers should open this repository to understand the DNS workaround implementation or to contribute to the site's maintenance and documentation.
+> Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 365 DNS host has no ALIAS records.
 
 | | |
 |---|---|
@@ -34,7 +33,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~3,695 words across 16 indexed documents
+- ~3,772 words across 16 indexed documents
 - code samples in: bash
 
 ## Navigation

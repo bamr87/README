@@ -22,13 +22,13 @@ title: MCP
 
 ### [[brain/projects/it-journey|IT Journey]] (7)
 
-- [[it-journey/pages/_quests/1000/agentic-codex-02-tool-use-and-environment|Forging the Arsenal: Tool Use & Environment]]
 - [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]]
+- [[it-journey/pages/_quests/1000/agentic-codex-02-tool-use-and-environment|Forging the Arsenal: Tool Use & Environment]]
 - [[it-journey/pages/_quests/1000/agentic-mcp-server-mastery|The MCP Conclave: Mastering Model Context Protocol Servers]]
-- [[it-journey/pages/_notes/gh-600/recommended-resources|GH-600 Recommended Resources]]
-- [[it-journey/pages/_notes/gh-600/mcp-quickref|MCP Quick Reference]]
 - [[it-journey/pages/_quests/1010/query-traffic-with-mcp|Query Your Traffic with the GA MCP Tools]]
 - [[it-journey/pages/_quests/1010/analytics-mcp-setup|Connect Google Analytics to Your AI Agent via MCP]]
+- [[it-journey/pages/_notes/gh-600/recommended-resources|GH-600 Recommended Resources]]
+- [[it-journey/pages/_notes/gh-600/mcp-quickref|MCP Quick Reference]]
 
 ### [[brain/projects/bash-365.com|BASH Consulting]] (2)
 

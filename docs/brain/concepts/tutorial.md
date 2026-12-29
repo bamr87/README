@@ -37,8 +37,8 @@ title: Tutorial
 
 ### [[brain/projects/it-journey|IT Journey]] (2)
 
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
-- [[it-journey/pages/_quests/tools/django-and-git|Conjure a Django Project into a GitHub Vault]]
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
+- [[it-journey/pages/_quests/0010/django-and-git|Conjure a Django Project into a GitHub Vault]]
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 

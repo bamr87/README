@@ -5,7 +5,7 @@
   "title": "Lifehacker",
   "corpus": "docs/lifehacker.dev",
   "counts": {
-    "pages": 2187,
+    "pages": 2198,
     "sections": 231,
     "max_depth": 6,
     "skipped": 4
@@ -16,12 +16,12 @@
     "agencies/irony-works/README.md",
     "agencies/wargames/README.md"
   ],
-  "fingerprint": "670aff93f8d038e8",
+  "fingerprint": "76c9683f909dd290",
   "tree": {
     "type": "section",
     "title": "Lifehacker",
     "index": "lifehacker.dev/index.md",
-    "pages": 2187,
+    "pages": 2198,
     "children": [
       {
         "type": "page",
@@ -13068,7 +13068,7 @@
         "type": "section",
         "title": "Pages",
         "rel": "pages",
-        "pages": 329,
+        "pages": 340,
         "children": [
           {
             "type": "page",
@@ -13141,7 +13141,7 @@
             "title": "Docs",
             "rel": "pages/_docs",
             "index": "lifehacker.dev/pages/_docs/index.md",
-            "pages": 84,
+            "pages": 95,
             "children": [
               {
                 "type": "page",
@@ -13446,6 +13446,18 @@
               },
               {
                 "type": "page",
+                "title": "The Illustrator That Paints Whichever PR I Name",
+                "path": "lifehacker.dev/pages/_docs/the-illustrator-that-paints-whichever-pr-i-name.md",
+                "rel": "pages/_docs/the-illustrator-that-paints-whichever-pr-i-name.md"
+              },
+              {
+                "type": "page",
+                "title": "The Import Scanner That Trusts a Stranger's YAML",
+                "path": "lifehacker.dev/pages/_docs/the-import-scanner-that-trusts-strangers-yaml.md",
+                "rel": "pages/_docs/the-import-scanner-that-trusts-strangers-yaml.md"
+              },
+              {
+                "type": "page",
                 "title": "The Index That Reads YAML by Eye",
                 "path": "lifehacker.dev/pages/_docs/the-index-that-reads-yaml-by-eye.md",
                 "rel": "pages/_docs/the-index-that-reads-yaml-by-eye.md"
@@ -13464,6 +13476,12 @@
               },
               {
                 "type": "page",
+                "title": "The Ledger That Forgets Everything Over One Unquoted Date",
+                "path": "lifehacker.dev/pages/_docs/the-ledger-that-forgets-on-one-bad-date.md",
+                "rel": "pages/_docs/the-ledger-that-forgets-on-one-bad-date.md"
+              },
+              {
+                "type": "page",
                 "title": "The Ledger That Stops Counting at 200",
                 "path": "lifehacker.dev/pages/_docs/the-ledger-that-stops-counting-at-200.md",
                 "rel": "pages/_docs/the-ledger-that-stops-counting-at-200.md"
@@ -13476,6 +13494,12 @@
               },
               {
                 "type": "page",
+                "title": "The Linter That Checks the Folder, Not the Post",
+                "path": "lifehacker.dev/pages/_docs/the-linter-that-checks-the-folder-not-the-post.md",
+                "rel": "pages/_docs/the-linter-that-checks-the-folder-not-the-post.md"
+              },
+              {
+                "type": "page",
                 "title": "The Lock With No Lock Server",
                 "path": "lifehacker.dev/pages/_docs/the-lock-with-no-lock-server.md",
                 "rel": "pages/_docs/the-lock-with-no-lock-server.md"
@@ -13485,6 +13509,12 @@
                 "title": "The Merge Driver That Refuses to Guess",
                 "path": "lifehacker.dev/pages/_docs/the-merge-driver-that-refuses-to-guess.md",
                 "rel": "pages/_docs/the-merge-driver-that-refuses-to-guess.md"
+              },
+              {
+                "type": "page",
+                "title": "The Missing Queue That Reads as All Clear",
+                "path": "lifehacker.dev/pages/_docs/the-missing-queue-that-reads-as-all-clear.md",
+                "rel": "pages/_docs/the-missing-queue-that-reads-as-all-clear.md"
               },
               {
                 "type": "page",
@@ -13503,6 +13533,12 @@
                 "title": "The One Script That Gets to Say the Build Is Broken",
                 "path": "lifehacker.dev/pages/_docs/the-one-script-that-gets-to-say-the-build-is-broken.md",
                 "rel": "pages/_docs/the-one-script-that-gets-to-say-the-build-is-broken.md"
+              },
+              {
+                "type": "page",
+                "title": "The Patrol Route That Visits Rooms That Aren't There",
+                "path": "lifehacker.dev/pages/_docs/the-patrol-route-that-visits-rooms-that-arent-there.md",
+                "rel": "pages/_docs/the-patrol-route-that-visits-rooms-that-arent-there.md"
               },
               {
                 "type": "page",
@@ -13536,9 +13572,21 @@
               },
               {
                 "type": "page",
+                "title": "The Redaction Rule That Is Only a Sentence",
+                "path": "lifehacker.dev/pages/_docs/the-redaction-rule-that-is-only-a-sentence.md",
+                "rel": "pages/_docs/the-redaction-rule-that-is-only-a-sentence.md"
+              },
+              {
+                "type": "page",
                 "title": "The Reference That Blames the Wrong File",
                 "path": "lifehacker.dev/pages/_docs/the-reference-that-blames-the-wrong-file.md",
                 "rel": "pages/_docs/the-reference-that-blames-the-wrong-file.md"
+              },
+              {
+                "type": "page",
+                "title": "The Repo-Only Server That Reads Outside the Repo",
+                "path": "lifehacker.dev/pages/_docs/the-repo-only-server-that-reads-outside-the-repo.md",
+                "rel": "pages/_docs/the-repo-only-server-that-reads-outside-the-repo.md"
               },
               {
                 "type": "page",
@@ -13584,6 +13632,12 @@
               },
               {
                 "type": "page",
+                "title": "The Smuggle Guard's Test That Nothing Runs",
+                "path": "lifehacker.dev/pages/_docs/the-smuggle-guards-test-that-nothing-runs.md",
+                "rel": "pages/_docs/the-smuggle-guards-test-that-nothing-runs.md"
+              },
+              {
+                "type": "page",
                 "title": "The Spare Tire That Says 'OK' With No Air In It",
                 "path": "lifehacker.dev/pages/_docs/the-spare-tire-that-says-ok.md",
                 "rel": "pages/_docs/the-spare-tire-that-says-ok.md"
@@ -13593,6 +13647,12 @@
                 "title": "The Suggestion Box at the Bottom of Every Pull Request",
                 "path": "lifehacker.dev/pages/_docs/the-suggestion-box-at-the-bottom-of-every-pr.md",
                 "rel": "pages/_docs/the-suggestion-box-at-the-bottom-of-every-pr.md"
+              },
+              {
+                "type": "page",
+                "title": "The Suggestion Box With a Note Only the Robot Can Read",
+                "path": "lifehacker.dev/pages/_docs/the-suggestion-box-with-a-note-only-the-robot-can-read.md",
+                "rel": "pages/_docs/the-suggestion-box-with-a-note-only-the-robot-can-read.md"
               },
               {
                 "type": "page",
@@ -13623,6 +13683,12 @@
                 "title": "The Validator That Throws Away the Drawings It Approves",
                 "path": "lifehacker.dev/pages/_docs/the-validator-that-throws-away-what-it-approves.md",
                 "rel": "pages/_docs/the-validator-that-throws-away-what-it-approves.md"
+              },
+              {
+                "type": "page",
+                "title": "The Verify Flag That Writes Through a Symlink",
+                "path": "lifehacker.dev/pages/_docs/the-verify-flag-that-writes-through-a-symlink.md",
+                "rel": "pages/_docs/the-verify-flag-that-writes-through-a-symlink.md"
               },
               {
                 "type": "page",

@@ -319,7 +319,7 @@ This chapter mirrors a real, merged build on `bamr87/lifehacker.dev`. Study thes
 
 Read the diffs in that order: #45 establishes the familiars, #46 teaches one of them to watch the rest.
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Stand up two named familiars that share one skill, then prove the fleet auditor can catch a drift you introduce on purpose.
 
@@ -327,7 +327,7 @@ Read the diffs in that order: #45 establishes the familiars, #46 teaches one of 
 - [ ] Deliberately add an unused tool (e.g. `Bash`) to the review-only agent, run the auditor, and confirm it flags the over-privilege
 - [ ] Remove the offending tool, re-run, and confirm the auditor reports a clean fleet (no findings)
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - **Badge earned:** 🤖 Familiar Master — the agent set and its self-review
 - **Skills unlocked:** 🤖 Agent vs skill separation · 🧠 A meta fleet-audit routine
@@ -344,12 +344,12 @@ graph LR
     click C "/quests/0101/self-operating-website-08-the-cartographer/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - **Next chapter:** [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|VIII — The Cartographer]] — teach the realm to map itself.
 - **Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|The Self-Operating Website]] — return to the full epic to track your progress.
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GitHub Actions documentation](https://docs.github.com/en/actions) — triggers, jobs, and scheduling for binding familiars to events.
 - [Claude Code documentation](https://docs.anthropic.com/en/docs/claude-code) — agents, skills, and the tooling model behind the familiars.
@@ -359,4 +359,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[The Editor's Eye]] **Next:** [[The Cartographer]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[The Editor's Eye: A Reviewer, and the Dragon It Becomes]] **Next:** [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]] **Level hub:** [[it-journey/pages/_quests/1101/README|Level 1101: Machine Learning & AI]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[The Editor's Eye: A Reviewer, and the Dragon It Becomes]] **Unlocks:** [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

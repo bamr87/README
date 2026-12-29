@@ -323,7 +323,7 @@ git push --follow-tags
 - [ ] What does the tag give a future reader that the commit message does not?
 - [ ] If `verify.sh` fails on the Lore gate only, what has changed and what has not?
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** the portfolio artifact — a repository a stranger can trust in one minute.
 
@@ -333,7 +333,7 @@ git push --follow-tags
 - [ ] `./verify.sh` prints `ALL GATES PASSED` locally and the Factory is green with it as the final step
 - [ ] The tag `v1-revived` exists on the remote
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🗺️ **Cartographer of the Lore** — you left the map, the runbook, and the roadmap where the next raiser digs
 - 👑 **The Relic Raiser** — you completed the campaign: read, pinned, translated, proven, gated, and documented
@@ -360,7 +360,7 @@ graph LR
 
 *Chapters sit at different levels by design: the campaign runs through the levels, and each chapter also appears on its own level hub.*
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The relic is raised and the reasons are written down. Two campaigns continue the same discipline in other realms:
 
@@ -369,7 +369,7 @@ The relic is raised and the reasons are written down. Two campaigns continue the
 - 🏰 [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] — verify-before-trust, applied to a site that runs itself
 - 🧩 [[it-journey/pages/_quests/1110/domain-driven-design|Domain-Driven Design]] — the craft of naming what an old system knows
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [Mermaid flowcharts](https://mermaid.js.org/syntax/flowchart.html) — the cartographer's ink
 - [Architecture decision records (ADR) on GitHub](https://adr.github.io/) — templates and examples for the records you wrote
@@ -380,4 +380,4 @@ The relic is raised and the reasons are written down. Two campaigns continue the
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]] **Previous:** [[it-journey/pages/_quests/0111/relic-raisers-06-the-strangler-fig|The Strangler Fig: Put a Modern Gate in Front of the Relic]] **Next:** none — the campaign ends here **Siblings:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] · [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/relic-raisers|Epic Quest: The Relic Raisers]] **Level hub:** [[it-journey/pages/_quests/1110/README|Level 1110 - Quality Assurance]] **Previous:** [[it-journey/pages/_quests/0111/relic-raisers-06-the-strangler-fig|The Strangler Fig: Put a Modern Gate in Front of the Relic]] **Next:** none — the campaign ends here **Siblings:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] · [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0111/relic-raisers-06-the-strangler-fig|The Strangler Fig: Put a Modern Gate in Front of the Relic]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

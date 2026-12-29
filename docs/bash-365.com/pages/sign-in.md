@@ -12,7 +12,7 @@ keywords:
 - BASH platform access
 - official BASH sign-in address
 lastmod: 2026-11-28 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /sign-in/
 sitemap: false
 slug: sign-in

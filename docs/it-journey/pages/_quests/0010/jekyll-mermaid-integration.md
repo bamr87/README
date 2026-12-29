@@ -1,5 +1,5 @@
 ---
-author: Quest Master IT-Journey Team
+author: IT-Journey Team
 categories:
 - Quests
 - Jekyll
@@ -110,7 +110,7 @@ This epic quest will guide you through:
 
 ---
 
-## 🌟 The Legend Behind This Quest
+## 📖 The Legend Behind This Quest
 
 *Long ago, in the early days of web development, creating diagrams required complex tools, expensive software, and manual image generation. Then came Mermaid.js - a JavaScript library that renders diagrams from plain-text descriptions. But integrating it with Jekyll, the beloved static site generator, required arcane knowledge and careful incantations.*
 
@@ -118,7 +118,7 @@ This epic quest will guide you through:
 
 ---
 
-## 📋 Prerequisites & Preparation
+## 🗺️ Quest Prerequisites
 
 ### Required Skills
 - ✅ **Jekyll Fundamentals**: Basic site setup, front matter, and configuration
@@ -1018,7 +1018,7 @@ Integrate AI for automatic diagram creation:
 
 ---
 
-## 📚 Additional Resources
+## 📚 Resources
 
 ### Documentation
 
@@ -1077,7 +1077,7 @@ May your diagrams be clear, your documentation be complete, and your Jekyll site
 
 ---
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 ### Achievement Badges
 - **🧙‍♂️ Diagrammatic Sorcerer** - Master of visual documentation
@@ -1105,7 +1105,7 @@ May your diagrams be clear, your documentation be complete, and your Jekyll site
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [Obsidian Graph View](/notes/obsidian/graph/) to explore connections.*
 
-**Level hub:** [[Level 0010 - Terminal Enhancement & Shell Mastery]]
+**Level hub:** [[Level 0010 - Terminal Enhancement & Shell Mastery]] **Overworld:** [[🏰 Overworld - Master Quest Map]] **Obsidian docs:** [[Obsidian Knowledge Graph and Wiki Links]]
 **Overworld:** [[🏰 Overworld - Master Quest Map]]
 **Obsidian docs:** [[Obsidian Knowledge Graph and Wiki Links]]
 

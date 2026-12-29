@@ -4,7 +4,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 10
+pages: 11
 projects: 4
 tags:
 - brain/concept
@@ -28,10 +28,11 @@ title: Planning
 - [[zer0-mistakes/pages/_posts/business/2026-04-28-scenario-planning-for-small-teams|Scenario Planning for Small Teams: A Practical Operating Rhythm]]
 - [[zer0-mistakes/pages/_posts/world/2026-04-28-local-resilience-networks|Local Resilience Networks: How Communities Coordinate Before a Crisis]]
 
-### [[brain/projects/it-journey|IT Journey]] (2)
+### [[brain/projects/it-journey|IT Journey]] (3)
 
 - [[it-journey/pages/_quests/0010/twin-rigs-01-the-war-chest|The War Chest: Plan Two Rigs Before You Spend a Coin]]
 - [[it-journey/docs/quests/QUEST_BUILD_PLAN|Quest Build Plan - Complete Placeholder Quest System]]
+- [[it-journey/pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them|Measure the quests before rewriting them]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 
@@ -45,4 +46,5 @@ title: Planning
 ## Related concepts
 
 - [[brain/concepts/operations|Operations]] (3 shared pages)
+- [[brain/concepts/resilience|Resilience]] (3 shared pages)
 - [[brain/concepts/strategy|Strategy]] (3 shared pages)

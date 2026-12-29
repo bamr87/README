@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 16,
-    "fingerprint": "33673a7eba1e17b6",
+    "fingerprint": "853dc07a8d9aa7ee",
     "path": "docs/bash-365-apex",
     "present": true,
-    "total_bytes": 27498
+    "total_bytes": 27918
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -75,7 +75,7 @@
     ],
     "indexed_documents": 16,
     "top_tags": [],
-    "total_words": 3695
+    "total_words": 3772
   },
   "schema_version": "1.0",
   "signals": {

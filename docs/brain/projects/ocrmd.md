@@ -16,7 +16,7 @@ title: OCRmd
 > [!info] tooling: `bamr87/ocrmd`
 > Scan books and pages into cross-checked Markdown: local OCR diffed against a Claude vision read, with full-text search.
 
-**31** pages collected from commit `d865d448d053` (2026-11-28).
+**31** pages collected from commit `79057ce0221c` (2026-12-20).
 
 ## Most connected pages
 

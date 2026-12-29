@@ -95,9 +95,7 @@ graph LR
 - [ ] **Design a decommission protocol** — safely retire an agent without losing its work
 - [ ] **Manage agent versioning** — track which version of an agent is deployed
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — The Agent Registry
+## 🧙‍♂️ Chapter 1: The Agent Registry
 
 > **Exercise 17.1:** Create the agent registry.
 
@@ -153,7 +151,7 @@ agents:
 
 ---
 
-### Chapter 2 — Agent Health Monitoring
+## 🧙‍♂️ Chapter 2: Agent Health Monitoring
 
 > **Exercise 17.2:** Create the health check workflow.
 
@@ -224,7 +222,7 @@ jobs:
 
 ---
 
-### Chapter 3 — Agent Provisioning Protocol
+## 🧙‍♂️ Chapter 3: Agent Provisioning Protocol
 
 When adding a new agent to the Pantheon, follow this protocol:
 
@@ -261,7 +259,7 @@ When adding a new agent to the Pantheon, follow this protocol:
 
 ---
 
-### Chapter 4 — Agent Decommission Protocol
+## 🧙‍♂️ Chapter 4: Agent Decommission Protocol
 
 ```markdown
 <!-- docs/agents/DECOMMISSION.md -->
@@ -285,7 +283,7 @@ When adding a new agent to the Pantheon, follow this protocol:
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 ```bash
 python3 scripts/validate_quest.py --quest q17
@@ -296,7 +294,7 @@ python3 scripts/validate_quest.py --quest q17
 # 🏆 Quest Q17 complete!
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -309,5 +307,5 @@ python3 scripts/validate_quest.py --quest q17
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 1100 - Data & Templates]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery|When Familiars Fall: Multi-Agent Failure Recovery]] **Unlocks:** [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]] **Sequel quests:** [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery|When Familiars Fall: Multi-Agent Failure Recovery]] **Unlocks:** [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]] **Sequel quests:** [[it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix|The Autonomy Scales: Mapping Agent Autonomy Levels]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

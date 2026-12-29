@@ -43,4 +43,3 @@ title: Monitoring
 ## Related concepts
 
 - [[brain/concepts/observability|Observability]] (5 shared pages)
-- [[brain/concepts/level-1010-monitoring-observability|Level 1010 - Monitoring & Observability]] (2 shared pages)

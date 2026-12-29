@@ -56,17 +56,17 @@ title: Jekyll
 ### [[brain/projects/it-journey|IT Journey]] (22)
 
 - [[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle|Epic Quest: Zer0-to-Her0 CMStyle]]
+- [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
 - [[it-journey/README|README - it-journey]]
 - [[it-journey/pages/_quests/0001/forge-your-character|Forge Your Character: Crafting Your Contributor Identity]]
-- [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
 - [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]]
 - [[it-journey/pages/_quests/0001/liquid-templating|Liquid Templating: Dynamic Content for Jekyll Sites]]
 - [[it-journey/pages/_quests/0001/yaml-configuration|YAML Configuration: Site Settings Mastery]]
 - [[it-journey/pages/_quests/0001/jekyll-plugins|Jekyll Plugins: Extend Your Static Site Safely]]
 - [[it-journey/pages/_quests/0001/seo-optimization|SEO & AI-Citability: Meta Tags, Structured Data & E-E-A-T]]
 - [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
-- [[it-journey/pages/_quests/0100/jekyll-component-refactoring|The Artisan's Forge: Refactoring Jekyll Theme Components]]
-- [[it-journey/pages/_quests/0101/jekyll-quest-tracking|Jekyll Quest Tracking: Building Dynamic Collection Layouts]]
+- [[it-journey/pages/_quests/0001/self-operating-website-01-the-summoning|The Summoning: Raise the Site and Give It a Voice]]
+- [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
 - and 10 more
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (7)

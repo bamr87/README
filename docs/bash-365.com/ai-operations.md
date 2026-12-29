@@ -17,11 +17,9 @@ keywords:
 - AI adoption for SMBs
 - governed AI prompts
 lastmod: 2026-07-06 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /ai-operations/
 preview: /assets/images/previews/prompts-are-the-new-command-line.png
-sidebar:
-  nav: dynamic
 slug: ai-operations
 source_file: ai-operations.md
 source_repo: bash-365/bash-365.com

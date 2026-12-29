@@ -94,9 +94,7 @@ graph LR
 - [ ] **Test the full pipeline** — run an end-to-end scenario from issue creation to PR merge
 - [ ] **Verify no context loss** — confirm the PR body references the original issue and plan
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — The GitHub Context Surface Map
+## 🧙‍♂️ Chapter 1: The GitHub Context Surface Map
 
 Each GitHub surface stores different kinds of context. An agent crossing between them must know what to look for:
 
@@ -112,7 +110,7 @@ Each GitHub surface stores different kinds of context. An agent crossing between
 
 ---
 
-### Chapter 2 — Designing the Handoff Schema
+## 🧙‍♂️ Chapter 2: Designing the Handoff Schema
 
 > **Exercise 10.1:** Define the standard handoff object that travels between surfaces.
 
@@ -161,7 +159,7 @@ Each GitHub surface stores different kinds of context. An agent crossing between
 
 ---
 
-### Chapter 3 — Implementing Cross-Surface Context Injection
+## 🧙‍♂️ Chapter 3: Implementing Cross-Surface Context Injection
 
 > **Exercise 10.2:** Create a script that reads context from the current surface and injects it into the next agent session.
 
@@ -271,7 +269,7 @@ if __name__ == "__main__":
 
 ---
 
-### Chapter 4 — The Full End-to-End Scenario
+## 🧙‍♂️ Chapter 4: The Full End-to-End Scenario
 
 > **Exercise 10.3:** Run this scenario and verify context is preserved at every stage.
 
@@ -297,7 +295,7 @@ cat .agent-memory/injection-prompt.md
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 ```bash
 python3 scripts/validate_quest.py --quest q10
@@ -307,7 +305,7 @@ python3 scripts/validate_quest.py --quest q10
 # 🏆 Quest Q10 complete!
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -320,5 +318,5 @@ python3 scripts/validate_quest.py --quest q10
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[Anchoring the Drifting Agent: State Persistence and Drift Prevention]] **Unlocks:** [[The Oracle's Rubric: Defining Agent Success Criteria and Signals]] **Sequel quests:** [[The Oracle's Rubric: Defining Agent Success Criteria and Signals]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[it-journey/pages/_quests/1010/agentic-state-persistence-and-drift|Anchoring the Drifting Agent: Stop Context Drift]] **Unlocks:** [[The Oracle's Rubric: Agent Success Signals]] **Sequel quests:** [[The Oracle's Rubric: Agent Success Signals]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

@@ -15,7 +15,7 @@ keywords:
 - Infrastructure Design
 - Denver cloud consultant
 lastmod: 2026-08-27 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/cloud/
 preview: /images/previews/cloud-architecture.jpg
 slug: cloud-architecture

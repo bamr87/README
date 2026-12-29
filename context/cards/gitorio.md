@@ -6,9 +6,8 @@ kind: app
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: 5083d4d8a88be4b1
+enrichment: heuristic
+source_fingerprint: ccc29e4e5163651f
 tags:
   - ai-agents
   - automation
@@ -26,7 +25,7 @@ tags:
 
 # ⚙ GitFactory
 
-> Gitorio is an active Factorio-style factory builder for GitHub automation that compiles visual blueprints into auditable Actions workflows running Claude Code. The repository contains 145 pages of documentation organized into sections like specs, packages, and examples, providing a comprehensive guide to its spec-driven development approach and governance model. Developers should open this project to explore its visual blueprint system, inspect the source for transparency, or contribute to the open home for GitHub automation tools.
+> Factorio-style factory builder for GitHub automation: blueprints compile to Actions workflows running Claude Code. GitFactory's direction is to become the ultimate open home for all things GitHub automation: data, tools, resources and transparency, with visual blueprints that compile to auditable Actions workflows, a confirm-gated Harness Studio, and inspectable source for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -44,7 +43,7 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~154,171 words across 145 indexed documents
+- ~155,609 words across 145 indexed documents
 - code samples in: bash, plaintext, yaml, diff, mermaid, jsonc, text, json
 
 ## Navigation
@@ -67,7 +66,7 @@ tags:
 - [`CHANGELOG.md`](../../docs/gitorio/CHANGELOG.md)
 - [`SECURITY.md`](../../docs/gitorio/SECURITY.md)
 - [`docs/DECISIONS.md`](../../docs/gitorio/docs/DECISIONS.md)
-- [`docs/ARCHITECTURE.md`](../../docs/gitorio/docs/ARCHITECTURE.md)
+- [`BACKLOG.md`](../../docs/gitorio/BACKLOG.md)
 
 ## Query this context
 

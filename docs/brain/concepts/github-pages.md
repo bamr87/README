@@ -55,10 +55,10 @@ title: Github Pages
 ### [[brain/projects/it-journey|IT Journey]] (5)
 
 - [[it-journey/pages/_quests/0001/github-pages-basics|GitHub Pages Basics: Host Your Jekyll Site for Free]]
+- [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
 - [[it-journey/pages/_quests/0001/github-pages-portal|The GitHub Pages Portal: Forging Your Digital Realm]]
 - [[it-journey/pages/_quests/0001/it-journey-stack-analysis|Stack Attack Analysis: IT-Journey]]
 - [[it-journey/pages/_quests/0001/personal-site|Build a Personal Website with GitHub Pages]]
-- [[it-journey/pages/_quests/0011/github-pages-hidden-gem|Hidden Gem Quest: Publish AI Chats on GitHub Pages]]
 
 ### [[brain/projects/bamr87.github.io|Personal Site]] (1)
 

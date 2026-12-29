@@ -16,7 +16,7 @@ title: Rewind Arcade
 > [!info] game: `bamr87/rewind-arcade`
 > Retro gaming workspace: browser arcade recreations, console emulation via ES-DE, and a physical game catalog.
 
-**81** pages collected from commit `99a3dffbd73f` (2026-12-07).
+**81** pages collected from commit `56df511cab94` (2026-12-24).
 
 ## Most connected pages
 

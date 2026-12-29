@@ -462,4 +462,4 @@ The golden rule is to keep the spec and the implementation in sync. Contract-fir
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 0111 - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[REST Principles: Constraints, Resources, and Richardson Maturity]] **Unlocks:** [[Level 1000 - Cloud Computing]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/0111/rest-principles|REST Principles: Resources, Statelessness, and Maturity]] **Recommended:** [[it-journey/pages/_quests/0111/api-versioning|API Versioning: URI, Headers, and Backward Compatibility]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

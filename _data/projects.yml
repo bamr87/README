@@ -269,20 +269,6 @@ projects:
             - "scripts"
             - "test"
 
-  - name: OverTheWire-website
-    repo: OverTheWireOrg/OverTheWire-website
-    url: https://github.com/OverTheWireOrg/OverTheWire-website
-    branch: gh-pages
-    kind: site
-    external: true
-    description: >-
-      OverTheWire wargame guides and security-challenge documentation
-      (external reference corpus).
-    topics: [security, wargames, ctf]
-    nav:
-      title: OverTheWire
-      order: 70
-
   - name: bamr87
     collect:
       exclude: ["templates/**"]

@@ -753,7 +753,7 @@ Prove your mastery by demonstrating:
 6. **Search and replace** across entire projects
 7. **Custom snippets** and task automation
 
-## 🎁 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 Upon completion, you'll have earned:
 
@@ -772,7 +772,7 @@ Now that you've mastered VS Code, consider these advanced quests:
 - **Test-Driven Development Quest** - TDD workflows and testing frameworks
 - **Cloud Development Quest** - Remote development and cloud integration
 
-## 📚 Additional Resources
+## 📚 Resources
 
 ### Official Documentation
 - [VS Code Official Docs](https://code.visualstudio.com/docs)
@@ -800,5 +800,5 @@ Now that you've mastered VS Code, consider these advanced quests:
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]] **Parallel quests:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]] · [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]] **Parallel quests:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/hello-mac|Hello macOS: Setting Up the Apple Kingdom]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

@@ -643,7 +643,7 @@ Get-PnpDevice -PresentOnly | Where-Object Status -ne 'OK' | Format-Table Class, 
 | No Wi-Fi networks during OOBE | No in-box driver for the wireless card | Ethernet adapter, phone tethering, or `pnputil` (Chapter 5) |
 | Blue BitLocker recovery screen after a firmware change | BitLocker saw the boot environment change | Enter the 48-digit key from [account.microsoft.com/devices/recoverykey](https://account.microsoft.com/devices/recoverykey); suspend BitLocker before future firmware changes |
 
-## ✅ Quest Completion Checklist
+## 🤝 Quest Completion Checklist
 
 - [ ] The SSD is installed and listed in the firmware
 - [ ] The install USB is built and the download hash verified
@@ -663,20 +663,20 @@ graph LR
     HW --> TF["Terminal Fundamentals"]
 ```
 
-## 🎁 Rewards
+## 🏆 Quest Rewards & Achievements
 
 - 🏆 **World Summoner** — installed Windows 11 onto bare gear from nothing but a USB stick
 - 🛡️ **Keeper of the Recovery Key** — saved the BitLocker recovery key somewhere the laptop can't lose it
 - ⚡ **Skills unlocked:** bootable media on any OS, UEFI firmware navigation, storage driver loading, GPT partition layouts
 - 📈 **+100 XP** toward your Level 0000 progression
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] — turn your fresh install into a developer workstation with PowerShell, WSL2 and WinGet
 - [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals]] — the incantations you'll cast in every World
 - [[it-journey/pages/_quests/0000/os-selection|OS Selection]] — curious about the other Worlds? Compare Windows, macOS and Linux
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [Windows 11 specifications and system requirements](https://www.microsoft.com/en-us/windows/windows-11-specifications) — Microsoft
 - [Download Windows 11](https://www.microsoft.com/software-download/windows11) — Media Creation Tool and x64 ISO
@@ -709,4 +709,4 @@ Microsoft screenshots are reproduced unaltered (resized only) under [Microsoft's
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[OS Selection]] · [[IT Fundamentals]] **Unlocks:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] **Sequel quests:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/0000/README|Level 0000 - Foundation & Init World]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0000/os-selection|OS Selection: Choose Your Realm of Power]] · [[it-journey/pages/_quests/0000/it-fundamentals|IT Fundamentals: Your Digital Awakening Quest]] **Unlocks:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] **Sequel quests:** [[it-journey/pages/_quests/0000/hello-win|Hello Windows: Mastering the Windows Development Environment]] · [[it-journey/pages/_quests/0000/terminal-fundamentals|Terminal Fundamentals: Command Line Navigation Quest]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

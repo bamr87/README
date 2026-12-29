@@ -9,7 +9,7 @@ nav_exclude: true
 
 # IT Journey - content map
 
-Every published page in [`docs/it-journey/`](../it-journey/) as it appears in the sidebar: **561 pages** across **55 sections** (max depth 5).
+Every published page in [`docs/it-journey/`](../it-journey/) as it appears in the sidebar: **578 pages** across **54 sections** (max depth 5).
 
 - **[Repository & tooling](../it-journey/redirects/README.md)** <small>(55)</small>
   - **[redirects/](../it-journey/redirects/README.md)** <small>(43)</small>
@@ -96,7 +96,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Digs](../it-journey/_data/brand/sections/dig.md)
       - [Docs](../it-journey/_data/brand/sections/docs.md)
       - [Quests](../it-journey/_data/brand/sections/quest.md)
-- **[Documentation](../it-journey/docs/README.md)** <small>(44)</small>
+- **[Documentation](../it-journey/docs/README.md)** <small>(47)</small>
   - [it-journey documentation](../it-journey/docs/README.md)
   - [Developer Contribution Guide](../it-journey/docs/CONTRIBUTING_DEVELOPER.md)
   - [IT-Journey Pillars in Practice](../it-journey/docs/pillars-in-practice.md)
@@ -123,9 +123,10 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
   - **Architecture** <small>(2)</small>
     - [IT-Journey Repository Structure](../it-journey/docs/architecture/REPOSITORY_STRUCTURE.md)
     - [Jekyll Implementation Details](../it-journey/docs/architecture/JEKYLL_IMPLEMENTATION.md)
-  - **[Architecture Decision Records](../it-journey/docs/adr/README.md)** <small>(3)</small>
+  - **[Architecture Decision Records](../it-journey/docs/adr/README.md)** <small>(4)</small>
     - [Architecture Decision Records](../it-journey/docs/adr/README.md)
     - [ADR 0001 — Record architecture decisions](../it-journey/docs/adr/0001-record-architecture-decisions.md)
+    - [ADR 0003 — Quest overhaul: one skeleton, frontmatter as the source…](../it-journey/docs/adr/0003-quest-overhaul-skeleton-figures-and-verification.md)
     - [ADR NNNN — Title in sentence case](../it-journey/docs/adr/0000-template.md)
   - **CMS** <small>(2)</small>
     - [IT-Journey CMS — VS Code extension design & contract](../it-journey/docs/cms/EXTENSION_DESIGN.md)
@@ -134,11 +135,13 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
     - [Git archaeology](../it-journey/docs/git-archaeology/README.md)
     - [Chronicle ledgers](../it-journey/docs/git-archaeology/chronicle/README.md)
     - [First steps](../it-journey/docs/git-archaeology/000-first-steps/report.md)
-  - **Quests** <small>(5)</small>
+  - **Quests** <small>(7)</small>
     - [Character Skills — per-path voices and exercises for the…](../it-journey/docs/quests/CHARACTER_SKILLS.md)
     - [Perfection loop vs. the video it produces — a side-by-side run](../it-journey/docs/quests/LOOP_VS_VIDEO.md)
     - [Quest Build Plan - Complete Placeholder Quest System](../it-journey/docs/quests/QUEST_BUILD_PLAN.md)
     - [Quest Environment Matrix — the refactoring plan](../it-journey/docs/quests/ENVIRONMENT_MATRIX.md)
+    - [Quest Figures and Screenshots](../it-journey/docs/quests/SCREENSHOTS.md)
+    - [Quest System Overhaul Plan](../it-journey/docs/quests/QUEST_OVERHAUL_PLAN.md)
     - [Quest Walkthrough Video Framework](../it-journey/docs/quests/VIDEO_FRAMEWORK.md)
   - **Reference** <small>(2)</small>
     - [Make targets](../it-journey/docs/reference/make-targets.md)
@@ -153,7 +156,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
   - **Standards** <small>(2)</small>
     - [Content Guidelines](../it-journey/docs/standards/CONTENT_GUIDELINES.md)
     - [Frontmatter Standards](../it-journey/docs/standards/FRONTMATTER_STANDARDS.md)
-- **[IT-Journey — Home](../it-journey/pages/home.md)** <small>(442)</small>
+- **[IT-Journey — Home](../it-journey/pages/home.md)** <small>(456)</small>
   - [IT-Journey — Home](../it-journey/pages/home.md)
   - [Categories](../it-journey/pages/categories.md)
   - [IT-Journey Statistics Portal](../it-journey/pages/stats.md)
@@ -181,11 +184,16 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
         - [GitHub Actions Bot](../it-journey/pages/_about/contribute/contributors/github-actions-bot/README.md)
         - [GitHub Copilot](../it-journey/pages/_about/contribute/contributors/copilot/README.md)
         - [YOURDISPLAYNAME](../it-journey/pages/_about/contribute/contributors/_template/README.md)
-  - **[Notes Workbench — Clip, Pin, and Write](../it-journey/pages/_notes/index.md)** <small>(30)</small>
+  - **[Notes Workbench — Clip, Pin, and Write](../it-journey/pages/_notes/index.md)** <small>(35)</small>
     - [Notes Workbench — Clip, Pin, and Write](../it-journey/pages/_notes/index.md)
+    - [DR: IT’s Kind of Doctor](../it-journey/pages/_notes/resilience/dr-its-kind-of-doctor.md)
+    - [Forging a certification epic with an AI pair](../it-journey/pages/_notes/2026-12-13-forging-the-sky-citadel.md)
     - [Front Matter CMS Preview Configuration](../it-journey/pages/_notes/frontmatter-preview-solution.md)
     - [iTerm Tips and Tricks](../it-journey/pages/_notes/2025-01-16-iterm-tips-and-tricks.md)
+    - [Measure the quests before rewriting them](../it-journey/pages/_notes/2026-12-18-measure-the-quests-before-rewriting-them.md)
+    - [One definition first, then the codemods](../it-journey/pages/_notes/2026-12-18-one-definition-then-the-codemods.md)
     - [Replaying a repository's whole history](../it-journey/pages/_notes/2026-11-21-a-repository-chronicle.md)
+    - [Run the quest before you rewrite it](../it-journey/pages/_notes/2026-12-18-run-the-quest-before-you-rewrite-it.md)
     - [Start: IT-Journey Character Initialization Guide](../it-journey/pages/_notes/zero/start.md)
     - [The repository's first six commits](../it-journey/pages/_notes/2026-09-26-first-steps-of-the-repository.md)
     - **[Cheatsheets](../it-journey/pages/_notes/cheatsheets/index.md)** <small>(8)</small>
@@ -348,13 +356,15 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
     - [System Engineer · L1001 · 2026-07-23](../it-journey/pages/_quest-reports/2026-07-23-system-engineer-1001.md)
     - [System Engineer · L1001 · 2026-07-24](../it-journey/pages/_quest-reports/2026-07-24-system-engineer-1001.md)
     - [System Engineer · L1010 · 2026-07-14](../it-journey/pages/_quest-reports/2026-07-14-system-engineer-1010.md)
-  - **[Quests](../it-journey/pages/_quests/README.md)** <small>(258)</small>
+  - **[Quests](../it-journey/pages/_quests/README.md)** <small>(267)</small>
     - [Quest Realm: Your Gamified IT Learning Hub](../it-journey/pages/_quests/README.md)
+    - [Tools Collection - Development Tools & Workflows](../it-journey/pages/_quests/tools/README.md)
     - [🎒 Inventory & Quest Progress Vault](../it-journey/pages/_quests/inventory/README.md)
     - [🏰 Overworld - Master Quest Map](../it-journey/pages/_quests/home.md)
     - **[Level 0000 - Foundation & Init World](../it-journey/pages/_quests/0000/README.md)** <small>(29)</small>
       - [Level 0000 - Foundation & Init World](../it-journey/pages/_quests/0000/README.md)
       - [bashcrawl and Beyond: Extending a Terminal Dungeon Adventure](../it-journey/pages/_quests/0000/bash-run.md)
+      - [Bashcrawl Quest: Terminal Adventure RPG](../it-journey/pages/_quests/0000/bashcrawl.md)
       - [Begin Your IT Journey: Survey the Realm](../it-journey/pages/_quests/0000/begin-your-it-journey.md)
       - [Character Building: Forge Your IT Hero Identity](../it-journey/pages/_quests/0000/character-building.md)
       - [Character Selection: Choose Your IT Class](../it-journey/pages/_quests/0000/character-selection.md)
@@ -371,8 +381,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Terminal Fundamentals: Command Line Navigation Quest](../it-journey/pages/_quests/0000/terminal-fundamentals.md)
       - [The First Turn: A Loop That Checks One Scroll a Day](../it-journey/pages/_quests/0000/ouroboros-loop-01-the-first-turn.md)
       - [VS Code Mastery: Forge Your Ultimate Dev Weapon](../it-journey/pages/_quests/0000/vscode-mastery.md)
-      - **[Bashcrawl Quest: Terminal Adventure RPG](../it-journey/pages/_quests/0000/bashcrawl/README.md)** <small>(11)</small>
-        - [Bashcrawl Quest: Terminal Adventure RPG](../it-journey/pages/_quests/0000/bashcrawl/README.md)
+      - **Bashcrawl** <small>(10)</small>
         - [Bashcrawl Agent Mode: AI Automation and Contribution](../it-journey/pages/_quests/0000/bashcrawl/agent-mode.md)
         - [Bashcrawl Armoury: File Permissions and Script Execution](../it-journey/pages/_quests/0000/bashcrawl/armoury.md)
         - [Bashcrawl Cellar: File Types, Aliases, and Emerald Amulet](../it-journey/pages/_quests/0000/bashcrawl/cellar.md)
@@ -411,18 +420,25 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Knowledge Vault: Building an Automated Documentation Hub](../it-journey/pages/_quests/0001/docs-in-a-row.md)
       - [The Summoning: Raise the Site and Give It a Voice](../it-journey/pages/_quests/0001/self-operating-website-01-the-summoning.md)
       - [YAML Configuration: Site Settings Mastery](../it-journey/pages/_quests/0001/yaml-configuration.md)
-    - **[Level 0010 - Terminal Enhancement & Shell Mastery](../it-journey/pages/_quests/0010/README.md)** <small>(11)</small>
+    - **[Level 0010 - Terminal Enhancement & Shell Mastery](../it-journey/pages/_quests/0010/README.md)** <small>(18)</small>
       - [Level 0010 - Terminal Enhancement & Shell Mastery](../it-journey/pages/_quests/0010/README.md)
       - [Bash Incantations: Level 0010 Scripting Quest](../it-journey/pages/_quests/0010/bash-scripting.md)
+      - [Commit Hygiene: Crafting Clean, Atomic Commits](../it-journey/pages/_quests/0010/commitments-to-clean-commits.md)
+      - [Conjure a Django Project into a GitHub Vault](../it-journey/pages/_quests/0010/django-and-git.md)
       - [Contribution Calendar: Mapping Your Journey Through Time](../it-journey/pages/_quests/0010/side-quest-contribution-calendar.md)
       - [Forging the Prompt Crystal: Master AI Communication](../it-journey/pages/_quests/0010/prompt-engineering.md)
+      - [Level 0010: Changelogs & the Chronicles of Code](../it-journey/pages/_quests/0010/change-logs.md)
+      - [Mastering Branches and Pull Requests for Developers](../it-journey/pages/_quests/0010/branches-and-pull-requests.md)
       - [Nerd Font Enchantment: Terminal Icon Mastery](../it-journey/pages/_quests/0010/nerd-font-enchantment.md)
+      - [Planting Seeds: Set Up Your Dev Toolkit](../it-journey/pages/_quests/0010/planting-seeds.md)
       - [Recursive Realms: Testing Infinite Loops with AI](../it-journey/pages/_quests/0010/testing-quests-with-recursive-questing.md)
+      - [Revolutionizing Work with AI Automation](../it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation.md)
       - [Stats Dashboard: Enhancing Your Data Visualization](../it-journey/pages/_quests/0010/side-quest-stats-dashboard.md)
       - [Terminal Artificer: Forging the Glass Interface](../it-journey/pages/_quests/0010/terminal-artificer-frontend-building.md)
       - [Terminal Enchantment: Oh-My-Zsh Mastery](../it-journey/pages/_quests/0010/oh-my-zsh-terminal-enchantment.md)
       - [The Diagrammatic Enchantment: Jekyll-Mermaid Integration](../it-journey/pages/_quests/0010/jekyll-mermaid-integration.md)
       - [The War Chest: Plan Two Rigs Before You Spend a Coin](../it-journey/pages/_quests/0010/twin-rigs-01-the-war-chest.md)
+      - [Understanding Action Triggers in Depth](../it-journey/pages/_quests/0010/action-triggers.md)
     - **[Level 0011 - Development Tools & AI Integration](../it-journey/pages/_quests/0011/README.md)** <small>(7)</small>
       - [Level 0011 - Development Tools & AI Integration](../it-journey/pages/_quests/0011/README.md)
       - [Forging the Prompt Crystal: VS Code Copilot Mastery Quest](../it-journey/pages/_quests/0011/prompt-crystal-mastery-vscode-copilot.md)
@@ -487,7 +503,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Strangler Fig: Put a Modern Gate in Front of the Relic](../it-journey/pages/_quests/0111/relic-raisers-06-the-strangler-fig.md)
       - [The Three Sigils: Plan, Reason, Act](../it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries.md)
       - [The Wrong Throne: Prove Which System Booted](../it-journey/pages/_quests/0111/silent-network-01-the-wrong-throne.md)
-    - **[Level 1000 (8) - Cloud Computing Fundamentals](../it-journey/pages/_quests/1000/README.md)** <small>(14)</small>
+    - **[Level 1000 (8) - Cloud Computing Fundamentals](../it-journey/pages/_quests/1000/README.md)** <small>(15)</small>
       - [Level 1000 (8) - Cloud Computing Fundamentals](../it-journey/pages/_quests/1000/README.md)
       - [AWS Essentials: Core Services and Architecture](../it-journey/pages/_quests/1000/aws-essentials.md)
       - [Azure Ascension: Deploying Jekyll to the Cloud Kingdom](../it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment.md)
@@ -498,11 +514,12 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Infrastructure as Code: Terraform Fundamentals and State](../it-journey/pages/_quests/1000/infrastructure-as-code.md)
       - [Summon Machines From the Wire: Build a PXE Boot Server](../it-journey/pages/_quests/1000/pxe-boot-server.md)
       - [The All-Seeing Eye: Observability for AI Agents](../it-journey/pages/_quests/1000/agentic-observability-and-control.md)
+      - [The Charter of the Realm: Azure Identity and Governance](../it-journey/pages/_quests/1000/sky-citadel-01-the-charter-of-the-realm.md)
       - [The Deaf Gatekeeper: When Your Own Server Stops Listening](../it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper.md)
       - [The Free Stalls: Stock SteamOS with Open Source Games](../it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls.md)
       - [The MCP Conclave: Mastering Model Context Protocol Servers](../it-journey/pages/_quests/1000/agentic-mcp-server-mastery.md)
       - [The War Machine: Dispatch, Leasing, and a 50-Case Simulation](../it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine.md)
-    - **[Level 1001 (9) - Kubernetes Orchestration](../it-journey/pages/_quests/1001/README.md)** <small>(12)</small>
+    - **[Level 1001 (9) - Kubernetes Orchestration](../it-journey/pages/_quests/1001/README.md)** <small>(13)</small>
       - [Level 1001 (9) - Kubernetes Orchestration](../it-journey/pages/_quests/1001/README.md)
       - [Bind the Agent to the Realm: Dev Environment Integration](../it-journey/pages/_quests/1001/agentic-dev-environment-integration.md)
       - [Kubernetes ConfigMaps and Secrets: The Vault](../it-journey/pages/_quests/1001/k8s-config-secrets.md)
@@ -513,9 +530,10 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Shield of Retries: Safe Execution and Error Handling](../it-journey/pages/_quests/1001/agentic-safe-execution-and-error-handling.md)
       - [The Sigils of Trust: Auth, Secrets, and the Kill Switch](../it-journey/pages/_quests/1001/self-operating-website-04-the-sigils-of-trust.md)
       - [The Throttle Wraith: Prove Both Rigs Under Sustained Load](../it-journey/pages/_quests/1001/twin-rigs-08-the-throttle-wraith.md)
+      - [The Walled Roads: Azure Virtual Networking](../it-journey/pages/_quests/1001/sky-citadel-02-the-walled-roads.md)
       - [Vaults of Recollection: Agent Memory Strategies](../it-journey/pages/_quests/1001/agentic-memory-strategies.md)
       - [Vaults of Recollection: Memory & State](../it-journey/pages/_quests/1001/agentic-codex-03-memory-state-and-execution.md)
-    - **[Level 1010 - Automation & Testing](../it-journey/pages/_quests/1010/README.md)** <small>(19)</small>
+    - **[Level 1010 - Automation & Testing](../it-journey/pages/_quests/1010/README.md)** <small>(20)</small>
       - [Level 1010 - Automation & Testing](../it-journey/pages/_quests/1010/README.md)
       - [Alerting Systems: Alertmanager, Routing, On-Call & Runbooks](../it-journey/pages/_quests/1010/alerting-systems.md)
       - [Anchoring the Drifting Agent: Stop Context Drift](../it-journey/pages/_quests/1010/agentic-state-persistence-and-drift.md)
@@ -529,13 +547,14 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Prometheus & Grafana: Metrics Collection and Visualization](../it-journey/pages/_quests/1010/prometheus-grafana.md)
       - [Query Your Traffic with the GA MCP Tools](../it-journey/pages/_quests/1010/query-traffic-with-mcp.md)
       - [The Content Forge: Autonomous Generation That Refuses to Lie](../it-journey/pages/_quests/1010/self-operating-website-05-the-content-forge.md)
+      - [The Forge and the Vault: Azure Compute and Storage](../it-journey/pages/_quests/1010/sky-citadel-03-the-forge-and-the-vault.md)
       - [The Mana Ledger: Budgets, Windows, and Coverage](../it-journey/pages/_quests/1010/ouroboros-loop-05-the-mana-ledger.md)
       - [The Molten Core: Match Drivers to Kernels](../it-journey/pages/_quests/1010/silent-network-05-the-molten-core.md)
       - [The Necromancer's Inquest: Agent Failure Root Cause Analysis](../it-journey/pages/_quests/1010/agentic-failure-root-cause-analysis.md)
       - [The Oracle Rubric: Evaluation & Tuning](../it-journey/pages/_quests/1010/agentic-codex-04-evaluation-and-tuning.md)
       - [The Oracle's Rubric: Agent Success Signals](../it-journey/pages/_quests/1010/agentic-success-criteria-and-signals.md)
       - [The Silencing Script: Find What Stops the Network](../it-journey/pages/_quests/1010/silent-network-04-the-silencing-script.md)
-    - **[Level 1011 - Feature Development](../it-journey/pages/_quests/1011/README.md)** <small>(13)</small>
+    - **[Level 1011 - Feature Development](../it-journey/pages/_quests/1011/README.md)** <small>(14)</small>
       - [Level 1011 - Feature Development](../it-journey/pages/_quests/1011/README.md)
       - [AI Feature Pipeline Architect: DevSecOps Mastery Quest](../it-journey/pages/_quests/1011/ai-feature-pipeline-architect.md)
       - [Compliance Standards: SOC 2, ISO 27001, GDPR, and PCI-DSS](../it-journey/pages/_quests/1011/compliance-standards.md)
@@ -547,26 +566,29 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [The Council of Many: Multi-Agent Orchestration Patterns](../it-journey/pages/_quests/1011/agentic-multi-agent-orchestration-patterns.md)
       - [The Scribe's Codex: Observability in Multi-Agent Systems](../it-journey/pages/_quests/1011/agentic-multi-agent-observability.md)
       - [The Sealed Evidence: Slaying the Self-Grading Golem](../it-journey/pages/_quests/1011/ouroboros-loop-04-the-sealed-evidence.md)
+      - [The Watchtower Trial: Monitor, Recover and Pass AZ-104](../it-journey/pages/_quests/1011/sky-citadel-04-the-watchtower-trial.md)
       - [Threat Modeling: STRIDE Framework and Attack Trees Analysis](../it-journey/pages/_quests/1011/threat-modeling.md)
       - [When Familiars Fall: Multi-Agent Failure Recovery](../it-journey/pages/_quests/1011/agentic-multi-agent-failure-recovery.md)
-    - **[Level 1100 - Data Integration & Template Systems](../it-journey/pages/_quests/1100/README.md)** <small>(16)</small>
+    - **[Level 1100 - Data Integration & Template Systems](../it-journey/pages/_quests/1100/README.md)** <small>(18)</small>
       - [Level 1100 - Data Integration & Template Systems](../it-journey/pages/_quests/1100/README.md)
       - [Apache Spark Mastery: Big Data with PySpark](../it-journey/pages/_quests/1100/apache-spark.md)
       - [Conquer King EDGAR: Siege of the SEC Data Castle](../it-journey/pages/_quests/1100/edgar.md)
       - [Data Quality Engineering: Validation & Monitoring](../it-journey/pages/_quests/1100/data-quality.md)
       - [Data Warehousing: Build a Dimensional Star Schema in SQL](../it-journey/pages/_quests/1100/data-warehousing.md)
       - [ETL Pipeline Design: Scalable Python Data Pipelines](../it-journey/pages/_quests/1100/etl-pipeline-design.md)
+      - [Mastering Version Control Workflows: The Grand Merge Ritual](../it-journey/pages/_quests/1100/mastering-version-control-workflows.md)
       - [Stream Processing: Real-Time Data with Apache Kafka & Flink](../it-journey/pages/_quests/1100/stream-processing.md)
       - [The Agent Pantheon: Multi-Agent Lifecycle Management](../it-journey/pages/_quests/1100/agentic-multi-agent-lifecycle-management.md)
       - [The Autonomy Scales: Mapping Agent Autonomy Levels](../it-journey/pages/_quests/1100/agentic-autonomy-levels-matrix.md)
       - [The Bard Forge: The Quest That Writes Quests](../it-journey/pages/_quests/1100/self-operating-website-10-the-bard-forge.md)
       - [The Editor's Eye: A Reviewer, and the Dragon It Becomes](../it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye.md)
+      - [The Landing Ground: Design Azure Landing Zones and Identity](../it-journey/pages/_quests/1100/sky-citadel-05-the-landing-ground.md)
       - [The Rosetta Ledger: Translate the Relic, Prove It Ties Out](../it-journey/pages/_quests/1100/relic-raisers-05-the-rosetta-ledger.md)
       - [The Temple of Templates: Reusable Abstractions](../it-journey/pages/_quests/1100/the-temple-of-templates.md)
       - [The Warden Pact: Guardrails & Accountability](../it-journey/pages/_quests/1100/agentic-codex-06-guardrails-and-accountability.md)
       - [The Warden's Pact: Guardrails and Human-in-the-Loop Patterns](../it-journey/pages/_quests/1100/agentic-guardrails-and-human-in-the-loop.md)
       - [Trial of the Agentic Codex: The Grand Capstone](../it-journey/pages/_quests/1100/agentic-codex-capstone-exam-trial.md)
-    - **[Level 1101: Machine Learning & AI](../it-journey/pages/_quests/1101/README.md)** <small>(11)</small>
+    - **[Level 1101: Machine Learning & AI](../it-journey/pages/_quests/1101/README.md)** <small>(12)</small>
       - [Level 1101: Machine Learning & AI](../it-journey/pages/_quests/1101/README.md)
       - [AI Ethics: Bias Detection, Fairness & Governance](../it-journey/pages/_quests/1101/ai-ethics.md)
       - [Computer Vision Mastery: CNNs and Transfer Learning](../it-journey/pages/_quests/1101/computer-vision.md)
@@ -577,8 +599,9 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Neural Networks Deep Dive: Build One From Scratch](../it-journey/pages/_quests/1101/neural-networks.md)
       - [Python for Data Science: NumPy, Pandas & Matplotlib](../it-journey/pages/_quests/1101/python-data-science.md)
       - [The Fixer's Oath: Repairs Kept by Gates, Not Grades](../it-journey/pages/_quests/1101/ouroboros-loop-06-the-fixers-oath.md)
+      - [The Ledger Keeper's Choice: Azure Data Architecture](../it-journey/pages/_quests/1101/sky-citadel-06-the-ledger-keepers-choice.md)
       - [The Named Familiars: Agents, Skills, and a Self-Review Loop](../it-journey/pages/_quests/1101/self-operating-website-07-the-named-familiars.md)
-    - **[Level 1110 - Quality Assurance](../it-journey/pages/_quests/1110/README.md)** <small>(12)</small>
+    - **[Level 1110 - Quality Assurance](../it-journey/pages/_quests/1110/README.md)** <small>(13)</small>
       - [Level 1110 - Quality Assurance](../it-journey/pages/_quests/1110/README.md)
       - [404 Hunting: Binary Wards for Unbreakable Links](../it-journey/pages/_quests/1110/404-hunting.md)
       - [API Gateway Patterns: The Single Front Door](../it-journey/pages/_quests/1110/api-gateway-patterns.md)
@@ -589,9 +612,10 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Software Design Patterns: Gang of Four and Modern Patterns](../it-journey/pages/_quests/1110/design-patterns.md)
       - [System Design Interviews: A Framework for the Whiteboard](../it-journey/pages/_quests/1110/system-design-interviews.md)
       - [The Chronicle: A SessionEnd Hook That Remembers](../it-journey/pages/_quests/1110/self-operating-website-09-the-chronicle.md)
+      - [The Unbroken Realm: Business Continuity and Trade-offs](../it-journey/pages/_quests/1110/sky-citadel-07-the-unbroken-realm.md)
       - [Weaving the Whole: The Serpent Closes the Circle](../it-journey/pages/_quests/1110/ouroboros-loop-07-weaving-the-whole.md)
       - [Write for the Archaeologist: Leave Lore for the Next Digger](../it-journey/pages/_quests/1110/relic-raisers-07-write-for-the-archaeologist.md)
-    - **[Level 1111: Leadership & Innovation](../it-journey/pages/_quests/1111/README.md)** <small>(10)</small>
+    - **[Level 1111: Leadership & Innovation](../it-journey/pages/_quests/1111/README.md)** <small>(11)</small>
       - [Level 1111: Leadership & Innovation](../it-journey/pages/_quests/1111/README.md)
       - [Architecture Reviews: ADRs and Trade-off Facilitation](../it-journey/pages/_quests/1111/architecture-reviews.md)
       - [Building Technical Communities: Govern and Include](../it-journey/pages/_quests/1111/building-technical-communities.md)
@@ -601,12 +625,13 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Open Source Contribution: Maintaining and Licensing](../it-journey/pages/_quests/1111/open-source-contribution.md)
       - [Tech Speaking and Writing: RFCs, Docs, and Talks](../it-journey/pages/_quests/1111/tech-speaking-writing.md)
       - [Technical Leadership: Leading Without a Crown](../it-journey/pages/_quests/1111/technical-leadership.md)
+      - [The Architect's Crown: ERP Capstone and the AZ-305 Trial](../it-journey/pages/_quests/1111/sky-citadel-08-the-architects-crown.md)
       - [The Elders: Recover the Reasons Before They Retire](../it-journey/pages/_quests/1111/relic-raisers-03-the-elders.md)
-    - **[Quest Templates and Tools](../it-journey/pages/_quests/templates/README.md)** <small>(3)</small>
-      - [Quest Templates and Tools](../it-journey/pages/_quests/templates/README.md)
+    - **[Quest Templates](../it-journey/pages/_quests/templates/README.md)** <small>(3)</small>
+      - [Quest Templates](../it-journey/pages/_quests/templates/README.md)
       - [[Quest Title]: [Descriptive Subtitle]](../it-journey/pages/_quests/templates/main-quest-template.md)
       - [Level [BINARY] ([DECIMAL]) - [Level Name]](../it-journey/pages/_quests/templates/level-readme-template.md)
-    - **[The Codex: Epic Quests & Reference](../it-journey/pages/_quests/codex/index.md)** <small>(10)</small>
+    - **[The Codex: Epic Quests & Reference](../it-journey/pages/_quests/codex/index.md)** <small>(11)</small>
       - [The Codex: Epic Quests & Reference](../it-journey/pages/_quests/codex/index.md)
       - [Codex Glossary: Fantasy Terms to IT Reality](../it-journey/pages/_quests/codex/glossary.md)
       - [Epic Quest: The Agentic Codex](../it-journey/pages/_quests/codex/agentic-codex.md)
@@ -614,16 +639,7 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
       - [Epic Quest: The Relic Raisers](../it-journey/pages/_quests/codex/relic-raisers.md)
       - [Epic Quest: The Self-Operating Website](../it-journey/pages/_quests/codex/self-operating-website.md)
       - [Epic Quest: The Silent Network](../it-journey/pages/_quests/codex/silent-network.md)
+      - [Epic Quest: The Sky Citadel — Azure Solutions Architect Expert](../it-journey/pages/_quests/codex/sky-citadel.md)
       - [Epic Quest: The Twin Rigs](../it-journey/pages/_quests/codex/twin-rigs.md)
       - [Epic Quest: Zer0-to-Her0 CMStyle](../it-journey/pages/_quests/codex/zer0-to-her0-cmstyle.md)
       - [🗺️ World Map: Navigation Guide to the IT-Journey Realm](../it-journey/pages/_quests/codex/world_map.md)
-    - **[Tools Collection - Development Tools & Workflows](../it-journey/pages/_quests/tools/README.md)** <small>(9)</small>
-      - [Tools Collection - Development Tools & Workflows](../it-journey/pages/_quests/tools/README.md)
-      - [Commit Hygiene: Crafting Clean, Atomic Commits](../it-journey/pages/_quests/tools/commitments-to-clean-commits.md)
-      - [Conjure a Django Project into a GitHub Vault](../it-journey/pages/_quests/tools/django-and-git.md)
-      - [Level 0010: Changelogs & the Chronicles of Code](../it-journey/pages/_quests/tools/change-logs.md)
-      - [Mastering Branches and Pull Requests for Developers](../it-journey/pages/_quests/tools/branches-and-pull-requests.md)
-      - [Mastering Version Control Workflows: The Grand Merge Ritual](../it-journey/pages/_quests/tools/mastering-version-control-workflows.md)
-      - [Planting Seeds: Set Up Your Dev Toolkit](../it-journey/pages/_quests/tools/planting-seeds.md)
-      - [Revolutionizing Work with AI Automation](../it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation.md)
-      - [Understanding Action Triggers in Depth](../it-journey/pages/_quests/tools/action-triggers.md)

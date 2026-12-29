@@ -1,6 +1,6 @@
 ---
 attachments: ''
-author: Quest Master IT-Journey
+author: IT-Journey Team
 categories:
 - Quests
 - Monitoring & Observability
@@ -192,13 +192,13 @@ dimensionFilter: { filter: { fieldName: "hostName",
   stringFilter: { matchType: "EXACT", value: "your-site.dev" } } }
 ```
 
-## ✅ Validation
+## 🤝 Quest Completion Checklist
 
 - [ ] You produced a top-pages report and a channel report
 - [ ] You filtered a report by a dimension value
 - [ ] You can explain when to use `runReport` vs. the wrappers
 
-## 🏆 Rewards
+## 🏆 Quest Rewards & Achievements
 
 - 🏆 **Report Runner** — you build reports on demand
 - 📊 **Dimension Wrangler** — dimensions and metrics are second nature
@@ -206,3 +206,9 @@ dimensionFilter: { filter: { fieldName: "hostName",
 ## ➡️ Next Quest
 
 Running reports by hand gets old. Put it on autopilot in **[[it-journey/pages/_quests/1010/automate-traffic-report|Automate a Weekly Traffic Report]]**.
+
+## 🕸️ Knowledge Graph
+
+*Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
+
+**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Prerequisites:** [[it-journey/pages/_quests/1010/analytics-mcp-setup|Connect Google Analytics to Your AI Agent via MCP]] **Unlocks:** [[it-journey/pages/_quests/1010/automate-traffic-report|Automate a Weekly Traffic Report]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

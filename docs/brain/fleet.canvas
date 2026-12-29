@@ -466,6 +466,31 @@
    "toNode": "p-zer0-mistakes"
   },
   {
+   "fromNode": "c-validation",
+   "id": "e-validation-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-fredgar-ai",
+   "toNode": "p-fredgar-ai"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-validation",
+   "id": "e-validation-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
    "fromNode": "c-linux",
    "id": "e-linux-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
@@ -503,6 +528,26 @@
   {
    "fromNode": "c-navigation",
    "id": "e-navigation-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-bamr87",
+   "toNode": "p-bamr87"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-ci-cd",
+   "id": "e-ci-cd-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -584,46 +629,6 @@
    "fromNode": "c-seo",
    "id": "e-seo-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-obsidian",
-   "id": "e-obsidian-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-git",
-   "id": "e-git-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
   }
  ],
  "nodes": [
@@ -644,8 +649,8 @@
    "id": "p-zer0-mistakes",
    "type": "file",
    "width": 260,
-   "x": 1326,
-   "y": 228
+   "x": 1323,
+   "y": 239
   },
   {
    "color": "5",
@@ -654,8 +659,8 @@
    "id": "p-bashcrawl",
    "type": "file",
    "width": 260,
-   "x": 1198,
-   "y": 476
+   "x": 1184,
+   "y": 495
   },
   {
    "color": "5",
@@ -664,18 +669,8 @@
    "id": "p-scripts",
    "type": "file",
    "width": 260,
-   "x": 993,
-   "y": 694
-  },
-  {
-   "color": "5",
-   "file": "brain/projects/OverTheWire-website.md",
-   "height": 70,
-   "id": "p-overthewire-website",
-   "type": "file",
-   "width": 260,
-   "x": 722,
-   "y": 870
+   "x": 963,
+   "y": 718
   },
   {
    "color": "5",
@@ -684,8 +679,8 @@
    "id": "p-bamr87",
    "type": "file",
    "width": 260,
-   "x": 402,
-   "y": 994
+   "x": 674,
+   "y": 894
   },
   {
    "color": "5",
@@ -694,8 +689,8 @@
    "id": "p-bamr87-github-io",
    "type": "file",
    "width": 260,
-   "x": 51,
-   "y": 1057
+   "x": 334,
+   "y": 1011
   },
   {
    "color": "5",
@@ -704,8 +699,8 @@
    "id": "p-bashos",
    "type": "file",
    "width": 260,
-   "x": -311,
-   "y": 1057
+   "x": -36,
+   "y": 1063
   },
   {
    "color": "5",
@@ -714,8 +709,8 @@
    "id": "p-cv-pro",
    "type": "file",
    "width": 260,
-   "x": -662,
-   "y": 994
+   "x": -411,
+   "y": 1046
   },
   {
    "color": "5",
@@ -724,8 +719,8 @@
    "id": "p-djangoerp",
    "type": "file",
    "width": 260,
-   "x": -982,
-   "y": 870
+   "x": -769,
+   "y": 960
   },
   {
    "color": "5",
@@ -734,8 +729,8 @@
    "id": "p-fredgar-ai",
    "type": "file",
    "width": 260,
-   "x": -1253,
-   "y": 694
+   "x": -1086,
+   "y": 813
   },
   {
    "color": "5",
@@ -744,8 +739,8 @@
    "id": "p-githubai",
    "type": "file",
    "width": 260,
-   "x": -1458,
-   "y": 476
+   "x": -1344,
+   "y": 612
   },
   {
    "color": "5",
@@ -754,8 +749,8 @@
    "id": "p-gitorio",
    "type": "file",
    "width": 260,
-   "x": -1586,
-   "y": 228
+   "x": -1525,
+   "y": 370
   },
   {
    "color": "5",
@@ -764,8 +759,8 @@
    "id": "p-godotgo",
    "type": "file",
    "width": 260,
-   "x": -1630,
-   "y": -35
+   "x": -1618,
+   "y": 103
   },
   {
    "color": "5",
@@ -774,8 +769,8 @@
    "id": "p-law-ai",
    "type": "file",
    "width": 260,
-   "x": -1586,
-   "y": -298
+   "x": -1618,
+   "y": -173
   },
   {
    "color": "5",
@@ -784,8 +779,8 @@
    "id": "p-lifehacker-dev",
    "type": "file",
    "width": 260,
-   "x": -1458,
-   "y": -546
+   "x": -1525,
+   "y": -440
   },
   {
    "color": "5",
@@ -794,8 +789,8 @@
    "id": "p-ocrmd",
    "type": "file",
    "width": 260,
-   "x": -1253,
-   "y": -764
+   "x": -1344,
+   "y": -682
   },
   {
    "color": "5",
@@ -804,8 +799,8 @@
    "id": "p-outbox",
    "type": "file",
    "width": 260,
-   "x": -982,
-   "y": -940
+   "x": -1086,
+   "y": -883
   },
   {
    "color": "5",
@@ -814,8 +809,8 @@
    "id": "p-rewind-arcade",
    "type": "file",
    "width": 260,
-   "x": -662,
-   "y": -1064
+   "x": -769,
+   "y": -1030
   },
   {
    "color": "5",
@@ -824,8 +819,8 @@
    "id": "p-schema",
    "type": "file",
    "width": 260,
-   "x": -311,
-   "y": -1127
+   "x": -411,
+   "y": -1116
   },
   {
    "color": "5",
@@ -834,8 +829,8 @@
    "id": "p-vs-sonic-pi",
    "type": "file",
    "width": 260,
-   "x": 51,
-   "y": -1127
+   "x": -36,
+   "y": -1133
   },
   {
    "color": "5",
@@ -844,8 +839,8 @@
    "id": "p-zer0-cms",
    "type": "file",
    "width": 260,
-   "x": 402,
-   "y": -1064
+   "x": 334,
+   "y": -1081
   },
   {
    "color": "5",
@@ -854,8 +849,8 @@
    "id": "p-zpl-viewer",
    "type": "file",
    "width": 260,
-   "x": 722,
-   "y": -940
+   "x": 674,
+   "y": -964
   },
   {
    "color": "5",
@@ -864,8 +859,8 @@
    "id": "p-bash-365-com",
    "type": "file",
    "width": 260,
-   "x": 993,
-   "y": -764
+   "x": 963,
+   "y": -788
   },
   {
    "color": "5",
@@ -874,8 +869,8 @@
    "id": "p-bash-365-apex",
    "type": "file",
    "width": 260,
-   "x": 1198,
-   "y": -546
+   "x": 1184,
+   "y": -565
   },
   {
    "color": "5",
@@ -884,8 +879,8 @@
    "id": "p-csv-vscoode",
    "type": "file",
    "width": 260,
-   "x": 1326,
-   "y": -298
+   "x": 1323,
+   "y": -309
   },
   {
    "color": "4",
@@ -1049,13 +1044,23 @@
   },
   {
    "color": "4",
+   "file": "brain/concepts/validation.md",
+   "height": 60,
+   "id": "c-validation",
+   "type": "file",
+   "width": 220,
+   "x": -490,
+   "y": -524
+  },
+  {
+   "color": "4",
    "file": "brain/concepts/linux.md",
    "height": 60,
    "id": "c-linux",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": -524
+   "x": -219,
+   "y": -334
   },
   {
    "color": "4",
@@ -1064,7 +1069,17 @@
    "id": "c-navigation",
    "type": "file",
    "width": 220,
-   "x": -219,
+   "x": -110,
+   "y": -600
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/ci-cd.md",
+   "height": 60,
+   "id": "c-ci-cd",
+   "type": "file",
+   "width": 220,
+   "x": -1,
    "y": -334
   },
   {
@@ -1074,8 +1089,8 @@
    "id": "c-github-pages",
    "type": "file",
    "width": 220,
-   "x": -110,
-   "y": -600
+   "x": 270,
+   "y": -524
   },
   {
    "color": "4",
@@ -1084,8 +1099,8 @@
    "id": "c-bootstrap",
    "type": "file",
    "width": 220,
-   "x": -1,
-   "y": -334
+   "x": 187,
+   "y": -253
   },
   {
    "color": "4",
@@ -1094,34 +1109,14 @@
    "id": "c-setup",
    "type": "file",
    "width": 220,
-   "x": 270,
-   "y": -524
+   "x": 548,
+   "y": -315
   },
   {
    "color": "4",
    "file": "brain/concepts/seo.md",
    "height": 60,
    "id": "c-seo",
-   "type": "file",
-   "width": 220,
-   "x": 187,
-   "y": -253
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/obsidian.md",
-   "height": 60,
-   "id": "c-obsidian",
-   "type": "file",
-   "width": 220,
-   "x": 548,
-   "y": -315
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/git.md",
-   "height": 60,
-   "id": "c-git",
    "type": "file",
    "width": 220,
    "x": 296,

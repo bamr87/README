@@ -2,6 +2,7 @@
 categories:
 - about
 - IT Consulting
+contact_panel: true
 date: 2024-05-31 01:35:49.414000+00:00
 description: Contact BASH Consulting in Denver to discuss cloud, ERP, or accounting
   systems for your small or medium-sized business — start with a free consultation.
@@ -12,8 +13,8 @@ keywords:
 - Denver IT consultant
 - free IT consultation
 - small business IT support
-lastmod: 2026-11-04 12:00:00+00:00
-layout: default
+lastmod: 2026-11-19 12:00:00+00:00
+layout: marketing
 permalink: /contact/
 preview: /assets/images/contact-image.png
 slug: contact
@@ -46,17 +47,6 @@ A first call goes faster when you have a few things in mind:
 - A rough sense of timeline and who on your team will be involved.
 
 None of this is required — bring what you have, and we'll take it from there.
-
----
-
-## Contact details
-
-**BASH Consulting LLC**  
-**Location:** Denver, Colorado  
-**Email:** [{{ site.data.entity.info["contact-email"] }}](mailto:{{ site.data.entity.info["contact-email"] }})  
-**Phone:** [{{ site.data.entity.info["contact-phone"] }}](tel:+1{{ site.data.entity.info["contact-phone"] | remove: '-' }})  
-**Website:** [{{ site.data.entity.info["url"] | remove: 'https://' }}]({{ site.data.entity.info["url"] }})  
-**Privacy:** [[bash-365.com/privacy|How we handle your data]]
 
 ---
 

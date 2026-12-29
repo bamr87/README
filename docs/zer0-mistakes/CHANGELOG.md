@@ -18,6 +18,32 @@ hand-written prose covering the same releases in more depth; they sit below
 their version because release-please inserts each new release at the top of the
 file. Only `## [Unreleased]` describes work that has not shipped yet.
 
+## [1.34.0](https://github.com/bamr87/zer0-mistakes/compare/v1.33.2...v1.34.0) (2026-12-23)
+
+
+### Features
+
+* **sass:** add theme designs beside colour skins ([#712](https://github.com/bamr87/zer0-mistakes/issues/712)) ([999dbdc](https://github.com/bamr87/zer0-mistakes/commit/999dbdc1f3de9b64afe8716373875edd3ef4d99b))
+
+## [1.33.2](https://github.com/bamr87/zer0-mistakes/compare/v1.33.1...v1.33.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **a11y:** code-copy falls back without navigator.clipboard and announces the outcome ([#687](https://github.com/bamr87/zer0-mistakes/issues/687)) ([780f98d](https://github.com/bamr87/zer0-mistakes/commit/780f98d24dcfba06220840217cf7062d69bee84e))
+* **a11y:** let site owners and visitors turn off single-key shortcuts (WCAG 2.1.4) ([#701](https://github.com/bamr87/zer0-mistakes/issues/701)) ([017456d](https://github.com/bamr87/zer0-mistakes/commit/017456d2613438ada26ce382b890090bf3434469))
+* **a11y:** section topic filters expose aria-pressed and announce the filtered count ([#688](https://github.com/bamr87/zer0-mistakes/issues/688)) ([55dbb01](https://github.com/bamr87/zer0-mistakes/commit/55dbb0181e668b1650dd336e757ee0ce43a7009a))
+* **ci:** move auto-merge workflows off pull_request_target ([#702](https://github.com/bamr87/zer0-mistakes/issues/702)) ([5f98171](https://github.com/bamr87/zer0-mistakes/commit/5f9817161df8cc8e524b7a083abbfc43cb6114c6))
+* **includes:** use raster images for SVG social previews ([#707](https://github.com/bamr87/zer0-mistakes/issues/707)) ([efb7f63](https://github.com/bamr87/zer0-mistakes/commit/efb7f63ebda93718d07f441034d187775f804d70))
+* **layouts:** one &lt;h1&gt; in the landing page HTML (a11y) ([#691](https://github.com/bamr87/zer0-mistakes/issues/691)) ([650e9aa](https://github.com/bamr87/zer0-mistakes/commit/650e9aa122070f845fdbd1cce1e3f32f612ffff7))
+
+## [1.33.1](https://github.com/bamr87/zer0-mistakes/compare/v1.33.0...v1.33.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **ci:** stop content review failing on fork PRs ([#692](https://github.com/bamr87/zer0-mistakes/issues/692)) ([3639857](https://github.com/bamr87/zer0-mistakes/commit/36398579aa389e1be22e85a39572574a19149d8e))
+
 ## [1.33.0](https://github.com/bamr87/zer0-mistakes/compare/v1.32.0...v1.33.0) (2026-12-08)
 
 
@@ -111,6 +137,10 @@ file. Only `## [Unreleased]` describes work that has not shipped yet.
 ## [Unreleased]
 
 ### Added
+
+- **Theme designs — a second theming axis beside skins** (ZER0-093). `theme_design` picks a whole design for a site (`_config.yml`) or one page (front matter): form, meaning surfaces, shape, type, shadow, motion and the design's own layouts, while `theme_skin` keeps colour, so every design works with every skin in light and dark mode. Three ship: `classic`, the default and the look the theme has always had, which adds no rules; `marketing`, from the BASH Consulting site redesign, with a new `marketing` layout (dark page header with breadcrumbs, eyebrow, one H1, lead, date and a banner shown whole; a summary box; a readable column; an "On this page" rail the theme's scroll spy highlights, a contact panel, or none); and `desktop`, from the bashOS GUI (paper ground, sticker-shadow panels, press-down buttons, monospace machine text). Palette skins now also publish their dark-mode link colours as `--zer0-color-link-on-dark` and `--zer0-color-link-on-dark-hover`, so an always-dark band keeps the skin's colour instead of Bootstrap's blue; nothing else reads them, so no page changes colour. Registry `_data/theme_designs.yml`, docs [`/docs/customization/theme-designs/`](pages/_docs/customization/theme-designs.md), demo pages `/designs/marketing/` and `/designs/desktop/` (evidence: [`test/visual/evidence/theme-designs/`](test/visual/evidence/theme-designs/README.md): classic's computed styles equal a page without the attribute; 0px overflow at 1280px for each design in both modes and for the marketing layout at 1280px and 390px).
+
+- **Keyboard shortcuts can be turned off — WCAG 2.1.4 Character Key Shortcuts** ([#684](https://github.com/bamr87/zer0-mistakes/issues/684)). The single-key shortcuts (`[` `]` `/` `b` `t` `?`) now have two off switches. A site owner sets `navigation.keyboard_shortcuts: false` in `_config.yml`: `<html data-zer0-shortcuts="false">` is rendered, no handler is installed and the `?` help modal is not built. A visitor uses the new **Keyboard shortcuts** switch (`<input type="checkbox" role="switch">`) in Settings → Appearance or in the `?` modal. The choice is stored in `localStorage['zer0-shortcuts']` (`'off'`/`'on'`) and takes effect without a reload. While the switch is off, none of the six keys acts or calls `preventDefault()`. The Cmd/Ctrl+K search chord is unaffected. Regression test: `test/visual/features/layouts.spec.js`, "with the Keyboard shortcuts switch off, b and ? take no action".
 
 - **Four consumer extension points** ([#412](https://github.com/bamr87/zer0-mistakes/issues/412)), documented at [`/docs/customization/extension-points/`](pages/_docs/customization/extension-points.md) and [`docs/development/extension-points.md`](docs/development/extension-points.md):
   - `zer0:code-block-ready` — a bubbling `CustomEvent` dispatched once per code block carrying `{ wrapper, header, pre, code, lang }`, plus `window.zer0OnCodeBlock(fn)`, which **replays** already-decorated blocks before subscribing, and `window.__zer0CodeBlocks`. This replaces the `MutationObserver` and wrapper-shape guessing a consumer previously needed — the guess is what silently rendered two buttons on every block downstream.
@@ -1002,6 +1032,23 @@ feature docs with captured screenshots of both the broken widget and the giscus.
 
 ### Fixed
 
+- **fix(layouts): the home page HTML has one `<h1>`** (a11y,
+  [#669](https://github.com/bamr87/zer0-mistakes/issues/669)). The landing
+  layout hid the README's `# Title` with
+  `.landing-content-body > h1:first-of-type { display: none }`, so `/` shipped
+  two `<h1>`s to crawlers, validators and the heading-outline spec. The body's
+  first `<h1>` is now rewritten in Liquid, as `default.html` does since #593:
+  dropped (its `id` kept on an empty `<span>`) when it repeats `page.title`,
+  demoted to `<h2>` otherwise; the CSS rule is gone. No visible change on `/`
+  (evidence: [`test/visual/evidence/agent-issue-669/`](test/visual/evidence/agent-issue-669/README.md)
+  — before/after identical at 6 widths, 9 skin baselines unchanged).
+- **Raster social previews for SVG covers**
+  ([#696](https://github.com/bamr87/zer0-mistakes/issues/696)). The theme uses a
+  configured raster companion for Open Graph and Twitter Cards and keeps the
+  original SVG on the page (evidence:
+  [`test/visual/evidence/social-preview-raster/`](test/visual/evidence/social-preview-raster/README.md)
+  — og:image moves from SVG to a raster image on 2 of 3 routes; the raster
+  control is unchanged).
 - **Page-feedback no-JS links open the consumer's issue form**
   ([#636](https://github.com/bamr87/zer0-mistakes/issues/636)). The FAB, the
   intro "Improve" link and the 404 report link hard-coded

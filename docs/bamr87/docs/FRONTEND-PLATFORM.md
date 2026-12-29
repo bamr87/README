@@ -44,7 +44,7 @@ A **fork** is a tracked copy of a token or shell build (`fleet-tokens.*`, `fleet
 | Browser | the Harness Console is the shell (`@bamr87/fleet-shell` once extracted, FF-0032); frontends are framed, bridged or federated per ADR 0005 | CSS custom properties |
 | Desktop OS | the web shell installed as a PWA; Tauri where a native API is needed (Electron only with a documented reason); Godot reads an exported theme | CSS, Godot theme resource |
 | Mobile | the web shell as a PWA first; fleet-mobile (Compose Multiplatform) as the native shell, or Capacitor wrapping the web shell, reading the same launcher | Kotlin and Swift constants |
-| VS Code | planned: an extension in the hub hosting the web shell in a webview, with the launcher as a tree; extension webviews map `--vscode-*` | CSS |
+| VS Code | planned ([ADR 0028](adr/0028-hub-vscode-extension.md), proposed): an extension in the hub that attaches to the console's runtime and runs the shell's pages in webviews from the same source, with the launcher as a tree; extension webviews map `--vscode-*` | CSS |
 | Terminal | `tools/dash apps` (list, address, open, check) and the terminal dash; terminal themes (bashOS) | ANSI theme |
 
 ## The OS shell: bashOS
@@ -73,7 +73,7 @@ A console page in a window is the same page without its header and sidebar: the 
 
 Every repo gets one, so every repo is an app on the desktop ([ADR 0005](adr/0005-console-as-fleet-portal.md) decision 10). The kind follows from the registry: **own** (it has a web frontend), **preview** (an editor extension, a mobile or desktop app: a web preview of it), **terminal** (its terminal UI in a shell window), **generated** (no UI: the repo app the shell builds from the repo's README, feature index, docs and commands). Regenerate this table with `tools/dash apps plan`; the phases (F1 to F4) are in the ADR.
 
-Until a repo's own component is in the shell it opens as the **generated repo app** (`tools/console/web/src/pages/RepoApp.tsx`), so all 39 repos are apps today: an overview from the registry and the hub's signals (health, CI, open work, the standards audit, automation, how to get it), the repo's README, its open work and its automation. A console reads the README from the repo's checkout on the operator's machine; the public site carries none.
+Until a repo's own component is in the shell it opens as the **generated repo app** (`tools/console/web/src/pages/RepoApp.tsx`), so all 40 repos are apps today: an overview from the registry and the hub's signals (health, CI, open work, the standards audit, automation, how to get it), the repo's README, its open work and its automation. A console reads the README from the repo's checkout on the operator's machine; the public site carries none.
 
 | repo | frontend component | state | next step |
 | --- | --- | --- | --- |
@@ -106,16 +106,18 @@ Until a repo's own component is in the shell it opens as the **generated repo ap
 | ai-world-view.github.io | own (jekyll-zer0) | in the shell | the bridge and the public and private modes (P3, P4) |
 | bash-365.com | own (jekyll-zer0) | in the shell | the bridge and the public and private modes (P3, P4) |
 | fleet-infra | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
-| kvlite | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
 | netprobe | terminal | generated app for now | its terminal UI in a shell window and a demo for the public page (F3) |
-| fleet-observe | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
 | zer0-id | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
 | sec-lab | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
 | recon-engine | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
-| sensor-mesh | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
+| ryuoctl | preview | generated app for now | a web preview published beside the repo (F3) |
 | fleet-mobile | preview | generated app for now | a web preview published beside the repo (F3) |
-| schema-lang | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
 | ragio-ai | own (static-html+fastapi) | generated app for now | an address: a public build or a dev-stack port (F2) |
+| email | own (static-html+fastapi) | generated app for now | an address: a public build or a dev-stack port (F2) |
+| arch | own (react-vite+fastapi) | in the shell, local only | a public build with an address (F2) |
+| posthog-xe | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
+| 1984-bookstore | own (static-html+fastapi) | in the shell, local only | a public build with an address (F2) |
+| model-plane | generated | generated app for now | a component of its own in place of the generated repo app (F4) |
 
 ## The app portal
 
@@ -199,15 +201,18 @@ Every submodule carries a `frontend:` block; `TBD` marks what inspection could n
 | bash-365.com | site | tokens | jekyll-zer0 | browser | zer0 |
 | fleet-infra | none | none | none | — | none |
 | kvlite | none | none | none | — | none |
-| netprobe | none | none | go-tui | terminal | none |
-| fleet-observe | none | none | none | — | none |
-| zer0-id | none | none | TBD | — | none |
+| netprobe                | none | none   | go-tui                      | terminal         | none  |
+| zer0-id                 | none | none   | TBD                         | —                | none  |
 | sec-lab | none | none | none | — | none |
 | recon-engine | none | none | none | — | none |
-| sensor-mesh | none | none | none | — | none |
-| fleet-mobile | app | shell | compose-multiplatform | mobile | TBD |
-| schema-lang | none | none | none | — | none |
-| ragio-ai | app | shell | static-html+fastapi | browser | own |
+| ryuoctl | none | none | gtk4-libadwaita | desktop | none |
+| fleet-mobile            | app  | shell  | compose-multiplatform       | mobile           | TBD   |
+| ragio-ai                | app  | shell  | static-html+fastapi         | browser          | own   |
+| email | app | shell | static-html+fastapi | browser | own |
+| posthog-xe | none | none | none | — | none |
+| 1984-bookstore          | app  | shell  | static-html+fastapi         | browser          | own   |
+| arch                    | app  | shell  | react-vite+fastapi          | browser          | own   |
+| model-plane             | none | none   | none                        | —                | none  |
 
 ## Fan-out plan
 

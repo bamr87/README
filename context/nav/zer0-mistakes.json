@@ -5,7 +5,7 @@
   "title": "Zer0 Mistakes",
   "corpus": "docs/zer0-mistakes",
   "counts": {
-    "pages": 559,
+    "pages": 563,
     "sections": 95,
     "max_depth": 6,
     "skipped": 2
@@ -14,12 +14,12 @@
     "pages/_about/README.md",
     "pages/_about/features/README.md"
   ],
-  "fingerprint": "e9fbee46c1cbe60d",
+  "fingerprint": "d7cb7bd0bc464705",
   "tree": {
     "type": "section",
     "title": "Zer0 Mistakes",
     "index": "zer0-mistakes/README.md",
-    "pages": 559,
+    "pages": 563,
     "children": [
       {
         "type": "group",
@@ -356,7 +356,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "zer0-mistakes/docs/README.md",
-        "pages": 84,
+        "pages": 85,
         "children": [
           {
             "type": "page",
@@ -807,7 +807,7 @@
             "title": "System Documentation",
             "rel": "docs/systems",
             "index": "zer0-mistakes/docs/systems/README.md",
-            "pages": 16,
+            "pages": 17,
             "children": [
               {
                 "type": "page",
@@ -869,6 +869,12 @@
                 "title": "Ruby Version Management Strategy",
                 "path": "zer0-mistakes/docs/systems/ruby-version-management.md",
                 "rel": "docs/systems/ruby-version-management.md"
+              },
+              {
+                "type": "page",
+                "title": "Site Diff",
+                "path": "zer0-mistakes/docs/systems/site-diff.md",
+                "rel": "docs/systems/site-diff.md"
               },
               {
                 "type": "page",
@@ -2701,7 +2707,7 @@
         "type": "section",
         "title": "Pages",
         "rel": "pages",
-        "pages": 203,
+        "pages": 206,
         "children": [
           {
             "type": "page",
@@ -2729,6 +2735,12 @@
           },
           {
             "type": "page",
+            "title": "Desktop design",
+            "path": "zer0-mistakes/pages/designs-desktop.md",
+            "rel": "pages/designs-desktop.md"
+          },
+          {
+            "type": "page",
             "title": "Features",
             "path": "zer0-mistakes/pages/features.md",
             "rel": "pages/features.md"
@@ -2750,6 +2762,12 @@
             "title": "Hobbies",
             "path": "zer0-mistakes/pages/hobbies.md",
             "rel": "pages/hobbies.md"
+          },
+          {
+            "type": "page",
+            "title": "Marketing design",
+            "path": "zer0-mistakes/pages/designs-marketing.md",
+            "rel": "pages/designs-marketing.md"
           },
           {
             "type": "page",
@@ -3072,7 +3090,7 @@
             "title": "Documentation",
             "rel": "pages/_docs",
             "index": "zer0-mistakes/pages/_docs/index.md",
-            "pages": 95,
+            "pages": 96,
             "children": [
               {
                 "type": "page",
@@ -3166,7 +3184,7 @@
                 "title": "Customization",
                 "rel": "pages/_docs/customization",
                 "index": "zer0-mistakes/pages/_docs/customization/index.md",
-                "pages": 7,
+                "pages": 8,
                 "children": [
                   {
                     "type": "page",
@@ -3210,6 +3228,12 @@
                     "title": "Styles",
                     "path": "zer0-mistakes/pages/_docs/customization/styles.md",
                     "rel": "pages/_docs/customization/styles.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "Theme designs",
+                    "path": "zer0-mistakes/pages/_docs/customization/theme-designs.md",
+                    "rel": "pages/_docs/customization/theme-designs.md"
                   }
                 ]
               },

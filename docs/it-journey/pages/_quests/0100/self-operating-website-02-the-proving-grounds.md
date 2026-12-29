@@ -334,7 +334,7 @@ This chapter mirrors a real build in the `bamr87/lifehacker.dev` repository. Eve
 
 Read those two squash-merges side by side and you will see the same progression you just built: contract first, checks second, gate last.
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Prove your gate actually refuses broken work.
 
@@ -342,7 +342,7 @@ Read those two squash-merges side by side and you will see the same progression 
 - [ ] Download the `findings.jsonl` artifact from the failed run and trace the exact entry back to the file and rule that produced it
 - [ ] Fix the file, push, and confirm the same `verify` check flips to green and the PR becomes mergeable
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🏅 **Badge earned:** ✅ Gatekeeper — built the required verify check
 - 🛠️ **Skill unlocked:** Deterministic CI gate design
@@ -361,13 +361,13 @@ graph LR
     click C "/quests/1000/self-operating-website-03-the-war-machine/"
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 - ➡️ **Next chapter:** [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine]] — scale the single gate into a fleet of automated workflows.
 - 🏰 **Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|The Self-Operating Website]] — see the full campaign map.
 - ⬅️ **Previous chapter:** [[it-journey/pages/_quests/0001/self-operating-website-01-the-summoning|The Summoning]] — where you first summoned the agent.
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [About status checks — GitHub Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks)
 - [Events that trigger workflows — GitHub Actions](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows)
@@ -378,4 +378,4 @@ graph LR
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[The Summoning]] **Next:** [[The War Machine]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Previous:** [[it-journey/pages/_quests/0001/self-operating-website-01-the-summoning|The Summoning: Raise the Site and Give It a Voice]] **Next:** [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]] **Level hub:** [[it-journey/pages/_quests/0100/README|Level 0100 - Frontend Development & Docker]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/0001/self-operating-website-01-the-summoning|The Summoning: Raise the Site and Give It a Voice]] **Unlocks:** [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

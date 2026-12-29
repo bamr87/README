@@ -35,9 +35,9 @@ title: Github
 
 - [[it-journey/pages/_quests/0000/hello-noob|Hello n00b: Your First Steps into the IT Journey]]
 - [[it-journey/pages/_quests/0101/self-operating-website-08-the-cartographer|The Cartographer: File Platform Bugs Upstream]]
+- [[it-journey/pages/_quests/0010/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
+- [[it-journey/pages/_quests/0010/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 - [[it-journey/pages/_quests/0100/sourcery-code-methods|Quest: Mastering the Ancient Arts of Source Control Sorcery]]
-- [[it-journey/pages/_quests/tools/branches-and-pull-requests|Mastering Branches and Pull Requests for Developers]]
-- [[it-journey/pages/_quests/tools/commitments-to-clean-commits|Commit Hygiene: Crafting Clean, Atomic Commits]]
 - [[it-journey/pages/home|IT-Journey — Home]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)

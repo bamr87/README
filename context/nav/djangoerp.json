@@ -5,18 +5,18 @@
   "title": "Django ERP",
   "corpus": "docs/djangoerp",
   "counts": {
-    "pages": 25,
-    "sections": 3,
+    "pages": 31,
+    "sections": 4,
     "max_depth": 3,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "6aba01c8c3099022",
+  "fingerprint": "fb34b0f600a670da",
   "tree": {
     "type": "section",
     "title": "Django ERP",
     "index": "djangoerp/README.md",
-    "pages": 25,
+    "pages": 31,
     "children": [
       {
         "type": "page",
@@ -30,6 +30,18 @@
         "title": "Changelog",
         "path": "djangoerp/CHANGELOG.md",
         "rel": "CHANGELOG.md"
+      },
+      {
+        "type": "page",
+        "title": "Code of Conduct",
+        "path": "djangoerp/CODE_OF_CONDUCT.md",
+        "rel": "CODE_OF_CONDUCT.md"
+      },
+      {
+        "type": "page",
+        "title": "Contributing",
+        "path": "djangoerp/CONTRIBUTING.md",
+        "rel": "CONTRIBUTING.md"
       },
       {
         "type": "page",
@@ -58,6 +70,12 @@
       },
       {
         "type": "page",
+        "title": "Security Policy",
+        "path": "djangoerp/SECURITY.md",
+        "rel": "SECURITY.md"
+      },
+      {
+        "type": "page",
         "title": "simulation \u2014 the agent simulation sandbox",
         "path": "djangoerp/simulation/README.md",
         "rel": "simulation/README.md",
@@ -75,7 +93,7 @@
         "title": "Documentation",
         "rel": "docs",
         "index": "djangoerp/docs/README.md",
-        "pages": 17,
+        "pages": 20,
         "children": [
           {
             "type": "page",
@@ -90,13 +108,6 @@
             "path": "djangoerp/docs/reference/api-routes.md",
             "rel": "docs/reference/api-routes.md",
             "folder": "docs/reference"
-          },
-          {
-            "type": "page",
-            "title": "Billing platform: invoicing, payments, subscriptions and the books",
-            "path": "djangoerp/docs/plan/billing-platform.md",
-            "rel": "docs/plan/billing-platform.md",
-            "folder": "docs/plan"
           },
           {
             "type": "page",
@@ -121,7 +132,7 @@
             "title": "Amendments \u2014 djangoerp",
             "rel": "docs/amendments",
             "index": "djangoerp/docs/amendments/README.md",
-            "pages": 4,
+            "pages": 5,
             "children": [
               {
                 "type": "page",
@@ -144,6 +155,12 @@
               },
               {
                 "type": "page",
+                "title": "0003 \u2014 Production grade, open source, part of the bashOS ecosystem",
+                "path": "djangoerp/docs/amendments/0003-production-grade-direction.md",
+                "rel": "docs/amendments/0003-production-grade-direction.md"
+              },
+              {
+                "type": "page",
                 "title": "NNNN \u2014 Title of the amendment",
                 "path": "djangoerp/docs/amendments/0000-template.md",
                 "rel": "docs/amendments/0000-template.md"
@@ -155,7 +172,7 @@
             "title": "Architecture Decision Records",
             "rel": "docs/adr",
             "index": "djangoerp/docs/adr/README.md",
-            "pages": 7,
+            "pages": 8,
             "children": [
               {
                 "type": "page",
@@ -196,9 +213,35 @@
               },
               {
                 "type": "page",
+                "title": "ADR 0006 \u2014 A production-grade ERP in the bashOS ecosystem, reached only\u2026",
+                "path": "djangoerp/docs/adr/0006-production-grade-erp-in-the-bashos-ecosystem.md",
+                "rel": "docs/adr/0006-production-grade-erp-in-the-bashos-ecosystem.md"
+              },
+              {
+                "type": "page",
                 "title": "ADR NNNN \u2014 Title in sentence case",
                 "path": "djangoerp/docs/adr/0000-template.md",
                 "rel": "docs/adr/0000-template.md"
+              }
+            ]
+          },
+          {
+            "type": "section",
+            "title": "Plan",
+            "rel": "docs/plan",
+            "pages": 2,
+            "children": [
+              {
+                "type": "page",
+                "title": "Billing platform: invoicing, payments, subscriptions and the books",
+                "path": "djangoerp/docs/plan/billing-platform.md",
+                "rel": "docs/plan/billing-platform.md"
+              },
+              {
+                "type": "page",
+                "title": "Production grade: DjangoERP as the open ERP of the bashOS ecosystem",
+                "path": "djangoerp/docs/plan/production-grade.md",
+                "rel": "docs/plan/production-grade.md"
               }
             ]
           }

@@ -441,7 +441,7 @@ Domain 1 splits into three playable quests — one per sub-skill. Clear all thre
 - 🎯 **[[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]]** — sub-skill 1.2: separate planning from execution, output a structured plan, validate it, and block action until it is checked and approved.
 - 🎯 **[[it-journey/pages/_quests/1000/agentic-observability-and-control|The All-Seeing Eye: Observability for AI Agents]]** — sub-skill 1.3: configure autonomy and guardrails, produce inspectable artifacts in standard tooling, and add human intervention without slowing delivery. *(Housed at level `1000` rather than `0111`: observability is where Domain 1 hands off to Domain 2's tooling, so this quest lives beside the arsenal it instruments.)*
 
-## 🎮 Mastery Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Embed one bounded agent into your own repository and prove the gate holds.
 
@@ -453,7 +453,7 @@ Domain 1 splits into three playable quests — one per sub-skill. Clear all thre
 
 Pass all five and you have demonstrated every Domain 1 sub-skill end-to-end.
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🜂 **Initiate of the SDLC** — you embedded your first bounded agent with a written contract
 - 🔍 **The Observer** — you made an agent workflow inspectable without a re-run
@@ -475,7 +475,7 @@ graph LR
   class B current;
 ```
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 The familiars now know their bounds, wait at the gate, and leave footprints. Next, you arm them: the tools they may wield, the MCP servers they may reach, and the environments they may enter.
 
@@ -483,7 +483,7 @@ The familiars now know their bounds, wait at the gate, and leave footprints. Nex
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]]
 - 📜 **Go deeper on Domain 1:** play the three domain quests above in order.
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [GH-600 study guide (Microsoft Learn)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) — the official skills-measured outline for every domain
 - [GitHub Copilot coding agent](https://docs.github.com/en/copilot/using-github-copilot/coding-agent) — assigning issues to the agent and reviewing its PRs
@@ -497,4 +497,4 @@ The familiars now know their bounds, wait at the gate, and leave footprints. Nex
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** none — first chapter of the Codex **Next:** [[Tool Use & Environment]] **Domain 1 quests:** [[it-journey/pages/_quests/0111/agentic-sdlc-integration|Initiation Rites: Embedding Agents in the SDLC]] · [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]] · [[it-journey/pages/_quests/1000/agentic-observability-and-control|The All-Seeing Eye: Observability for AI Agents]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Previous:** none — first chapter of the Codex **Next:** [[Tool Use & Environment]] **Domain 1 quests:** [[it-journey/pages/_quests/0111/agentic-sdlc-integration|Initiation Rites: Embedding Agents in the SDLC]] · [[it-journey/pages/_quests/0111/agentic-plan-vs-action-boundaries|The Three Sigils: Plan, Reason, Act]] · [[it-journey/pages/_quests/1000/agentic-observability-and-control|The All-Seeing Eye: Observability for AI Agents]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/codex/agentic-codex|Epic Quest: The Agentic Codex]] **Unlocks:** [[it-journey/pages/_quests/1000/agentic-codex-02-tool-use-and-environment|Forging the Arsenal: Tool Use & Environment]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

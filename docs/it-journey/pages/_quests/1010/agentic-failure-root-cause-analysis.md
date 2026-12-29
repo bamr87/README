@@ -96,9 +96,7 @@ graph LR
 - [ ] **Produce an RCA report** — document the investigation and recommendations
 - [ ] **Implement a prevention** — change instructions or workflow to prevent recurrence
 
-## ⚔️ The Quest Begins
-
-### Chapter 1 — Agent Failure Taxonomy
+## 🧙‍♂️ Chapter 1: Agent Failure Taxonomy
 
 Before you can diagnose a failure, you need a classification system:
 
@@ -114,7 +112,7 @@ Before you can diagnose a failure, you need a classification system:
 
 ---
 
-### Chapter 2 — Reading the Execution Trace
+## 🧙‍♂️ Chapter 2: Reading the Execution Trace
 
 > **Exercise 12.1:** Download a failed Actions run artifact and extract the key failure signals.
 
@@ -139,7 +137,7 @@ The failure point is usually one of:
 
 ---
 
-### Chapter 3 — The 5-Why RCA Framework
+## 🧙‍♂️ Chapter 3: The 5-Why RCA Framework
 
 > **Exercise 12.2:** Apply 5-Why analysis to a real or simulated agent failure.
 
@@ -190,7 +188,7 @@ The failure point is usually one of:
 
 ---
 
-### Chapter 4 — Implementing a Prevention
+## 🧙‍♂️ Chapter 4: Implementing a Prevention
 
 > **Exercise 12.3:** Update your AGENTS.md based on your RCA recommendation.
 
@@ -219,7 +217,7 @@ If a push to a protected branch is rejected, STOP immediately and escalate.
 
 ---
 
-## ✅ Quest Validation
+## 🤝 Quest Completion Checklist
 
 ```bash
 python3 scripts/validate_quest.py --quest q12
@@ -229,7 +227,7 @@ python3 scripts/validate_quest.py --quest q12
 # 🏆 Quest Q12 complete!
 ```
 
-## 🏆 Quest Rewards
+## 🏆 Quest Rewards & Achievements
 
 | Reward | Details |
 |---|---|
@@ -242,5 +240,5 @@ python3 scripts/validate_quest.py --quest q12
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[The Oracle's Rubric: Defining Agent Success Criteria and Signals]] **Unlocks:** [[Reforging the Agent's Mind: Behavior Tuning Through Instructions]] **Sequel quests:** [[Reforging the Agent's Mind: Behavior Tuning Through Instructions]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1010/README|Level 1010 - Automation & Testing]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Study track:** [[The Agentic Codex: GH-600 Study Hub]] · [[it-journey/pages/_notes/gh-600/index|GH-600 Agentic AI Quick-Reference Notes]] **Prerequisites:** [[The Oracle's Rubric: Agent Success Signals]] **Unlocks:** [[Reforging the Agent's Mind: Tuning Behavior by Instruction]] **Sequel quests:** [[Reforging the Agent's Mind: Tuning Behavior by Instruction]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

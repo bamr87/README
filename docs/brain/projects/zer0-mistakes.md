@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 561
+pages: 565
 repo: bamr87/zer0-mistakes
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Zer0 Mistakes
 > [!info] theme: `bamr87/zer0-mistakes`
 > Jekyll theme and software architecture patterns for GitHub Pages.
 
-**561** pages collected from commit `745e6a2d71e2` (2026-12-07).
+**565** pages collected from commit `22748cfd24ab` (2026-12-23).
 
 ## Most connected pages
 
@@ -36,8 +36,8 @@ title: Zer0 Mistakes
 ## Concepts
 
 - [[brain/concepts/jekyll|Jekyll]] (67)
+- [[brain/concepts/automation|Automation]] (38)
 - [[brain/concepts/docker|Docker]] (38)
-- [[brain/concepts/automation|Automation]] (37)
 - [[brain/concepts/navigation|Navigation]] (31)
 - [[brain/concepts/ai|AI]] (25)
 - [[brain/concepts/setup|Setup]] (25)
@@ -52,17 +52,17 @@ title: Zer0 Mistakes
 - [[brain/concepts/analytics|Analytics]] (13)
 - [[brain/concepts/ci-cd|CI CD]] (12)
 - [[brain/concepts/configuration|Configuration]] (12)
+- [[brain/concepts/css|CSS]] (11)
 - [[brain/concepts/architecture|Architecture]] (10)
-- [[brain/concepts/css|CSS]] (10)
 - [[brain/concepts/devops|Devops]] (10)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (111)
-- [[brain/projects/it-journey|IT Journey]] (89)
-- [[brain/projects/bash-365.com|BASH Consulting]] (33)
-- [[brain/projects/lifehacker.dev|Lifehacker]] (32)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (118)
+- [[brain/projects/it-journey|IT Journey]] (94)
+- [[brain/projects/bash-365.com|BASH Consulting]] (34)
+- [[brain/projects/lifehacker.dev|Lifehacker]] (34)
 - [[brain/projects/bamr87.github.io|Personal Site]] (20)
-- [[brain/projects/bamr87|Fleet Hub]] (6)
+- [[brain/projects/bamr87|Fleet Hub]] (7)
 - [[brain/projects/law-ai|Law AI]] (6)
 - [[brain/projects/gitorio|Gitorio]] (5)

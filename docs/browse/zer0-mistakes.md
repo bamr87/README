@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Zer0 Mistakes - content map
 
-Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears in the sidebar: **559 pages** across **95 sections** (max depth 6).
+Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears in the sidebar: **563 pages** across **95 sections** (max depth 6).
 
 - **[Repository & tooling](../zer0-mistakes/scripts/README.md)** <small>(10)</small>
   - [Docker Configuration](../zer0-mistakes/docker/README.md)
@@ -58,7 +58,7 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
       - [Card.Prompt](../zer0-mistakes/_design-system/components/surfaces/Card.prompt.md)
       - [Featurecard.Prompt](../zer0-mistakes/_design-system/components/surfaces/FeatureCard.prompt.md)
       - [Postcard.Prompt](../zer0-mistakes/_design-system/components/surfaces/PostCard.prompt.md)
-- **[Documentation](../zer0-mistakes/docs/README.md)** <small>(84)</small>
+- **[Documentation](../zer0-mistakes/docs/README.md)** <small>(85)</small>
   - [Developer Documentation](../zer0-mistakes/docs/README.md)
   - [zer0-mistakes Constitution](../zer0-mistakes/docs/constitution.md)
   - **[Amendments — zer0-mistakes](../zer0-mistakes/docs/amendments/README.md)** <small>(5)</small>
@@ -126,7 +126,7 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
   - **[Release Documentation](../zer0-mistakes/docs/releases/README.md)** <small>(2)</small>
     - [Release Documentation](../zer0-mistakes/docs/releases/README.md)
     - [Historical Releases (v0.3.0 – v0.7.0)](../zer0-mistakes/docs/releases/historical-releases.md)
-  - **[System Documentation](../zer0-mistakes/docs/systems/README.md)** <small>(16)</small>
+  - **[System Documentation](../zer0-mistakes/docs/systems/README.md)** <small>(17)</small>
     - [System Documentation](../zer0-mistakes/docs/systems/README.md)
     - [CI/CD Testing Framework - Status Report](../zer0-mistakes/docs/systems/cicd-status-report.md)
     - [Continuous-Evolution Loop](../zer0-mistakes/docs/systems/continuous-evolution.md)
@@ -137,6 +137,7 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
     - [Release Automation System](../zer0-mistakes/docs/systems/release-automation.md)
     - [Retrospective — Release pipeline repair, autonomous issue pipeline, and…](../zer0-mistakes/docs/systems/retrospective-2026-06-pipeline-hardening.md)
     - [Ruby Version Management Strategy](../zer0-mistakes/docs/systems/ruby-version-management.md)
+    - [Site Diff](../zer0-mistakes/docs/systems/site-diff.md)
     - [Theme Propagation](../zer0-mistakes/docs/systems/theme-propagation.md)
     - [Theme-Canary Reporting Contract](../zer0-mistakes/docs/systems/theme-canary-contract.md)
     - [Zero Version Pin Strategy](../zer0-mistakes/docs/systems/ZERO_PIN_STRATEGY.md)
@@ -415,15 +416,17 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
   - [\includes Directory Organization](../zer0-mistakes/_includes/README.md)
   - [Components](../zer0-mistakes/_includes/components/README.md)
   - [Statistics Layout Documentation](../zer0-mistakes/_includes/stats/README.md)
-- **Pages** <small>(203)</small>
+- **Pages** <small>(206)</small>
   - [Archives](../zer0-mistakes/pages/archives.md)
   - [Categories](../zer0-mistakes/pages/categories.md)
   - [Comprehensive Site Map & Overview](../zer0-mistakes/pages/sitemap.md)
   - [Contact](../zer0-mistakes/pages/contact.md)
+  - [Desktop design](../zer0-mistakes/pages/designs-desktop.md)
   - [Features](../zer0-mistakes/pages/features.md)
   - [Frequently Asked Questions](../zer0-mistakes/pages/faq.md)
   - [Glossary](../zer0-mistakes/pages/glossary.md)
   - [Hobbies](../zer0-mistakes/pages/hobbies.md)
+  - [Marketing design](../zer0-mistakes/pages/designs-marketing.md)
   - [Notebooks](../zer0-mistakes/pages/notebooks.md)
   - [Notes](../zer0-mistakes/pages/notes.md)
   - [Privacy Policy](../zer0-mistakes/pages/privacy-policy.md)
@@ -471,7 +474,7 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
       - [The Tales of Zer0](../zer0-mistakes/pages/_books/zer0-tales/index.md)
       - [The Checkpoint](../zer0-mistakes/pages/_books/zer0-tales/02-the-checkpoint.md)
       - [The Missing Pixel](../zer0-mistakes/pages/_books/zer0-tales/01-the-missing-pixel.md)
-  - **[Documentation](../zer0-mistakes/pages/_docs/index.md)** <small>(95)</small>
+  - **[Documentation](../zer0-mistakes/pages/_docs/index.md)** <small>(96)</small>
     - [Documentation](../zer0-mistakes/pages/_docs/index.md)
     - [Bootstrap 5 Integration in Zer0-Mistakes](../zer0-mistakes/pages/_docs/bootstrap/index.md)
     - [Docker](../zer0-mistakes/pages/_docs/docker/index.md)
@@ -485,7 +488,7 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
       - [Analytics](../zer0-mistakes/pages/_docs/analytics/index.md)
       - [Google Analytics](../zer0-mistakes/pages/_docs/analytics/google-analytics.md)
       - [Google Tag Manager](../zer0-mistakes/pages/_docs/analytics/google-tag-manager.md)
-    - **[Customization](../zer0-mistakes/pages/_docs/customization/index.md)** <small>(7)</small>
+    - **[Customization](../zer0-mistakes/pages/_docs/customization/index.md)** <small>(8)</small>
       - [Customization](../zer0-mistakes/pages/_docs/customization/index.md)
       - [Author Profiles and About-the-Author Bylines](../zer0-mistakes/pages/_docs/customization/author-profiles.md)
       - [Extension Points](../zer0-mistakes/pages/_docs/customization/extension-points.md)
@@ -493,6 +496,7 @@ Every published page in [`docs/zer0-mistakes/`](../zer0-mistakes/) as it appears
       - [Layouts](../zer0-mistakes/pages/_docs/customization/layouts.md)
       - [Navigation](../zer0-mistakes/pages/_docs/customization/navigation.md)
       - [Styles](../zer0-mistakes/pages/_docs/customization/styles.md)
+      - [Theme designs](../zer0-mistakes/pages/_docs/customization/theme-designs.md)
     - **[Deployment](../zer0-mistakes/pages/_docs/deployment/index.md)** <small>(6)</small>
       - [Deployment](../zer0-mistakes/pages/_docs/deployment/index.md)
       - [Custom Domain Setup](../zer0-mistakes/pages/_docs/deployment/custom-domain.md)

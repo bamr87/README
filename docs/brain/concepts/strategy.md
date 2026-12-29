@@ -47,3 +47,4 @@ title: Strategy
 - [[brain/concepts/manufacturing|Manufacturing]] (6 shared pages)
 - [[brain/concepts/operations|Operations]] (3 shared pages)
 - [[brain/concepts/planning|Planning]] (3 shared pages)
+- [[brain/concepts/article-error-log-and-diagnosis|article:error-log-and-diagnosis]] (2 shared pages)

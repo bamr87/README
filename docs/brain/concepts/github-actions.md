@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 27
+pages: 28
 projects: 6
 tags:
 - brain/concept
@@ -23,18 +23,18 @@ title: Github Actions
 
 ### [[brain/projects/it-journey|IT Journey]] (17)
 
+- [[it-journey/pages/_quests/1100/mastering-version-control-workflows|Mastering Version Control Workflows: The Grand Merge Ritual]]
 - [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]]
 - [[it-journey/pages/_quests/codex/ouroboros-loop|Epic Quest: The Ouroboros Loop]]
 - [[it-journey/pages/_quests/1011/agentic-codex-05-multi-agent-coordination|The Council of Many: Multi-Agent Coordination]]
-- [[it-journey/pages/_quests/0001/docs-in-a-row|The Knowledge Vault: Building an Automated Documentation Hub]]
-- [[it-journey/pages/_quests/0101/relic-raisers-04-the-gauntlet-of-trials|The Gauntlet of Trials: Pin the Relic Before You Touch It]]
-- [[it-journey/pages/_quests/tools/mastering-version-control-workflows|Mastering Version Control Workflows: The Grand Merge Ritual]]
 - [[it-journey/pages/_quests/0101/github-actions-basics|GitHub Actions Basics: Workflow Automation for Modern DevOps]]
+- [[it-journey/pages/_quests/0101/relic-raisers-04-the-gauntlet-of-trials|The Gauntlet of Trials: Pin the Relic Before You Touch It]]
+- [[it-journey/pages/_quests/0000/ouroboros-loop-01-the-first-turn|The First Turn: A Loop That Checks One Scroll a Day]]
 - [[it-journey/pages/_quests/0100/self-operating-website-02-the-proving-grounds|The Proving Grounds: The Repo's First CI Gate]]
 - [[it-journey/pages/_quests/1000/self-operating-website-03-the-war-machine|The War Machine: Dispatch, Leasing, and a 50-Case Simulation]]
 - [[it-journey/pages/_quests/1100/self-operating-website-06-the-editors-eye|The Editor's Eye: A Reviewer, and the Dragon It Becomes]]
-- [[it-journey/pages/_quests/1010/link-to-the-future-automated-hyperlink-checking-and-error-reporting|Link to the Future: Automated Hyperlink Guardian Quest]]
-- [[it-journey/pages/_quests/1110/404-hunting|404 Hunting: Binary Wards for Unbreakable Links]]
+- [[it-journey/pages/_quests/0101/ouroboros-loop-02-the-wardens-gate|The Warden's Gate: Kill Switches and Stage Gates]]
+- [[it-journey/pages/_quests/1011/ouroboros-loop-04-the-sealed-evidence|The Sealed Evidence: Slaying the Self-Grading Golem]]
 - and 5 more
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
@@ -43,6 +43,11 @@ title: Github Actions
 - [[zer0-mistakes/pages/_docs/development/ci-cd|CI/CD Pipeline]]
 - [[zer0-mistakes/fr/docs/development/version-bump|Workflow d'incrémentation de version]]
 - [[zer0-mistakes/pages/_docs/development/version-bump|Version Bump Workflow]]
+
+### [[brain/projects/bamr87|Fleet Hub]] (2)
+
+- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
+- [[bamr87/pages/posts/2026-12-18-reviewing-485-workflows-before-changing-one|Reviewing 485 GitHub Actions workflows before changing one]]
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (2)
 
@@ -54,10 +59,6 @@ title: Github Actions
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/ci-cd|CI/CD Pipeline]]
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/development/version-bump|Version Bump Workflow]]
 
-### [[brain/projects/bamr87|Fleet Hub]] (1)
-
-- [[bamr87/pages/posts/2026-11-23-an-ai-reviewer-that-cannot-touch-the-pull-request|An AI reviewer that cannot touch the pull request it reviews]]
-
 ### [[brain/projects/gitorio|Gitorio]] (1)
 
 - [[gitorio/packages/git-with-the-program/posts/2026-10-03-self-maintaining-repo|The Self-Maintaining Repo: Letting AI Write the Words, Never the Rules]]
@@ -65,10 +66,10 @@ title: Github Actions
 ## Related concepts
 
 - [[brain/concepts/automation|Automation]] (15 shared pages)
-- [[brain/concepts/ci-cd|CI CD]] (12 shared pages)
+- [[brain/concepts/ci-cd|CI CD]] (13 shared pages)
 - [[brain/concepts/deployment|Deployment]] (3 shared pages)
 - [[brain/concepts/devops|Devops]] (3 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (3 shared pages)
 - [[brain/concepts/security|Security]] (3 shared pages)
 - [[brain/concepts/claude|Claude]] (2 shared pages)
-- [[brain/concepts/level-0101-ci-cd-devops|Level 0101 - CI/CD & DevOps]] (2 shared pages)
+- [[brain/concepts/claude-code|Claude Code]] (2 shared pages)

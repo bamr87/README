@@ -16,7 +16,7 @@ title: GitHub AI
 > [!info] tooling: `bamr87/githubai`
 > Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases.
 
-**56** pages collected from commit `bb31bb277616` (2026-12-09).
+**56** pages collected from commit `b27ad3caee8e` (2026-12-24).
 
 ## Most connected pages
 

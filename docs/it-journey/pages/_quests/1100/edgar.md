@@ -1,5 +1,5 @@
 ---
-author: Quest Master IT-Journey Team
+author: IT-Journey Team
 categories:
 - Quests
 - Development
@@ -290,7 +290,7 @@ Badge Unlock: Oracle Overlord – Aggregated without paradox.
 
 ---
 
-## 🎮 Quest Implementation Challenges
+## 🎮 Mastery Challenges
 
 ### Challenge 1: Silent Scout (🕐 20–30 min)
 
@@ -352,7 +352,7 @@ Success:
 
 ---
 
-## 🎁 Quest Rewards and Achievements
+## 🏆 Quest Rewards & Achievements
 
 ### 🏆 Badges Earned
 
@@ -388,7 +388,7 @@ Success:
 
 - Level 1010: JSON Alchemy – Transformations and normalization
 
-## 📚 Quest Resource Codex
+## 📚 Resources
 
 - SEC Fair Access (User-Agent, rate limits): <https://www.sec.gov/os/accessing-edgar-data>
 - SEC EDGAR API Documentation: <https://www.sec.gov/edgar/sec-api-documentation>
@@ -419,5 +419,5 @@ graph TD
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Level hub:** [[Level 1100 - Data & Templates]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Level hub:** [[it-journey/pages/_quests/1100/README|Level 1100 - Data Integration & Template Systems]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
 

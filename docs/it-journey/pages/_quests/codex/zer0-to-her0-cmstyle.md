@@ -136,7 +136,7 @@ You will know you have mastered this campaign when you can:
 - [ ] Fork a theme like zer0-mistakes, customize it, and contribute a fix back upstream
 - [ ] Name what AI should automate on your site — and what still deserves a human review
 
-## 🗺️ Quest Metadata
+## 📜 Quest Metadata
 
 | Field | Value |
 |---|---|
@@ -175,7 +175,7 @@ Each act chains existing quests of the realm into one storyline. Play the chapte
 
 | # | Chapter | Level | Difficulty | Time |
 |---|---|---|---|---|
-| VIII | [[it-journey/pages/_quests/tools/revolutionizing-work-with-ai-automation\|Revolutionizing Work with AI Automation]] | `0010` | 🟢 Easy | 30–60 min |
+| VIII | [[it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation\|Revolutionizing Work with AI Automation]] | `0010` | 🟢 Easy | 30–60 min |
 | IX | [[it-journey/pages/_quests/0001/docs-in-a-row\|The Knowledge Vault: Automated Documentation Hub]] | `0001` | 🟡 Medium | 2–3 hours |
 | X | [[it-journey/pages/_quests/0001/stating-the-stats\|Forging the Stats Portal: Data Analytics Quest]] | `0001` | 🟢 Easy | 60–90 min |
 | XI | [[it-journey/pages/_quests/1010/link-to-the-future-automated-hyperlink-checking-and-error-reporting\|Link to the Future: Automated Hyperlink Guardian]] | `1010` | 🟡 Medium | 2–3 hours |
@@ -256,7 +256,7 @@ Commit that file, push it, and GitHub Pages rebuilds your castle — no server, 
 
 **📊 Progression Points**: +200 XP for the hub, ~700 XP across the chapter quests
 
-## 🗺️ Quest Network
+## 🔍 Quest Network
 
 ```mermaid
 graph TD
@@ -317,4 +317,4 @@ graph TD
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Sequel:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Chapters:** [[it-journey/pages/_quests/0000/vscode-mastery|VS Code Mastery: Forge Your Ultimate Dev Weapon]] · [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]] · [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]] · [[it-journey/pages/_quests/0001/github-pages-portal|The GitHub Pages Portal: Forging Your Digital Realm]] · [[it-journey/pages/_quests/1010/link-to-the-future-automated-hyperlink-checking-and-error-reporting|Link to the Future: Automated Hyperlink Guardian Quest]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Sequel:** [[it-journey/pages/_quests/codex/self-operating-website|Epic Quest: The Self-Operating Website]] **Chapters:** [[it-journey/pages/_quests/0000/vscode-mastery|VS Code Mastery: Forge Your Ultimate Dev Weapon]] · [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]] · [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]] · [[it-journey/pages/_quests/0001/github-pages-portal|The GitHub Pages Portal: Forging Your Digital Realm]] · [[it-journey/pages/_quests/1010/link-to-the-future-automated-hyperlink-checking-and-error-reporting|Link to the Future: Automated Hyperlink Guardian Quest]] **Level hub:** [[it-journey/pages/_quests/0010/README|Level 0010 - Terminal Enhancement & Shell Mastery]] **Recommended:** [[it-journey/pages/_quests/0000/begin-your-it-journey|Begin Your IT Journey: Survey the Realm]] **Unlocks:** [[it-journey/pages/_quests/0000/vscode-mastery|VS Code Mastery: Forge Your Ultimate Dev Weapon]] · [[it-journey/pages/_quests/0001/git-workflow-mastery|Git Workflow Mastery: Branches, Merging & Team Collaboration]] · [[it-journey/pages/_quests/0001/yaml-configuration|YAML Configuration: Site Settings Mastery]] · [[it-journey/pages/_quests/0001/jekyll-fundamentals|Jekyll Fundamentals: Build Static Sites with Ruby]] · [[it-journey/pages/_quests/0001/liquid-templating|Liquid Templating: Dynamic Content for Jekyll Sites]] · [[it-journey/pages/_quests/0001/bootstrap-framework|Bootstrap Framework: Build Responsive Sites Fast]] · [[it-journey/pages/_quests/0001/github-pages-portal|The GitHub Pages Portal: Forging Your Digital Realm]] · [[it-journey/pages/_quests/0001/personal-site|Build a Personal Website with GitHub Pages]] · [[it-journey/pages/_quests/0010/revolutionizing-work-with-ai-automation|Revolutionizing Work with AI Automation]] · [[it-journey/pages/_quests/0001/docs-in-a-row|The Knowledge Vault: Building an Automated Documentation Hub]] · [[it-journey/pages/_quests/0001/stating-the-stats|Forging the Stats Portal: Data Analytics Quest]] · [[it-journey/pages/_quests/1010/link-to-the-future-automated-hyperlink-checking-and-error-reporting|Link to the Future: Automated Hyperlink Guardian Quest]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

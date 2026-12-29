@@ -255,7 +255,7 @@ Only remove an old key (`ssh-keygen -R <address>`) once you know *why* it change
 
 - [ ] Name two reasons a host key can change at the same address.
 
-## 🎮 Implementation Challenge
+## 🎮 Mastery Challenges
 
 **Objective:** Write a five-line "throne report" that proves where you are.
 
@@ -283,20 +283,20 @@ graph LR
     C1 --> C2[II The Deaf Gatekeeper]
 ```
 
-## 🎁 Rewards & Progression
+## 🏆 Quest Rewards & Achievements
 
 - 🧭 **Throne Finder** — proved which system was running before touching it
 - ⚡ **Skills unlocked:** root device forensics, UEFI boot entries, A/B update slots
 - 🏆 **60 XP** toward the campaign
 
-## 🔮 Next Adventures
+## 🗺️ Next Steps in Your Journey
 
 Knowing which system is running was step one. Next, the PC seemed to lose its network entirely, and the culprit was on the other side of the cable.
 
 - ➡️ **Next chapter:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|Chapter II — The Deaf Gatekeeper]]
 - 👑 **Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]]
 
-## 📚 Resource Codex
+## 📚 Resources
 
 - [efibootmgr](https://github.com/rhboot/efibootmgr) — read and change UEFI boot entries
 - [findmnt(8)](https://man7.org/linux/man-pages/man8/findmnt.8.html) — mount and root device lookups
@@ -307,4 +307,4 @@ Knowing which system is running was step one. Next, the PC seemed to lose its ne
 
 *Structured wiki-links connect this quest to the IT-Journey knowledge graph. Open the [[it-journey/pages/_notes/obsidian/graph|Obsidian Graph View]] to explore connections.*
 
-**Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Next:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]
+**Campaign hub:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] **Level hub:** [[it-journey/pages/_quests/0111/README|Level 0111 (7) - API Development]] **Next:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]] **Overworld:** [[it-journey/pages/_quests/home|🏰 Overworld - Master Quest Map]] **Recommended:** [[it-journey/pages/_quests/codex/silent-network|Epic Quest: The Silent Network]] · [[it-journey/pages/_quests/0111/twin-rigs-06-the-steam-rite|The Steam Rite: Install SteamOS on the Great Rig]] **Unlocks:** [[it-journey/pages/_quests/1000/silent-network-02-the-deaf-gatekeeper|The Deaf Gatekeeper: When Your Own Server Stops Listening]] **Obsidian docs:** [[it-journey/pages/_notes/obsidian/index|Obsidian Knowledge Graph and Wiki Links]]

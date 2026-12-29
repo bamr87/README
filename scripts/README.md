@@ -220,7 +220,7 @@ Front matter is read with the engine's parser (`context_engine/pages.py`).
 - Reads `_data/projects.yml`; a project's `collect:` rules, plus the fleet-wide ones, say what counts as official documentation
 - Takes only git-tracked Markdown, so ignored build output never enters the corpus
 - Drops hidden carriers (`hidden.py`: HTML comments in prose, zero-width and bidi controls), then screens every page for credentials (`redact.py`): a GitHub, Anthropic, xAI, AWS or Slack token, or a PEM private key, becomes `[REDACTED:<kind>]`; the run writes `docs/results/secret_screen.json` (project, path, line, kind, never the value), finishes the corpus, and exits 1 so the scheduled crawl stops before its commit. A clean run removes a stale report
-- Normalizes in memory: front matter, provenance (`source_repo`, `source_file`, `source_url`), icons, tags, one paragraph per line
+- Normalizes in memory: front matter, provenance (`source_repo`, `source_file`, `source_url`), icons, `template:` (an upstream theme's file, kept as `source_template`; left in, it stops the site build), tags, one paragraph per line
 - Renames dot-directories with `collect.hidden_prefix`, since neither GitHub Pages nor Obsidian shows them
 - Stages every project first, then weaves links across the whole corpus, then writes only what changed and deletes what upstream dropped
 - Runs git without prompts or stdin, with `--branch=` and `--` before the URL and a 300-second cap per call; the registry only accepts `https://github.com/<owner>/<repo>` URLs and plain branch names, and a project name must be a plain directory name

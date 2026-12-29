@@ -5,7 +5,7 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 7
+pages: 17
 projects: 3
 tags:
 - brain/concept
@@ -17,21 +17,31 @@ title: Azure
 # Azure
 
 > [!abstract] Summary
-> 7 pages across 3 projects (BASH Consulting, IT Journey, Lifehacker) cover this subject.
+> 17 pages across 3 projects (IT Journey, BASH Consulting, Lifehacker) cover this subject.
 
 ## Across the fleet
+
+### [[brain/projects/it-journey|IT Journey]] (13)
+
+- [[it-journey/pages/_quests/codex/sky-citadel|Epic Quest: The Sky Citadel — Azure Solutions Architect Expert]]
+- [[it-journey/pages/_quests/0000/hello-cloud|Hello Cloud: First Steps into the Sky Realm]]
+- [[it-journey/pages/_quests/1111/sky-citadel-08-the-architects-crown|The Architect's Crown: ERP Capstone and the AZ-305 Trial]]
+- [[it-journey/pages/_quests/1000/sky-citadel-01-the-charter-of-the-realm|The Charter of the Realm: Azure Identity and Governance]]
+- [[it-journey/pages/_quests/1010/sky-citadel-03-the-forge-and-the-vault|The Forge and the Vault: Azure Compute and Storage]]
+- [[it-journey/pages/_quests/1011/sky-citadel-04-the-watchtower-trial|The Watchtower Trial: Monitor, Recover and Pass AZ-104]]
+- [[it-journey/pages/_quests/1100/sky-citadel-05-the-landing-ground|The Landing Ground: Design Azure Landing Zones and Identity]]
+- [[it-journey/pages/_quests/1101/sky-citadel-06-the-ledger-keepers-choice|The Ledger Keeper's Choice: Azure Data Architecture]]
+- [[it-journey/pages/_quests/1110/sky-citadel-07-the-unbroken-realm|The Unbroken Realm: Business Continuity and Trade-offs]]
+- [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
+- [[it-journey/pages/_quests/1001/sky-citadel-02-the-walled-roads|The Walled Roads: Azure Virtual Networking]]
+- [[it-journey/pages/_quests/0001/barodybroject-stack-analysis|Technology Stack Analysis: Barodybroject]]
+- and 1 more
 
 ### [[brain/projects/bash-365.com|BASH Consulting]] (3)
 
 - [[bash-365.com/pages/_toolkit/cloud-charter|The cloud charter: governance before workloads]]
 - [[bash-365.com/pages/_toolkit/where-the-ledger-lives|Where the general ledger should live]]
 - [[bash-365.com/pages/_services/cloud|Cloud architecture]]
-
-### [[brain/projects/it-journey|IT Journey]] (3)
-
-- [[it-journey/pages/_quests/0000/hello-cloud|Hello Cloud: First Steps into the Sky Realm]]
-- [[it-journey/pages/_quests/1000/azure-ascension-jekyll-deployment|Azure Ascension: Deploying Jekyll to the Cloud Kingdom]]
-- [[it-journey/pages/_quests/0001/barodybroject-stack-analysis|Technology Stack Analysis: Barodybroject]]
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (1)
 
@@ -40,4 +50,6 @@ title: Azure
 ## Related concepts
 
 - [[brain/concepts/aws|AWS]] (3 shared pages)
+- [[brain/concepts/the-forge-and-the-vault-azure-compute-containers-and-storage|The Forge and the Vault: Azure Compute, Containers and Storage]] (3 shared pages)
+- [[brain/concepts/governance|Governance]] (2 shared pages)
 - [[brain/concepts/infrastructure|Infrastructure]] (2 shared pages)

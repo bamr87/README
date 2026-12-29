@@ -64,6 +64,14 @@ class TestTransform(unittest.TestCase):
         once = transform("---\ntags: one\n---\n# T\n", "a.md", PROJECT, SOURCE)
         self.assertEqual(transform(once, "a.md", PROJECT, SOURCE), once)
 
+    def test_an_upstream_template_never_reaches_mkdocs(self):
+        # MkDocs looks the name up in this site's theme, and a miss stops the whole build.
+        once = transform("---\ntemplate: home.html\n---\n# T\n", "a.md", PROJECT, SOURCE)
+        meta, _ = split_front_matter(once)
+        self.assertNotIn("template", meta)
+        self.assertEqual(meta["source_template"], "home.html")
+        self.assertEqual(transform(once, "a.md", PROJECT, SOURCE), once)
+
     def test_relative_links_follow_renamed_directories(self):
         out = transform("[x](../.github/a.md) [y](https://e.com/.x) [z](#.a)\n", "d/a.md",
                         PROJECT, SOURCE)
@@ -552,6 +560,19 @@ def _bare(root, name, files, symlinks=None):
     remote = root / f"{name}.git"
     run("clone", "-q", "--bare", str(source), str(remote))
     return remote, source, run
+
+
+class TestCrawlManifest(unittest.TestCase):
+    def test_a_full_crawl_drops_projects_the_registry_lost(self):
+        from scripts.context_engine.collect import _record
+        with tempfile.TemporaryDirectory() as temp:
+            manifest, log = Path(temp) / "m.json", Path(temp) / "l.jsonl"
+            _record({"gone": {"pages": 1}, "kept": {"pages": 2}}, [], manifest, log)
+            # Crawling one project by name leaves the others' entries alone.
+            _record({"kept": {"pages": 3}}, [], manifest, log)
+            self.assertEqual(set(json.loads(manifest.read_text())), {"gone", "kept"})
+            _record({"kept": {"pages": 3}}, [], manifest, log, keep=["kept"])
+            self.assertEqual(json.loads(manifest.read_text()), {"kept": {"pages": 3}})
 
 
 class TestCollectCrawl(unittest.TestCase):

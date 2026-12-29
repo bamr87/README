@@ -1,5 +1,5 @@
 ---
-author: Quest Master IT-Journey Team
+author: IT-Journey Team
 categories:
 - Quests
 - Development
@@ -1710,7 +1710,7 @@ Answer these before claiming victory:
 
 ---
 
-## 🎁 Quest Rewards and Achievements
+## 🏆 Quest Rewards & Achievements
 
 ### 🏆 Achievement Badges Earned
 
@@ -1739,7 +1739,7 @@ Answer these before claiming victory:
 
 ---
 
-## 📚 Quest Resource Codex
+## 📚 Resources
 
 ### 📖 Essential Documentation
 

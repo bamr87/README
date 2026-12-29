@@ -37,3 +37,5 @@ title: article:pacing-and-time-management
 
 - [[brain/concepts/article-answer-choice-elimination|article:answer-choice-elimination]] (4 shared pages)
 - [[brain/concepts/article-blind-review-method|article:blind-review-method]] (3 shared pages)
+- [[brain/concepts/article-argument-anatomy|article:argument-anatomy]] (2 shared pages)
+- [[brain/concepts/article-error-log-and-diagnosis|article:error-log-and-diagnosis]] (2 shared pages)

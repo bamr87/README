@@ -18,7 +18,7 @@ keywords:
   secondary:
   - quest campaigns
   - reference
-lastmod: '2026-11-13T00:00:00.000Z'
+lastmod: '2026-12-13T00:00:00.000Z'
 layout: default
 learning_style: reading
 level: '0000'
@@ -55,6 +55,7 @@ The **Codex** is the home of IT-Journey's **epic quests** — long, multi-sessio
 | 🏰 **[[it-journey/pages/_quests/codex/self-operating-website\|The Self-Operating Website]]** | A Jekyll site that drafts content, files bugs, and reviews its own PRs behind a human gate | ⚔️ Epic | [[it-journey/pages/_quests/codex/self-operating-website\|Begin →]] |
 | 🏺 **[[it-journey/pages/_quests/codex/relic-raisers\|The Relic Raisers]]** | A COBOL relic read with AI familiars, pinned by trials, translated and proven by a ledger, then revived behind a strangler-fig gate | ⚔️ Epic | [[it-journey/pages/_quests/codex/relic-raisers\|Begin →]] |
 | 📡 **[[it-journey/pages/_quests/codex/silent-network\|The Silent Network]]** | A real SteamOS desktop that said "No networks found" with a cable plugged in, traced through firmware, a PXE server, an offline journal, a helper script, and the kernel | ⚔️ Epic | [[it-journey/pages/_quests/codex/silent-network\|Begin →]] |
+| ☁️ **[[it-journey/pages/_quests/codex/sky-citadel\|The Sky Citadel]]** | An Azure estate built for AZ-104, then an ERP reference architecture designed, priced and defended for AZ-305: the Azure Solutions Architect Expert path | ⚔️ Epic | [[it-journey/pages/_quests/codex/sky-citadel\|Begin →]] |
 | 🕹️ **[[it-journey/pages/_quests/codex/twin-rigs\|The Twin Rigs]]** | A Raspberry Pi retro arcade and a custom SteamOS desktop, built from parts, joined by streaming, and proven under load | ⚔️ Epic | [[it-journey/pages/_quests/codex/twin-rigs\|Begin →]] |
 | 🌱 **[[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle\|Zer0-to-Her0 CMStyle]]** | Your first AI-powered open-source CMS, from nothing to a live site | ⚔️ Epic | [[it-journey/pages/_quests/codex/zer0-to-her0-cmstyle\|Begin →]] |
 

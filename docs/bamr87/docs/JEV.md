@@ -41,7 +41,7 @@ When the pull request lands, [`jev-number.yml`](../dot-github/workflows/jev-numb
 1. reads the highest id ever used in each series — the catalog, the PRD, the changelog and every amendment record (and, for `FF`, `_data/roadmap.yml` and the feature catalog), so an id that was published and later removed is still spent;
 2. assigns the next free one to each fragment, in sorted filename order, so the same tree always produces the same numbers;
 3. compiles the fragments into `docs/features/features.yml`, the PRD's requirement list, `CHANGELOG.md`'s `[Unreleased]` section and `docs/amendments/NNNN-<slug>.md` and `_data/roadmap.yml` (appended as text, header kept), and appends the amendment's index row;
-4. rewrites every slug reference to its number, and **reports** (never silently drops) one it cannot resolve;
+4. rewrites every slug reference to its number, and **reports** (never silently drops) one it cannot resolve; rewrites an amendment's relative links for the folder the record moves to (a link in quoted constitution text is read from `docs/`), and points a feature's `docs:` at the numbered record when it names a proposal. URLs, anchors and code are left alone;
 5. deletes the fragment — the entry now lives in the compiled file and nowhere else;
 6. regenerates the PRD feature block, the docs index and `CATALOG.md` (and the other generated spans — see [Main-only generated files](#main-only-generated-files); it runs after every push to `main`, not only fragment pushes);
 7. publishes through [`publish-data`](../dot-github/actions/utilities/publish-data/action.yml), which pushes if branch protection allows it and opens a pull request if it does not. No `--admin`, no bare push to a protected branch.
@@ -63,7 +63,7 @@ git config merge.jev-regen.name   "keep ours, regenerate"
 git config merge.jev-regen.driver "tools/jev/merge-regen.sh %O %A %B %P"
 ```
 
-Two files are marked `merge=union` instead, because they are genuinely append-only and order-free: `docs/amendments/README.md` (the index table) and `_data/jev_resolutions.yml` (the ledger's record list). Union takes **both** sides and does not deduplicate, so it is correct only where a repeated or reordered line is harmless. It is not safe on a file with front matter, a header block, or a list that is read positionally — do not extend that list without checking.
+Three files are marked `merge=union` instead, because they are append-only and order-free: `docs/amendments/README.md` and `docs/adr/README.md` (the index tables) and `_data/jev_resolutions.yml` (the ledger's record list). Union takes **both** sides and does not deduplicate, so it is correct only where a repeated or reordered line is harmless. It is not safe on a file with front matter, a header block, or a list that is read positionally — do not extend that list without checking.
 
 ### Main-only generated files
 
@@ -87,7 +87,7 @@ This refines a constitution §2 invariant, so it ships with a proposed amendment
 
 ## Ratification records
 
-Merging an amendment's pull request ratifies it (constitution § 8.3), and the maintainer's merge of the pull request that adds an ADR, or adds a phase section with its own Status line, accepts it ([docs/adr/README.md](adr/README.md#lifecycle)); both kinds of PR are gated (§ 12.3), so that merge is the maintainer's. The compiler above numbers a record but copies its pre-merge `proposed`, so before this job 11 merged amendments and ADR 0002 still said `proposed`. `tools/jev/ratify.py` writes the record of the decision, and the `ratify` job in [`jev-number.yml`](../dot-github/workflows/jev-number.yml) publishes and merges it (amendment `ratification-records`). The same change unwedged numbering: `central-loop-switches` named its requirement by slug after an earlier run had compiled that slug to FR54, and a slug reference resolves only within one run, so its record now names FR54.
+Merging an amendment's pull request ratifies it (constitution § 8.3), and merging the pull request that adds an ADR, or adds a phase section with its own Status line, accepts it ([docs/adr/README.md](adr/README.md#lifecycle)). An amendment's pull request is gated (§ 12.3), so that merge is the maintainer's; an ADR's may be an agent's after a second read (§ 12.8). The compiler above numbers a record but copies its pre-merge `proposed`, so before this job 11 merged amendments and ADR 0002 still said `proposed`. `tools/jev/ratify.py` writes the record of the decision, and the `ratify` job in [`jev-number.yml`](../dot-github/workflows/jev-number.yml) publishes and merges it (amendment `ratification-records`). The same change unwedged numbering: `central-loop-switches` named its requirement by slug after an earlier run had compiled that slug to FR54, and a slug reference resolves only within one run, so its record now names FR54.
 
 **What it records, derived from state.** `python3 -m tools.jev ratify plan` reads one commit (default `HEAD`; the job uses `main`'s tip) and GitHub (GETs only):
 
@@ -101,13 +101,13 @@ A PR trigger counts only when it is merged into the default branch, `merged_by` 
 
 **The other verbs.** `apply [--plan F]` writes exactly the plan into the working tree and refuses (exit 1, nothing written) when any line it would change no longer reads what the plan expects. `check-diff --base REV [--plan F]` passes only when `git diff REV HEAD` is exactly the plan: the same files, among the four record files, each modified in place at mode 100644 and byte-identical to the plan applied to `REV`; a body edit, another file, an added record, a changed non-status cell, a line-ending change or a mode change is named with its path and line (exit 1). With `--plan` it is held to the plan the head was built from and re-reads each trigger: exit 3 when GitHub could not be read. `pr-body [--plan F] [--title]` writes the record PR's body: the statement that each trigger merge is the decision and this PR only records it, a table per kind with every trigger, linked issues and follow-ups, the skips, the guard, and the plan's keys and digest in an HTML comment; it never writes a GitHub closing keyword before a reference (copied titles are defused), so the record PR's merge closes nothing. `select --plan F [--manual]` names the job's record PR (this repository's own `chore/jev-ratify`, opened by the maintainer's token: a fork's branch of that name is never touched) and whether to create, update or hold.
 
-**The guard.** `guard --pr N --sha SHA [--plan F]` is read-only (GETs and local git) and answers with its exit code: **0 go**, **3 not yet**, **4 refuse**, **5 re-cut**, **6 stop**. In order, the first answer that is not go decides: the PR is open (merged or closed: stop) and the job's own (refuse); its base is `main` and it is not a draft; its head is `SHA` (refuse); it carries no `needs-amr`, `agent:hold` or `blocked` (stop); `SHA` is one commit whose only parent is `main`'s live tip (two parents: refuse; another parent: re-cut); every check run (`commits/{SHA}/check-runs`, the latest of each) and commit status on `SHA` completed as success, skipped or neutral, with at least one present (a failure: refuse; running or none yet: not yet); GitHub reports it mergeable (not computed: not yet; behind: re-cut; a conflict: refuse); and the diff is exactly the held plan (`--plan`, else the keys in the PR body re-derived from `main`) while every trigger in it still holds when re-read (a mismatch or a trigger that no longer holds: refuse; a read that failed: not yet; a record whose edits changed: re-cut). A record that became eligible during the wait is a note, recorded by the next run.
+**The guard.** `guard --pr N --sha SHA [--plan F]` is read-only (GETs and local git) and answers with its exit code: **0 go**, **3 not yet**, **4 refuse**, **5 re-cut**, **6 stop**. In order, the first answer that is not go decides: the PR is open (merged or closed: stop) and the job's own (refuse); its base is `main` and it is not a draft; its head is `SHA` (refuse); it carries no `needs-amr`, `agent:hold` or `blocked` (stop); `SHA` is one commit whose only parent is `main`'s live tip (two parents: refuse; another parent: re-cut); every check run (`commits/{SHA}/check-runs`, the latest of each) and commit status on `SHA` completed as success, skipped or neutral, with at least one present (a `cancelled` run that a later run of the same name replaced is superseded and ignored, so a concurrency-cancelled run beside its passing rerun does not refuse; a failure: refuse; running or none yet: not yet); GitHub reports it mergeable (not computed: not yet; behind: re-cut; a conflict: refuse); and the diff is exactly the held plan (`--plan`, else the keys in the PR body re-derived from `main`) while every trigger in it still holds when re-read (a mismatch or a trigger that no longer holds: refuse; a read that failed: not yet; a record whose edits changed: re-cut). A record that became eligible during the wait is a note, recorded by the next run.
 
 **The job.** `ratify` runs after `number` (`needs: number`, under `!cancelled()`, so a wedged compile does not hold the records), on every push to `main`, on `issues: closed` (for completion; `number` is skipped on that event), and on dispatch, where `dry-run` prints the plan and the body only. It checks out `main`'s tip with full history, probes `FLEET_TOKEN` with `resolve-fleet-token` (planning works on the job token; writing needs the PAT, because a branch or PR made with `GITHUB_TOKEN` gets no CI), and with an empty plan stops. Otherwise `select` picks the PR, the job resets `chore/jev-ratify` to `main`, applies the plan, commits as `bamr87-bot`, proves it with `check-diff --plan` before pushing, reuses an existing head only when it is that same tree as one commit on `main`'s tip by the bot, and creates or updates the PR (labels `jev-ratify`, `governance`). It then polls `guard` every 30 seconds for up to 30 minutes and merges on two go verdicts in a row with `gh pr merge <n> --merge --match-head-commit <sha> --delete-branch`: never squash, never `--admin` or `--auto` (`main` has no required checks, so `--auto` would merge before CI). Not yet keeps waiting and then ends with a warning, the PR left open and unlabelled; re-cut plans again from the new tip, at most three times in a run; stop ends quietly. Only refuse fails the run and hands the PR over: `needs-amr`, a comment saying why, and its Fleet project #14 item set to *Needs Amr* when the token has the project scope (§ 12.4); a crash, a timeout or a failed read never parks it, and a PR that is no longer open or not the job's is never labelled. The Python never merges (`common.assert_no_admin` refuses `gh pr merge`); only the YAML step does, under the § 12.3 carve-out.
 
 **Brakes, serialization and tier.** `vars.JEV_RATIFY_ENABLED` set to `false` turns it off; it is on otherwise, and a manual dispatch bypasses it. A hold label on the open record PR stops it. A record PR the maintainer closes unmerged holds that same plan (matched by the digest in its body) until a manual dispatch or a change to the plan; the job never reopens it. Push and dispatch runs share the `jev-number` group; `issues` runs use `jev-number-issues`, so a closed issue never replaces a pending numbering run (GitHub keeps one pending run per group), and every `ratify` job, whatever its trigger, is serialized by the job-level `jev-ratify` group. Under § 13.6 the merge is reversible (a revert PR), internal and costs nothing; the amendment sets it at medium, with the PR, its body and the run log as the audit record, and any change to the guard or the job is gated.
 
-**Not recorded by it.** The constitution's `numbered at merge` notes, slug references left in compiled records, and feature status in `docs/features/features.yml` each need their own rule. `merged_by` reads `bamr87` for the maintainer's own merge and for a `FLEET_TOKEN` merge alike: the gate on amendments and ADRs (§ 12.3, § 12.5) is what makes it mean the maintainer, and until a distinct bot identity exists a forbidden `FLEET_TOKEN` merge of a gated PR would be recorded as the maintainer's.
+**Not recorded by it.** The constitution's `numbered at merge` notes, slug references left in compiled records, and feature status in `docs/features/features.yml` each need their own rule. `merged_by` reads `bamr87` for the maintainer's own merge and for a `FLEET_TOKEN` merge alike: the gate on amendments (§ 12.3, § 12.5) is what makes it mean the maintainer there, an ADR's may be an agent's merge after a second read (§ 12.8), and until a distinct bot identity exists a forbidden `FLEET_TOKEN` merge of a gated PR would be recorded as the maintainer's.
 
 ## Half two — the conflict engine
 
@@ -141,7 +141,9 @@ The blocking rules are evaluated **first and unconditionally**, so a one-line co
 
 **Where it runs (constitution § 10.9).** CI runs the free script tier (`jev.ci_tiers`). A conflict that needs a model is left alone, with no label and no comment, for a local session: `tools/dash conflicts sweep` walks every conflicting pull request up the tiers on this machine's Claude Code login, and `tools/install-conflict-sweep.sh` runs that every few hours. Only a conflict past every tier reaches a person. The local ledger is `.fleet/runs/jev_resolutions.yml`, because the tracked file belongs to CI's publish step.
 
-**A model's resolution is reviewed.** A model chose how two changes fit, which is a non-trivial conflict resolution, so JEV adds `needs-amr` and a comment saying so (§ 12.3). A script resolution adds nothing.
+**The CI deferral memo ([#1131](https://github.com/bamr87/bamr87/issues/1131)).** When tier 0's resolution fails validation on a runner and the pull request is deferred, CI appends one `outcome: deferred` row carrying `head_sha` (the PR's `headRefOid`), `memo_paths` (the conflicted paths) and `memo_key` (a digest of the base-side blob ids of those paths), with the failed validators in `reason`. The next scheduled run reads each path's base-side blob id through the contents API before it clones anything; if the head and the key are unchanged it defers at once, which saves the clone and the ~14-minute validation it would only repeat. A new head commit, or a base change to a file that is actually in conflict, runs tier 0 again. Base commits elsewhere (the daily data and submodule refreshes) keep the memo, so a base change that would have made validation pass waits for the head or a conflicted file to move, or for a local sweep. An identical deferral appends nothing. `Ledger.attempts()` never counts a `deferred` row, so memoised deferrals cannot push a PR to tier 3. Local sessions neither read nor write the memo. Every deferral line, memoised or not, ends with the notes of the tiers this host tried (`… — tier0: validation failed — tools/run-all-tests.sh failed: …`), capped at 400 characters.
+
+**A model's resolution is reviewed.** A model chose how two changes fit, which is a non-trivial conflict resolution, so JEV adds the `second-read` label and a comment saying so (§ 12.7, § 12.8). The second reader takes the label off when the read is recorded on the pull request. A script resolution adds nothing.
 
 **What it will not do.** Never merges a pull request. Never force-pushes or rebases. Never uses `--admin`. Never touches settings, secrets or branch protection. Only same-repo branches (a fork's branch is tier 3 by construction) and only authors in `jev.allowed_authors`. A `jev:needs-human`, `agent:hold` or `human-review` label keeps the pull request. `common.assert_no_admin`, which every `gh` call JEV makes itself goes through (`common.gh`), is an allowlist: only the `gh <noun> <verb>` commands JEV issues pass (label create, pr comment, edit, list or view, issue create, list or view, repo clone, list or view, variable get, and `api`), named by the argv's first two words, so `gh pr merge`, an issue close, a secret or variable write or delete (the `remove` alias included), a `repo sync`, a flag before the verb (`gh pr -R o/r merge`, which gh would still run) and any command nobody listed are refused, as are any `--admin`, a comment's `--edit-last` or `--delete-last`, and every `gh api` call but a GET or an inline GraphQL query (no mutation, no `--input` or `@file` body; a shorthand bundle such as `-iXPUT` is read as gh's parser reads it, and one the guard does not know is refused); what `gh repo clone` hands git after `--` is held to the `git clone` options below. `common.assert_safe_git` is an allowlist too: the subcommand must be one JEV runs (no alias, autocorrected typo, `send-pack` or `http-push`), a global option one it passes (no `--config-env` or `--exec-path`), a `-c` key one it sets (no `alias.*`, `help.autocorrect`, `remote.*` or `push.*`, and no `core.hooksPath`, `core.fsmonitor` or `core.pager`, which the wrapper pins and a later `-c` would undo), and the call's `env` may set only the `GIT_*` names JEV hands git (`GIT_LFS_SKIP_SMUDGE`, `GIT_TERMINAL_PROMPT`, `GIT_CONFIG_NOSYSTEM`, `GIT_OPTIONAL_LOCKS`, the author and committer identity, and `GIT_CONFIG_GLOBAL` or `GIT_CONFIG_SYSTEM` only as `/dev/null`: no `GIT_DIR`, `GIT_COMMON_DIR`, `GIT_TEMPLATE_DIR`, `GIT_SSH_COMMAND` or any other) and may move `HOME` or `XDG_CONFIG_HOME`, where git finds its global config, only when that config is `/dev/null`. The calls that could plant config a later push follows are held to the options JEV uses: `clone` (its `-c` only the pinned hardening settings, no `--mirror`, `--template` or `--upload-pack`), `init` (`-q`, `-b`, `--bare`; no `--template`, whose `config` file is copied into the new repository), `fetch`, `remote` (list and remove only) and a `git config` write (only the keys `workspace.harden` and the commit identity set, the hook and fsmonitor keys pinned to `/dev/null` and `false`; no `include.*`, `url.*` or `--file`). A push is refused for a force, mirror, delete or prune flag in any spelling (bundled short flags, long-option prefixes), an option JEV does not pass, and any refspec but an explicit `<src>:<dst>`, so a push refspec or mirror flag in config never applies (git ignores the first and refuses the second beside a refspec), and `common.git` names the pack program on every push and fetch (`--receive-pack=git-receive-pack`, `--upload-pack=git-upload-pack`), so a `receivepack` or `uploadpack` in config, a program git runs on a push or fetch to a local or ssh remote, never runs either. Both are covered by `tools/test_jev_conflicts.py`. The loop runner's planner and filer are `tools/dash-gen` subprocesses whose own GitHub reads and writes do not pass these guards; what bounds them is the spec-declared argv, its pinned subcommands and the § 13.6 gate on `--apply`.
 
@@ -162,17 +164,17 @@ Every attempt is appended to `_data/jev_resolutions.yml` (`schema: jev-resolutio
 
 A row a model ran in also carries that run's `session`: the CLI's `session_id`, which is the `session.id` the attempt's OpenTelemetry spans carry in Phoenix. `tools/dash observe evaluate` writes the row's outcome onto that session as a `jev_outcome` annotation, so an attempt's trace and what JEV did with it sit together ([OBSERVABILITY.md](OBSERVABILITY.md#evaluators-in-phoenix)). A shadow row keeps its own session and leaves the tier's alone. A tier-0 row, which no model ran in, has none, and an empty field is not written.
 
-A run that attempts nothing writes nothing. `Ledger.save` rewrites the file only when a row was appended since it was loaded, so `generated` is the time of the last recorded attempt, not of the last run. It used to be restamped on every save, and `jev-conflicts.yml` published each new stamp: 15 `chore(jev): record conflict resolutions` commits on `main` in the week to 2026-11-10, every one with `resolutions: []`, because a conflict that needs a model is deferred to a local session and CI records no row for it. Those commits moved `main` under `jev-number.yml`'s own publish (its direct push was rejected as non-fast-forward seconds after one of them, which left the numbering waiting in pull request #802), and when their own direct push lost a race they became timestamp-only pull requests for the maintainer to merge (#794, #795, #803).
+A run that attempts nothing writes nothing. `Ledger.save` rewrites the file only when a row was appended since it was loaded, so `generated` is the time of the last recorded attempt, not of the last run. It used to be restamped on every save, and `jev-conflicts.yml` published each new stamp: 15 `chore(jev): record conflict resolutions` commits on `main` in the week to 2026-11-10, every one with `resolutions: []`, because a conflict that needs a model is deferred to a local session and CI records no row for it. The one exception is the deferral memo above: a row only when tier 0 failed validation, and only once per head and key. Those commits moved `main` under `jev-number.yml`'s own publish (its direct push was rejected as non-fast-forward seconds after one of them, which left the numbering waiting in pull request #802), and when their own direct push lost a race they became timestamp-only pull requests for the maintainer to merge (#794, #795, #803).
 
 **Swapping a model** is one line in `_data/fleet.yml` `jev.tiers.<tier>.model`. Alternatives that fit tier 1's envelope — small conflicts, short context, ≤ 8 turns — include Gemini Flash, the GPT-mini class, DeepSeek, and local inference through Ollama (free, slower, no data leaves the machine, and the only option when a conflict touches something that should not reach a hosted API). Tier 2 wants a frontier model; Sonnet is the default because the fleet already authenticates to it everywhere. Nothing in `tools/jev/` is Anthropic-specific beyond `claude_argv()`.
 
 ### The local tier
 
-`tier1_local` is tier 1's envelope (≤ 3 files, ≤ 40 conflicted lines; 16 turns, since a local turn costs time, not money) on the enrolled node's pinned local model, `qwen3-8b-cc` (constitution § 30.3, ONPREM-COMPUTE.md phase 6). It goes through the same `claude_argv()` — the same prompt, tools, deny list and `--max-budget-usd` — with the CLI pointed at the node's Ollama, in an environment built from scratch: every credential in `headless.SECRET_ENV` and every `ANTHROPIC_*`, `CLAUDE_CODE_*` and `OTEL_*` variable is dropped, and the pinned endpoint and context limits are set (`local_env`). Before it runs, `local_pin_problem` reads Ollama's own API and refuses unless the served manifest digest and weights blob are the ones pinned in `_data/fleet.yml` `ai_models.local`. After it runs, JEV stages each conflicted file the model left free of markers, as it does after every model tier (`stage_resolved`, under "What a model may do").
+`tier1_local` is tier 1's envelope (≤ 3 files, ≤ 40 conflicted lines; 16 turns, since a local turn costs time, not money) on the enrolled node's pinned local model, `qwen3-8b-cc` (constitution § 30.3, ONPREM-COMPUTE.md phase 6). It goes through the same `claude_argv()` — the same prompt, tools, deny list and `--max-budget-usd` — with the CLI pointed at the node's Ollama, in an environment built from scratch: every credential in `headless.SECRET_ENV` and every `ANTHROPIC_*`, `CLAUDE_CODE_*` and `OTEL_*` variable is dropped, and the pinned endpoint and context limits are set (`local_env`), plus one `OTEL_*` variable built there rather than inherited: `OTEL_RESOURCE_ATTRIBUTES` with `fleet.source=jev-conflicts`, `fleet.tier=tier1_local` and `fleet.cost_source=local`, the labels that tell the tier's sessions apart in Prometheus, Elasticsearch and Phoenix ([OBSERVABILITY.md](OBSERVABILITY.md#local-model-callers-observed--jev-kilo-the-genai-conventions)); the exporter endpoint itself comes from `~/.claude/settings.json`, which is why the local tier's spans reached the collector at all. Before it runs, `local_pin_problem` reads Ollama's own API and refuses unless the served manifest digest and weights blob are the ones pinned in `_data/fleet.yml` `ai_models.local`. After it runs, JEV stages each conflicted file the model left free of markers, as it does after every model tier (`stage_resolved`, under "What a model may do").
 
 It runs as a **shadow** (`jev.shadow_tiers: {tier1_local: tier1}`). Before tier 1 takes its turn on a conflict, the local tier resolves the same trial merge and `validate()` grades it exactly as it would grade tier 1. The tree then goes back to the trial merge, untracked files included, and tier 1 runs as if nothing had happened. The shadow is recorded in the ledger with outcome `shadow-pass` or `shadow-fail`, `cost_source: local` and $0. It is never pushed, never counted as an attempt (`Ledger.attempts` counts `resolved` and `failed` only), never summed with API spend (§ 30.4), and never run on a runner, in a dry run or against a mismatched pin; a shadow that attempts nothing writes nothing. It is registered as the agent `jev:tier1_local` (§ 29).
 
-`shadow-pass` means `validate()` passed, not that the resolution is right: in its eval set the local model once resolved a TOML list cleanly, staged it, passed `validate()` and still dropped one side's dependency. A shadow row is therefore read against what tier 1 pushed for the same pull request, never on its own. On 2026-11-29 the pinned model passed 2 of 8 eval cases, then 4 of 8 once JEV staged its marker-free files and its turns went from 8 to 16; the rest were the model's own merges (a dropped side, leftover markers), so it stays a shadow. It earns tier 1's place only with both kinds of evidence: its eval set ([`test/evals/jev-tier1-local/`](../test/evals/jev-tier1-local/cases.yml), eight real three-way conflicts resolved through `resolve_with_model("tier1_local")` and graded by `validate()` and the lines a correct resolution keeps) passing on the pinned model, and at least 14 days of shadow rows landing where tier 1 landed. Promotion moves `tier1_local` from `shadow_tiers` into `auto_tiers` ahead of `tier1`, in a gated pull request (§ 13.3, § 13.4). Kilo Code uses the same pinned model as its worker ([KILO.md](KILO.md)).
+`shadow-pass` means `validate()` passed, not that the resolution is right: in its eval set the local model once resolved a TOML list cleanly, staged it, passed `validate()` and still dropped one side's dependency. A shadow row is therefore read against what tier 1 pushed for the same pull request, never on its own. On 2026-11-29 the pinned model passed 2 of 8 eval cases, then 4 of 8 once JEV staged its marker-free files and its turns went from 8 to 16; the rest were the model's own merges (a dropped side, leftover markers), so it stays a shadow. On 2026-12-08 the first recorded run passed 2 of 8, and a run an hour before it passed 4: the score moves from run to run on the same pin, and one of those runs wrote a YAML file as a single line of literal `\n` that `validate()` accepted ([EVALS.md](EVALS.md#the-first-local-measurement)). It earns tier 1's place only with both kinds of evidence: its eval set ([`test/evals/jev-tier1-local/`](../test/evals/jev-tier1-local/cases.yml), eight real three-way conflicts resolved through `resolve_with_model("tier1_local")` and graded by `validate()` and the lines a correct resolution keeps) passing on the pinned model, and at least 14 days of shadow rows landing where tier 1 landed. Promotion moves `tier1_local` from `shadow_tiers` into `auto_tiers` ahead of `tier1`, in a gated pull request (§ 13.3, § 13.4). Kilo Code uses the same pinned model as its worker ([KILO.md](KILO.md)).
 
 ## Capability two — loop step specs
 
@@ -313,6 +315,129 @@ tools/dash refine library list                        # what earlier refinements
 tools/dash refine reflect --rehearse                  # the incident reflector's evidence, $0 (drop --rehearse: one capped session)
 ```
 
+## Typed decisions
+
+A loop often needs a small answer: yes or no, one of these, how bad on this scale. [`tools/jev/typed/`](../tools/jev/typed/questions.py) asks a decision model and gets back a probability for every allowed answer, whoever makes the model ([ADR 0036](adr/0036-jevv-value-model.md)).
+
+|  |  |
+| --- | --- |
+| **Request** | System One, `POST /v1/systemone`: Ollama, llama.cpp's server and TypeSafe answer the same one |
+| **Setting** | `_data/fleet.yml` `jev.typed`: `mode` (`off` or `shadow`), `model`, `timeout_s` |
+| **API** | `GET /api/jev` says whether a question would be answered now. `POST /api/jev/v1/systemone` asks. Header `X-Jev-Caller` names the caller in the record |
+| **CLI** | `python3 -m tools.jev typed status` · `python3 -m tools.jev typed ask request.json` · `python3 -m tools.jev typed triage` |
+| **Record** | `.fleet/typed/decisions.jsonl` in the main checkout, one line per request: digests, answers, latency and what it was about, no text |
+| **Tests** | `python3 tools/test_jev_typed.py` · `python3 tools/test_jev_triage.py` · `python3 tools/console/test_jev_api.py` · `python3 tools/evals.py run jev-owner-question` |
+
+```bash
+curl -s http://127.0.0.1:4001/api/jev/v1/systemone -H 'Content-Type: application/json' -H 'X-Jev-Caller: scout' -d '{
+  "state": "Two issues propose the same retry helper for the same repo.",
+  "questions": {
+    "duplicate": {"type": "noul", "instructions": "Is the second issue a duplicate of the first?"},
+    "action": {"type": "choice", "instructions": "What should happen to it?", "criteria": {"fold": "Merge it into the first", "keep": "Leave both open"}}
+  }}'
+```
+
+A console with a token set also needs `-H "Authorization: Bearer …"`. A `400` means the request is wrong, `502` that the model answered something nobody offered, and `503` that nothing answers now. In each case the caller keeps its own rule. **An answer is advice:** nothing in the hub acts on one.
+
+**On the x870e node it is on, in shadow,** since 2026-12-24. The pin is `kev-4b` (Kev 4B, Apache 2.0, 4.5 GB on disk, 7.2 GB of the card's 16 while loaded, unloaded when idle), so it fits beside `qwen3-8b-cc`. A hosted runner cannot reach the node and gets no answer. `mode: 'off'` turns it off.
+
+**Changing the provider** takes three steps, and nothing else names a model:
+
+1. Pull the model on the node, a step the maintainer approves (constitution § 10.5, § 30.1).
+2. Pin it: its name in `ai_models.allowed.local`, and an `ai_models.local` entry with its tag, `digest`, `weights`, `endpoint`, limits, `api: systemone` and its eval set.
+3. Set `jev.typed.model` to that name. `typed status` then says `ready: true`. Run the eval set with `--record`.
+
+The merge-intent judge follows its own setting (`observability.traces.evaluators.judge.model`): pointed at a pin with `api: systemone`, it asks its two questions this way, after its eval set passes on that model.
+
+### The owner question, in shadow
+
+`jevv`'s rules sort open issues for free, and their most common miss is an issue they give to an agent when the owner has to act first. So those are the only issues the model is asked about, with one yes/no question ([`tools/jev/triage.py`](../tools/jev/triage.py)): must the repository owner act on this before a coding agent can finish it?
+
+```bash
+python3 -m tools.jev typed triage            # asks about new and edited issues, lists the ones it would send to the owner
+python3 -m tools.jev typed triage --json     # every answer, with its probability
+```
+
+It reads titles and bodies from the local lake (`tools/dash lake sync`), so no issue text leaves the node, and it records an issue's reference with the answer, never its words. The queue, the labels and the pipeline do not read the answer.
+
+**Does it help? Perhaps.** The question, the length read and the bar of 0.30 were chosen on 163 older issues. They were then scored once on 93 newer ones, all labelled by a reader who had not seen an answer:
+
+| On the 93 issues | Right | Owner issues found, of 55 | Sent to the owner without need |
+| --- | --: | --: | --: |
+| Rules alone | 73 | 45 | 10 |
+| Rules, then the model where they say agent | 77 | 52 | 13 |
+
+The model was right 7 times where the rules were wrong and wrong 3 times where they were right. A gap that size comes up by chance about one time in three, so it stays in shadow until new issues settle it. On the first live run it read 152 open issues and would send 36 to the owner first, at 0.20 seconds each (0.28 at the 95th percentile).
+
+**What was tried and left out.** TEV1 4B scored within two of Kev on the older issues. Laya was worse than the rules. `pplx-decider-flash` does not run on this node. Asking Kev or TEV1 which skill an issue needs found 3 of 15 where the rules find 12, so skills stay with the rules. A model shown an issue's labels scores higher only because some labels state the answer, so it never sees them.
+
+## What each loop is worth
+
+[`tools/jev/value/`](../tools/jev/value/evaluate.py) is the hub's side of `jevv` (constitution § 35, [JEVV.md](prd/JEVV.md)). It says what each agent loop achieved over a period and what one accepted result cost. It calls no model, reads no network and changes nothing.
+
+```bash
+python3 -m tools.jev value                      # the last two 14-day periods
+python3 -m tools.jev value --periods 1 --json   # also GET /api/jevv/loops?periods=1
+```
+
+- **Outcomes** come from the local lake through [outcome learning](LEARNING.md), and **spend** from the committed `_data/ai_usage.yml`; earlier periods are earlier versions of that file in git.
+- **Success is a range.** The low end reads every close in a clean-up as a rejection, the high end leaves them out.
+- **Measured** is the share of the cost that was read from runs. The rest is filled in from the median of other runs.
+- **Per accepted** is model cost only. It is also the least one result must be worth for the loop to pay. A person's time and the worth of a result are not recorded, so there is no net gain yet.
+- A workflow that costs over $5 a month and records no outcome is listed with that reason.
+- An old spend record is said to be old. The figures still hold for the period they name.
+
+## Direction for every transaction
+
+[`tools/jev/decide/`](../tools/jev/decide/engine.py) answers two questions about each thing that happens in the fleet: **who should act next**, and **which skill fits**. It uses rules only. It calls no model, and it is advice: nothing re-runs, assigns, labels or blocks because of it.
+
+| What happened | Where the answer appears |
+| --- | --- |
+| A CI run failed on a pull request | The **Next** line of the CI comment (`pr-review.yml`) |
+| A CI run failed anywhere in the lake | `tools/dash workflows health`, and `direction` in the console's workflow health document |
+| An issue is open | `direction` in `_data/issue_pipeline.yml`, the tier briefs, and `python3 -m tools.jev decide queue` |
+| A person sent a prompt | One line to the agent, only when a skill fits |
+| A command or any other tool ran, with its output | The record, summed up by `python3 -m tools.jev decide report` |
+
+The takers, cheapest first: `self` (the session carries on), `wait` (a limit or someone else must clear first), `rerun`, `script` (one known command), `agent` (`fast`, `standard` or `deep`), and `person`.
+
+```bash
+python3 -m tools.jev decide queue --to person       # the open issues only a person can move, and why
+python3 -m tools.jev decide skills "why did the drift gate fail"
+echo '{"kind": "ci", "cause": "auth"}' | python3 -m tools.jev decide ask -
+python3 -m tools.jev decide report                  # what the hooks recorded this month
+python3 -m tools.jev decide replay                  # your past sessions through today's rules; writes nothing
+curl -s http://127.0.0.1:4001/api/jevv/decide -H 'Content-Type: application/json' -d '{"kind": "ci", "cause": "auth"}'
+```
+
+`GET /api/jevv/queue` and `GET /api/jevv/direction` serve the queue and the month's record.
+
+**The hook.** [`.claude/hooks/jevv_direction.py`](../dot-claude/hooks/README.md) runs on every prompt and every tool call in a Claude Code session opened in the hub, subagents included. A tool call is recorded in the background, so no command waits for it. Only a prompt waits, for about 30 ms. The record is `.fleet/direction/<YYYY-MM>.jsonl`, git-ignored and readable by its owner only. It holds classes, sizes, the rule and a digest, never the text. `JEVV_DIRECTION=0` switches it off.
+
+**What it does not see:** a loop's isolated `claude -p` run (§ 13.8 loads no project hooks), a session opened in a submodule or another repository, and a command typed in a terminal outside Claude Code.
+
+### How it was tested
+
+Measured on 2026-12-24. The rules were written against the older half of each set, and the newer half was scored once. A reader who had not seen the rules labelled the CI failures and prompts; the issue labels are the ones the pipeline and the maintainer put on them.
+
+| Decision | On the unseen half | Compared with |
+| --- | --- | --- |
+| **CI failure:** who acts | 30 of 30 acceptable, 21 exactly the label (11 distinct failures) | Always sending an agent: 23 acceptable, 10 exact |
+| **Issue:** person or agent | 73 of 93 right. It finds 45 of the 55 that need a person, and 45 of the 55 it sends to a person belong there | The pipeline's own autonomy rule: 69 of 93, finds 34 of 55, and 34 of 37 belong there |
+| **Prompt:** which skill | It spoke 5 times and was right 4. It missed 19 of the 23 prompts a skill fits | Claude alone loaded a fitting skill for 6 of those 23 |
+
+- **Coverage:** all 27,090 past transactions on the x870e node got a decision, and no record would have carried text.
+- **It rarely speaks:** 25 times in those 27,090 (0.09%), each time to name a skill for a prompt.
+- **Speed:** 0.03 ms per decision. The whole hook takes about 30 ms, almost half of it Python starting, against a budget of 50 ms.
+- **CI:** the rules send 31 of the 60 failed runs to something other than an agent.
+- **Cost:** 2% of tool calls returned over 20,000 characters each, and they hold 21% of all tool output.
+
+**Weak spots.** Skill choice is the weakest part: people rarely use a skill's own words. Matching shared words was tried and dropped, because it was wrong more often than right. Cues from the newer prompts were added after scoring, and they are not measured on fresh ones. The CI set is small, and one repository holds a third of it. On issues it asks for a person more often than the old rule, and 10 of 55 times without need. A decision model could take the prompts and issues the rules miss once one is pinned ([typed decisions](#typed-decisions)).
+
+`python3 tools/evals.py run jevv-direction` holds the CI rules to their score on 40 real failures.
+
+**Names.** `jevv` is the value layer and its direction, and never calls a model. `jev-typed` is the typed library. TypeSafe Jev is an unrelated commercial model.
+
 ## Switching it on
 
 Capability one's two halves ship off.
@@ -333,4 +458,5 @@ Watch `_data/jev_resolutions.yml` and `python3 -m tools.jev conflicts budget` fo
 - [AI-INTEGRATION.md](AI-INTEGRATION.md) — the fleet's Claude auth order, spend guardrails and ledger
 - [DAILY-ANALYSIS.md](DAILY-ANALYSIS.md) — why no workflow ends in a bare push to a protected branch
 - [ISSUE-PIPELINE.md](ISSUE-PIPELINE.md) — the other loop that opens pull requests and never merges them
+- [ADR 0036](adr/0036-jevv-value-model.md) and [JEVV.md](prd/JEVV.md) — typed decisions, and what each loop is worth
 - [EVALS.md](EVALS.md) — the classifier's eval set (`test/evals/jev-classify/`), rerun by the evals check on every change under `tools/jev/`

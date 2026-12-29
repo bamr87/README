@@ -62,5 +62,6 @@ title: Open Source
 - [[brain/concepts/about|About]] (4 shared pages)
 - [[brain/concepts/ethics|Ethics]] (3 shared pages)
 - [[brain/concepts/fintech|Fintech]] (3 shared pages)
+- [[brain/concepts/satire|Satire]] (3 shared pages)
 - [[brain/concepts/architecture|Architecture]] (2 shared pages)
 - [[brain/concepts/collaboration|Collaboration]] (2 shared pages)

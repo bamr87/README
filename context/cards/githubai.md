@@ -6,15 +6,14 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: b6428cee5afdeedc
+enrichment: heuristic
+source_fingerprint: 22729e794000a8f8
 tags:
 ---
 
 # GitHubAI — the Claude Code SDLC framework
 
-> GitHubAI is the Claude Code SDLC framework that provides reusable GitHub Actions for triaging issues, implementing work, reviewing PRs, and cutting releases. It contains an installable Claude Code SDLC loop with reviewable workflows and maintainer-held authorization, alongside an autonomous AI orchestration framework called AI-Seed. Developers should open this project to access its documentation on app mode, migration from GitHubAI v0.x, and the standards governing its operation.
+> Claude Code SDLC framework: reusable GitHub Actions that triage issues, implement work, review PRs and cut releases. GitHubAI's direction is to become the ultimate open home for all things AI-assisted software delivery: data, tools, resources and transparency, with an installable Claude Code SDLC loop, reviewable workflows and maintainer-held authorization for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -32,7 +31,7 @@ tags:
 - has AGENTS.md operating manual
 - keeps a changelog
 - has a security policy
-- ~47,839 words across 56 indexed documents
+- ~48,111 words across 56 indexed documents
 - code samples in: bash, json, yaml, plaintext, text, javascript, mermaid, python
 
 ## Navigation

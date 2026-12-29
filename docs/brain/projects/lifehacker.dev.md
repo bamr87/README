@@ -2,7 +2,7 @@
 category: brain
 generated: true
 kind: project
-pages: 2191
+pages: 2202
 repo: bamr87/lifehacker.dev
 tags:
 - brain/project
@@ -16,7 +16,7 @@ title: Lifehacker
 > [!info] site: `bamr87/lifehacker.dev`
 > Tech knowledge, tools and comedy at lifehacker.dev: a Jekyll site on the zer0-mistakes theme, run by Claude Code.
 
-**2191** pages collected from commit `b8201f814745` (2026-12-13).
+**2202** pages collected from commit `1c714db9dcef` (2026-12-23).
 
 ## Most connected pages
 
@@ -36,6 +36,7 @@ title: Lifehacker
 ## Concepts
 
 - [[brain/concepts/security|Security]] (221)
+- [[brain/concepts/ctf|CTF]] (220)
 - [[brain/concepts/linux|Linux]] (220)
 - [[brain/concepts/discovery|Discovery]] (12)
 - [[brain/concepts/physics|Physics]] (12)
@@ -54,14 +55,13 @@ title: Lifehacker
 - [[brain/concepts/governance|Governance]] (3)
 - [[brain/concepts/jekyll|Jekyll]] (3)
 - [[brain/concepts/navigation|Navigation]] (3)
-- [[brain/concepts/obsidian|Obsidian]] (3)
 
 ## Shares concepts with
 
-- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (32)
-- [[brain/projects/zer0-CMS|Zer0 CMS]] (30)
-- [[brain/projects/it-journey|IT Journey]] (19)
-- [[brain/projects/bash-365.com|BASH Consulting]] (16)
+- [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (34)
+- [[brain/projects/zer0-CMS|Zer0 CMS]] (32)
+- [[brain/projects/it-journey|IT Journey]] (20)
+- [[brain/projects/bash-365.com|BASH Consulting]] (17)
 - [[brain/projects/bamr87.github.io|Personal Site]] (5)
 - [[brain/projects/bashos|BashOS]] (5)
 - [[brain/projects/bamr87|Fleet Hub]] (4)

@@ -15,6 +15,29 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 
 | Date | Project | Commit | Added | Changed | Removed |
 |---|---|---|---:|---:|---:|
+| 2026-12-25 | [[brain/projects/bashos\|BashOS]] | `132cbb75fc3c` | 0 | 1 | 0 |
+| 2026-12-24 | [[brain/projects/bash-365-apex\|Apex redirect]] | `d7ad06eda431` | 0 | 1 | 0 |
+| 2026-12-23 | [[brain/projects/bash-365.com\|BASH Consulting]] | `fdfb65024e8a` | 0 | 23 | 0 |
+| 2026-12-24 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `47ec348b8966` | 2 | 9 | 0 |
+| 2026-12-24 | [[brain/projects/vs-sonic-pi\|VS Sonic Pi]] | `1d02b21f78d7` | 3 | 15 | 0 |
+| 2026-12-18 | [[brain/projects/SCHEMA\|SCHEMA Protocol]] | `be3037ac532d` | 0 | 2 | 0 |
+| 2026-12-24 | [[brain/projects/rewind-arcade\|Rewind Arcade]] | `56df511cab94` | 0 | 4 | 0 |
+| 2026-12-20 | [[brain/projects/ocrmd\|OCRmd]] | `79057ce0221c` | 0 | 1 | 0 |
+| 2026-12-23 | [[brain/projects/lifehacker.dev\|Lifehacker]] | `1c714db9dcef` | 11 | 5 | 0 |
+| 2026-12-22 | [[brain/projects/law-ai\|Law AI]] | `6c62e2fff014` | 0 | 2 | 0 |
+| 2026-12-20 | [[brain/projects/godotgo\|GodotGo]] | `d921624cdbe9` | 4 | 10 | 0 |
+| 2026-12-24 | [[brain/projects/gitorio\|Gitorio]] | `d1a11422ae4d` | 0 | 6 | 0 |
+| 2026-12-24 | [[brain/projects/githubai\|GitHub AI]] | `b27ad3caee8e` | 0 | 6 | 0 |
+| 2026-12-24 | [[brain/projects/fredgar-ai\|Fredgar AI]] | `a82ab6b7b5bd` | 1 | 5 | 0 |
+| 2026-12-15 | [[brain/projects/djangoerp\|Django ERP]] | `a7091603302d` | 6 | 9 | 0 |
+| 2026-12-20 | [[brain/projects/cv-pro\|CV Pro]] | `c8c361660016` | 0 | 12 | 0 |
+| 2026-12-25 | [[brain/projects/bashos\|BashOS]] | `132cbb75fc3c` | 64 | 8 | 0 |
+| 2026-12-19 | [[brain/projects/bamr87.github.io\|Personal Site]] | `ea0dd54017b2` | 0 | 2 | 0 |
+| 2026-12-26 | [[brain/projects/bamr87\|Fleet Hub]] | `6a7269f10411` | 49 | 107 | 0 |
+| 2026-12-25 | [[brain/projects/it-journey\|IT Journey]] | `fbf45ef97f3d` | 26 | 240 | 9 |
+| 2026-12-23 | [[brain/projects/zer0-mistakes\|Zer0 Mistakes]] | `22748cfd24ab` | 4 | 14 | 0 |
+| 2026-12-19 | [[brain/projects/bashcrawl\|Bash Crawl]] | `f212a1e3cce8` | 0 | 1 | 0 |
+| 2026-12-18 | [[brain/projects/scripts\|Scripts]] | `8da4db887553` | 0 | 3 | 0 |
 | 2026-12-14 | [[brain/projects/bash-365.com\|BASH Consulting]] | `2b8a14b0bf6f` | 10 | 8 | 0 |
 | 2026-12-07 | [[brain/projects/zer0-CMS\|Zer0 CMS]] | `af06b2f75c61` | 0 | 4 | 0 |
 | 2026-12-07 | [[brain/projects/rewind-arcade\|Rewind Arcade]] | `99a3dffbd73f` | 0 | 2 | 0 |
@@ -138,7 +161,7 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 | 2026-11-11 | [[brain/projects/bashos\|BashOS]] | `fa83080c237d` | 38 | 0 | 0 |
 | 2026-11-17 | [[brain/projects/bamr87.github.io\|Personal Site]] | `269c46f7dabe` | 94 | 0 | 0 |
 | 2026-11-16 | [[brain/projects/bamr87\|Fleet Hub]] | `0d91376266aa` | 256 | 0 | 0 |
-| 2026-11-10 | [[brain/projects/OverTheWire-website\|OverTheWire]] | `828d6bc8576a` | 0 | 232 | 0 |
+| 2026-11-10 | [[brain/projects/OverTheWire-website\|OverTheWire-website]] | `828d6bc8576a` | 0 | 232 | 0 |
 | 2026-11-16 | [[brain/projects/it-journey\|IT Journey]] | `1576cbbf3f65` | 6 | 548 | 797 |
 | 2026-11-16 | [[brain/projects/zer0-mistakes\|Zer0 Mistakes]] | `61be17017ef7` | 0 | 557 | 208 |
 | 2026-11-15 | [[brain/projects/bashcrawl\|Bash Crawl]] | `c9c2f04a56be` | 0 | 79 | 26 |

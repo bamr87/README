@@ -37,8 +37,9 @@ Build, test and lint:
 make help                 # every root target
 make play                 # arcade dev server
 make arcade-build         # tsc -b + vite build -> arcade/dist/
+make arcade-play          # the arcade rule suite: test:play-all, then every headless bot (play:all)
 make test                 # emulate + catalog suites, then the generated-docs checks
-make check                # arcade build + emulate check + catalog check + the generated-docs checks
+make check                # arcade build + test:play-all + play:all + emulate check + catalog check + the generated-docs checks
 make docs                 # regenerate docs/systems/README.md's table and the docs index
 make -C emulate check     # shellcheck + config validation + tests
 make -C emulate test-linux    # the emulate suite in Debian containers (bash 5.x, no PyYAML)
@@ -47,7 +48,7 @@ make -C catalog check     # catalog tests + byte-compile
 ./bin/ci --act            # the same YAML via nektos/act (Docker)
 ```
 
-The arcade has no unit suite: `npm run build --prefix arcade` is its gate (`strict`, and unused locals or parameters fail the build).
+The arcade's gates are `npm run build --prefix arcade` (`strict`, and unused locals or parameters fail the build) and its rule suite, `npm run play:all --prefix arcade`: every headless bot in `arcade/tools/play-*.mjs`, run in turn, failing when any bot does. `npm run test:play-all --prefix arcade` checks the runner itself against fixture bots. CI (`arcade.yml`) and `make check` run all three.
 
 ## Layout
 
@@ -71,7 +72,8 @@ features/, verify/      the fleet feature index and verification scenarios
 - **Backlog of record:** GitHub Issues with the fleet labels (`.github/sdlc.yml`, `backlog.mode: issues`). Pick up issues labelled `agent:ready`; never touch `agent:hold` or `human-review`.
 - **Definition of Done:** the touched pillars' suites green, the generated docs current (`make docs`), and the fleet default pull-request checklist (this repo has no `.github/pull_request_template.md`, so the owner's default applies).
 - **Decisions:** ADRs in `docs/adr/NNNN-slug.md`, indexed in `docs/adr/README.md`. Add one for anything hard to reverse.
-- **Commits:** Conventional Commits (`feat fix docs style refactor test chore perf ci build`), scoped by pillar where it fits (`feat(arcade): …`). The PR title is the squash subject.
+- **Commits:** Conventional Commits (`feat fix docs style refactor test chore perf ci build`), scoped by pillar where it fits (`feat(arcade): …`). Pull requests land with a merge commit, so every commit on the branch follows this.
+- **Checks:** `.pre-commit-config.yaml` is the one list of lint and format checks, the same in every fleet repo. Set it up once per clone with `pipx install pre-commit && pre-commit install`; the shared CI gate runs the same hooks on the files a pull request changes. Fix what a hook reports: never commit with `--no-verify`, and never edit the file to get past a rule.
 - **Branches:** `feature/`, `fix/`, `docs/`, `refactor/`, `test/` or `chore/` off `main`.
 - **Changelog:** `CHANGELOG.md` is written by release-please (`release.yml`) from the PR titles. Never edit it, or a version number, by hand.
 - **Markdown:** one line per prose paragraph; do not hard-wrap. Tables, lists, headings and code blocks may wrap.

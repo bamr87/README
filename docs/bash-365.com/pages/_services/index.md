@@ -73,7 +73,7 @@ keywords:
 - custom software development
 - managed IT services Denver
 lastmod: 2026-11-04 12:00:00+00:00
-layout: default
+layout: marketing
 permalink: /services/
 preview: /images/previews/services.jpg
 slug: services

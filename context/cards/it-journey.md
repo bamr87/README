@@ -6,9 +6,8 @@ kind: site
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
-source_fingerprint: cbb8dc4c28d33593
+enrichment: heuristic
+source_fingerprint: ca3cfc7c3af9d4f0
 tags:
   - agentic-ai
   - automation
@@ -26,7 +25,7 @@ tags:
 
 # README - it-journey
 
-> The it-journey project is an active educational site built with Jekyll that serves as an open home for IT learning through gamified quests, practical tutorials, and AI-enhanced resources. It contains 561 pages organized into sections like repository tooling, data, and extensive documentation, covering topics from web fundamentals to agentic AI and game development. Developers should open this repository to access its structured learning paths, contribute to its constitution-driven mission, or explore its technical concepts library and development guidelines.
+> Educational IT platform with quests, blog posts, and technical documentation. IT-Journey's direction is to become the ultimate open home for all things IT learning: data, tools, resources and transparency, with gamified quests from zer0 to her0, practical tutorials, and AI-enhanced learning for everyone (constitution §1).
 
 | | |
 |---|---|
@@ -34,7 +33,7 @@ tags:
 | Kind | site |
 | Status | active |
 | Branch | default |
-| Corpus | `docs/it-journey` - 561 docs |
+| Corpus | `docs/it-journey` - 578 docs |
 | External | no |
 
 ## Signals
@@ -44,17 +43,17 @@ tags:
 - has a contribution guide
 - keeps a changelog
 - has a security policy
-- ~1,041,939 words across 561 indexed documents
-- code samples in: bash, plaintext, yaml, text, markdown, mermaid, powershell, python
+- ~1,125,794 words across 578 indexed documents
+- code samples in: bash, plaintext, text, yaml, markdown, mermaid, powershell, python
 
 ## Navigation
 
-561 published pages in 55 sections (max depth 5) — [browse the full map](../../docs/browse/it-journey.md) · [tree as JSON](../nav/it-journey.json)
+578 published pages in 54 sections (max depth 5) — [browse the full map](../../docs/browse/it-journey.md) · [tree as JSON](../nav/it-journey.json)
 
 - **Repository & tooling** (55 pages)
 - **Data** (9 pages)
-- **Documentation** (44 pages)
-- **IT-Journey — Home** (442 pages)
+- **Documentation** (47 pages)
+- **IT-Journey — Home** (456 pages)
 
 ## Key documents
 
@@ -65,7 +64,7 @@ tags:
 - [`CHANGELOG.md`](../../docs/it-journey/CHANGELOG.md)
 - [`SECURITY.md`](../../docs/it-journey/SECURITY.md)
 - [`CODE_OF_CONDUCT.md`](../../docs/it-journey/CODE_OF_CONDUCT.md)
-- [`docs/technical-concepts-library.md`](../../docs/it-journey/docs/technical-concepts-library.md)
+- [`docs/quests/QUEST_OVERHAUL_PLAN.md`](../../docs/it-journey/docs/quests/QUEST_OVERHAUL_PLAN.md)
 
 ## Query this context
 
