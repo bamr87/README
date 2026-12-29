@@ -55,13 +55,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/fredgar-ai/README.md)
-- [`CLAUDE.md`](../../docs/fredgar-ai/CLAUDE.md)
 - [`AGENTS.md`](../../docs/fredgar-ai/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/fredgar-ai/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/fredgar-ai/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/fredgar-ai/SECURITY.md)
-- [`docs/distributed-storage.md`](../../docs/fredgar-ai/docs/distributed-storage.md)
-- [`PRD.md`](../../docs/fredgar-ai/PRD.md)
+- [`docs/reference/api-routes.md`](../../docs/fredgar-ai/docs/reference/api-routes.md)
+- [`docs/constitution.md`](../../docs/fredgar-ai/docs/constitution.md)
+- [`docs/reference/management-commands.md`](../../docs/fredgar-ai/docs/reference/management-commands.md)
+- [`docs/adr/0002-absorb-edgar-pipeline.md`](../../docs/fredgar-ai/docs/adr/0002-absorb-edgar-pipeline.md)
+- [`docs/releasing.md`](../../docs/fredgar-ai/docs/releasing.md)
 
 ## Query this context
 

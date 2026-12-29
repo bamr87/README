@@ -5,8 +5,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 79
-projects: 5
+pages: 80
+projects: 6
 tags:
 - brain/concept
 title: Automation
@@ -74,6 +74,10 @@ title: Automation
 - [[bash-365.com/pages/_toolkit/adopting-ai|Adopting AI in your business without losing control]]
 - [[bash-365.com/pages/_toolkit/preview-image-pipeline|The preview image pipeline]]
 
+### [[brain/projects/README-repo|README Engine]] (1)
+
+- [[README/scripts/README|Documentation Processing Scripts]]
+
 ### [[brain/projects/gitorio|Gitorio]] (1)
 
 - [[gitorio/packages/git-with-the-program/posts/2026-10-03-self-maintaining-repo|The Self-Maintaining Repo: Letting AI Write the Words, Never the Rules]]
@@ -82,9 +86,9 @@ title: Automation
 
 - [[brain/concepts/ci-cd|CI CD]] (23 shared pages)
 - [[brain/concepts/github-actions|Github Actions]] (15 shared pages)
+- [[brain/concepts/bash|Bash]] (9 shared pages)
 - [[brain/concepts/jekyll|Jekyll]] (9 shared pages)
-- [[brain/concepts/bash|Bash]] (8 shared pages)
-- [[brain/concepts/ai|AI]] (7 shared pages)
+- [[brain/concepts/ai|AI]] (8 shared pages)
 - [[brain/concepts/claude-code|Claude Code]] (5 shared pages)
 - [[brain/concepts/devops|Devops]] (5 shared pages)
 - [[brain/concepts/copilot|Copilot]] (4 shared pages)

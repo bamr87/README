@@ -76,6 +76,76 @@
    "toNode": "p-zer0-mistakes"
   },
   {
+   "fromNode": "c-ai",
+   "id": "e-ai-readme",
+   "toNode": "p-readme"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-bashos",
+   "toNode": "p-bashos"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-lifehacker-dev",
+   "toNode": "p-lifehacker-dev"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-ai",
+   "id": "e-ai-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-readme",
+   "toNode": "p-readme"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-bamr87-github-io",
+   "toNode": "p-bamr87-github-io"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-fredgar-ai",
+   "toNode": "p-fredgar-ai"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-it-journey",
+   "toNode": "p-it-journey"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-zer0-cms",
+   "toNode": "p-zer0-cms"
+  },
+  {
+   "fromNode": "c-python",
+   "id": "e-python-zer0-mistakes",
+   "toNode": "p-zer0-mistakes"
+  },
+  {
    "fromNode": "c-governance",
    "id": "e-governance-bamr87",
    "toNode": "p-bamr87"
@@ -146,63 +216,63 @@
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-ai",
-   "id": "e-ai-bash-365-com",
+   "fromNode": "c-automation",
+   "id": "e-automation-readme",
+   "toNode": "p-readme"
+  },
+  {
+   "fromNode": "c-automation",
+   "id": "e-automation-bash-365-com",
    "toNode": "p-bash-365-com"
   },
   {
-   "fromNode": "c-ai",
-   "id": "e-ai-bashos",
-   "toNode": "p-bashos"
+   "fromNode": "c-automation",
+   "id": "e-automation-gitorio",
+   "toNode": "p-gitorio"
   },
   {
-   "fromNode": "c-ai",
-   "id": "e-ai-it-journey",
+   "fromNode": "c-automation",
+   "id": "e-automation-it-journey",
    "toNode": "p-it-journey"
   },
   {
-   "fromNode": "c-ai",
-   "id": "e-ai-lifehacker-dev",
-   "toNode": "p-lifehacker-dev"
-  },
-  {
-   "fromNode": "c-ai",
-   "id": "e-ai-zer0-cms",
+   "fromNode": "c-automation",
+   "id": "e-automation-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
-   "fromNode": "c-ai",
-   "id": "e-ai-zer0-mistakes",
+   "fromNode": "c-automation",
+   "id": "e-automation-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
-   "fromNode": "c-python",
-   "id": "e-python-bamr87-github-io",
+   "fromNode": "c-bash",
+   "id": "e-bash-readme",
+   "toNode": "p-readme"
+  },
+  {
+   "fromNode": "c-bash",
+   "id": "e-bash-bamr87-github-io",
    "toNode": "p-bamr87-github-io"
   },
   {
-   "fromNode": "c-python",
-   "id": "e-python-bash-365-com",
+   "fromNode": "c-bash",
+   "id": "e-bash-bash-365-com",
    "toNode": "p-bash-365-com"
   },
   {
-   "fromNode": "c-python",
-   "id": "e-python-fredgar-ai",
-   "toNode": "p-fredgar-ai"
-  },
-  {
-   "fromNode": "c-python",
-   "id": "e-python-it-journey",
+   "fromNode": "c-bash",
+   "id": "e-bash-it-journey",
    "toNode": "p-it-journey"
   },
   {
-   "fromNode": "c-python",
-   "id": "e-python-zer0-cms",
+   "fromNode": "c-bash",
+   "id": "e-bash-zer0-cms",
    "toNode": "p-zer0-cms"
   },
   {
-   "fromNode": "c-python",
-   "id": "e-python-zer0-mistakes",
+   "fromNode": "c-bash",
+   "id": "e-bash-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -263,56 +333,6 @@
   {
    "fromNode": "c-architecture",
    "id": "e-architecture-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-bash-365-com",
-   "toNode": "p-bash-365-com"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-gitorio",
-   "toNode": "p-gitorio"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-automation",
-   "id": "e-automation-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-bash",
-   "id": "e-bash-bamr87-github-io",
-   "toNode": "p-bamr87-github-io"
-  },
-  {
-   "fromNode": "c-bash",
-   "id": "e-bash-bash-365-com",
-   "toNode": "p-bash-365-com"
-  },
-  {
-   "fromNode": "c-bash",
-   "id": "e-bash-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-bash",
-   "id": "e-bash-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-bash",
-   "id": "e-bash-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
   },
   {
@@ -389,6 +409,31 @@
    "fromNode": "c-privacy",
    "id": "e-privacy-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
+  },
+  {
+   "fromNode": "c-mcp",
+   "id": "e-mcp-readme",
+   "toNode": "p-readme"
+  },
+  {
+   "fromNode": "c-mcp",
+   "id": "e-mcp-bash-365-com",
+   "toNode": "p-bash-365-com"
+  },
+  {
+   "fromNode": "c-mcp",
+   "id": "e-mcp-bashos",
+   "toNode": "p-bashos"
+  },
+  {
+   "fromNode": "c-mcp",
+   "id": "e-mcp-fredgar-ai",
+   "toNode": "p-fredgar-ai"
+  },
+  {
+   "fromNode": "c-mcp",
+   "id": "e-mcp-it-journey",
+   "toNode": "p-it-journey"
   },
   {
    "fromNode": "c-observability",
@@ -609,26 +654,6 @@
    "fromNode": "c-setup",
    "id": "e-setup-zer0-mistakes",
    "toNode": "p-zer0-mistakes"
-  },
-  {
-   "fromNode": "c-seo",
-   "id": "e-seo-bash-365-com",
-   "toNode": "p-bash-365-com"
-  },
-  {
-   "fromNode": "c-seo",
-   "id": "e-seo-it-journey",
-   "toNode": "p-it-journey"
-  },
-  {
-   "fromNode": "c-seo",
-   "id": "e-seo-zer0-cms",
-   "toNode": "p-zer0-cms"
-  },
-  {
-   "fromNode": "c-seo",
-   "id": "e-seo-zer0-mistakes",
-   "toNode": "p-zer0-mistakes"
   }
  ],
  "nodes": [
@@ -649,8 +674,8 @@
    "id": "p-zer0-mistakes",
    "type": "file",
    "width": 260,
-   "x": 1323,
-   "y": 239
+   "x": 1326,
+   "y": 228
   },
   {
    "color": "5",
@@ -659,8 +684,8 @@
    "id": "p-bashcrawl",
    "type": "file",
    "width": 260,
-   "x": 1184,
-   "y": 495
+   "x": 1198,
+   "y": 476
   },
   {
    "color": "5",
@@ -669,8 +694,8 @@
    "id": "p-scripts",
    "type": "file",
    "width": 260,
-   "x": 963,
-   "y": 718
+   "x": 993,
+   "y": 694
   },
   {
    "color": "5",
@@ -679,8 +704,8 @@
    "id": "p-bamr87",
    "type": "file",
    "width": 260,
-   "x": 674,
-   "y": 894
+   "x": 722,
+   "y": 870
   },
   {
    "color": "5",
@@ -689,8 +714,8 @@
    "id": "p-bamr87-github-io",
    "type": "file",
    "width": 260,
-   "x": 334,
-   "y": 1011
+   "x": 402,
+   "y": 994
   },
   {
    "color": "5",
@@ -699,8 +724,8 @@
    "id": "p-bashos",
    "type": "file",
    "width": 260,
-   "x": -36,
-   "y": 1063
+   "x": 51,
+   "y": 1057
   },
   {
    "color": "5",
@@ -709,8 +734,8 @@
    "id": "p-cv-pro",
    "type": "file",
    "width": 260,
-   "x": -411,
-   "y": 1046
+   "x": -311,
+   "y": 1057
   },
   {
    "color": "5",
@@ -719,8 +744,8 @@
    "id": "p-djangoerp",
    "type": "file",
    "width": 260,
-   "x": -769,
-   "y": 960
+   "x": -662,
+   "y": 994
   },
   {
    "color": "5",
@@ -729,8 +754,8 @@
    "id": "p-fredgar-ai",
    "type": "file",
    "width": 260,
-   "x": -1086,
-   "y": 813
+   "x": -982,
+   "y": 870
   },
   {
    "color": "5",
@@ -739,8 +764,8 @@
    "id": "p-githubai",
    "type": "file",
    "width": 260,
-   "x": -1344,
-   "y": 612
+   "x": -1253,
+   "y": 694
   },
   {
    "color": "5",
@@ -749,8 +774,8 @@
    "id": "p-gitorio",
    "type": "file",
    "width": 260,
-   "x": -1525,
-   "y": 370
+   "x": -1458,
+   "y": 476
   },
   {
    "color": "5",
@@ -759,8 +784,8 @@
    "id": "p-godotgo",
    "type": "file",
    "width": 260,
-   "x": -1618,
-   "y": 103
+   "x": -1586,
+   "y": 228
   },
   {
    "color": "5",
@@ -769,8 +794,8 @@
    "id": "p-law-ai",
    "type": "file",
    "width": 260,
-   "x": -1618,
-   "y": -173
+   "x": -1630,
+   "y": -35
   },
   {
    "color": "5",
@@ -779,8 +804,8 @@
    "id": "p-lifehacker-dev",
    "type": "file",
    "width": 260,
-   "x": -1525,
-   "y": -440
+   "x": -1586,
+   "y": -298
   },
   {
    "color": "5",
@@ -789,8 +814,8 @@
    "id": "p-ocrmd",
    "type": "file",
    "width": 260,
-   "x": -1344,
-   "y": -682
+   "x": -1458,
+   "y": -546
   },
   {
    "color": "5",
@@ -799,8 +824,8 @@
    "id": "p-outbox",
    "type": "file",
    "width": 260,
-   "x": -1086,
-   "y": -883
+   "x": -1253,
+   "y": -764
   },
   {
    "color": "5",
@@ -809,8 +834,8 @@
    "id": "p-rewind-arcade",
    "type": "file",
    "width": 260,
-   "x": -769,
-   "y": -1030
+   "x": -982,
+   "y": -940
   },
   {
    "color": "5",
@@ -819,8 +844,8 @@
    "id": "p-schema",
    "type": "file",
    "width": 260,
-   "x": -411,
-   "y": -1116
+   "x": -662,
+   "y": -1064
   },
   {
    "color": "5",
@@ -829,8 +854,8 @@
    "id": "p-vs-sonic-pi",
    "type": "file",
    "width": 260,
-   "x": -36,
-   "y": -1133
+   "x": -311,
+   "y": -1127
   },
   {
    "color": "5",
@@ -839,8 +864,8 @@
    "id": "p-zer0-cms",
    "type": "file",
    "width": 260,
-   "x": 334,
-   "y": -1081
+   "x": 51,
+   "y": -1127
   },
   {
    "color": "5",
@@ -849,8 +874,18 @@
    "id": "p-zpl-viewer",
    "type": "file",
    "width": 260,
-   "x": 674,
-   "y": -964
+   "x": 402,
+   "y": -1064
+  },
+  {
+   "color": "5",
+   "file": "brain/projects/README-repo.md",
+   "height": 70,
+   "id": "p-readme",
+   "type": "file",
+   "width": 260,
+   "x": 722,
+   "y": -940
   },
   {
    "color": "5",
@@ -859,8 +894,8 @@
    "id": "p-bash-365-com",
    "type": "file",
    "width": 260,
-   "x": 963,
-   "y": -788
+   "x": 993,
+   "y": -764
   },
   {
    "color": "5",
@@ -869,8 +904,8 @@
    "id": "p-bash-365-apex",
    "type": "file",
    "width": 260,
-   "x": 1184,
-   "y": -565
+   "x": 1198,
+   "y": -546
   },
   {
    "color": "5",
@@ -879,8 +914,8 @@
    "id": "p-csv-vscoode",
    "type": "file",
    "width": 260,
-   "x": 1323,
-   "y": -309
+   "x": 1326,
+   "y": -298
   },
   {
    "color": "4",
@@ -904,33 +939,13 @@
   },
   {
    "color": "4",
-   "file": "brain/concepts/governance.md",
-   "height": 60,
-   "id": "c-governance",
-   "type": "file",
-   "width": 220,
-   "x": 548,
-   "y": 255
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/open-source.md",
-   "height": 60,
-   "id": "c-open-source",
-   "type": "file",
-   "width": 220,
-   "x": 187,
-   "y": 193
-  },
-  {
-   "color": "4",
    "file": "brain/concepts/ai.md",
    "height": 60,
    "id": "c-ai",
    "type": "file",
    "width": 220,
-   "x": 270,
-   "y": 464
+   "x": 548,
+   "y": 255
   },
   {
    "color": "4",
@@ -939,27 +954,27 @@
    "id": "c-python",
    "type": "file",
    "width": 220,
+   "x": 187,
+   "y": 193
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/governance.md",
+   "height": 60,
+   "id": "c-governance",
+   "type": "file",
+   "width": 220,
+   "x": 270,
+   "y": 464
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/open-source.md",
+   "height": 60,
+   "id": "c-open-source",
+   "type": "file",
+   "width": 220,
    "x": -1,
-   "y": 274
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/github-actions.md",
-   "height": 60,
-   "id": "c-github-actions",
-   "type": "file",
-   "width": 220,
-   "x": -110,
-   "y": 540
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/architecture.md",
-   "height": 60,
-   "id": "c-architecture",
-   "type": "file",
-   "width": 220,
-   "x": -219,
    "y": 274
   },
   {
@@ -969,14 +984,34 @@
    "id": "c-automation",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": 464
+   "x": -110,
+   "y": 540
   },
   {
    "color": "4",
    "file": "brain/concepts/bash.md",
    "height": 60,
    "id": "c-bash",
+   "type": "file",
+   "width": 220,
+   "x": -219,
+   "y": 274
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/github-actions.md",
+   "height": 60,
+   "id": "c-github-actions",
+   "type": "file",
+   "width": 220,
+   "x": -490,
+   "y": 464
+  },
+  {
+   "color": "4",
+   "file": "brain/concepts/architecture.md",
+   "height": 60,
+   "id": "c-architecture",
    "type": "file",
    "width": 220,
    "x": -407,
@@ -1014,13 +1049,23 @@
   },
   {
    "color": "4",
+   "file": "brain/concepts/mcp.md",
+   "height": 60,
+   "id": "c-mcp",
+   "type": "file",
+   "width": 220,
+   "x": -516,
+   "y": -112
+  },
+  {
+   "color": "4",
    "file": "brain/concepts/observability.md",
    "height": 60,
    "id": "c-observability",
    "type": "file",
    "width": 220,
-   "x": -516,
-   "y": -112
+   "x": -768,
+   "y": -315
   },
   {
    "color": "4",
@@ -1029,8 +1074,8 @@
    "id": "c-infrastructure",
    "type": "file",
    "width": 220,
-   "x": -768,
-   "y": -315
+   "x": -407,
+   "y": -253
   },
   {
    "color": "4",
@@ -1039,8 +1084,8 @@
    "id": "c-agents",
    "type": "file",
    "width": 220,
-   "x": -407,
-   "y": -253
+   "x": -490,
+   "y": -524
   },
   {
    "color": "4",
@@ -1049,8 +1094,8 @@
    "id": "c-validation",
    "type": "file",
    "width": 220,
-   "x": -490,
-   "y": -524
+   "x": -219,
+   "y": -334
   },
   {
    "color": "4",
@@ -1059,8 +1104,8 @@
    "id": "c-linux",
    "type": "file",
    "width": 220,
-   "x": -219,
-   "y": -334
+   "x": -110,
+   "y": -600
   },
   {
    "color": "4",
@@ -1069,8 +1114,8 @@
    "id": "c-navigation",
    "type": "file",
    "width": 220,
-   "x": -110,
-   "y": -600
+   "x": -1,
+   "y": -334
   },
   {
    "color": "4",
@@ -1079,8 +1124,8 @@
    "id": "c-ci-cd",
    "type": "file",
    "width": 220,
-   "x": -1,
-   "y": -334
+   "x": 270,
+   "y": -524
   },
   {
    "color": "4",
@@ -1089,8 +1134,8 @@
    "id": "c-github-pages",
    "type": "file",
    "width": 220,
-   "x": 270,
-   "y": -524
+   "x": 187,
+   "y": -253
   },
   {
    "color": "4",
@@ -1099,24 +1144,14 @@
    "id": "c-bootstrap",
    "type": "file",
    "width": 220,
-   "x": 187,
-   "y": -253
+   "x": 548,
+   "y": -315
   },
   {
    "color": "4",
    "file": "brain/concepts/setup.md",
    "height": 60,
    "id": "c-setup",
-   "type": "file",
-   "width": 220,
-   "x": 548,
-   "y": -315
-  },
-  {
-   "color": "4",
-   "file": "brain/concepts/seo.md",
-   "height": 60,
-   "id": "c-seo",
    "type": "file",
    "width": 220,
    "x": 296,

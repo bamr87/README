@@ -26,17 +26,17 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
+    "CLAUDE.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "CODE_OF_CONDUCT.md",
-    "docs/architecture/ui-components.md"
+    "docs/architecture/prd-requirements.md",
+    "docs/development/troubleshooting.md",
+    "docs/ui/components.md",
+    "docs/ui/design-system.md"
   ],
   "navigation": {
     "browse": "docs/browse/zer0-mistakes.md",
-    "fingerprint": "d7cb7bd0bc464705",
+    "fingerprint": "f998b55a3cca179b",
     "index": "zer0-mistakes/README.md",
     "max_depth": 6,
     "pages": 563,

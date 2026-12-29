@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
     "docs/ARCHITECTURE.md",
     "docs/reference/cli.md",
-    "docs/scanning.md"
+    "docs/scanning.md",
+    "docs/reference/settings.md",
+    "docs/corpus.md",
+    "docs/mobile.md"
   ],
   "navigation": {
     "browse": "docs/browse/ocrmd.md",

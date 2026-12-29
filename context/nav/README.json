@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "engine_version": "1.0.0",
+  "project": "README",
+  "title": "README Engine",
+  "corpus": "docs/README",
+  "counts": {
+    "pages": 30,
+    "sections": 5,
+    "max_depth": 2,
+    "skipped": 0
+  },
+  "skipped": [],
+  "fingerprint": "cfb879891ccacefd",
+  "tree": {
+    "type": "section",
+    "title": "README Engine",
+    "index": "README/README.md",
+    "pages": 30,
+    "children": [
+      {
+        "type": "page",
+        "title": "README \u2014 the bamr87 context engine",
+        "path": "README/README.md",
+        "rel": "README.md",
+        "is_index": true
+      },
+      {
+        "type": "page",
+        "title": "Changelog",
+        "path": "README/CHANGELOG.md",
+        "rel": "CHANGELOG.md"
+      },
+      {
+        "type": "page",
+        "title": "Code of Conduct",
+        "path": "README/CODE_OF_CONDUCT.md",
+        "rel": "CODE_OF_CONDUCT.md"
+      },
+      {
+        "type": "page",
+        "title": "Contributing",
+        "path": "README/CONTRIBUTING.md",
+        "rel": "CONTRIBUTING.md"
+      },
+      {
+        "type": "page",
+        "title": "Data",
+        "path": "README/_data/SCHEMA.md",
+        "rel": "_data/SCHEMA.md",
+        "folder": "_data"
+      },
+      {
+        "type": "page",
+        "title": "Dot Claude",
+        "path": "README/dot-claude/skills/second-brain/SKILL.md",
+        "rel": "dot-claude/skills/second-brain/SKILL.md",
+        "folder": "dot-claude"
+      },
+      {
+        "type": "page",
+        "title": "INFRA \u2014 where README runs",
+        "path": "README/INFRA.md",
+        "rel": "INFRA.md"
+      },
+      {
+        "type": "page",
+        "title": "MkDocs Documentation Site",
+        "path": "README/MKDOCS.md",
+        "rel": "MKDOCS.md"
+      },
+      {
+        "type": "page",
+        "title": "OPERATIONS \u2014 running README",
+        "path": "README/OPERATIONS.md",
+        "rel": "OPERATIONS.md"
+      },
+      {
+        "type": "page",
+        "title": "PLAN \u2014 README platform v3",
+        "path": "README/PLAN.md",
+        "rel": "PLAN.md"
+      },
+      {
+        "type": "page",
+        "title": "PRD \u2014 README context engine (v2)",
+        "path": "README/PRD.md",
+        "rel": "PRD.md"
+      },
+      {
+        "type": "page",
+        "title": "README (AGENTS)",
+        "path": "README/AGENTS.md",
+        "rel": "AGENTS.md"
+      },
+      {
+        "type": "page",
+        "title": "README (CLAUDE)",
+        "path": "README/CLAUDE.md",
+        "rel": "CLAUDE.md"
+      },
+      {
+        "type": "page",
+        "title": "README tools",
+        "path": "README/tools/README.md",
+        "rel": "tools/README.md",
+        "folder": "tools"
+      },
+      {
+        "type": "page",
+        "title": "SCHEMA \u2014 overrides",
+        "path": "README/overrides/SCHEMA.md",
+        "rel": "overrides/SCHEMA.md",
+        "folder": "overrides"
+      },
+      {
+        "type": "page",
+        "title": "SCHEMA \u2014 README context engine",
+        "path": "README/SCHEMA.md",
+        "rel": "SCHEMA.md"
+      },
+      {
+        "type": "page",
+        "title": "Security Policy",
+        "path": "README/SECURITY.md",
+        "rel": "SECURITY.md"
+      },
+      {
+        "type": "page",
+        "title": "Testing Framework for Documentation Aggregator",
+        "path": "README/tests/README.md",
+        "rel": "tests/README.md",
+        "folder": "tests"
+      },
+      {
+        "type": "page",
+        "title": "Vendored graph engine",
+        "path": "README/brain_site/VENDOR.md",
+        "rel": "brain_site/VENDOR.md",
+        "folder": "brain_site"
+      },
+      {
+        "type": "page",
+        "title": "Wiki.js Quick Reference",
+        "path": "README/WIKIJS-QUICKSTART.md",
+        "rel": "WIKIJS-QUICKSTART.md"
+      },
+      {
+        "type": "section",
+        "title": "Context eval",
+        "rel": "evals",
+        "index": "README/evals/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Context eval",
+            "path": "README/evals/README.md",
+            "rel": "evals/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 evals",
+            "path": "README/evals/SCHEMA.md",
+            "rel": "evals/SCHEMA.md"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Context-engine hooks",
+        "rel": "hooks.d",
+        "index": "README/hooks.d/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Context-engine hooks",
+            "path": "README/hooks.d/README.md",
+            "rel": "hooks.d/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 hooks.d",
+            "path": "README/hooks.d/SCHEMA.md",
+            "rel": "hooks.d/SCHEMA.md"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Documentation Processing Scripts",
+        "rel": "scripts",
+        "index": "README/scripts/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Documentation Processing Scripts",
+            "path": "README/scripts/README.md",
+            "rel": "scripts/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 scripts",
+            "path": "README/scripts/SCHEMA.md",
+            "rel": "scripts/SCHEMA.md"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "MCP server \u2014 query the context engine",
+        "rel": "mcp",
+        "index": "README/mcp/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "MCP server \u2014 query the context engine",
+            "path": "README/mcp/README.md",
+            "rel": "mcp/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 mcp",
+            "path": "README/mcp/SCHEMA.md",
+            "rel": "mcp/SCHEMA.md"
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "title": "Notes",
+        "rel": "notes",
+        "index": "README/notes/README.md",
+        "pages": 2,
+        "children": [
+          {
+            "type": "page",
+            "title": "Notes",
+            "path": "README/notes/README.md",
+            "rel": "notes/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "SCHEMA \u2014 notes",
+            "path": "README/notes/SCHEMA.md",
+            "rel": "notes/SCHEMA.md"
+          }
+        ]
+      }
+    ]
+  }
+}

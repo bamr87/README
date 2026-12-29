@@ -45,13 +45,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/bash-365-apex/README.md)
-- [`CLAUDE.md`](../../docs/bash-365-apex/CLAUDE.md)
 - [`AGENTS.md`](../../docs/bash-365-apex/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/bash-365-apex/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/bash-365-apex/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/bash-365-apex/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/bash-365-apex/CODE_OF_CONDUCT.md)
 - [`docs/constitution.md`](../../docs/bash-365-apex/docs/constitution.md)
+- [`PRD.md`](../../docs/bash-365-apex/PRD.md)
+- [`docs/adr/0001-record-architecture-decisions.md`](../../docs/bash-365-apex/docs/adr/0001-record-architecture-decisions.md)
+- [`docs/amendments/0001-ratify-constitution.md`](../../docs/bash-365-apex/docs/amendments/0001-ratify-constitution.md)
+- [`docs/adr/README.md`](../../docs/bash-365-apex/docs/adr/README.md)
 
 ## Query this context
 

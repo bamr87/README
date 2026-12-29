@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 30
-projects: 6
+pages: 31
+projects: 7
 tags:
 - brain/concept
 title: Python
@@ -61,6 +61,10 @@ title: Python
 - [[fredgar-ai/docs/notes/2026-09-10-calibrate-dont-guess|Calibrate, Don't Guess: Running an Enrichment Framework at Full Scale]]
 - [[fredgar-ai/docs/notes/2026-09-10-enrichment-framework-providers-propose|Providers Propose, Resolution Disposes: Building an Enrichment Framework]]
 
+### [[brain/projects/README-repo|README Engine]] (1)
+
+- [[README/scripts/README|Documentation Processing Scripts]]
+
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (1)
 
 - [[zer0-CMS/sites/zer0-pages/pages/_docs/features/jupyter-notebooks|Jupyter Notebook Integration]]
@@ -69,8 +73,9 @@ title: Python
 
 - [[brain/concepts/jupyter|Jupyter]] (8 shared pages)
 - [[brain/concepts/data-science|Data Science]] (3 shared pages)
+- [[brain/concepts/ai|AI]] (2 shared pages)
+- [[brain/concepts/automation|Automation]] (2 shared pages)
 - [[brain/concepts/docker|Docker]] (2 shared pages)
 - [[brain/concepts/html|Html]] (2 shared pages)
 - [[brain/concepts/markdown|Markdown]] (2 shared pages)
 - [[brain/concepts/metrics|Metrics]] (2 shared pages)
-- [[brain/concepts/testing|Testing]] (2 shared pages)

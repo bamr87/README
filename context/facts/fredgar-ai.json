@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "docs/distributed-storage.md",
-    "PRD.md"
+    "docs/reference/api-routes.md",
+    "docs/constitution.md",
+    "docs/reference/management-commands.md",
+    "docs/adr/0002-absorb-edgar-pipeline.md",
+    "docs/releasing.md"
   ],
   "navigation": {
     "browse": "docs/browse/fredgar-ai.md",

@@ -47,13 +47,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/rewind-arcade/README.md)
-- [`CLAUDE.md`](../../docs/rewind-arcade/CLAUDE.md)
 - [`AGENTS.md`](../../docs/rewind-arcade/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/rewind-arcade/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/rewind-arcade/SECURITY.md)
-- [`arcade/README.md`](../../docs/rewind-arcade/arcade/README.md)
-- [`emulate/docs/ml-integration-plan.md`](../../docs/rewind-arcade/emulate/docs/ml-integration-plan.md)
-- [`arcade/AGENTS.md`](../../docs/rewind-arcade/arcade/AGENTS.md)
+- [`emulate/docs/commands.md`](../../docs/rewind-arcade/emulate/docs/commands.md)
+- [`catalog/docs/data-dictionary.md`](../../docs/rewind-arcade/catalog/docs/data-dictionary.md)
+- [`emulate/docs/debian.md`](../../docs/rewind-arcade/emulate/docs/debian.md)
+- [`emulate/docs/steamos.md`](../../docs/rewind-arcade/emulate/docs/steamos.md)
+- [`docs/constitution.md`](../../docs/rewind-arcade/docs/constitution.md)
+- [`docs/systems/README.md`](../../docs/rewind-arcade/docs/systems/README.md)
 
 ## Query this context
 

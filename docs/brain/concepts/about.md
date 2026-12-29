@@ -22,8 +22,8 @@ title: About
 
 ### [[brain/projects/it-journey|IT Journey]] (3)
 
-- [[it-journey/pages/_about/purpose|Purpose — Free, Open IT Education for Everyone]]
 - [[it-journey/pages/_about/about|About IT-Journey — From zer0 to her0]]
+- [[it-journey/pages/_about/purpose|Purpose — Free, Open IT Education for Everyone]]
 - [[it-journey/pages/_about/profile/bamr87|bamr87]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)

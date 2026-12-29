@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
     "CONTRIBUTING.md",
-    "CHANGELOG.md",
-    "SECURITY.md",
-    "CODE_OF_CONDUCT.md",
-    "docs/reference/api-routes.md"
+    "docs/reference/api-routes.md",
+    "docs/ARCHITECTURE.md",
+    "docs/plan/production-grade.md",
+    "simulation/README.md",
+    "docs/constitution.md"
   ],
   "navigation": {
     "browse": "docs/browse/djangoerp.md",

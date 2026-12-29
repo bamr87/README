@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**124** unresolved link targets, **2968** orphan pages, **488** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**124** unresolved link targets, **2350** orphan pages, **489** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -82,10 +82,10 @@ title: Vault health
 
 | Project | Orphan pages |
 |---|---:|
-| lifehacker.dev | 1043 |
 | bashos | 635 |
+| lifehacker.dev | 421 |
 | zer0-CMS | 385 |
-| zer0-mistakes | 242 |
+| zer0-mistakes | 233 |
 | law-ai | 98 |
 | bamr87 | 90 |
 | vs-sonic-pi | 89 |
@@ -95,6 +95,7 @@ title: Vault health
 | bash-365.com | 45 |
 | bashcrawl | 39 |
 | SCHEMA | 22 |
+| README | 14 |
 | githubai | 12 |
 | cv-pro | 10 |
 | rewind-arcade | 8 |
@@ -109,7 +110,6 @@ title: Vault health
 | djangoerp | 2 |
 | README.md | 1 |
 | adr | 1 |
-| setup | 1 |
 | wargames | 1 |
 
 ## Most repeated titles
@@ -121,19 +121,19 @@ title: Vault health
 | TUIs | 50 |
 | 0001 — Ratify the constitution | 42 |
 | CLAUDE.md | 42 |
+| Changelog | 41 |
 | NNNN — Title of the amendment | 41 |
-| Changelog | 40 |
 | AI | 39 |
 | Dotfiles | 39 |
 | Windows VM | 28 |
 | Architecture Decision Records | 26 |
 | ADR 0001 — Record architecture decisions | 24 |
 | ADR NNNN — Title in sentence case | 23 |
-| Security Policy | 22 |
+| Security Policy | 23 |
 | Terminal | 22 |
+| Contributing | 15 |
 | People | 15 |
 | Prompt | 15 |
-| contributing | 14 |
 | GUIs | 14 |
 | 0002 — Missions | 13 |
 | Arts & Culture | 13 |
@@ -151,13 +151,15 @@ title: Vault health
 | Scripts | 8 |
 | Troubleshooting | 8 |
 | About | 7 |
+| Code of Conduct | 7 |
 | Navigation | 7 |
-| Code of Conduct | 6 |
+| README | 6 |
 | AGENTS.md | 5 |
 | Amr Abdel-Motaleb | 5 |
 | bamr87 | 5 |
 | Home | 5 |
 | NEW — Agent merge of mergeable PRs, and a review gate | 5 |
+| Notes | 5 |
 | Omarchy na... | 5 |
 | SCHEMA — docs | 5 |
 | Tags | 5 |
@@ -174,5 +176,3 @@ title: Vault health
 | Development | 4 |
 | Economy | 4 |
 | Geography | 4 |
-| Government & Politics | 4 |
-| GUI | 4 |

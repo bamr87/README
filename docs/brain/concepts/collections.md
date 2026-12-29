@@ -24,12 +24,12 @@ title: Collections
 
 - [[zer0-mistakes/fr/docs/jekyll/collections|Collections Jekyll]]
 - [[zer0-mistakes/pages/_docs/jekyll/collections|Jekyll Collections]]
+- [[zer0-mistakes/pages/_docs/customization/author-profiles|Author Profiles and About-the-Author Bylines]]
 - [[zer0-mistakes/fr/docs/features/book-collection|Collection Livres — Publiez des livres illustrés par IA]]
 - [[zer0-mistakes/fr/docs/features/cookbook-collection|Collection de recettes — Des recettes qui s'ajustent elles-mêmes]]
 - [[zer0-mistakes/pages/_docs/features/book-collection|Books Collection — Publish AI-Illustrated Picture Books]]
 - [[zer0-mistakes/pages/_docs/features/cookbook-collection|Cookbook Collection — Recipes That Scale Themselves]]
 - [[zer0-mistakes/fr/docs/customization/author-profiles|Profils d'auteur et signatures « À propos de l'auteur »]]
-- [[zer0-mistakes/pages/_docs/customization/author-profiles|Author Profiles and About-the-Author Bylines]]
 
 ### [[brain/projects/zer0-CMS|Zer0 CMS]] (2)
 

@@ -23,8 +23,8 @@ title: Venture Capital
 
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (2)
 
-- [[lifehacker.dev/agencies/year-of-ai/2011/_posts/society-economics/2011-11-04-groupon-ipo-tech-bubble|Groupon IPO and the Tech Bubble]]
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-06-15-cleantech-renewable-energy-investment|Cleantech Venture Capital Boom — $8.8 Billion in Green Energy Investments]]
+- [[lifehacker.dev/agencies/year-of-ai/2011/_posts/society-economics/2011-11-04-groupon-ipo-tech-bubble|Groupon IPO and the Tech Bubble]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)
 

@@ -61,13 +61,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/bash-365.com/README.md)
-- [`CLAUDE.md`](../../docs/bash-365.com/CLAUDE.md)
 - [`AGENTS.md`](../../docs/bash-365.com/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/bash-365.com/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/bash-365.com/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/bash-365.com/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/bash-365.com/CODE_OF_CONDUCT.md)
 - [`docs/automation.md`](../../docs/bash-365.com/docs/automation.md)
+- [`pages/_toolkit/google-workspace-to-microsoft-365.md`](../../docs/bash-365.com/pages/_toolkit/google-workspace-to-microsoft-365.md)
+- [`pages/_toolkit/engagement-method.md`](../../docs/bash-365.com/pages/_toolkit/engagement-method.md)
+- [`pages/_toolkit/preview-image-pipeline.md`](../../docs/bash-365.com/pages/_toolkit/preview-image-pipeline.md)
+- [`pages/_toolkit/security-architecture.md`](../../docs/bash-365.com/pages/_toolkit/security-architecture.md)
 
 ## Query this context
 

@@ -6,8 +6,7 @@ kind: tooling
 status: active
 generated: true
 generated_by: context_engine 1.0.0
-enrichment: ai:local
-enrichment_model: qwen3.5-9b@3885219b6810
+enrichment: heuristic
 source_fingerprint: 144a9841152b491c
 tags:
   - csv
@@ -17,7 +16,7 @@ tags:
 
 # CSV Grid Editor
 
-> The CSV Grid Editor is a tooling project that provides a VS Code extension for opening and editing CSV, TSV, and other delimited files within a spreadsheet-style grid. It enables users to edit cells with real undo and save functionality, filter columns like Excel, query data with SQL, and convert repeated cleanup tasks into re-runnable pipelines. Developers should open this project to integrate advanced data manipulation capabilities directly into their code editor workflow.
+> CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL queries and re-runnable pipelines. Open CSV, TSV and other delimited files in a spreadsheet-style grid inside VS Code. Edit cells with real undo and save, filter columns the way Excel does, query the file with SQL, and turn repeated cleanup into pipelines you can re-run.
 
 | | |
 |---|---|
@@ -46,13 +45,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/csv-vscoode/README.md)
-- [`CLAUDE.md`](../../docs/csv-vscoode/CLAUDE.md)
 - [`AGENTS.md`](../../docs/csv-vscoode/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/csv-vscoode/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/csv-vscoode/CHANGELOG.md)
 - [`docs/pipelines.md`](../../docs/csv-vscoode/docs/pipelines.md)
 - [`docs/FEATURE-PARITY.md`](../../docs/csv-vscoode/docs/FEATURE-PARITY.md)
 - [`docs/grid-editor.md`](../../docs/csv-vscoode/docs/grid-editor.md)
+- [`docs/settings.md`](../../docs/csv-vscoode/docs/settings.md)
+- [`docs/filtering-and-search.md`](../../docs/csv-vscoode/docs/filtering-and-search.md)
 
 ## Query this context
 

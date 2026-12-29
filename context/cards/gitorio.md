@@ -60,11 +60,11 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/gitorio/README.md)
-- [`CLAUDE.md`](../../docs/gitorio/CLAUDE.md)
 - [`AGENTS.md`](../../docs/gitorio/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/gitorio/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/gitorio/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/gitorio/SECURITY.md)
+- [`docs/reference/machines.md`](../../docs/gitorio/docs/reference/machines.md)
+- [`docs/ROADMAP.md`](../../docs/gitorio/docs/ROADMAP.md)
+- [`docs/constitution.md`](../../docs/gitorio/docs/constitution.md)
 - [`docs/DECISIONS.md`](../../docs/gitorio/docs/DECISIONS.md)
 - [`BACKLOG.md`](../../docs/gitorio/BACKLOG.md)
 

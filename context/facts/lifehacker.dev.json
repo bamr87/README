@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
-    "agencies/1987/seed.md",
-    "agencies/drsai/IMPLEMENTATION_PLAN.md",
-    "docs/github-pages-custom-domain.md",
-    "docs/proposals/mcp-integration.md"
+    "docs/CICD.md",
+    "docs/AUTOPILOT.md",
+    "docs/constitution.md",
+    "docs/README.md",
+    "docs/ARCHITECTURE.md",
+    "agencies/README.md"
   ],
   "navigation": {
     "browse": "docs/browse/lifehacker.dev.md",

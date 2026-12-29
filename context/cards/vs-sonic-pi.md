@@ -44,13 +44,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/vs-sonic-pi/README.md)
-- [`CLAUDE.md`](../../docs/vs-sonic-pi/CLAUDE.md)
 - [`AGENTS.md`](../../docs/vs-sonic-pi/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/vs-sonic-pi/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/vs-sonic-pi/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/vs-sonic-pi/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/vs-sonic-pi/CODE_OF_CONDUCT.md)
 - [`docs/PRD.md`](../../docs/vs-sonic-pi/docs/PRD.md)
+- [`docs/user-manual.md`](../../docs/vs-sonic-pi/docs/user-manual.md)
+- [`docs/README.md`](../../docs/vs-sonic-pi/docs/README.md)
+- [`docs/constitution.md`](../../docs/vs-sonic-pi/docs/constitution.md)
+- [`docs/00-architecture.md`](../../docs/vs-sonic-pi/docs/00-architecture.md)
 
 ## Query this context
 

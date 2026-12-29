@@ -27,9 +27,9 @@ title: Open Source
 - [[it-journey/pages/_quests/1111/README|Level 1111: Leadership & Innovation]]
 - [[it-journey/pages/_quests/1111/open-source-contribution|Open Source Contribution: Maintaining and Licensing]]
 - [[it-journey/pages/_quests/1000/twin-rigs-07-the-free-stalls|The Free Stalls: Stock SteamOS with Open Source Games]]
+- [[it-journey/pages/_about/about|About IT-Journey — From zer0 to her0]]
 - [[it-journey/pages/_about/contribute/contributing|Contributing to IT-Journey]]
 - [[it-journey/pages/_about/purpose|Purpose — Free, Open IT Education for Everyone]]
-- [[it-journey/pages/_about/about|About IT-Journey — From zer0 to her0]]
 - [[it-journey/pages/_about/profile/bamr87|bamr87]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (2)

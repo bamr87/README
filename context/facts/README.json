@@ -1,0 +1,200 @@
+{
+  "corpus": {
+    "file_count": 30,
+    "fingerprint": "59339b4ea9a4b933",
+    "path": "docs/README",
+    "present": true,
+    "total_bytes": 332128
+  },
+  "engine_version": "1.0.0",
+  "identity": {
+    "headings": [
+      "Overview",
+      "Features",
+      "The pyramid",
+      "The fleet",
+      "Quick start",
+      "For AI clients",
+      "How it works",
+      "The second brain",
+      "Continuous evolution",
+      "The fleet documentation review"
+    ],
+    "readme": "README.md",
+    "summary": "README's direction is to become the ultimate open home for all things fleet knowledge and project context: data, tools, resources and transparency, with crawlers, distillers and MCP so every project's docs stay queryable, for everyone (constitution \u00a71).",
+    "title": "README \u2014 the bamr87 context engine"
+  },
+  "key_docs": [
+    "README.md",
+    "AGENTS.md",
+    "SCHEMA.md",
+    "CONTRIBUTING.md",
+    "scripts/README.md",
+    "MKDOCS.md",
+    "mcp/README.md",
+    "OPERATIONS.md"
+  ],
+  "navigation": {
+    "browse": "docs/browse/README-repo.md",
+    "fingerprint": "cfb879891ccacefd",
+    "index": "README/README.md",
+    "max_depth": 2,
+    "pages": 30,
+    "present": true,
+    "sections": 5,
+    "skipped": 0,
+    "title": "README Engine",
+    "top_sections": [
+      {
+        "index": "README/evals/README.md",
+        "pages": 2,
+        "path": "evals",
+        "title": "Context eval",
+        "type": "section"
+      },
+      {
+        "index": "README/hooks.d/README.md",
+        "pages": 2,
+        "path": "hooks.d",
+        "title": "Context-engine hooks",
+        "type": "section"
+      },
+      {
+        "index": "README/scripts/README.md",
+        "pages": 2,
+        "path": "scripts",
+        "title": "Documentation Processing Scripts",
+        "type": "section"
+      },
+      {
+        "index": "README/mcp/README.md",
+        "pages": 2,
+        "path": "mcp",
+        "title": "MCP server \u2014 query the context engine",
+        "type": "section"
+      },
+      {
+        "index": "README/notes/README.md",
+        "pages": 2,
+        "path": "notes",
+        "title": "Notes",
+        "type": "section"
+      }
+    ],
+    "tree": "context/nav/README.json"
+  },
+  "project": {
+    "branch": "main",
+    "external": false,
+    "kind": "tooling",
+    "name": "README",
+    "registry_description": "Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidated README, and serves it to AI agents over a read-only MCP server, a CLI and a searchable site.",
+    "repo": "bamr87/README",
+    "self": true,
+    "status": "active",
+    "topics": [
+      "context-engine",
+      "mcp",
+      "documentation",
+      "knowledge-base",
+      "retrieval"
+    ],
+    "url": "https://github.com/bamr87/README"
+  },
+  "rollups": {
+    "categories": {
+      "README": 30
+    },
+    "code_languages": [
+      "bash",
+      "plaintext",
+      "yaml",
+      "json",
+      "python",
+      "mermaid",
+      "markdown",
+      "console"
+    ],
+    "indexed_documents": 30,
+    "top_tags": [
+      "documentation",
+      "automation",
+      "python",
+      "bash",
+      "quality-assurance",
+      "ai",
+      "context-engine",
+      "mcp"
+    ],
+    "total_words": 46152
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "has_agents_md": true,
+    "has_changelog": true,
+    "has_claude_md": true,
+    "has_contributing": true,
+    "has_schema_md": true,
+    "has_security_policy": true
+  },
+  "structure": {
+    "root_docs": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "CLAUDE.md",
+      "CODE_OF_CONDUCT.md",
+      "CONTRIBUTING.md",
+      "INFRA.md",
+      "MKDOCS.md",
+      "OPERATIONS.md",
+      "PLAN.md",
+      "PRD.md",
+      "README.md",
+      "SCHEMA.md",
+      "SECURITY.md",
+      "WIKIJS-QUICKSTART.md"
+    ],
+    "top_dirs": [
+      {
+        "doc_count": 2,
+        "name": "evals"
+      },
+      {
+        "doc_count": 2,
+        "name": "hooks.d"
+      },
+      {
+        "doc_count": 2,
+        "name": "mcp"
+      },
+      {
+        "doc_count": 2,
+        "name": "notes"
+      },
+      {
+        "doc_count": 2,
+        "name": "scripts"
+      },
+      {
+        "doc_count": 1,
+        "name": "_data"
+      },
+      {
+        "doc_count": 1,
+        "name": "brain_site"
+      },
+      {
+        "doc_count": 1,
+        "name": "dot-claude"
+      },
+      {
+        "doc_count": 1,
+        "name": "overrides"
+      },
+      {
+        "doc_count": 1,
+        "name": "tests"
+      }
+    ]
+  }
+}

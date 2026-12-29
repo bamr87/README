@@ -4,8 +4,8 @@ aliases:
 category: brain
 generated: true
 kind: concept
-pages: 51
-projects: 6
+pages: 52
+projects: 7
 tags:
 - brain/concept
 title: AI
@@ -69,6 +69,10 @@ title: AI
 - [[bash-365.com/ai-operations|How an AI-augmented practice runs]]
 - [[bash-365.com/pages/_toolkit/preview-image-pipeline|The preview image pipeline]]
 
+### [[brain/projects/README-repo|README Engine]] (1)
+
+- [[README/scripts/README|Documentation Processing Scripts]]
+
 ### [[brain/projects/bashos|BashOS]] (1)
 
 - [[bashos/docs/ARCHITECTURE|bashOS: a reference architecture for the agent appliance]]
@@ -81,7 +85,7 @@ title: AI
 
 - [[brain/concepts/claude|Claude]] (9 shared pages)
 - [[brain/concepts/manufacturing|Manufacturing]] (9 shared pages)
-- [[brain/concepts/automation|Automation]] (7 shared pages)
+- [[brain/concepts/automation|Automation]] (8 shared pages)
 - [[brain/concepts/copilot|Copilot]] (7 shared pages)
 - [[brain/concepts/github|Github]] (7 shared pages)
 - [[brain/concepts/seo|SEO]] (6 shared pages)

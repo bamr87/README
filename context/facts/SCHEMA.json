@@ -26,13 +26,13 @@
   },
   "key_docs": [
     "README.md",
-    "SCHEMA.md",
-    "CLAUDE.md",
     "AGENTS.md",
-    "CHANGELOG.md",
+    "SCHEMA.md",
+    "docs/constitution.md",
+    "docs/README.md",
     "docs/2026-09-03-the-copy-you-forgot-you-made.md",
     "spec/pyramid-schema-spec-v0.1.md",
-    "docs/constitution.md"
+    "docs/2026-07-15-pyramid-schema-schema-md-for-ai-agents.md"
   ],
   "navigation": {
     "browse": "docs/browse/SCHEMA.md",

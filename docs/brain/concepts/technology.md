@@ -23,17 +23,17 @@ title: Technology
 ### [[brain/projects/lifehacker.dev|Lifehacker]] (12)
 
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/people/2011-06-30-mark-zuckerberg-2011|Mark Zuckerberg in 2011]]
+- [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-09-01-tech-ipo-wave|2006 Technology Boom: Web 2.0 Valuations, Acquisitions, and Investment Wave]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/society-economics/2011-11-04-groupon-ipo-tech-bubble|Groupon IPO and the Tech Bubble]]
 - [[lifehacker.dev/agencies/year-of-ai/2005/_posts/science-technology/2005-08-22-bluray-hddvd-format-war|Blu-ray and HD-DVD Format War Begins]]
-- [[lifehacker.dev/agencies/year-of-ai/2005/_posts/society-economics/2005-01-01-digital-music-revolution|iTunes Digital Music Revolution]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/science-technology/2006-07-08-myspace-peak|MySpace reaches peak influence in social networking]]
-- [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-09-01-tech-ipo-wave|2006 Technology Boom: Web 2.0 Valuations, Acquisitions, and Investment Wave]]
 - [[lifehacker.dev/agencies/year-of-ai/2006/_posts/society-economics/2006-10-01-corporate-mergers-acquisitions-wave|2006 Corporate Mergers and Acquisitions Wave]]
 - [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-05-06-flash-crash|Flash Crash]]
-- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-12-21-fcc-open-internet-order|FCC Adopts the 2010 Open Internet Order]]
+- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-10-02-silk-road-shutdown|Silk Road Shutdown and Darknet Marketplace Closure]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/people/2011-10-05-steve-jobs|Steve Jobs]]
 - [[lifehacker.dev/agencies/year-of-ai/2011/_posts/people/2011-10-12-dennis-ritchie|Dennis Ritchie]]
-- [[lifehacker.dev/agencies/year-of-ai/2013/_posts/society-economics/2013-10-02-silk-road-shutdown|Silk Road Shutdown and Darknet Marketplace Closure]]
+- [[lifehacker.dev/agencies/year-of-ai/2005/_posts/society-economics/2005-01-01-digital-music-revolution|iTunes Digital Music Revolution]]
+- [[lifehacker.dev/agencies/year-of-ai/2010/_posts/society-economics/2010-12-21-fcc-open-internet-order|FCC Adopts the 2010 Open Internet Order]]
 
 ### [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (4)
 

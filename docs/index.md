@@ -147,6 +147,12 @@ Label Studio: offline VS Code extension to read, preview, create, merge and depl
 
 [Content map](browse/zpl-viewer.md)
 
+### [README — the bamr87 context engine](README/README.md)
+
+Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidated README, and serves it to AI agents over a read-only MCP server, a CLI and a searchable site. *(30 documents, 5 sections)*
+
+[Content map](browse/README-repo.md)
+
 ### [bash-365.com](bash-365.com/index.md)
 
 BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension. *(129 documents, 18 sections)*

@@ -59,13 +59,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/lifehacker.dev/README.md)
-- [`CLAUDE.md`](../../docs/lifehacker.dev/CLAUDE.md)
 - [`AGENTS.md`](../../docs/lifehacker.dev/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/lifehacker.dev/CHANGELOG.md)
-- [`agencies/1987/seed.md`](../../docs/lifehacker.dev/agencies/1987/seed.md)
-- [`agencies/drsai/IMPLEMENTATION_PLAN.md`](../../docs/lifehacker.dev/agencies/drsai/IMPLEMENTATION_PLAN.md)
-- [`docs/github-pages-custom-domain.md`](../../docs/lifehacker.dev/docs/github-pages-custom-domain.md)
-- [`docs/proposals/mcp-integration.md`](../../docs/lifehacker.dev/docs/proposals/mcp-integration.md)
+- [`docs/CICD.md`](../../docs/lifehacker.dev/docs/CICD.md)
+- [`docs/AUTOPILOT.md`](../../docs/lifehacker.dev/docs/AUTOPILOT.md)
+- [`docs/constitution.md`](../../docs/lifehacker.dev/docs/constitution.md)
+- [`docs/README.md`](../../docs/lifehacker.dev/docs/README.md)
+- [`docs/ARCHITECTURE.md`](../../docs/lifehacker.dev/docs/ARCHITECTURE.md)
+- [`agencies/README.md`](../../docs/lifehacker.dev/agencies/README.md)
 
 ## Query this context
 

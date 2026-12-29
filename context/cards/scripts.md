@@ -47,13 +47,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/scripts/README.md)
-- [`CLAUDE.md`](../../docs/scripts/CLAUDE.md)
 - [`AGENTS.md`](../../docs/scripts/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/scripts/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/scripts/SECURITY.md)
 - [`FORKME/FORKME.md`](../../docs/scripts/FORKME/FORKME.md)
-- [`FORKME/FORKME-EXAMPLES.md`](../../docs/scripts/FORKME/FORKME-EXAMPLES.md)
-- [`STASHME/STASHME-EXAMPLES.md`](../../docs/scripts/STASHME/STASHME-EXAMPLES.md)
+- [`STASHME/STASHME.md`](../../docs/scripts/STASHME/STASHME.md)
+- [`PRD.md`](../../docs/scripts/PRD.md)
+- [`docs/constitution.md`](../../docs/scripts/docs/constitution.md)
+- [`docs/rename-directory-quick-reference.md`](../../docs/scripts/docs/rename-directory-quick-reference.md)
+- [`FORKME/FORKME-QUICK-REFERENCE.md`](../../docs/scripts/FORKME/FORKME-QUICK-REFERENCE.md)
 
 ## Query this context
 

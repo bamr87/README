@@ -46,5 +46,6 @@ title: Fredgar AI
 - [[brain/projects/it-journey|IT Journey]] (3)
 - [[brain/projects/zer0-CMS|Zer0 CMS]] (3)
 - [[brain/projects/zer0-mistakes|Zer0 Mistakes]] (3)
+- [[brain/projects/README-repo|README Engine]] (2)
 - [[brain/projects/bamr87.github.io|Personal Site]] (1)
 - [[brain/projects/bashos|BashOS]] (1)

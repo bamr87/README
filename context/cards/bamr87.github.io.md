@@ -55,13 +55,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/bamr87.github.io/README.md)
-- [`CLAUDE.md`](../../docs/bamr87.github.io/CLAUDE.md)
 - [`AGENTS.md`](../../docs/bamr87.github.io/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/bamr87.github.io/CHANGELOG.md)
+- [`docs/README.md`](../../docs/bamr87.github.io/docs/README.md)
 - [`pages/_notes/html_md_doc_scrapper.md`](../../docs/bamr87.github.io/pages/_notes/html_md_doc_scrapper.md)
 - [`pages/_notebooks/html_md_doc_scrapper.md`](../../docs/bamr87.github.io/pages/_notebooks/html_md_doc_scrapper.md)
 - [`pages/_hobbies/music.md`](../../docs/bamr87.github.io/pages/_hobbies/music.md)
 - [`pages/_about/about.md`](../../docs/bamr87.github.io/pages/_about/about.md)
+- [`pages/_notebooks/JeykLLM-create.md`](../../docs/bamr87.github.io/pages/_notebooks/JeykLLM-create.md)
 
 ## Query this context
 

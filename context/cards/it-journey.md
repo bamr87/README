@@ -58,12 +58,12 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/it-journey/README.md)
-- [`CLAUDE.md`](../../docs/it-journey/CLAUDE.md)
 - [`AGENTS.md`](../../docs/it-journey/AGENTS.md)
 - [`CONTRIBUTING.md`](../../docs/it-journey/CONTRIBUTING.md)
-- [`CHANGELOG.md`](../../docs/it-journey/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/it-journey/SECURITY.md)
-- [`CODE_OF_CONDUCT.md`](../../docs/it-journey/CODE_OF_CONDUCT.md)
+- [`scripts/ai/README.md`](../../docs/it-journey/scripts/ai/README.md)
+- [`docs/constitution.md`](../../docs/it-journey/docs/constitution.md)
+- [`docs/README.md`](../../docs/it-journey/docs/README.md)
+- [`docs/reference/make-targets.md`](../../docs/it-journey/docs/reference/make-targets.md)
 - [`docs/quests/QUEST_OVERHAUL_PLAN.md`](../../docs/it-journey/docs/quests/QUEST_OVERHAUL_PLAN.md)
 
 ## Query this context

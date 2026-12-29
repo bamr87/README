@@ -24,13 +24,14 @@
     "vs-sonic-pi",
     "zer0-CMS",
     "zpl-viewer",
+    "README",
     "bash-365.com",
     "bash-365-apex",
     "csv-vscoode"
   ],
   "counts": {
-    "projects": 25,
-    "pages": 8773
+    "projects": 26,
+    "pages": 8804
   },
   "projects": {
     "it-journey": {
@@ -297,6 +298,18 @@
       "skipped": 0,
       "fingerprint": "d8d83296055b5bc5"
     },
+    "README": {
+      "title": "README Engine",
+      "corpus": "docs/README",
+      "tree": "context/nav/README.json",
+      "browse": "docs/browse/README-repo.md",
+      "registered": true,
+      "pages": 30,
+      "sections": 5,
+      "max_depth": 2,
+      "skipped": 0,
+      "fingerprint": "cfb879891ccacefd"
+    },
     "bash-365.com": {
       "title": "BASH Consulting",
       "corpus": "docs/bash-365.com",
@@ -363,11 +376,11 @@
       "tree": "context/nav/brain.json",
       "browse": "docs/browse/brain.md",
       "registered": false,
-      "pages": 186,
+      "pages": 187,
       "sections": 2,
       "max_depth": 2,
       "skipped": 0,
-      "fingerprint": "65e83226d9358d2e"
+      "fingerprint": "8a1aa8e16287a64e"
     },
     "results": {
       "title": "Results",

@@ -63,6 +63,6 @@ title: BASH Consulting
 - [[brain/projects/it-journey|IT Journey]] (28)
 - [[brain/projects/lifehacker.dev|Lifehacker]] (17)
 - [[brain/projects/bamr87.github.io|Personal Site]] (6)
+- [[brain/projects/README-repo|README Engine]] (5)
 - [[brain/projects/bashos|BashOS]] (5)
 - [[brain/projects/bamr87|Fleet Hub]] (4)
-- [[brain/projects/fredgar-ai|Fredgar AI]] (4)

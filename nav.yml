@@ -197,6 +197,7 @@ nav:
           - "OCRmd": brain/projects/ocrmd.md
           - "Outbox": brain/projects/outbox.md
           - "Personal Site": brain/projects/bamr87.github.io.md
+          - "README Engine": brain/projects/README-repo.md
           - "Rewind Arcade": brain/projects/rewind-arcade.md
           - "SCHEMA Protocol": brain/projects/SCHEMA.md
           - "Scripts": brain/projects/scripts.md
@@ -9513,6 +9514,42 @@ nav:
                   - "Commands": zpl-viewer/docs/reference/commands.md
                   - "Keybindings": zpl-viewer/docs/reference/keybindings.md
                   - "Settings": zpl-viewer/docs/reference/settings.md
+      - "README Engine":
+          - "README — the bamr87 context engine": README/README.md
+          - "Changelog": README/CHANGELOG.md
+          - "Code of Conduct": README/CODE_OF_CONDUCT.md
+          - "Contributing": README/CONTRIBUTING.md
+          - "Data": README/_data/SCHEMA.md
+          - "Dot Claude": README/dot-claude/skills/second-brain/SKILL.md
+          - "INFRA — where README runs": README/INFRA.md
+          - "MkDocs Documentation Site": README/MKDOCS.md
+          - "OPERATIONS — running README": README/OPERATIONS.md
+          - "PLAN — README platform v3": README/PLAN.md
+          - "PRD — README context engine (v2)": README/PRD.md
+          - "README (AGENTS)": README/AGENTS.md
+          - "README (CLAUDE)": README/CLAUDE.md
+          - "README tools": README/tools/README.md
+          - "SCHEMA — overrides": README/overrides/SCHEMA.md
+          - "SCHEMA — README context engine": README/SCHEMA.md
+          - "Security Policy": README/SECURITY.md
+          - "Testing Framework for Documentation Aggregator": README/tests/README.md
+          - "Vendored graph engine": README/brain_site/VENDOR.md
+          - "Wiki.js Quick Reference": README/WIKIJS-QUICKSTART.md
+          - "Context eval":
+              - "Context eval": README/evals/README.md
+              - "SCHEMA — evals": README/evals/SCHEMA.md
+          - "Context-engine hooks":
+              - "Context-engine hooks": README/hooks.d/README.md
+              - "SCHEMA — hooks.d": README/hooks.d/SCHEMA.md
+          - "Documentation Processing Scripts":
+              - "Documentation Processing Scripts": README/scripts/README.md
+              - "SCHEMA — scripts": README/scripts/SCHEMA.md
+          - "MCP server — query the context engine":
+              - "MCP server — query the context engine": README/mcp/README.md
+              - "SCHEMA — mcp": README/mcp/SCHEMA.md
+          - "Notes":
+              - "Notes": README/notes/README.md
+              - "SCHEMA — notes": README/notes/SCHEMA.md
   - "BASH Consulting":
       - "BASH Consulting":
           - "Enterprise-grade IT for Denver small businesses": bash-365.com/index.md
@@ -9747,6 +9784,7 @@ nav:
       - "VS Sonic Pi": browse/vs-sonic-pi.md
       - "Zer0 CMS": browse/zer0-CMS.md
       - "ZPL Viewer": browse/zpl-viewer.md
+      - "README Engine": browse/README-repo.md
       - "BASH Consulting": browse/bash-365.com.md
       - "Apex redirect": browse/bash-365-apex.md
       - "CSV Grid Editor": browse/csv-vscoode.md

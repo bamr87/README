@@ -64,5 +64,5 @@ title: Personal Site
 - [[brain/projects/bash-365.com|BASH Consulting]] (6)
 - [[brain/projects/lifehacker.dev|Lifehacker]] (5)
 - [[brain/projects/bashos|BashOS]] (3)
+- [[brain/projects/README-repo|README Engine]] (2)
 - [[brain/projects/bamr87|Fleet Hub]] (2)
-- [[brain/projects/fredgar-ai|Fredgar AI]] (1)

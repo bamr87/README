@@ -46,13 +46,13 @@ tags:
 ## Key documents
 
 - [`README.md`](../../docs/githubai/README.md)
-- [`CLAUDE.md`](../../docs/githubai/CLAUDE.md)
 - [`AGENTS.md`](../../docs/githubai/AGENTS.md)
-- [`CHANGELOG.md`](../../docs/githubai/CHANGELOG.md)
-- [`SECURITY.md`](../../docs/githubai/SECURITY.md)
-- [`ai-seed/docs/ARCHITECTURE.md`](../../docs/githubai/ai-seed/docs/ARCHITECTURE.md)
-- [`ai-seed/docs/PATTERNS.md`](../../docs/githubai/ai-seed/docs/PATTERNS.md)
-- [`ai-seed/README.md`](../../docs/githubai/ai-seed/README.md)
+- [`docs/reference/workflows.md`](../../docs/githubai/docs/reference/workflows.md)
+- [`docs/workflows.md`](../../docs/githubai/docs/workflows.md)
+- [`app/README.md`](../../docs/githubai/app/README.md)
+- [`app/identity/README.md`](../../docs/githubai/app/identity/README.md)
+- [`docs/constitution.md`](../../docs/githubai/docs/constitution.md)
+- [`docs/architecture.md`](../../docs/githubai/docs/architecture.md)
 
 ## Query this context
 
