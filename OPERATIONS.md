@@ -36,7 +36,7 @@ A bare `docker compose build` builds nothing, because every service sits behind 
 | | |
 | --- | --- |
 | Do | `docker compose run --rm engine <command> [args]`, for example `status`, `query release-please`, `survey --local /work`, `eval` |
-| Check | The command's own output; `status` prints the manifest with each project's fingerprint |
+| Check | The command's own output; `status` prints the manifest with each project's fingerprint, and `freshness`: its age and why it is stale, if it is |
 | Undo | Nothing to undo for read commands |
 
 A keyless rebuild of the pyramid is `docker compose run --rm engine build --ai off`. It took 24 seconds on the Mac on 2026-12-22. Afterwards, `git status --short` should list only `context/index/manifest.json` and `context/index/freshness.md`, whose one `generated_at` line is the only wall-clock field the build writes; anything else is a determinism defect worth a finding. Undo it with `git checkout -- context/index/`.
@@ -155,7 +155,7 @@ Undo: close the pull request and delete the branch. A Qdrant collection from a r
 | Store | Backup | Restore | Retention |
 | --- | --- | --- | --- |
 | Everything committed: corpus, pyramid, navigation, enrichment caches | git and GitHub | `git checkout` | history |
-| `.cache/` (clones, and the section index `knowledge.db`) | none: rebuilt | `collect`, `build` | delete freely |
+| `.cache/` (clones, and the section index `knowledge.db`) | none: rebuilt | `collect`; `index` for `knowledge.db` | delete freely |
 | The Qdrant collection (planned) | none: rebuilt from chunks | the next processing run | replaced on every run |
 | Wiki.js and its Postgres volumes (legacy) | `scripts/wiki-manage.sh backup` writes `backups/wiki-backup-<time>.{sql,-data.tar.gz,-config.tar.gz}` | `scripts/wiki-manage.sh restore backups/<file>.sql` | the maintainer's; `backups/` holds a copy of `.env` and is not committed |
 

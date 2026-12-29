@@ -66,7 +66,7 @@ features:
     docs: "PRD.md"
   - id: README-006
     title: "Index"
-    description: "Build a term index + manifest so queries need no rescan."
+    description: "Build a term index + manifest so queries need no rescan: BM25 over what each card says about its project, with the commit each project was crawled at."
     implemented: true
     status: shipped
     prd: ["FR6"]
@@ -75,7 +75,7 @@ features:
     docs: "PRD.md"
   - id: README-007
     title: "Serve"
-    description: "Answer queries via CLI (query/card/facts/nav/apex/status/projects) and MCP tools/resources."
+    description: "Answer queries about the fleet via CLI (query/card/facts/nav/apex/status/projects/features/index) and a read-only MCP server (mcp/server.py): 13 tools and context:// resources, Python 3.9+ standard library alone."
     implemented: true
     status: shipped
     prd: ["FR7"]
@@ -124,7 +124,7 @@ features:
     evidence: []
   - id: README-011
     title: "MCP provenance and trust markers"
-    description: "Every MCP answer carries source, upstream repo, commit, path, enrichment mode and an untrusted-third-party marker; upstream text is fenced as data. Issue #60."
+    description: "Every MCP answer with corpus text carries source, repo, crawled commit, path, enrichment mode and a trust marker; upstream text is fenced as data, this repository's own is first-party. Issue #60."
     implemented: true
     status: shipped
     prd: ["FR10"]
@@ -160,7 +160,7 @@ features:
     docs: "docs/constitution.md"
   - id: README-014
     title: "Collect"
-    description: "One stage replaces the crawl scripts: select official documentation with the registry's collect rules, normalize, weave links, write docs/, and remove what upstream dropped."
+    description: "One stage replaces the crawl scripts: select official documentation with the registry's collect rules, normalize, weave links, write docs/, and remove what upstream dropped. This repository (self: true) is read from its own checkout."
     implemented: true
     status: shipped
     prd: ["FR1"]

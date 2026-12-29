@@ -8,14 +8,15 @@ from typing import List
 
 from . import ENGINE_VERSION, screen
 from .brain import save_note
-from .builder import build_all
+from .builder import build_all, index_sections
 from .collect import collect
 from .evaluate import render, run_eval
 from .hooks import run_hooks
 from .navigator import check_nav
+from .pages import PageStore
 from .query import (
     SCOPES, ContextMissing, get_apex, get_card, get_facts, get_hot, get_manifest, get_nav,
-    find_features, get_neighbours, get_note, list_nav, list_projects, search_scoped,
+    find_features, freshness, get_neighbours, get_note, list_nav, list_projects, search_scoped,
     sections_status, vault_lint, with_provenance,
 )
 from .chunk import DOC_TYPES
@@ -40,6 +41,16 @@ def _cmd_build(args: argparse.Namespace) -> int:
               f"({screen.STRICT_ENV}=1); review the hits above before publishing",
               file=sys.stderr)
         return 1
+    return 0
+
+
+def _cmd_index(_args: argparse.Namespace) -> int:
+    """The section index from the committed corpus: no tracked file is written."""
+    if not index_sections(load_registry(), PageStore()).get("sections"):
+        return 1
+    if sections_status().get("stale"):
+        print("[sections] it differs from the one the committed manifest records: docs/ or the "
+              "registry changed since the last build, so run `build` to refresh context/ too")
     return 0
 
 
@@ -131,7 +142,7 @@ def _cmd_query(args: argparse.Namespace) -> int:
             print(f"        {' '.join(result['snippet'].split())[:160]}")
             continue
         location = result["path"] or result["id"]
-        print(f"{result['score']:>4}  {result['type']:<5} {location}")
+        print(f"{result['score']:>6.2f}  {result['type']:<7} {location}")
         if result.get("summary"):
             print(f"      {result['summary'][:120]}")
         for doc in result.get("key_docs", [])[:3]:
@@ -264,7 +275,8 @@ def _cmd_apex(_args: argparse.Namespace) -> int:
 
 def _cmd_status(_args: argparse.Namespace) -> int:
     manifest = get_manifest()
-    print(json.dumps({**manifest, "section_index": sections_status(manifest)}, indent=2))
+    print(json.dumps({**manifest, "freshness": freshness(manifest),
+                      "section_index": sections_status(manifest)}, indent=2))
     return 0
 
 
@@ -313,6 +325,12 @@ def build_parser() -> argparse.ArgumentParser:
     build.add_argument("--no-site-index", action="store_true",
                        help="don't rewrite docs/index.md")
     build.set_defaults(func=_cmd_build)
+
+    index_cmd = sub.add_parser(
+        "index", help="build only the section index (.cache/knowledge.db) that "
+                      "`query --scope corpus` and MCP search_context read; run it after a "
+                      "clone or a pull")
+    index_cmd.set_defaults(func=_cmd_index)
 
     collect_cmd = sub.add_parser(
         "collect", help="crawl the registry's repositories into docs/")

@@ -9,11 +9,13 @@ description: Work with the fleet's Obsidian vault and second brain. USE FOR ques
 
 ## Query
 
-Start with the hot cache, then follow links rather than searching blind. Over MCP use `get_hot`, `search_context`, `get_note` and `get_neighbours`. On the command line:
+For a question, find the project, then the section that answers, then read the page. Over MCP that is `search_context`, `search_context` with `scope: corpus` and the `project`, then `get_doc`. For what changed and what connects, start with `get_hot` and follow links with `get_note` and `get_neighbours`. On the command line:
 
 ```bash
 python3 -m scripts.context_engine hot
-python3 -m scripts.context_engine query docker compose
+python3 -m scripts.context_engine query docker compose                       # which project
+python3 -m scripts.context_engine query docker compose --scope corpus --project bashcrawl   # which section
+python3 -m scripts.context_engine index                  # once per clone or pull: what --scope corpus searches
 python3 -m scripts.context_engine note "Docker"          # text, backlinks, links
 python3 -m scripts.context_engine neighbours "Docker" --depth 2
 ```

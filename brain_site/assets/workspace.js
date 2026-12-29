@@ -1235,7 +1235,8 @@
         detailsKey = detailsState();
         persist();
       });
-      const project = v.byPath.get(`brain/projects/${note.p}.md`);
+      // A project named like a landing page (README) has a suffixed note: config.page_stem.
+      const project = v.byPath.get(`brain/projects/${note.p}.md`) ?? v.byPath.get(`brain/projects/${note.p}-repo.md`);
       const properties = el("dl", { class: "brain-ws-props" },
         el("dt", { text: "Path" }), el("dd", { text: note.f }),
         el("dt", { text: "Project" }), el("dd", null, project === undefined ? (note.p || "vault") : noteLink(project, false)),

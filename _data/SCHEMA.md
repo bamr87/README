@@ -20,6 +20,8 @@ coverage: full
 
 - New registry → a new `*.yml` here, documented in this table and consumed
   via `scripts/context_engine/registry.py`.
+- `self: true` marks this repository's own entry in `projects.yml`, at most
+  one: it is read from the running checkout, never cloned.
 - A repository joins the survey by being added to `fleet.yml`; joining the aggregated corpus is a separate decision, made in `projects.yml`.
 - New sidebar grouping, section label, depth cap or exclusion → the
   `navigation:` block or a project's `nav:` in `projects.yml`. These are

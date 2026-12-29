@@ -23,7 +23,7 @@ from .ai import SYSTEM_PROMPT, AIError, BaseProvider, wrap_facts
 from .ai_cache import CompletionCache, cache_key
 from .config import (
     APEX_PATH, AUTO_BEGIN, AUTO_END, CONTEXT_DIR, GENERATED_NOTICE,
-    ROOT_README_PATH, SITE_INDEX_PATH,
+    ROOT_README_PATH, SITE_INDEX_PATH, page_stem,
 )
 from .registry import Registry
 
@@ -182,7 +182,7 @@ def build_apex(registry: Registry, facts_by_name: Dict[str, Dict],
         if navigation.get("present"):
             lines.append(
                 f"- Navigation: [tree](nav/{project.name}.json) ·"
-                f" [content map](../docs/browse/{project.name}.md) —"
+                f" [content map](../docs/browse/{page_stem(project.name)}.md) —"
                 f" {navigation['pages']} pages in {navigation['sections']} sections")
         topics = (facts.get("project") or {}).get("topics") or project.topics
         if topics:
@@ -193,15 +193,20 @@ def build_apex(registry: Registry, facts_by_name: Dict[str, Dict],
         "## Query this context",
         "",
         "```bash",
-        "python3 -m scripts.context_engine query <term>     # search the pyramid",
+        "python3 -m scripts.context_engine query <terms>    # which project (cards)",
+        "python3 -m scripts.context_engine query <terms> --scope corpus --project <project>"
+        "   # which section answers",
         "python3 -m scripts.context_engine card <project>   # print a card",
         "python3 -m scripts.context_engine nav <project>    # navigation tree",
         "python3 -m scripts.context_engine status           # freshness manifest",
         "```",
         "",
-        "AI clients connect through the MCP server (`mcp/server.py`, registered in"
-        " `.mcp.json`): tools `list_projects`, `get_project`, `search_context`,"
-        " `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`.",
+        "AI clients connect through the read-only MCP server (`mcp/server.py`, registered in"
+        " `.mcp.json`). Find a project with `list_projects` or `search_context`; read it with"
+        " `get_project`, `get_nav` and `get_doc`; follow links with `get_note` and"
+        " `get_neighbours`; ask who already built something with `find_features`; check"
+        " currency with `context_status`, `get_hot` and `vault_lint`. `get_readme` returns"
+        " this page and `get_schema` a directory's structure contract.",
         "",
     ]
     return "\n".join(lines)
@@ -273,7 +278,7 @@ def build_site_index(registry: Registry, facts_by_name: Dict[str, Dict]) -> str:
             "",
         ]
         if navigation.get("present"):
-            lines += [f"[Content map](browse/{project.name}.md)", ""]
+            lines += [f"[Content map](browse/{page_stem(project.name)}.md)", ""]
     lines += [
         "---",
         "",

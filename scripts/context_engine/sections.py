@@ -30,6 +30,7 @@ from typing import Dict, Iterable, List, Optional, Sequence
 
 from .chunk import DOC_TYPES, Section
 from .registry import ChunkRules
+from .terms import STOPWORDS
 
 SCHEMA_VERSION = 1
 TOKENIZER = "porter unicode61 remove_diacritics 2"
@@ -42,10 +43,6 @@ PRIORS: Dict[str, float] = {
 }
 SNIPPET_TOKENS = 24
 MAX_LIMIT = 50
-STOPWORDS = frozenset(
-    "a about an and are as at be by can do does for from has have how i if in "
-    "into is it its me my of on or our should that the their them then there "
-    "these this to was we what when where which who why will with you your".split())
 _WORD = re.compile(r"\w")
 
 
@@ -113,7 +110,7 @@ def build(sections: Sequence[Section], rules: ChunkRules, path: Path) -> Dict:
 def _open(path: Path) -> sqlite3.Connection:
     if not path.is_file():
         raise SectionsUnavailable(
-            "the section index is not built: run `python3 -m scripts.context_engine build`")
+            "the section index is not built: run `python3 -m scripts.context_engine index`")
     return sqlite3.connect(f"{path.resolve().as_uri()}?mode=ro", uri=True)
 
 

@@ -21,6 +21,10 @@
 #   topics      - seed topic tags merged with tags mined from the corpus
 #   aggregate   - include in the docs/ corpus aggregation (default true)
 #   external    - true when the project is not owned by the bamr87 org
+#   self        - true for this repository, at most one entry. It is read from
+#                 the checkout the engine runs from (never cloned), its text is
+#                 first-party on every MCP answer, and the records it keeps in
+#                 docs/ (constitution, adr/, amendments/) count as its pages
 #   nav         - navigation overrides (see the `navigation:` block below)
 #   collect     - what counts as this project's official documentation:
 #                 `exclude` and `include` globs added to the fleet-wide
@@ -456,6 +460,25 @@ projects:
       title: ZPL Viewer
       tab: Fleet
       order: 117
+
+  # This repository: the engine that builds the rest. What it wrote about others
+  # (docs/, context/) is not its documentation. Its constitution, ADRs and
+  # amendments live in docs/ and join it there without being copied.
+  - name: README
+    repo: bamr87/README
+    url: https://github.com/bamr87/README
+    branch: main
+    self: true
+    kind: tooling
+    collect:
+      include: [".claude/skills/second-brain/**", "tests/README.md"]
+      exclude: ["docs/**", "context/**", "_drafts/**", "notes/reading-the-vault.md"]
+    description: "Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidated README, and serves it to AI agents over a read-only MCP server, a CLI and a searchable site."
+    topics: [context-engine, mcp, documentation, knowledge-base, retrieval]
+    nav:
+      title: README Engine
+      tab: Fleet
+      order: 118
 
   # The bash-365 organization: BASH Consulting's repositories. bash-365.com is
   # also the org brain (its brain/ and context/ are generated from the same

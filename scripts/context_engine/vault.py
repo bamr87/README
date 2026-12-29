@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Callable, Dict, Iterable, List, Optional, Tuple
 from urllib.parse import unquote
 
-from .config import DOCS_DIR, GRAPH_PATH
+from .config import DOCS_DIR, GRAPH_PATH, INDEX_STEMS
 from .pages import PageStore, parse_front_matter, split_front_matter
 
 GRAPH_SCHEMA_VERSION = "1.0"
@@ -39,7 +39,6 @@ MD_LINK = re.compile(r"(?<!!)\[([^\[\]\n]*)\]\(\s*<?((?:" + _TAG + r"|(?!\{[{%])
 LIQUID = re.compile(r"\{\{.*?\}\}|\{%.*?%\}")
 _LIQUID_PATH = re.compile(r"""\{\{-?\s*(['"])(.*?)\1\s*\|\s*(?:relative|absolute)_url\s*-?\}\}""")
 _SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
-_INDEX_STEMS = {"index", "readme", "home"}
 
 
 def norm(text: str) -> str:
@@ -126,18 +125,43 @@ class Note:
     unresolved: List[str] = field(default_factory=list)  # wikilink targets
 
 
+_CODE_SPAN = re.compile(r"(`+)(.+?)\1")
+# A pair around words, not the underscores of `_config.yml` or `__init__.py`.
+_UNDERSCORE_EMPHASIS = re.compile(r"(?<!\w)(_{1,3})(?!\s)([^_]+)(?<!\s)\1(?!\w|\.\w)")
+
+
+def drop_emphasis(text: str) -> str:
+    """Text without code and emphasis marks. A name keeps its underscores: `test_runner.py`."""
+    out, at = [], 0
+    for span in _CODE_SPAN.finditer(text):
+        out += [_outside_code(text[at:span.start()]), span.group(2)]
+        at = span.end()
+    return "".join(out) + _outside_code(text[at:])
+
+
+def _outside_code(text: str) -> str:
+    return re.sub(r"[*`]", "", _UNDERSCORE_EMPHASIS.sub(r"\2", text))
+
+
 def _summary(meta: Dict, body: str) -> str:
+    """
+    What a page says it is: its description, else the quoted line under its
+    title (the fleet's summary line), else its first paragraph.
+    """
     text = meta.get("description") or meta.get("excerpt") or ""
     if not isinstance(text, str) or not text.strip():
-        text = ""
+        text = before = ""
         for block in re.split(r"\n\s*\n", body):
             block = block.strip()
+            if re.match(r">\s(?!\[!)", block) and (not before or re.match(r"#\s", before)):
+                block = re.sub(r"^>\s?", "", block, flags=re.M)
             if len(block) >= 40 and not re.match(r"[#|<\[!`>{-]", block):
                 text = block
                 break
+            before = block or before
     text = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", text)
     text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
-    text = re.sub(r"[*_`]", "", " ".join(text.split()))
+    text = drop_emphasis(" ".join(text.split()))
     return text[: SUMMARY_LIMIT - 1] + "…" if len(text) > SUMMARY_LIMIT else text
 
 
@@ -180,7 +204,7 @@ class Resolver:
             self.folded[note.path.casefold()] = note.path
             stem = posixpath.basename(note.path)[:-3]
             keys = {norm(note.title), *(norm(a) for a in note.aliases)}
-            if stem.casefold() not in _INDEX_STEMS:
+            if stem.casefold() not in INDEX_STEMS:
                 keys.add(norm(stem))
             for key in keys:
                 if key:
@@ -262,7 +286,10 @@ def wikilink_for(path: str, label: Optional[str] = None, anchor: str = "",
     if anchor:
         target += f"#{anchor}"
     if label:
-        return f"[[{target}{'\\|' if in_table else '|'}{label}]]"
+        # Outside the f-string: a backslash inside one needs Python 3.12, and the
+        # MCP server imports this module on 3.9 (mcp/README.md).
+        bar = "\\|" if in_table else "|"
+        return f"[[{target}{bar}{label}]]"
     return f"[[{target}]]"
 
 

@@ -18,7 +18,8 @@ Instead of hand-writing documentation *about* the fleet, this repo **grows it**:
 - The Atlas: every corpus's navigation as one clickable sunburst, and an emblem of each repository on its project note
 - A workspace on the site that lays the vault out like the Obsidian app: file explorer, tabs and split panes, links, outline and a command palette
 - A distiller that builds a context pyramid: a fleet README, one card per project and structured facts
-- A queryable index with a CLI and an MCP server (`mcp/server.py`) for AI clients
+- A CLI and a read-only MCP server (`mcp/server.py`, 13 tools) for AI clients: search that finds the right project, then the section that answers, with the repository and commit every answer came from
+- This repository described the same way as the others: it is a project in its own registry, with its own card, facts, navigation and search results
 - Scheduled regeneration so the context evolves with the fleet
 - Every governed directory carries a `SCHEMA.md` structure contract
 
@@ -62,6 +63,7 @@ Every governed directory carries a `SCHEMA.md` (structure table + rules), mirror
 | [vs-sonic-pi](context/cards/vs-sonic-pi.md) | tooling | active | 121 | 6 | VS Code extension to write and perform Sonic Pi music live: IntelliSense, hover docs, built-in tutorial, OSC … |
 | [zer0-CMS](context/cards/zer0-CMS.md) | app | active | 749 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](context/cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
+| [README](context/cards/README.md) | tooling | active | 30 | 5 | Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidate… |
 | [bash-365.com](context/cards/bash-365.com.md) | site | active | 129 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
 | [bash-365-apex](context/cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
 | [csv-vscoode](context/cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |
@@ -89,11 +91,29 @@ python3 -m scripts.context_engine status
 python3 -m scripts.context_engine eval
 ```
 
+The pyramid is committed, so on a fresh clone step 3 works at once. Searching the corpus needs a local index as well: `python3 -m scripts.context_engine index` builds only that, in a few seconds, and changes no tracked file.
+
 The same commands run in a container from this checkout: `docker compose build engine site`, then `docker compose run --rm engine status`, or `docker compose --profile standalone up -d site` for the site at `http://127.0.0.1:8002/README/` ([OPERATIONS.md](OPERATIONS.md) § 2).
 
-`query <terms> --scope corpus` searches the corpus itself: every page of the registered projects is cut into sections at its headings and indexed with SQLite FTS5, so a question lands on the section that answers it, with its heading anchor and a snippet (`--scope all` fuses that with the pyramid). The index lives in `.cache/knowledge.db`, rebuilt by every `build`.
+`query <terms> --scope corpus` searches the corpus itself: every page of the registered projects is cut into sections at its headings and indexed with SQLite FTS5, so a question lands on the section that answers it, with its heading anchor and a snippet (`--scope all` fuses that with the pyramid). The index lives in `.cache/knowledge.db`, written by `index` and by every `build`.
 
-AI clients query the same pyramid through MCP — the server is registered in [`.mcp.json`](.mcp.json), so Claude Code picks it up automatically in this repo. Tools: `list_projects`, `get_project`, `search_context`, `get_readme`, `get_nav`, `get_doc`, `get_schema`, `context_status`, and the vault reads `get_note`, `get_neighbours`, `get_hot`, `vault_lint`. See [mcp/README.md](mcp/README.md).
+## For AI clients
+
+AI clients query the same pyramid through MCP. The server is registered in [`.mcp.json`](.mcp.json), so Claude Code picks it up automatically in this repo; it needs Python 3.9 or later and no packages.
+
+| To learn | Call |
+|---|---|
+| Which repositories exist, and what each one is | `list_projects`; `get_readme` for the whole fleet on one page |
+| Which repository a question is about | `search_context` |
+| Which section answers it | `search_context` with `scope: corpus` and the `project`, then `get_doc` to read the page |
+| One repository in depth | `get_project` (card and facts), `get_nav` (its pages) |
+| Who already built something | `find_features` |
+| What links to a page, and what is near it | `get_note`, `get_neighbours` |
+| What changed lately | `get_hot` |
+| Whether an answer is current | `context_status`, and the commit in each answer's provenance |
+| How a directory is meant to be laid out, and which links are broken | `get_schema`, `vault_lint` |
+
+Text from other repositories arrives inside `<untrusted-doc>` fences, as data and never as instructions. Arguments, limits and the provenance format are in [mcp/README.md](mcp/README.md).
 
 ## How it works
 
@@ -105,7 +125,7 @@ AI clients query the same pyramid through MCP — the server is registered in [`
 | 4. Brain | `docs/` + registry `brain:` + `notes/` | `docs/brain/`, `docs/.obsidian/` | `scripts/context_engine/brain.py` |
 | 5. Navigate | `docs/` + registry `navigation:` | `nav.yml`, `context/nav/`, `docs/browse/` | `scripts/context_engine/navigator.py` |
 | 6. Distill | corpus + registry + nav | `context/` pyramid (L2→L0) | `python3 -m scripts.context_engine build` |
-| 6b. Chunk | the registered corpora | `.cache/knowledge.db`: every page cut into sections, searchable with BM25 (never committed) | `scripts/context_engine/chunk.py`, `sections.py` |
+| 6b. Chunk | the registered corpora | `.cache/knowledge.db`: every page cut into sections, searchable with BM25 (never committed) | `python3 -m scripts.context_engine index`, or as part of `build` |
 | 7. Serve | `context/` | CLI + MCP answers | `mcp/server.py` |
 | 8. Publish | `docs/` + `context/vault/graph.json` + `context/nav/` | the site, with Obsidian's views, the graph explorer, the Atlas and the workspace | `brain_site/hook.py`, `brain_site/views.py`, `brain_site/explorer.py` |
 
@@ -134,7 +154,7 @@ python3 -m scripts.context_engine note "Docker"
 python3 -m scripts.context_engine lint
 ```
 
-Agents get the same reads over MCP (`get_hot`, `get_note`, `get_neighbours`, `vault_lint`), and `.claude/skills/second-brain/` tells Claude Code how to query, save, ingest and lint.
+Agents get the same reads over MCP, and `.claude/skills/second-brain/` tells Claude Code how to query, save, ingest and lint.
 
 ## Continuous evolution
 
@@ -145,12 +165,14 @@ Agents get the same reads over MCP (`get_hot`, `get_note`, `get_neighbours`, `va
 
 ## The fleet documentation review
 
-The survey also consolidates the fleet's documentation for review. `python3 -m scripts.context_engine survey --workspace <dir>` reads every checkout under `<dir>` — each on whatever branch it is on, so a set of open documentation PRs can be reviewed together; a symlink to a folder inside another checkout (a monorepo package such as zer0-CMS's `packages/zer0-mistakes/`) is reviewed in place on that checkout's branch — and writes [`context/reports/docs_review.md`](context/reports/docs_review.md): every repository's documents with their one-line summaries and sizes, the words in the files every agent session loads, and each repository's standing against the hub's [documentation framework](https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md) (UPS-DOC). The weekly `survey` writes the same review from the default branches beside `fleet_health`. `survey --local <path>` checks one working tree and writes nothing. Both `--local` and `--workspace` match a checkout to its `_data/fleet.yml` entry by its origin remote as well as by its directory name, so a clone in a directory of any name keeps its entry's kind and `link_exclude`; a monorepo package folder is matched by its directory name alone, because its origin is the containing repository's. For `--local`, `--name` picks the entry by name and `--kind` overrides the entry's kind. The checks reuse the hub's generator, vendored here as `tools/docs_index.py`, so the review and each repository's own `--check` agree.
+The survey also consolidates the fleet's documentation for review. `python3 -m scripts.context_engine survey --workspace <dir>` reads every checkout under `<dir>` — each on whatever branch it is on, so a set of open documentation PRs can be reviewed together; a symlink to a folder inside another checkout (a monorepo package such as zer0-CMS's `packages/zer0-mistakes/`) is reviewed in place on that checkout's branch — and writes [`context/reports/docs_review.md`](context/reports/docs_review.md): every repository's documents with their one-line summaries and sizes, the words in the files every agent session loads, and each repository's standing against the hub's [documentation framework](https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md) (UPS-DOC). Without `--workspace`, `survey` writes the same review from the default branches beside `fleet_health`; no workflow schedules it, so both reports are as old as the last run someone committed. `survey --local <path>` checks one working tree and writes nothing. Both `--local` and `--workspace` match a checkout to its `_data/fleet.yml` entry by its origin remote as well as by its directory name, so a clone in a directory of any name keeps its entry's kind and `link_exclude`; a monorepo package folder is matched by its directory name alone, because its origin is the containing repository's. For `--local`, `--name` picks the entry by name and `--kind` overrides the entry's kind. The checks reuse the hub's generator, vendored here as `tools/docs_index.py`, so the review and each repository's own `--check` agree.
 
 ## Growing the fleet
 
 1. Add the project to [`_data/projects.yml`](_data/projects.yml) (name, repo, url, seed description, topics; optionally `nav:` for sidebar grouping and `collect:` for what counts as official documentation).
 2. `python3 -m scripts.context_engine collect <name> && python3 -m scripts.context_engine build` — or just wait for the scheduled workflow.
+
+This repository is the one entry marked `self: true`. It is read from the checkout the engine runs in, not cloned, and its own records in `docs/` (the constitution, ADRs and amendments) count as its pages. What it generates about other repositories does not.
 
 ## Documentation
 
@@ -174,6 +196,7 @@ The survey also consolidates the fleet's documentation for review. `python3 -m s
 | `brain_site/` | MkDocs hook and browser assets that publish the vault's wikilinks, backlinks, graph and canvas |
 | `overrides/` | MkDocs Material theme overrides: skip link, SEO/Open Graph meta, 404 page, design tokens |
 | `hooks.d/` | Build lifecycle hooks |
+| `evals/` | Gold questions with the pages that answer them; `python3 -m scripts.context_engine eval` scores the committed pyramid against them ([evals/README.md](evals/README.md)) |
 | `tools/` | Vendored hub kit — `unwrap-prose.py` (the one-paragraph-per-line prose gate) and `docs_index.py` (the docs index generator) |
 | `tests/` | Unit + integration harness (`python tests/test_runner.py`) |
 | `features/`, `verify/` | Hub verify kit — feature index and Playwright user scenarios run by `.github/workflows/verify.yml` |

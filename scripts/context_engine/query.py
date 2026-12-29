@@ -6,22 +6,29 @@ the MCP server (mcp/server.py). Purely read-only: it never rebuilds.
 """
 
 import json
+import math
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 
+from . import ENGINE_VERSION
 from .config import (
-    APEX_PATH, BRAIN_DIR, CARDS_DIR, CONTEXT_INDEX_PATH, DOCS_DIR, FEATURES_PATH,
-    FACTS_DIR, GRAPH_PATH, MANIFEST_PATH, NAV_DIR,
-    NAV_FLEET_PATH, ROOT, SECRET_SCREEN_PATH, SOURCES_DIR,
+    APEX_PATH, BRAIN_DIR, CARDS_DIR, COLLECT_MANIFEST_PATH, CONTEXT_INDEX_PATH, DOCS_DIR,
+    FEATURES_PATH, FACTS_DIR, GRAPH_PATH, MANIFEST_PATH, NAV_DIR,
+    NAV_FLEET_PATH, ROOT, SECRET_SCREEN_PATH,
 )
 from . import config as _config
 from . import features as _features
 from . import sections as _sections
+from .chunk import crawled_sources, own_record
 from .pages import page_body, read_page
+from .terms import tokens
 from .vault import Resolver, notes_from_graph
 
 # get_doc returns at most this many characters of a page body by default.
 DOC_MAX_CHARS = 20000
+# The refresh is weekly: past two missed runs, the context is called stale.
+STALE_AFTER_DAYS = 14
 
 
 class ContextMissing(RuntimeError):
@@ -128,8 +135,8 @@ def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
     One corpus page: its body without front matter, capped at
     `max_chars` with an explicit truncation note, plus where it comes from.
 
-    `project` and `repo` are the registry project the page was aggregated
-    from (the first path segment), or None for this repository's own pages.
+    `project` and `repo` are the registry project the page belongs to
+    (`page_project`), or None for a page the engine generated.
     """
     target = _corpus_page(path)
     rel = target.relative_to(DOCS_DIR).as_posix()
@@ -144,16 +151,27 @@ def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
         projects = load_index().get("projects", {})
     except ContextMissing:
         projects = {}
-    segment = rel.split("/", 1)[0] if "/" in rel else ""
-    info = projects.get(segment)
+    project = page_project(rel, projects)
     return {
-        "project": segment if info is not None else None,
-        "repo": (info or {}).get("repo"),
+        "project": project,
+        "repo": projects[project].get("repo") if project else None,
         "path": f"docs/{rel}",
         "chars": total,
         "truncated": truncated,
         "text": body,
     }
+
+
+def page_project(rel: str, projects: Dict[str, Dict]) -> Optional[str]:
+    """
+    The project a page (relative to docs/) belongs to: the corpus it sits in, or
+    this repository's own project for the records it writes in docs/ itself.
+    None for a generated page, and for own records when no project is `self`.
+    """
+    if own_record(rel):
+        return next((name for name, info in projects.items() if info.get("self")), None)
+    segment = rel.split("/", 1)[0] if "/" in rel else ""
+    return segment if segment in projects else None
 
 
 def get_manifest() -> Dict:
@@ -175,18 +193,6 @@ def _json_or_empty(path: Path) -> Dict:
     return data if isinstance(data, dict) else {}
 
 
-def get_source(name: str) -> Dict:
-    """
-    `context/sources/<name>.json` (repo, head.sha, fingerprint), confined like
-    every other per-project read; {} when the survey has not written it.
-    """
-    try:
-        path = _confined(SOURCES_DIR, name, ".json")
-    except ContextMissing:
-        return {}
-    return _json_or_empty(path)
-
-
 def project_enrichment(name: str, manifest: Dict) -> Optional[str]:
     """
     How a project's card was enriched: the manifest's per-project record
@@ -204,9 +210,11 @@ def provenance(project: Optional[str], path: str,
     Where an answer comes from: always the six keys `source`, `repo`,
     `commit`, `path`, `enrichment`, `trust`.
 
-    With a `project`, the content is derived from that upstream repository:
-    `commit` is its surveyed head SHA, else its corpus fingerprint, and
-    `trust` is untrusted-third-party. Without one, the engine wrote it.
+    With a `project`, the content is derived from that repository and `commit`
+    is the one the crawl read it at (null when no crawl recorded one: never
+    another commit, and never a fingerprint). `trust` is untrusted-third-party,
+    except for the project that is this repository, whose text is first-party
+    like the engine's own. Without a `project`, the engine wrote it.
     """
     if manifest is None:
         manifest = _json_or_empty(MANIFEST_PATH)
@@ -215,18 +223,19 @@ def provenance(project: Optional[str], path: str,
                 "enrichment": manifest.get("enrichment"), "trust": TRUST_ENGINE}
     if index is None:
         index = _json_or_empty(CONTEXT_INDEX_PATH)
-    source = get_source(project)
     info = (index.get("projects") or {}).get(project) or {}
-    head = source.get("head") if isinstance(source.get("head"), dict) else {}
+    own = bool(info.get("self"))
     return {
-        "source": "upstream",
-        "repo": source.get("repo") or info.get("repo"),
-        "commit": (head.get("sha") or source.get("fingerprint")
-                   or info.get("fingerprint")
-                   or (manifest.get("fingerprints") or {}).get(project)),
+        "source": "engine" if own else "upstream",
+        "repo": info.get("repo"),
+        # The index records the commit its cards were built from; an index
+        # written before it did leaves the crawl's own record.
+        "commit": (info.get("commit")
+                   or (crawled_sources(COLLECT_MANIFEST_PATH).get(project) or {}).get("commit")
+                   or None),
         "path": path,
         "enrichment": project_enrichment(project, manifest),
-        "trust": TRUST_UPSTREAM,
+        "trust": TRUST_ENGINE if own else TRUST_UPSTREAM,
     }
 
 
@@ -249,7 +258,8 @@ def with_provenance(results: List[Dict], manifest: Optional[Dict] = None,
 
 def project_status(manifest: Optional[Dict] = None) -> Dict[str, Dict]:
     """
-    Per project: its enrichment mode and its screen result.
+    Per project: the commit and date it was crawled at, its corpus fingerprint,
+    its enrichment mode and its screen result.
 
     `screen.status` is `quarantined` (with the injection screen's `q4_hits`)
     or `clean` when the manifest carries the per-project record that only a
@@ -263,7 +273,9 @@ def project_status(manifest: Optional[Dict] = None) -> Dict[str, Dict]:
     for hit in _json_or_empty(SECRET_SCREEN_PATH).get("hits") or []:
         if isinstance(hit, dict) and hit.get("project"):
             redactions[hit["project"]] = redactions.get(hit["project"], 0) + 1
-    names = sorted(set(manifest.get("fingerprints") or {}) | set(per_project or {}))
+    fingerprints = manifest.get("fingerprints") or {}
+    indexed = _json_or_empty(CONTEXT_INDEX_PATH).get("projects") or {}
+    names = sorted(set(fingerprints) | set(per_project or {}))
     status: Dict[str, Dict] = {}
     for name in names:
         if per_project is None:
@@ -272,9 +284,34 @@ def project_status(manifest: Optional[Dict] = None) -> Dict[str, Dict]:
             hits = list(quarantined.get(name) or [])
             screen = {"status": "quarantined" if hits else "clean",
                       "q4_hits": hits, "redactions": redactions.get(name, 0)}
-        status[name] = {"enrichment": project_enrichment(name, manifest),
-                        "screen": screen}
+        info = indexed.get(name) or {}
+        status[name] = {"commit": info.get("commit"), "commit_date": info.get("commit_date"),
+                        "fingerprint": fingerprints.get(name),
+                        "enrichment": project_enrichment(name, manifest), "screen": screen}
     return status
+
+
+def freshness(manifest: Dict, now: Optional[datetime] = None) -> Dict:
+    """
+    Whether the committed pyramid needs refreshing, and what refreshes it.
+
+    `age_days` counts from the build. A build does not read the repositories
+    again, so what an answer was read from is its commit, not this age.
+    """
+    reasons: List[str] = []
+    if manifest.get("engine_version") != ENGINE_VERSION:
+        reasons.append(f"built by engine {manifest.get('engine_version')}, this is "
+                       f"{ENGINE_VERSION}: run `python3 -m scripts.context_engine build`")
+    age: Optional[int] = None
+    try:
+        built = datetime.fromisoformat(str(manifest.get("generated_at")))
+        age = ((now or datetime.now(timezone.utc)) - built).days
+    except (TypeError, ValueError):
+        reasons.append("no build time recorded: run `python3 -m scripts.context_engine build`")
+    if age is not None and age > STALE_AFTER_DAYS:
+        reasons.append(f"built {age} days ago and the refresh is weekly: run "
+                       "`python3 -m scripts.context_engine collect`, then `build`")
+    return {"age_days": age, "stale": bool(reasons), "reasons": reasons}
 
 
 def list_projects(index: Optional[Dict] = None) -> List[Dict]:
@@ -285,28 +322,56 @@ def list_projects(index: Optional[Dict] = None) -> List[Dict]:
     ]
 
 
+# BM25 over the card index: how fast repetition stops counting, how much a long
+# document is held back, and what a word that only starts like the query's is worth.
+_K1, _B = 1.2, 0.75
+_PREFIX_WEIGHT = 0.5
+_PREFIX_MIN = 3
+
+
+def _candidates(token: str, term_index: Dict[str, Dict[str, int]]) -> List[Tuple[str, float]]:
+    """The indexed terms a query word may mean, each with its weight."""
+    found = [(token, 1.0)] if token in term_index else []
+    stem = token[:-1] if len(token) > _PREFIX_MIN and token.endswith("s") else token
+    if len(stem) >= _PREFIX_MIN:
+        found += [(term, _PREFIX_WEIGHT) for term in term_index
+                  if term.startswith(stem) and term != token]
+    return found
+
+
 def search(terms: List[str], index: Optional[Dict] = None, limit: int = 10) -> List[Dict]:
-    """Rank context documents by summed term frequency across query terms."""
+    """
+    Rank context documents by BM25. A query word counts once per document, as
+    its best match (itself, its singular, or a word it starts), so a rare word
+    outweighs one every project uses and a question in plain English works.
+    """
     index = index or load_index()
     term_index = index.get("terms", {})
     documents = {doc["id"]: doc for doc in index.get("documents", [])}
+    lengths: Dict[str, int] = {}
+    for hits in term_index.values():
+        for doc_id, count in hits.items():
+            lengths[doc_id] = lengths.get(doc_id, 0) + count
+    total = max(len(lengths), 1)
+    average = sum(lengths.values()) / total
 
-    scores: Dict[str, int] = {}
+    scores: Dict[str, float] = {}
     matched: Dict[str, set] = {}
-    for raw in terms:
-        token = raw.lower().strip()
-        if not token:
-            continue
-        # exact hit plus cheap prefix expansion
-        candidates = [token] if token in term_index else []
-        candidates += [t for t in term_index if t.startswith(token) and t != token][:20]
-        for candidate in candidates:
-            for doc_id, count in term_index[candidate].items():
-                weight = count * (2 if candidate == token else 1)
-                scores[doc_id] = scores.get(doc_id, 0) + weight
+    for token in dict.fromkeys(tokens(" ".join(terms))):
+        best: Dict[str, float] = {}
+        for candidate, weight in _candidates(token, term_index):
+            hits = term_index[candidate]
+            rarity = math.log(1 + (total - len(hits) + 0.5) / (len(hits) + 0.5))
+            for doc_id, count in hits.items():
+                held = _K1 * (1 - _B + _B * lengths[doc_id] / average)
+                score = weight * rarity * count * (_K1 + 1) / (count + held)
+                best[doc_id] = max(best.get(doc_id, 0.0), score)
                 matched.setdefault(doc_id, set()).add(candidate)
+        for doc_id, score in best.items():
+            scores[doc_id] = scores.get(doc_id, 0.0) + score
 
-    ranked = sorted(scores.items(), key=lambda item: (-item[1], item[0]))[:limit]
+    ranked = sorted(((doc_id, round(score, 2)) for doc_id, score in scores.items()),
+                    key=lambda item: (-item[1], item[0]))[:limit]
     results = []
     for doc_id, score in ranked:
         doc = documents.get(doc_id, {"id": doc_id})
