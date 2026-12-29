@@ -14,13 +14,20 @@
     "pages/_about/README.md",
     "pages/_about/features/README.md"
   ],
-  "fingerprint": "d7cb7bd0bc464705",
+  "fingerprint": "f998b55a3cca179b",
   "tree": {
     "type": "section",
     "title": "Zer0 Mistakes",
     "index": "zer0-mistakes/README.md",
     "pages": 563,
     "children": [
+      {
+        "type": "page",
+        "title": "zer0-mistakes (README)",
+        "path": "zer0-mistakes/README.md",
+        "rel": "README.md",
+        "is_index": true
+      },
       {
         "type": "group",
         "title": "Repository & tooling",
@@ -148,13 +155,6 @@
             ]
           }
         ]
-      },
-      {
-        "type": "page",
-        "title": "zer0-mistakes (README)",
-        "path": "zer0-mistakes/README.md",
-        "rel": "README.md",
-        "is_index": true
       },
       {
         "type": "page",

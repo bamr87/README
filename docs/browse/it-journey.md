@@ -11,6 +11,7 @@ nav_exclude: true
 
 Every published page in [`docs/it-journey/`](../it-journey/) as it appears in the sidebar: **578 pages** across **54 sections** (max depth 5).
 
+- [README - it-journey](../it-journey/README.md)
 - **[Repository & tooling](../it-journey/redirects/README.md)** <small>(55)</small>
   - **[redirects/](../it-journey/redirects/README.md)** <small>(43)</small>
     - [redirects/](../it-journey/redirects/README.md)
@@ -73,7 +74,6 @@ Every published page in [`docs/it-journey/`](../it-journey/) as it appears in th
     - **[Dig scripts](../it-journey/scripts/digs/README.md)** <small>(2)</small>
       - [Dig scripts](../it-journey/scripts/digs/README.md)
       - [Repository chronicle](../it-journey/scripts/digs/chronicle/README.md)
-- [README - it-journey](../it-journey/README.md)
 - [Astro spike](../it-journey/astro/README.md)
 - [Changelog](../it-journey/CHANGELOG.md)
 - [Code of Conduct](../it-journey/CODE_OF_CONDUCT.md)

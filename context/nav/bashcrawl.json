@@ -11,13 +11,20 @@
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "e04d26c0a552784f",
+  "fingerprint": "fd6639ec471d275f",
   "tree": {
     "type": "section",
     "title": "Bash Crawl",
     "index": "bashcrawl/README.md",
     "pages": 86,
     "children": [
+      {
+        "type": "page",
+        "title": "Bashcrawl (README)",
+        "path": "bashcrawl/README.md",
+        "rel": "README.md",
+        "is_index": true
+      },
       {
         "type": "group",
         "title": "Repository & tooling",
@@ -48,13 +55,6 @@
             ]
           }
         ]
-      },
-      {
-        "type": "page",
-        "title": "Bashcrawl (README)",
-        "path": "bashcrawl/README.md",
-        "rel": "README.md",
-        "is_index": true
       },
       {
         "type": "page",

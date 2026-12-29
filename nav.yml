@@ -205,6 +205,7 @@ nav:
           - "Zer0 Mistakes": brain/projects/zer0-mistakes.md
           - "ZPL Viewer": brain/projects/zpl-viewer.md
   - "IT Journey":
+      - "README - it-journey": it-journey/README.md
       - "Repository & tooling":
           - "redirects/":
               - "redirects/": it-journey/redirects/README.md
@@ -267,7 +268,6 @@ nav:
               - "Dig scripts":
                   - "Dig scripts": it-journey/scripts/digs/README.md
                   - "Repository chronicle": it-journey/scripts/digs/chronicle/README.md
-      - "README - it-journey": it-journey/README.md
       - "Astro spike": it-journey/astro/README.md
       - "Changelog": it-journey/CHANGELOG.md
       - "Code of Conduct": it-journey/CODE_OF_CONDUCT.md
@@ -838,6 +838,7 @@ nav:
                   - "Epic Quest: Zer0-to-Her0 CMStyle": it-journey/pages/_quests/codex/zer0-to-her0-cmstyle.md
                   - "🗺️ World Map: Navigation Guide to the IT-Journey Realm": it-journey/pages/_quests/codex/world_map.md
   - "Zer0 Mistakes":
+      - "zer0-mistakes (README)": zer0-mistakes/README.md
       - "Repository & tooling":
           - "Docker Configuration": zer0-mistakes/docker/README.md
           - "Gem Automation Scripts":
@@ -855,7 +856,6 @@ nav:
                           - "zer0-mistakes AI Installation Wizard": zer0-mistakes/scripts/install/ai/prompts/wizard.system.md
                           - "zer0-mistakes Profile & Deploy Advisor": zer0-mistakes/scripts/install/ai/prompts/suggest.system.md
                           - "zer0-mistakes Site Diagnosis": zer0-mistakes/scripts/install/ai/prompts/diagnose.system.md
-      - "zer0-mistakes (README)": zer0-mistakes/README.md
       - "Changelog": zer0-mistakes/CHANGELOG.md
       - "CLAUDE.md": zer0-mistakes/CLAUDE.md
       - "Contributing to Zer0-Mistakes": zer0-mistakes/CONTRIBUTING.md
@@ -1497,11 +1497,11 @@ nav:
           - "zer0 studio": zer0-mistakes/studio/README.md
           - "AGENTS.md — working rules for AI coding agents in studio/": zer0-mistakes/studio/AGENTS.md
   - "Bash Crawl":
+      - "Bashcrawl (README)": bashcrawl/README.md
       - "Repository & tooling":
           - "Bashcrawl Help System":
               - "Bashcrawl Help System": bashcrawl/src/help/README.md
               - "🎯 Bashcrawl Help System Quick Reference": bashcrawl/src/help/HELP_REFERENCE.md
-      - "Bashcrawl (README)": bashcrawl/README.md
       - "bashcrawl (AGENTS)": bashcrawl/AGENTS.md
       - "bashcrawl (CLAUDE)": bashcrawl/CLAUDE.md
       - "bashcrawl tools": bashcrawl/tools/README.md

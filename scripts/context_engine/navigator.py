@@ -450,7 +450,10 @@ def _extract(node: NavNode, patterns: GlobSet) -> List[NavNode]:
 
 
 def _apply_groups(root: NavNode, spec: NavSpec) -> None:
-    """Lift registry-declared groups to the top of a project's sidebar."""
+    """Lift registry-declared groups to the top of a project's sidebar.
+
+    The landing page stays first: a theme tab opens its section's first entry.
+    """
     if not spec.groups:
         return
     groups: List[NavNode] = []
@@ -474,7 +477,8 @@ def _apply_groups(root: NavNode, spec: NavSpec) -> None:
         return
     rest = sorted(root.children, key=_sort_key)
     groups.sort(key=lambda n: n.order or 0.0)
-    root.children = groups + rest
+    landing = [n for n in rest if n.is_page and n.is_index][:1]
+    root.children = landing + groups + rest[len(landing):]
 
 
 def _fingerprint(payload: Dict) -> str:

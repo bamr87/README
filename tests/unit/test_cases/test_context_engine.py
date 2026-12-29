@@ -834,7 +834,7 @@ class TestNavigator(ContextEngineFixture):
             docs_dir=self.docs_dir)
         self.assertIn("alpha/.github/WORKFLOW.md", self._pages(nav["tree"]))
         # ...and the group that targets it fires again.
-        self.assertEqual(nav["tree"]["children"][0]["title"], "Repository")
+        self.assertEqual(nav["tree"]["children"][1]["title"], "Repository")
 
     def test_titles_and_index_pages(self):
         nav = self._nav()
@@ -859,10 +859,12 @@ class TestNavigator(ContextEngineFixture):
         # "Repository" targets .github, which is not navigated: an empty group
         # is dropped rather than rendered as a dead section.
         self.assertNotIn("Repository", [c["title"] for c in children])
-        self.assertEqual(children[0]["title"], "Deep Dive")
-        self.assertEqual(children[0]["type"], "group")
+        # The landing page stays first: a theme tab opens its section's first entry.
+        self.assertEqual(children[0]["path"], "alpha/README.md")
+        self.assertEqual(children[1]["title"], "Deep Dive")
+        self.assertEqual(children[1]["type"], "group")
         self.assertTrue(
-            all(p.startswith("alpha/deep/") for p in self._pages(children[0])))
+            all(p.startswith("alpha/deep/") for p in self._pages(children[1])))
 
     def test_depth_cap_flattens_instead_of_dropping(self):
         nav = self._nav()
