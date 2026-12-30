@@ -7,6 +7,7 @@ import sys
 from typing import List
 
 from . import ENGINE_VERSION, screen
+from . import usage as usage_report
 from .brain import save_note
 from .builder import build_all, index_sections
 from .collect import collect
@@ -294,6 +295,21 @@ def _cmd_eval(args: argparse.Namespace) -> int:
     return 0 if report["passed"] else 1
 
 
+def _cmd_usage(args: argparse.Namespace) -> int:
+    if not args.sessions.is_dir():
+        print(f"no sessions at {args.sessions}", file=sys.stderr)
+        return 1
+    report = usage_report.usage(args.sessions, days=max(1, args.days))
+    if args.json:
+        known = report.pop("known")
+        if args.propose:
+            report["proposals"] = usage_report.proposals(known)
+        print(json.dumps(report, indent=2))
+    else:
+        print(usage_report.render(report, propose=args.propose), end="")
+    return 0
+
+
 def _cmd_projects(args: argparse.Namespace) -> int:
     projects = list_projects()
     if args.json:
@@ -461,6 +477,18 @@ def build_parser() -> argparse.ArgumentParser:
                                "the empty arm")
     eval_cmd.add_argument("--json", action="store_true")
     eval_cmd.set_defaults(func=_cmd_eval)
+
+    usage_cmd = sub.add_parser(
+        "usage", help="what this machine's agent sessions did with the server's answers")
+    usage_cmd.add_argument("--sessions", type=Path, default=usage_report.SESSIONS_DIR,
+                           help="Claude Code session folder (default: ~/.claude/projects)")
+    usage_cmd.add_argument("--days", type=int, default=30,
+                           help="sessions touched in this many days (default: 30)")
+    usage_cmd.add_argument("--propose", action="store_true",
+                           help="also print the searches whose page is known as candidate "
+                                "gold questions; this shows what was asked")
+    usage_cmd.add_argument("--json", action="store_true")
+    usage_cmd.set_defaults(func=_cmd_usage)
 
     return parser
 

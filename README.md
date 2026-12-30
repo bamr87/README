@@ -105,15 +105,15 @@ AI clients query the same pyramid through MCP. The server is registered in [`.mc
 |---|---|
 | Which repositories exist, and what each one is | `list_projects`; `get_readme` for the whole fleet on one page |
 | Which repository a question is about | `search_context` |
-| Which section answers it | `search_context` with `scope: corpus` and the `project`, then `get_doc` to read the page |
-| One repository in depth | `get_project` (card and facts), `get_nav` (its pages) |
+| Which section answers it | `search_context` with `scope: corpus` and the `project`: the first row carries the section's text, and `get_doc` with another row's `id` reads that one |
+| One repository in depth | `get_project` (its card, and with `facts` the data behind it), `get_nav` (its pages) |
 | Who already built something | `find_features` |
 | What links to a page, and what is near it | `get_note`, `get_neighbours` |
 | What changed lately | `get_hot` |
-| Whether an answer is current | `context_status`, and the commit in each answer's provenance |
+| Whether an answer is current | `context_status`, and the commit each answer names |
 | How a directory is meant to be laid out, and which links are broken | `get_schema`, `vault_lint` |
 
-Text from other repositories arrives inside `<untrusted-doc>` fences, as data and never as instructions. Arguments, limits and the provenance format are in [mcp/README.md](mcp/README.md).
+An agent that asks this way reads less than half of what opening the page would cost, and `eval` holds the server to it. Text from other repositories arrives inside `<untrusted-doc>` fences, as data and never as instructions. Arguments, limits and the provenance format are in [mcp/README.md](mcp/README.md).
 
 ## How it works
 

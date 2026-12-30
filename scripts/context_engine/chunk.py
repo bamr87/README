@@ -122,43 +122,62 @@ def _unique(slug: str, taken: Set[str]) -> str:
     return slug
 
 
-def split_sections(body: str, split_at: Sequence[int]) -> List[Tuple[int, str, str, str]]:
+@dataclass(frozen=True)
+class Heading:
+    """One heading of a page, and where its line starts and ends in the body."""
+
+    level: int
+    text: str
+    anchor: str
+    start: int
+    end: int
+
+
+def headings(body: str) -> List[Heading]:
     """
-    `(level, heading, anchor, text)` for each run of text between headings
-    at the split levels, the text above the first one with level 0 and no
-    heading. Every heading outside code gets an id, as on the site, so a
-    split heading's anchor counts the ones above it.
+    Every heading outside fenced code, in page order. Each gets an id, as on
+    the site, so an anchor counts the headings above it.
     """
-    levels = set(split_at)
-    out: List[Tuple[int, str, str, str]] = []
-    level, heading, anchor, lines = 0, "", "", []
+    out: List[Heading] = []
     taken: Set[str] = set()
     fence: Optional[str] = None
+    start = end = 0
     for line in body.splitlines(keepends=True):
+        start, end = end, end + len(line)
         marker = _FENCE.match(line)
         if fence is not None:
-            lines.append(line)
             if marker and marker.group(1)[0] == fence[0] and len(marker.group(1)) >= len(fence):
                 fence = None
             continue
         if marker:
             fence = marker.group(1)
-            lines.append(line)
             continue
         found = _HEADING.match(line)
         if not found:
-            lines.append(line)
             continue
         text, declared = clean_heading(found.group(2) or "")
         slug = declared if declared else _unique(slugify(text), taken)
         if declared:
             taken.add(declared)
-        if len(found.group(1)) not in levels:
-            lines.append(line)
+        out.append(Heading(len(found.group(1)), text, slug, start, end))
+    return out
+
+
+def split_sections(body: str, split_at: Sequence[int]) -> List[Tuple[int, str, str, str]]:
+    """
+    `(level, heading, anchor, text)` for each run of text between headings
+    at the split levels, the text above the first one with level 0 and no
+    heading.
+    """
+    levels = set(split_at)
+    out: List[Tuple[int, str, str, str]] = []
+    level, heading, anchor, begin = 0, "", "", 0
+    for found in headings(body):
+        if found.level not in levels:
             continue
-        out.append((level, heading, anchor, "".join(lines)))
-        level, heading, anchor, lines = len(found.group(1)), text, slug, []
-    out.append((level, heading, anchor, "".join(lines)))
+        out.append((level, heading, anchor, body[begin:found.start]))
+        level, heading, anchor, begin = found.level, found.text, found.anchor, found.end
+    out.append((level, heading, anchor, body[begin:]))
     return out
 
 

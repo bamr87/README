@@ -14,7 +14,7 @@ coverage: full
 |---|---|---|---|
 | `SCHEMA.md` | file | This file | required |
 | `README.md` | file | How to run the gate, add a question and score a trace | required |
-| `questions.yml` | file | Gold questions: id, project, scope (`cards` or `corpus`), question, expected page paths, and the recall gate | required |
+| `questions.yml` | file | Gold questions: id, project, scope (`cards` or `corpus`), question, expected page paths, and the gate: recall and the characters an answer may cost | required |
 | `example-trace.json` | file | One recorded answer the trace rubric attributes as a retrieval hit | required |
 
 ## Placement

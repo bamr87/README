@@ -167,7 +167,7 @@ def search(query: str, path: Path, project: Optional[str] = None,
     params.append(limit * 3)
     sql = (
         "SELECT path, anchor, ordinal, project, breadcrumb, heading, title, doc_type, "
-        f"tier, commit_sha, hash, snippet(sections, 3, '**', '**', '…', {SNIPPET_TOKENS}), "
+        f"tier, commit_sha, hash, snippet(sections, 3, '**', '**', '…', {SNIPPET_TOKENS}), body, "
         f"bm25(sections, {weights}) * ({prior}) AS rank "
         f"FROM sections WHERE {' AND '.join(where)} ORDER BY rank, path, ordinal LIMIT ?")
     connection = _open(path)
@@ -188,7 +188,7 @@ def search(query: str, path: Path, project: Optional[str] = None,
 
 def _row(key: str, row: Sequence) -> Dict:
     (page, anchor, ordinal, project_name, breadcrumb, heading, title, kind,
-     tier, commit, digest, snippet, rank) = row
+     tier, commit, digest, snippet, text, rank) = row
     return {
         "id": key,
         "type": "section",
@@ -205,6 +205,7 @@ def _row(key: str, row: Sequence) -> Dict:
         "commit": commit,
         "hash": digest,
         "snippet": snippet,
+        "text": text,
     }
 
 

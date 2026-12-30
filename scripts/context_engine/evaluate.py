@@ -1,11 +1,13 @@
 """
 Eval harness for the context pyramid.
 
-Three scores, kept apart so a failure names its layer:
+Four scores, kept apart so a failure names its layer:
 
   retrieval     a gold question's expected page is in the top search hits: of
                 the cards, or for `scope: corpus` of its project's sections
   faithfulness  a card states only numbers, paths and identity the facts carry
+  cost          the characters an MCP client reads to reach the expected page,
+                by the steps the server tells it to take
   agent         a recorded answer, or one a completer just produced, is
                 attributed from the tool trace: the dataset supplied the page,
                 the agent ignored it, retrieval missed, or the agent cited a
@@ -20,11 +22,13 @@ self-check of the rubric, and it needs no API key. A provider completer
 """
 
 import atexit
+import importlib.util
 import json
 import re
 import shutil
 import tempfile
 from pathlib import Path
+from types import ModuleType
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
 import yaml
@@ -102,6 +106,9 @@ def load_questions(path: Path = QUESTIONS_PATH) -> Dict:
         raise ValueError(f"{path}: gate.recall_at must be >= 1")
     if not 0.0 <= min_recall <= 1.0:
         raise ValueError(f"{path}: gate.min_recall must be between 0 and 1")
+    budget = gate.get("max_answer_chars")
+    if budget is not None and int(budget) < 1:
+        raise ValueError(f"{path}: gate.max_answer_chars must be >= 1")
     rows = data.get("questions") or []
     if not rows:
         raise ValueError(f"{path}: questions is empty")
@@ -128,7 +135,8 @@ def load_questions(path: Path = QUESTIONS_PATH) -> Dict:
             "question": question,
             "expected_paths": expected,
         })
-    return {"gate": {"recall_at": recall_at, "min_recall": min_recall},
+    return {"gate": {"recall_at": recall_at, "min_recall": min_recall,
+                     "max_answer_chars": int(budget) if budget is not None else None},
             "questions": questions}
 
 
@@ -489,6 +497,57 @@ def score_sections(questions: Sequence[Dict], path: Path, k: int) -> Dict:
     }
 
 
+def load_server() -> ModuleType:
+    """mcp/server.py, so the cost is of the answers a client gets and not of a copy."""
+    spec = importlib.util.spec_from_file_location("readme_mcp_server", ROOT / "mcp" / "server.py")
+    if spec is None or spec.loader is None:
+        raise ValueError("mcp/server.py cannot be loaded")
+    server = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(server)
+    return server
+
+
+def score_cost(questions: Sequence[Dict], path: Path) -> Dict:
+    """
+    Characters and calls until an expected page is read, over MCP with every
+    default: search the cards for the project (a `corpus` question names it),
+    search that project's sections, then read the first row on an expected page
+    unless it is the top one, whose text came with the search. Where no row is
+    on an expected page, the page is read whole.
+    """
+    server = load_server()
+
+    def call(tool: str, **arguments) -> str:
+        return server.TOOL_HANDLERS[tool](arguments)["content"][0]["text"]
+
+    rows = []
+    built, config.KNOWLEDGE_DB_PATH = config.KNOWLEDGE_DB_PATH, path
+    try:
+        for question in questions:
+            answers = []
+            if question["scope"] == "cards":
+                answers.append(call("search_context", query=question["question"]))
+            answers.append(call("search_context", query=question["question"], scope="corpus",
+                                project=question["project"]))
+            found = json.loads(answers[-1])["results"] if answers[-1].startswith("{") else []
+            ids = [row["id"] for row in found]
+            hit = next((i for i, key in enumerate(ids)
+                        if key.split("#", 1)[0] in question["expected_paths"]), None)
+            if hit != 0:
+                answers.append(call("get_doc", path=question["expected_paths"][0]
+                                    if hit is None else ids[hit]))
+            rows.append({"id": question["id"], "chars": sum(map(len, answers)),
+                         "calls": len(answers),
+                         "page_chars": len((ROOT / question["expected_paths"][0]).read_text(
+                             encoding="utf-8"))})
+    finally:
+        config.KNOWLEDGE_DB_PATH = built
+    total = len(rows)
+    return {"questions": total, "rows": rows,
+            **{f"mean_{key}": sum(row[key] for row in rows) / total
+               for key in ("chars", "calls", "page_chars")}}
+
+
 def run_eval(questions_path: Optional[Path] = None,
              trace_paths: Optional[Sequence[Path]] = None,
              agent: str = "cite-context",
@@ -520,6 +579,12 @@ def run_eval(questions_path: Optional[Path] = None,
                               else {"index": source, "gated": False})
     passed = (retrieval["recall"] + 1e-9 >= spec["gate"]["min_recall"]
               and faithful["unsupported"] == 0)
+    if path is not None:
+        cost = score_cost(asked, path)
+        cost["budget"] = spec["gate"]["max_answer_chars"]
+        report["cost"] = cost
+        if cost["budget"] is not None and cost["mean_chars"] > cost["budget"]:
+            passed = False
     completer = _completer(agent)
     if completer is not None:
         agent_score = score_agent(asked, index, completer, k, path)
@@ -570,6 +635,15 @@ def render(report: Dict) -> str:
         f"across {faithful['projects']} cards)")
     for finding in faithful["findings"]:
         lines.append(f"  {finding['project']}: {finding['claim']} {finding['detail']}")
+    cost = report.get("cost")
+    if cost:
+        budget = f"budget {cost['budget']:,}" if cost["budget"] else "report only"
+        lines.append(
+            f"Cost ({budget}): {cost['mean_chars']:,.0f} characters in {cost['mean_calls']:.1f} "
+            f"calls to an expected page; the pages average {cost['mean_page_chars']:,.0f}")
+        for row in cost["rows"]:
+            lines.append(f"  {row['id']}: {row['chars']:,} in {row['calls']}, "
+                         f"page {row['page_chars']:,}")
     agent = report.get("agent")
     if agent:
         gate = "gate" if agent.get("gated") else "report only"

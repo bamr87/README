@@ -1,12 +1,15 @@
 """Eval harness: retrieval, card faithfulness, and agent-trace attribution."""
 
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
+from scripts.context_engine import config
+from scripts.context_engine import usage as usage_report
 from scripts.context_engine.evaluate import (
-    CiteContext, faithfulness_one, load_questions, load_traces, render,
-    run_eval, score_agent, score_retrieval, score_sections, score_trace,
+    CiteContext, eval_section_index, faithfulness_one, load_questions, load_traces, render,
+    run_eval, score_agent, score_cost, score_retrieval, score_sections, score_trace,
 )
 from scripts.context_engine.sections import fts5_available
 
@@ -226,6 +229,34 @@ class TestGate(unittest.TestCase):
             self.assertLessEqual(set(corpus), {row["id"] for row in report["retrieval"]["rows"]})
             self.assertEqual(found["questions"], len(report["retrieval"]["rows"]) - len(corpus))
             self.assertIn("Sections (report only", render(report))
+            # An answer has to cost less than reading the page it is on.
+            self.assertLess(report["cost"]["mean_chars"], report["cost"]["mean_page_chars"])
+
+    @unittest.skipUnless(fts5_available(), "this Python's SQLite has no FTS5")
+    def test_an_answer_over_the_budget_fails_the_gate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "questions.yml"
+            text = (config.ROOT / "evals" / "questions.yml").read_text(encoding="utf-8")
+            budget = load_questions()["gate"]["max_answer_chars"]
+            path.write_text(text.replace(f"max_answer_chars: {budget}", "max_answer_chars: 100"),
+                            encoding="utf-8")
+            report = run_eval(questions_path=path, agent="off")
+        self.assertFalse(report["passed"])
+        self.assertEqual((report["retrieval"]["recall"], report["cost"]["budget"]), (1.0, 100))
+        self.assertIn("Cost (budget 100)", render(report))
+
+    @unittest.skipUnless(fts5_available(), "this Python's SQLite has no FTS5")
+    def test_cost_counts_each_call_and_puts_the_index_path_back(self):
+        path, _ = eval_section_index()
+        before = config.KNOWLEDGE_DB_PATH
+        question = {**_question(), "scope": "corpus"}
+        missing = {**question, "question": "zzqx", "scope": "cards"}
+        one, two = score_cost([question, missing], path)["rows"]
+        self.assertEqual(config.KNOWLEDGE_DB_PATH, before)
+        self.assertIn(one["calls"], (1, 2))
+        # No row at all: both searches, then the page itself.
+        self.assertEqual(two["calls"], 3)
+        self.assertGreater(two["chars"], two["page_chars"] * 0.8)
 
     def test_corpus_questions_are_named_when_they_cannot_be_asked(self):
         report = run_eval(agent="cite-context", sections=False)
@@ -263,6 +294,74 @@ class TestGate(unittest.TestCase):
         self.assertIn("Faithfulness:", text)
         self.assertNotIn("Agent", text)
         self.assertNotIn("generated_at", text)
+
+
+class TestUsage(unittest.TestCase):
+    """What a session did next is the reward; its queries stay out of the report."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.docs = self.root / "docs"
+        for page in ("hub/README.md", "hub/docs/A.md", "hub/dot-github/B.md", "spoke/README.md"):
+            (self.docs / page).parent.mkdir(parents=True, exist_ok=True)
+            (self.docs / page).write_text("# x\n", encoding="utf-8")
+        self.sessions = self.root / "sessions"
+        self.sessions.mkdir()
+
+    def _session(self, *calls):
+        lines = ["not json", '{"type": "tool_use"']
+        for number, (tool, arguments, answer) in enumerate(calls):
+            lines.append(json.dumps({"cwd": "/w/hub", "message": {"content": [
+                {"type": "tool_use", "id": str(number), "name": tool, "input": arguments}]}}))
+            lines.append(json.dumps({"message": {"content": [
+                {"type": "tool_result", "tool_use_id": str(number), "content": [
+                    {"type": "text", "text": answer}]}]}}))
+        (self.sessions / "s.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        return usage_report.usage(self.sessions, docs=self.docs, projects={"hub", "spoke"})
+
+    @staticmethod
+    def _search(query, *ids, project="hub"):
+        return ("mcp__readme-context-engine__search_context",
+                {"query": query, "scope": "corpus", "project": project},
+                json.dumps({"results": [{"id": key} for key in ids]}))
+
+    @staticmethod
+    def _read(path):
+        return ("mcp__readme-context-engine__get_doc", {"path": path}, "text")
+
+    def test_the_row_an_agent_opens_scores_the_search(self):
+        report = self._session(
+            self._search("first", "docs/hub/docs/A.md#x", "docs/hub/README.md"),
+            self._read("docs/hub/docs/A.md#x"),
+            self._search("second", "docs/hub/docs/A.md#x", "docs/hub/README.md#y"),
+            ("Bash", {"command": "cat README.md | head -5"}, "text"),
+            self._search("third", "docs/hub/README.md"),
+            self._read("spoke/README.md"),    # another project: not this search's outcome
+            self._read("hub/docs/A.md"),
+            self._search("fourth", "docs/hub/README.md"))
+        self.assertEqual(report["searches"], {
+            "total": 4, "opened_a_row": 2, "elsewhere": 1, "no_page_opened": 1, "mrr": 0.5})
+        self.assertEqual([(row["expected_paths"], row["rank"])
+                          for row in usage_report.proposals(report["known"])],
+                         [(["docs/hub/docs/A.md"], None), (["docs/hub/README.md"], 2),
+                          (["docs/hub/docs/A.md"], 1)])
+        self.assertNotIn("second", usage_report.render(report))
+        self.assertIn('question: "second"', usage_report.render(report, propose=True))
+
+    def test_corpus_pages_read_as_files_are_counted(self):
+        report = self._session(
+            ("Read", {"file_path": "/home/u/hub/.github/B.md"}, "12345"),
+            ("Read", {"file_path": "/home/u/hub/projects/spoke/README.md"}, "123"),
+            ("Bash", {"command": "sed -n 1,5p docs/A.md"}, "1"),
+            ("Bash", {"command": "grep -n x docs/A.md"}, "1"),        # a search, not a read
+            ("Read", {"file_path": "/home/u/hub/src/none.md"}, "1"),
+            ("Read", {"file_path": "/home/u/other/README.md"}, "1"))
+        self.assertEqual(report["sessions_using_server"], 0)
+        self.assertEqual(report["bypass"], {"reads": 3, "chars": 9, "top": [
+            ("docs/hub/docs/A.md", 1), ("docs/hub/dot-github/B.md", 1),
+            ("docs/spoke/README.md", 1)]})
 
 
 if __name__ == "__main__":
