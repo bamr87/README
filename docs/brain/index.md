@@ -50,6 +50,7 @@ The fleet's documentation as one linked knowledge base. Open `docs/` as a vault 
 - [[brain/projects/zer0-CMS|Zer0 CMS]]
 - [[brain/projects/zpl-viewer|ZPL Viewer]]
 - [[brain/projects/README-repo|README Engine]]
+- [[brain/projects/ryuoctl|ryuoctl]]
 - [[brain/projects/bash-365.com|BASH Consulting]]
 - [[brain/projects/bash-365-apex|Apex redirect]]
 - [[brain/projects/csv-vscoode|CSV Grid Editor]]

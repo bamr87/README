@@ -166,6 +166,11 @@ repos:
     url: https://github.com/bamr87/rewind-arcade
     kind: game
     note: "Retro arcade portal"
+  - name: ryuoctl
+    repo: bamr87/ryuoctl
+    url: https://github.com/bamr87/ryuoctl
+    kind: tooling
+    note: "Linux control for the ASUS ROG Ryuo IV cooler screen, with ESP32 sensor firmware"
   - name: SCHEMA
     repo: bamr87/SCHEMA
     url: https://github.com/bamr87/SCHEMA

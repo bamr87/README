@@ -1,11 +1,11 @@
 {
   "schema": "fleet-features/v1",
-  "projects_with_index": 25,
-  "features": 678,
+  "projects_with_index": 26,
+  "features": 695,
   "projects": {
     "README": {
       "file": "features/features.yml",
-      "commit": "33115500acf4",
+      "commit": "4ab59ddce86f",
       "features": [
         {
           "id": "README-001",
@@ -132,7 +132,7 @@
         {
           "id": "README-010",
           "title": "MCP get_doc tool",
-          "description": "Read one corpus page by path over MCP, confined to Markdown pages inside docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59.",
+          "description": "Read one corpus page, or one section of it by path#anchor, over MCP, confined to Markdown pages inside docs/ and size-capped, so search_context/get_nav pointers resolve without leaving MCP. Issue #59.",
           "status": "shipped",
           "surface": "api",
           "prd": [
@@ -148,7 +148,7 @@
         {
           "id": "README-011",
           "title": "MCP provenance and trust markers",
-          "description": "Every MCP answer with corpus text carries source, repo, crawled commit, path, enrichment mode and a trust marker; upstream text is fenced as data, this repository's own is first-party. Issue #60.",
+          "description": "Every MCP answer with corpus text carries source, repo, crawled commit, path, enrichment mode and a trust marker in _meta, and names the repo and commit once in its text; upstream text is fenced as data, this repository's own is first-party. Issue #60.",
           "status": "shipped",
           "surface": "api",
           "prd": [
@@ -165,7 +165,7 @@
         {
           "id": "README-012",
           "title": "Fleet survey and docs review",
-          "description": "Survey every repository in _data/fleet.yml on its default branch and write the scored fleet_health report and the docs_review (every repository's documents checked against the hub's documentation framework); --workspace reviews local checkouts and writes only the docs review, --local checks one working tree and writes nothing.",
+          "description": "Survey every repository in _data/fleet.yml on its default branch and write the scored fleet_health report and the docs_review (every repository's documents checked against the hub's documentation framework); --workspace reviews local checkouts and writes only the docs review, --local checks one working tree and writes nothing, and --coverage lists the commands, options, variables, keys and metrics its source declares and no document shows.",
           "status": "shipped",
           "surface": "cli",
           "prd": [
@@ -319,7 +319,7 @@
         {
           "id": "README-022",
           "title": "Context eval",
-          "description": "Score the committed pyramid with no API key: retrieval against the gold questions, faithfulness of each card to its facts, and attribution of an agent trace from the pages the tools returned.",
+          "description": "Score the committed pyramid with no API key: retrieval against the gold questions, faithfulness of each card to its facts, the characters an MCP client reads to reach an answer, and attribution of an agent trace from the pages the tools returned. `usage` reports what local agent sessions did with the answers and proposes gold questions.",
           "status": "shipped",
           "surface": "cli",
           "prd": [
@@ -8237,6 +8237,246 @@
           ],
           "tags": [],
           "link": "arcade",
+          "docs": "PRD.md"
+        }
+      ]
+    },
+    "ryuoctl": {
+      "file": "features/features.yml",
+      "commit": "9b7bdb9c0e1e",
+      "features": [
+        {
+          "id": "RYUO-001",
+          "title": "Live telemetry on the screen",
+          "description": "Sends CPU, GPU, memory, disk and fan readings from the kernel's sensors to the panel's widgets.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR1"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/sensors.py",
+          "docs": "README.md#ryuoctl"
+        },
+        {
+          "id": "RYUO-002",
+          "title": "Widget slots",
+          "description": "Pick the six widget items, including GPU Power, Memory Utilization, Memory Frequency and disk temperature.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR2"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/cli.py",
+          "docs": "README.md#quick-start"
+        },
+        {
+          "id": "RYUO-003",
+          "title": "Custom readouts",
+          "description": "Any hwmon sensor, file or command shown as a widget under your own label.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR2"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/readouts.py",
+          "docs": "README.md#custom-readouts"
+        },
+        {
+          "id": "RYUO-004",
+          "title": "Colours and colour modes",
+          "description": "Title and content colours with static, thermal and rainbow modes.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR3"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/config.py",
+          "docs": "README.md#quick-start"
+        },
+        {
+          "id": "RYUO-005",
+          "title": "Screen settings",
+          "description": "On/off, brightness, temperature unit, layout and clock time zone.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR3"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/cli.py",
+          "docs": "config.example.toml"
+        },
+        {
+          "id": "RYUO-006",
+          "title": "Media upload and conversion",
+          "description": "Uploads images and GIFs unchanged and re-encodes videos to 2240x1080 HEVC over adb.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR4",
+            "NFR3"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/media.py",
+          "docs": "README.md#your-own-images-and-videos"
+        },
+        {
+          "id": "RYUO-007",
+          "title": "Playlists, split layout and media delete",
+          "description": "Playlists and play modes for both zones, and deleting media on the cooler.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR4"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/cli.py",
+          "docs": "README.md#your-own-images-and-videos"
+        },
+        {
+          "id": "RYUO-008",
+          "title": "Live dashboard",
+          "description": "A full-panel renderer run on the cooler with app_process and fed telemetry over an adb-forwarded socket.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR5",
+            "NFR3",
+            "NFR4"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/dash.py",
+          "docs": "README.md#the-live-dashboard"
+        },
+        {
+          "id": "RYUO-009",
+          "title": "Background service",
+          "description": "A systemd user service that survives unplug, suspend and reboot, hot-reloads config and holds a single-instance lock.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR6"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/daemon.py",
+          "docs": "README.md#install"
+        },
+        {
+          "id": "RYUO-010",
+          "title": "Prometheus exporter",
+          "description": "Optional /metrics endpoint for the PC and the cooler, on loopback by default.",
+          "status": "shipped",
+          "surface": "api",
+          "prd": [
+            "FR7",
+            "NFR5"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/metrics.py",
+          "docs": "README.md#prometheus-and-grafana"
+        },
+        {
+          "id": "RYUO-011",
+          "title": "Prometheus and Grafana stack",
+          "description": "A compose stack with Prometheus and a generated Grafana dashboard.",
+          "status": "shipped",
+          "surface": "infra",
+          "prd": [
+            "FR7"
+          ],
+          "tags": [],
+          "link": "monitoring/compose.yml",
+          "docs": "README.md#prometheus-and-grafana"
+        },
+        {
+          "id": "RYUO-012",
+          "title": "Desktop app",
+          "description": "A GTK 4 / libadwaita app with Status, Screen, Widgets, Media, Dashboard and Sensors pages and a live panel screenshot.",
+          "status": "shipped",
+          "surface": "ui",
+          "prd": [
+            "FR8"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/gui/window.py",
+          "docs": "README.md#desktop-app-flatpak"
+        },
+        {
+          "id": "RYUO-013",
+          "title": "Monitor page",
+          "description": "A btop-style live view of CPU, GPU, memory, network and disk inside the app.",
+          "status": "shipped",
+          "surface": "ui",
+          "prd": [
+            "FR8"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/gui/page_monitor.py",
+          "docs": "README.md#desktop-app-flatpak"
+        },
+        {
+          "id": "RYUO-014",
+          "title": "Install and packaging",
+          "description": "Single-file pyz with a checksum-verified installer, pipx, Flatpak, Arch PKGBUILD and a udev rule.",
+          "status": "shipped",
+          "surface": "infra",
+          "prd": [
+            "FR9",
+            "NFR1",
+            "NFR2"
+          ],
+          "tags": [],
+          "link": "install.sh",
+          "docs": "README.md#install"
+        },
+        {
+          "id": "RYUO-015",
+          "title": "Diagnostics and attribution",
+          "description": "status, sensors, config edit/validate, and the FoxPodZ attribution in `ryuoctl about`.",
+          "status": "shipped",
+          "surface": "cli",
+          "prd": [
+            "FR10",
+            "FR11",
+            "NFR6"
+          ],
+          "tags": [],
+          "link": "src/ryuoctl/cli.py",
+          "docs": "README.md#troubleshooting"
+        },
+        {
+          "id": "RYUO-016",
+          "title": "Night schedule and idle-aware screen",
+          "description": "Lower brightness or turn the screen off during set hours and while the session is idle or locked.",
+          "status": "planned",
+          "surface": "cli",
+          "prd": [
+            "FR12",
+            "NFR4"
+          ],
+          "tags": [
+            "deep-dive"
+          ],
+          "link": null,
+          "docs": "PRD.md"
+        },
+        {
+          "id": "RYUO-017",
+          "title": "Device report and support matrix",
+          "description": "`ryuoctl report` collects a privacy-safe hardware bundle; the README lists verified Ryuo IV variants.",
+          "status": "planned",
+          "surface": "cli",
+          "prd": [
+            "FR13"
+          ],
+          "tags": [
+            "deep-dive"
+          ],
+          "link": null,
           "docs": "PRD.md"
         }
       ]

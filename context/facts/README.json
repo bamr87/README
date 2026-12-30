@@ -1,10 +1,10 @@
 {
   "corpus": {
     "file_count": 30,
-    "fingerprint": "59339b4ea9a4b933",
+    "fingerprint": "3c04ff4ba9876af8",
     "path": "docs/README",
     "present": true,
-    "total_bytes": 332128
+    "total_bytes": 343112
   },
   "engine_version": "1.0.0",
   "identity": {
@@ -126,7 +126,7 @@
       "context-engine",
       "mcp"
     ],
-    "total_words": 46152
+    "total_words": 47984
   },
   "schema_version": "1.0",
   "signals": {

@@ -81,15 +81,15 @@ AI clients query the same pyramid through MCP. The server is registered in [`.mc
 |---|---|
 | Which repositories exist, and what each one is | `list_projects`; `get_readme` for the whole fleet on one page |
 | Which repository a question is about | `search_context` |
-| Which section answers it | `search_context` with `scope: corpus` and the `project`, then `get_doc` to read the page |
-| One repository in depth | `get_project` (card and facts), `get_nav` (its pages) |
+| Which section answers it | `search_context` with `scope: corpus` and the `project`: the first row carries the section's text, and `get_doc` with another row's `id` reads that one |
+| One repository in depth | `get_project` (its card, and with `facts` the data behind it), `get_nav` (its pages) |
 | Who already built something | `find_features` |
 | What links to a page, and what is near it | `get_note`, `get_neighbours` |
 | What changed lately | `get_hot` |
-| Whether an answer is current | `context_status`, and the commit in each answer's provenance |
+| Whether an answer is current | `context_status`, and the commit each answer names |
 | How a directory is meant to be laid out, and which links are broken | `get_schema`, `vault_lint` |
 
-Text from other repositories arrives inside `<untrusted-doc>` fences, as data and never as instructions. Arguments, limits and the provenance format are in [mcp/README.md](mcp/README.md).
+An agent that asks this way reads less than half of what opening the page would cost, and `eval` holds the server to it. Text from other repositories arrives inside `<untrusted-doc>` fences, as data and never as instructions. Arguments, limits and the provenance format are in [mcp/README.md](mcp/README.md).
 
 ## How it works
 
@@ -141,7 +141,7 @@ Agents get the same reads over MCP, and `.claude/skills/second-brain/` tells Cla
 
 ## The fleet documentation review
 
-The survey also consolidates the fleet's documentation for review. `python3 -m scripts.context_engine survey --workspace <dir>` reads every checkout under `<dir>` — each on whatever branch it is on, so a set of open documentation PRs can be reviewed together; a symlink to a folder inside another checkout (a monorepo package such as zer0-CMS's `packages/zer0-mistakes/`) is reviewed in place on that checkout's branch — and writes [`context/reports/docs_review.md`](context/reports/docs_review.md): every repository's documents with their one-line summaries and sizes, the words in the files every agent session loads, and each repository's standing against the hub's [documentation framework](https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md) (UPS-DOC). Without `--workspace`, `survey` writes the same review from the default branches beside `fleet_health`; no workflow schedules it, so both reports are as old as the last run someone committed. `survey --local <path>` checks one working tree and writes nothing. Both `--local` and `--workspace` match a checkout to its `_data/fleet.yml` entry by its origin remote as well as by its directory name, so a clone in a directory of any name keeps its entry's kind and `link_exclude`; a monorepo package folder is matched by its directory name alone, because its origin is the containing repository's. For `--local`, `--name` picks the entry by name and `--kind` overrides the entry's kind. The checks reuse the hub's generator, vendored here as `tools/docs_index.py`, so the review and each repository's own `--check` agree.
+The survey also consolidates the fleet's documentation for review. `python3 -m scripts.context_engine survey --workspace <dir>` reads every checkout under `<dir>` — each on whatever branch it is on, so a set of open documentation PRs can be reviewed together; a symlink to a folder inside another checkout (a monorepo package such as zer0-CMS's `packages/zer0-mistakes/`) is reviewed in place on that checkout's branch — and writes [`context/reports/docs_review.md`](context/reports/docs_review.md): every repository's documents with their one-line summaries and sizes, the words in the files every agent session loads, and each repository's standing against the hub's [documentation framework](https://github.com/bamr87/bamr87/blob/main/docs/specs/DOCS.md) (UPS-DOC). Without `--workspace`, `survey` writes the same review from the default branches beside `fleet_health`; no workflow schedules it, so both reports are as old as the last run someone committed. `survey --local <path>` checks one working tree and writes nothing; with `--coverage` it lists every command, option, environment variable, configuration key and metric that the source declares and no document shows, which is the work list of the documentation cycle in [`OPERATIONS.md`](OPERATIONS.md#9-bring-a-repositorys-documentation-up-to-its-code). Both `--local` and `--workspace` match a checkout to its `_data/fleet.yml` entry by its origin remote as well as by its directory name, so a clone in a directory of any name keeps its entry's kind and `link_exclude`; a monorepo package folder is matched by its directory name alone, because its origin is the containing repository's. For `--local`, `--name` picks the entry by name and `--kind` overrides the entry's kind. The checks reuse the hub's generator, vendored here as `tools/docs_index.py`, so the review and each repository's own `--check` agree.
 
 ## Growing the fleet
 

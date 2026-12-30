@@ -9,7 +9,7 @@ nav_exclude: true
 
 # Brain - content map
 
-Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar: **187 pages** across **2 sections** (max depth 2).
+Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar: **188 pages** across **2 sections** (max depth 2).
 
 - [Second Brain](../brain/index.md)
 - [All pages](../brain/pages.md)
@@ -173,7 +173,7 @@ Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar:
   - [Writing](../brain/concepts/writing.md)
   - [Yaml](../brain/concepts/yaml.md)
   - [ZSH](../brain/concepts/zsh.md)
-- **Projects** <small>(26)</small>
+- **Projects** <small>(27)</small>
   - [Apex redirect](../brain/projects/bash-365-apex.md)
   - [BASH Consulting](../brain/projects/bash-365.com.md)
   - [Bash Crawl](../brain/projects/bashcrawl.md)
@@ -194,6 +194,7 @@ Every published page in [`docs/brain/`](../brain/) as it appears in the sidebar:
   - [Personal Site](../brain/projects/bamr87.github.io.md)
   - [README Engine](../brain/projects/README-repo.md)
   - [Rewind Arcade](../brain/projects/rewind-arcade.md)
+  - [ryuoctl](../brain/projects/ryuoctl.md)
   - [SCHEMA Protocol](../brain/projects/SCHEMA.md)
   - [Scripts](../brain/projects/scripts.md)
   - [VS Sonic Pi](../brain/projects/vs-sonic-pi.md)

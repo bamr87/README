@@ -199,6 +199,7 @@ nav:
           - "Personal Site": brain/projects/bamr87.github.io.md
           - "README Engine": brain/projects/README-repo.md
           - "Rewind Arcade": brain/projects/rewind-arcade.md
+          - "ryuoctl": brain/projects/ryuoctl.md
           - "SCHEMA Protocol": brain/projects/SCHEMA.md
           - "Scripts": brain/projects/scripts.md
           - "VS Sonic Pi": brain/projects/vs-sonic-pi.md
@@ -9550,6 +9551,33 @@ nav:
           - "Notes":
               - "Notes": README/notes/README.md
               - "SCHEMA — notes": README/notes/SCHEMA.md
+      - "ryuoctl":
+          - "ryuoctl (README)": ryuoctl/README.md
+          - "Changelog": ryuoctl/CHANGELOG.md
+          - "Notices": ryuoctl/NOTICE.md
+          - "ryuoctl (AGENTS)": ryuoctl/AGENTS.md
+          - "ryuoctl: product requirements": ryuoctl/PRD.md
+          - "sensor-mesh":
+              - "sensor-mesh (README)": ryuoctl/firmware/README.md
+              - "Changelog": ryuoctl/firmware/CHANGELOG.md
+              - "Code of Conduct": ryuoctl/firmware/CODE_OF_CONDUCT.md
+              - "Contributing": ryuoctl/firmware/CONTRIBUTING.md
+              - "Product Requirements Document (PRD): sensor-mesh": ryuoctl/firmware/PRD.md
+              - "Security Policy": ryuoctl/firmware/SECURITY.md
+              - "sensor-mesh (AGENTS)": ryuoctl/firmware/AGENTS.md
+              - "sensor-mesh (CLAUDE)": ryuoctl/firmware/CLAUDE.md
+              - "Documentation":
+                  - "sensor-mesh documentation": ryuoctl/firmware/docs/README.md
+                  - "sensor-mesh — Constitution": ryuoctl/firmware/docs/constitution.md
+                  - "Amendments — sensor-mesh":
+                      - "Amendments — sensor-mesh": ryuoctl/firmware/docs/amendments/README.md
+                      - "0001 — Ratify the constitution": ryuoctl/firmware/docs/amendments/0001-ratify-constitution.md
+                      - "0002 — Missions": ryuoctl/firmware/docs/amendments/0002-mission-statement.md
+                      - "NNNN — Title of the amendment": ryuoctl/firmware/docs/amendments/0000-template.md
+                  - "Architecture Decision Records":
+                      - "Architecture Decision Records": ryuoctl/firmware/docs/adr/README.md
+                      - "ADR 0001 — Record architecture decisions": ryuoctl/firmware/docs/adr/0001-record-architecture-decisions.md
+                      - "ADR NNNN — Title in sentence case": ryuoctl/firmware/docs/adr/0000-template.md
   - "BASH Consulting":
       - "BASH Consulting":
           - "Enterprise-grade IT for Denver small businesses": bash-365.com/index.md
@@ -9785,6 +9813,7 @@ nav:
       - "Zer0 CMS": browse/zer0-CMS.md
       - "ZPL Viewer": browse/zpl-viewer.md
       - "README Engine": browse/README-repo.md
+      - "ryuoctl": browse/ryuoctl.md
       - "BASH Consulting": browse/bash-365.com.md
       - "Apex redirect": browse/bash-365-apex.md
       - "CSV Grid Editor": browse/csv-vscoode.md

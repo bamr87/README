@@ -5,18 +5,18 @@
   "title": "Brain",
   "corpus": "docs/brain",
   "counts": {
-    "pages": 187,
+    "pages": 188,
     "sections": 2,
     "max_depth": 2,
     "skipped": 0
   },
   "skipped": [],
-  "fingerprint": "8a1aa8e16287a64e",
+  "fingerprint": "78704e31b8793a87",
   "tree": {
     "type": "section",
     "title": "Brain",
     "index": "brain/index.md",
-    "pages": 187,
+    "pages": 188,
     "children": [
       {
         "type": "page",
@@ -998,7 +998,7 @@
         "type": "section",
         "title": "Projects",
         "rel": "projects",
-        "pages": 26,
+        "pages": 27,
         "children": [
           {
             "type": "page",
@@ -1119,6 +1119,12 @@
             "title": "Rewind Arcade",
             "path": "brain/projects/rewind-arcade.md",
             "rel": "projects/rewind-arcade.md"
+          },
+          {
+            "type": "page",
+            "title": "ryuoctl",
+            "path": "brain/projects/ryuoctl.md",
+            "rel": "projects/ryuoctl.md"
           },
           {
             "type": "page",

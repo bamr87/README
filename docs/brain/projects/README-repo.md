@@ -16,13 +16,13 @@ title: README Engine
 > [!info] tooling: `bamr87/README`
 > Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidated README, and serves it to AI agents over a read-only MCP server, a CLI and a searchable site.
 
-**30** pages collected from commit `33115500acf4` (2026-12-29).
+**30** pages collected from commit `4ab59ddce86f` (2026-12-29).
 
 ## Most connected pages
 
 - [[README/README|README — the bamr87 context engine]]
-- [[README/PLAN|PLAN — README platform v3]]
 - [[README/scripts/README|Documentation Processing Scripts]]
+- [[README/PLAN|PLAN — README platform v3]]
 - [[README/AGENTS|README]]
 - [[README/OPERATIONS|OPERATIONS — running README]]
 - [[README/INFRA|INFRA — where README runs]]

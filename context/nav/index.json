@@ -25,13 +25,14 @@
     "zer0-CMS",
     "zpl-viewer",
     "README",
+    "ryuoctl",
     "bash-365.com",
     "bash-365-apex",
     "csv-vscoode"
   ],
   "counts": {
-    "projects": 26,
-    "pages": 8804
+    "projects": 27,
+    "pages": 8827
   },
   "projects": {
     "it-journey": {
@@ -310,6 +311,18 @@
       "skipped": 0,
       "fingerprint": "cfb879891ccacefd"
     },
+    "ryuoctl": {
+      "title": "ryuoctl",
+      "corpus": "docs/ryuoctl",
+      "tree": "context/nav/ryuoctl.json",
+      "browse": "docs/browse/ryuoctl.md",
+      "registered": true,
+      "pages": 22,
+      "sections": 4,
+      "max_depth": 4,
+      "skipped": 0,
+      "fingerprint": "0d57d64cb1d6b37d"
+    },
     "bash-365.com": {
       "title": "BASH Consulting",
       "corpus": "docs/bash-365.com",
@@ -376,11 +389,11 @@
       "tree": "context/nav/brain.json",
       "browse": "docs/browse/brain.md",
       "registered": false,
-      "pages": 187,
+      "pages": 188,
       "sections": 2,
       "max_depth": 2,
       "skipped": 0,
-      "fingerprint": "8a1aa8e16287a64e"
+      "fingerprint": "78704e31b8793a87"
     },
     "results": {
       "title": "Results",

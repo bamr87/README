@@ -461,6 +461,18 @@ projects:
       tab: Fleet
       order: 117
 
+  - name: ryuoctl
+    repo: bamr87/ryuoctl
+    url: https://github.com/bamr87/ryuoctl
+    branch: main
+    kind: tooling
+    description: "Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboard, a desktop app and Prometheus metrics."
+    topics: [linux, python, hardware, prometheus, flatpak]
+    nav:
+      title: ryuoctl
+      tab: Fleet
+      order: 119
+
   # This repository: the engine that builds the rest. What it wrote about others
   # (docs/, context/) is not its documentation. Its constitution, ADRs and
   # amendments live in docs/ and join it there without being copied.

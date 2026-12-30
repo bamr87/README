@@ -15,10 +15,14 @@ Read this first. It holds what moved lately and what everything else connects th
 
 ## Recent changes
 
-- 2026-12-29 [[brain/projects/README-repo|README Engine]]: +30 ~0 -0
+- 2026-12-29 [[brain/projects/README-repo|README Engine]]: +0 ~11 -0
     - [[README/AGENTS|README]]
-    - [[README/CHANGELOG|Changelog]]
-    - [[README/CLAUDE|README]]
+    - [[README/OPERATIONS|OPERATIONS — running README]]
+    - [[README/PLAN|PLAN — README platform v3]]
+- 2026-12-19 [[brain/projects/ryuoctl|ryuoctl]]: +22 ~0 -0
+    - [[ryuoctl/AGENTS|ryuoctl]]
+    - [[ryuoctl/CHANGELOG|Changelog]]
+    - [[ryuoctl/NOTICE|Notices]]
 - 2026-12-25 [[brain/projects/bashos|BashOS]]: +0 ~1 -0
     - [[bashos/site/pages/index|bashOS]]
 - 2026-12-24 [[brain/projects/bash-365-apex|Apex redirect]]: +0 ~1 -0
@@ -44,10 +48,6 @@ Read this first. It holds what moved lately and what everything else connects th
     - [[rewind-arcade/arcade/AGENTS|arcade]]
 - 2026-12-20 [[brain/projects/ocrmd|OCRmd]]: +0 ~1 -0
     - [[ocrmd/CHANGELOG|Changelog]]
-- 2026-12-23 [[brain/projects/lifehacker.dev|Lifehacker]]: +11 ~5 -0
-    - [[lifehacker.dev/pages/_docs/the-illustrator-that-paints-whichever-pr-i-name|The Illustrator That Paints Whichever PR I Name]]
-    - [[lifehacker.dev/pages/_docs/the-import-scanner-that-trusts-strangers-yaml|The Import Scanner That Trusts a Stranger's YAML]]
-    - [[lifehacker.dev/pages/_docs/the-ledger-that-forgets-on-one-bad-date|The Ledger That Forgets Everything Over One Unquoted Date]]
 
 ## Most linked pages
 

@@ -64,6 +64,7 @@ Every governed directory carries a `SCHEMA.md` (structure table + rules), mirror
 | [zer0-CMS](context/cards/zer0-CMS.md) | app | active | 749 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](context/cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
 | [README](context/cards/README.md) | tooling | active | 30 | 5 | Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidate… |
+| [ryuoctl](context/cards/ryuoctl.md) | tooling | active | 22 | 4 | Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboa… |
 | [bash-365.com](context/cards/bash-365.com.md) | site | active | 129 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
 | [bash-365-apex](context/cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
 | [csv-vscoode](context/cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |

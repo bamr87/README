@@ -3,7 +3,7 @@
     "generator": "scripts/context_engine",
     "engine_version": "1.0.0",
     "enrichment": "heuristic",
-    "project_count": 26,
+    "project_count": 27,
     "nav_manifest": "context/nav/index.json"
   },
   "projects": {
@@ -359,16 +359,32 @@
       "nav_pages": 34,
       "nav_sections": 4
     },
+    "ryuoctl": {
+      "repo": "bamr87/ryuoctl",
+      "kind": "tooling",
+      "status": "active",
+      "description": "Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboard, a desktop app and Prometheus metrics.",
+      "commit": "9b7bdb9c0e1e790ec08c15ac48944375235b2174",
+      "commit_date": "2026-12-19",
+      "corpus_files": 22,
+      "fingerprint": "3df147b9fd406d72",
+      "card": "context/cards/ryuoctl.md",
+      "facts": "context/facts/ryuoctl.json",
+      "nav": "context/nav/ryuoctl.json",
+      "browse": "docs/browse/ryuoctl.md",
+      "nav_pages": 22,
+      "nav_sections": 4
+    },
     "README": {
       "repo": "bamr87/README",
       "kind": "tooling",
       "status": "active",
       "description": "Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidated README, and serves it to AI agents over a read-only MCP server, a CLI and a searchable site.",
       "self": true,
-      "commit": "33115500acf4673ca69a49e1babecd17b4a9f18b",
+      "commit": "4ab59ddce86f407452b098cfbc6a91ee3fbb689b",
       "commit_date": "2026-12-29",
       "corpus_files": 30,
-      "fingerprint": "59339b4ea9a4b933",
+      "fingerprint": "3c04ff4ba9876af8",
       "card": "context/cards/README.md",
       "facts": "context/facts/README.json",
       "nav": "context/nav/README.json",
@@ -1123,6 +1139,41 @@
       ]
     },
     {
+      "id": "nav:ryuoctl",
+      "type": "nav",
+      "path": "context/nav/ryuoctl.json",
+      "title": "ryuoctl navigation",
+      "project": "ryuoctl",
+      "summary": "22 pages in 4 sections",
+      "browse": "docs/browse/ryuoctl.md"
+    },
+    {
+      "id": "card:ryuoctl",
+      "type": "card",
+      "path": "context/cards/ryuoctl.md",
+      "title": "ryuoctl",
+      "project": "ryuoctl",
+      "summary": "Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboard, a desktop app and Prometheus metrics.",
+      "kind": "tooling",
+      "topics": [
+        "linux",
+        "python",
+        "hardware",
+        "prometheus",
+        "flatpak"
+      ],
+      "key_docs": [
+        "docs/ryuoctl/README.md",
+        "docs/ryuoctl/AGENTS.md",
+        "docs/ryuoctl/firmware/PRD.md",
+        "docs/ryuoctl/NOTICE.md",
+        "docs/ryuoctl/firmware/README.md",
+        "docs/ryuoctl/PRD.md",
+        "docs/ryuoctl/firmware/docs/constitution.md",
+        "docs/ryuoctl/firmware/CONTRIBUTING.md"
+      ]
+    },
+    {
       "id": "nav:bash-365.com",
       "type": "nav",
       "path": "context/nav/bash-365.com.json",
@@ -1673,6 +1724,9 @@
     "2198": {
       "apex": 1
     },
+    "22": {
+      "apex": 3
+    },
     "2202": {
       "apex": 2
     },
@@ -1747,9 +1801,15 @@
     "578": {
       "apex": 3
     },
+    "6.67": {
+      "card:ryuoctl": 4
+    },
     "600": {
       "card:it-journey": 4,
       "nav:it-journey": 2
+    },
+    "67": {
+      "card:ryuoctl": 4
     },
     "746": {
       "apex": 1
@@ -1830,7 +1890,7 @@
       "nav:gitorio": 1
     },
     "active": {
-      "apex": 26
+      "apex": 27
     },
     "adapters": {
       "card:bamr87": 2,
@@ -1923,6 +1983,7 @@
       "card:ocrmd": 1,
       "card:outbox": 10,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 3,
@@ -1955,6 +2016,7 @@
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -2033,6 +2095,9 @@
       "apex": 1,
       "card:bash-365-apex": 6
     },
+    "along": {
+      "card:ryuoctl": 4
+    },
     "already": {
       "apex": 1
     },
@@ -2062,6 +2127,7 @@
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -2086,11 +2152,15 @@
       "nav:ocrmd": 1,
       "nav:outbox": 1,
       "nav:rewind-arcade": 1,
+      "nav:ryuoctl": 1,
       "nav:scripts": 1,
       "nav:vs-sonic-pi": 1,
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 1,
       "nav:zpl-viewer": 1
+    },
+    "amoled": {
+      "card:ryuoctl": 4
     },
     "amr": {
       "apex": 5,
@@ -2148,7 +2218,7 @@
       "nav:bamr87": 1
     },
     "app": {
-      "apex": 12,
+      "apex": 13,
       "card:SCHEMA": 1,
       "card:bashos": 1,
       "card:cv-pro": 17,
@@ -2157,6 +2227,7 @@
       "card:githubai": 5,
       "card:gitorio": 4,
       "card:law-ai": 5,
+      "card:ryuoctl": 6,
       "card:zer0-CMS": 4,
       "nav:SCHEMA": 1,
       "nav:bashos": 1,
@@ -2217,6 +2288,7 @@
       "card:ocrmd": 2,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 1,
@@ -2241,6 +2313,7 @@
       "nav:ocrmd": 1,
       "nav:outbox": 1,
       "nav:rewind-arcade": 1,
+      "nav:ryuoctl": 1,
       "nav:scripts": 1,
       "nav:vs-sonic-pi": 1,
       "nav:zer0-CMS": 1,
@@ -2287,6 +2360,10 @@
       "card:README": 2,
       "card:it-journey": 1,
       "nav:it-journey": 1
+    },
+    "asus": {
+      "apex": 2,
+      "card:ryuoctl": 14
     },
     "async": {
       "apex": 2,
@@ -2382,7 +2459,7 @@
       "nav:zer0-mistakes": 1
     },
     "bamr87": {
-      "apex": 77,
+      "apex": 79,
       "card:README": 8,
       "card:SCHEMA": 4,
       "card:bamr87": 14,
@@ -2401,6 +2478,7 @@
       "card:ocrmd": 4,
       "card:outbox": 4,
       "card:rewind-arcade": 4,
+      "card:ryuoctl": 4,
       "card:scripts": 4,
       "card:vs-sonic-pi": 4,
       "card:zer0-CMS": 4,
@@ -2489,6 +2567,10 @@
       "apex": 1,
       "card:rewind-arcade": 4
     },
+    "bamr87/ryuoctl": {
+      "apex": 1,
+      "card:ryuoctl": 4
+    },
     "bamr87/schema": {
       "apex": 1,
       "card:SCHEMA": 4
@@ -2564,6 +2646,7 @@
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 7,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -2727,7 +2810,7 @@
       "nav:zer0-CMS": 1
     },
     "branch": {
-      "apex": 1
+      "apex": 2
     },
     "brand": {
       "card:it-journey": 2,
@@ -2737,8 +2820,11 @@
       "card:bamr87": 1,
       "nav:bamr87": 1
     },
+    "brightness": {
+      "card:ryuoctl": 4
+    },
     "browse": {
-      "apex": 27
+      "apex": 28
     },
     "browser": {
       "apex": 2,
@@ -2804,10 +2890,10 @@
       "nav:lifehacker.dev": 2
     },
     "card": {
-      "apex": 29
+      "apex": 30
     },
     "cards": {
-      "apex": 82,
+      "apex": 85,
       "card:README": 6
     },
     "cards/bamr87.github.io.md": {
@@ -2868,6 +2954,9 @@
       "apex": 2
     },
     "cards/rewind-arcade.md": {
+      "apex": 2
+    },
+    "cards/ryuoctl.md": {
       "apex": 2
     },
     "cards/schema.md": {
@@ -3110,6 +3199,9 @@
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
+    "colours": {
+      "card:ryuoctl": 4
+    },
     "column": {
       "card:outbox": 2
     },
@@ -3117,7 +3209,7 @@
       "card:csv-vscoode": 4
     },
     "com": {
-      "apex": 42,
+      "apex": 43,
       "card:bash-365-apex": 8,
       "card:bash-365.com": 17,
       "nav:bash-365.com": 1
@@ -3269,6 +3361,7 @@
       "card:ocrmd": 4,
       "card:outbox": 5,
       "card:rewind-arcade": 5,
+      "card:ryuoctl": 1,
       "card:scripts": 5,
       "card:vs-sonic-pi": 5,
       "card:zer0-CMS": 4,
@@ -3295,7 +3388,7 @@
       "nav:bamr87": 1
     },
     "content": {
-      "apex": 27,
+      "apex": 28,
       "card:bash-365.com": 7,
       "card:bashcrawl": 4,
       "card:law-ai": 2,
@@ -3305,7 +3398,7 @@
       "nav:zer0-CMS": 2
     },
     "context": {
-      "apex": 75,
+      "apex": 77,
       "card:README": 21,
       "nav:README": 3
     },
@@ -3375,6 +3468,9 @@
       "apex": 1
     },
     "context/cards/rewind-arcade.md": {
+      "apex": 1
+    },
+    "context/cards/ryuoctl.md": {
       "apex": 1
     },
     "context/cards/schema.md": {
@@ -3458,6 +3554,9 @@
     "context/facts/rewind-arcade.json": {
       "apex": 1
     },
+    "context/facts/ryuoctl.json": {
+      "apex": 1
+    },
     "context/facts/schema.json": {
       "apex": 1
     },
@@ -3531,6 +3630,7 @@
       "card:lifehacker.dev": 2,
       "card:ocrmd": 2,
       "card:rewind-arcade": 2,
+      "card:ryuoctl": 1,
       "card:scripts": 2,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -3560,8 +3660,9 @@
       "nav:it-journey": 1
     },
     "control": {
-      "apex": 4,
+      "apex": 6,
       "card:bamr87": 6,
+      "card:ryuoctl": 10,
       "card:vs-sonic-pi": 10
     },
     "control-plane": {
@@ -3570,6 +3671,10 @@
     },
     "conventions": {
       "card:bash-365.com": 2
+    },
+    "cooler": {
+      "apex": 2,
+      "card:ryuoctl": 10
     },
     "copied": {
       "card:lifehacker.dev": 2
@@ -3593,7 +3698,7 @@
       "nav:zer0-CMS": 1
     },
     "corpus": {
-      "apex": 28,
+      "apex": 29,
       "card:law-ai": 1,
       "card:ocrmd": 1,
       "nav:law-ai": 1
@@ -3619,6 +3724,9 @@
     },
     "cpp": {
       "card:vs-sonic-pi": 1
+    },
+    "cpu": {
+      "card:ryuoctl": 4
     },
     "craft": {
       "card:bashcrawl": 1,
@@ -3686,6 +3794,9 @@
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
+    "custom": {
+      "card:ryuoctl": 2
+    },
     "customization": {
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 1,
@@ -3733,10 +3844,15 @@
     "dashb": {
       "apex": 1
     },
+    "dashboa": {
+      "apex": 1
+    },
     "dashboard": {
+      "apex": 1,
       "card:bamr87.github.io": 2,
       "card:it-journey": 1,
       "card:law-ai": 1,
+      "card:ryuoctl": 8,
       "nav:it-journey": 1,
       "nav:law-ai": 1
     },
@@ -3835,6 +3951,7 @@
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -3859,6 +3976,7 @@
       "nav:ocrmd": 1,
       "nav:outbox": 1,
       "nav:rewind-arcade": 1,
+      "nav:ryuoctl": 1,
       "nav:scripts": 1,
       "nav:vs-sonic-pi": 1,
       "nav:zer0-CMS": 1,
@@ -3947,7 +4065,9 @@
       "nav:zer0-mistakes": 1
     },
     "desktop": {
-      "card:bashos": 4
+      "apex": 1,
+      "card:bashos": 4,
+      "card:ryuoctl": 6
     },
     "dev": {
       "apex": 15,
@@ -4081,6 +4201,9 @@
     },
     "dish": {
       "card:bamr87.github.io": 2
+    },
+    "disk": {
+      "card:ryuoctl": 4
     },
     "dispatch": {
       "card:gitorio": 2,
@@ -4284,6 +4407,9 @@
       "apex": 1
     },
     "docs/browse/rewind-arcade.md": {
+      "apex": 1
+    },
+    "docs/browse/ryuoctl.md": {
       "apex": 1
     },
     "docs/browse/schema.md": {
@@ -4509,6 +4635,9 @@
     "docs/roadmap.md": {
       "card:gitorio": 1
     },
+    "docs/ryuoctl": {
+      "apex": 2
+    },
     "docs/scanning.md": {
       "card:ocrmd": 1
     },
@@ -4565,7 +4694,7 @@
       "card:ocrmd": 4
     },
     "documents": {
-      "apex": 26
+      "apex": 27
     },
     "dodge": {
       "card:lifehacker.dev": 1,
@@ -4936,7 +5065,7 @@
       "nav:law-ai": 1
     },
     "facts": {
-      "apex": 82,
+      "apex": 85,
       "card:README": 6,
       "card:lifehacker.dev": 4
     },
@@ -5000,6 +5129,9 @@
     "facts/rewind-arcade.json": {
       "apex": 1
     },
+    "facts/ryuoctl.json": {
+      "apex": 1
+    },
     "facts/schema.json": {
       "apex": 1
     },
@@ -5029,6 +5161,9 @@
     },
     "families": {
       "card:outbox": 2
+    },
+    "fan": {
+      "card:ryuoctl": 4
     },
     "fantasy": {
       "card:bashcrawl": 4
@@ -5131,6 +5266,21 @@
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
+    "firmware": {
+      "card:ryuoctl": 6
+    },
+    "firmware/contributing.md": {
+      "card:ryuoctl": 1
+    },
+    "firmware/docs/constitution.md": {
+      "card:ryuoctl": 1
+    },
+    "firmware/prd.md": {
+      "card:ryuoctl": 1
+    },
+    "firmware/readme.md": {
+      "card:ryuoctl": 1
+    },
     "first": {
       "apex": 4,
       "card:bashos": 11,
@@ -5159,6 +5309,10 @@
     },
     "flags": {
       "card:ocrmd": 4
+    },
+    "flatpak": {
+      "apex": 1,
+      "card:ryuoctl": 2
     },
     "flaw": {
       "card:law-ai": 2
@@ -5442,7 +5596,7 @@
       "nav:law-ai": 1
     },
     "github": {
-      "apex": 51,
+      "apex": 52,
       "card:bamr87": 6,
       "card:bamr87.github.io": 17,
       "card:bash-365-apex": 10,
@@ -5524,6 +5678,9 @@
     "github.com/bamr87/rewind-arcade": {
       "apex": 1
     },
+    "github.com/bamr87/ryuoctl": {
+      "apex": 1
+    },
     "github.com/bamr87/schema": {
       "apex": 1
     },
@@ -5600,8 +5757,14 @@
       "card:lifehacker.dev": 4,
       "nav:lifehacker.dev": 4
     },
+    "gpu": {
+      "card:ryuoctl": 4
+    },
     "grade": {
       "card:djangoerp": 5
+    },
+    "grafana": {
+      "card:ryuoctl": 2
     },
     "grant": {
       "card:gitorio": 1,
@@ -5689,6 +5852,10 @@
     "hardening": {
       "card:law-ai": 1,
       "nav:law-ai": 1
+    },
+    "hardware": {
+      "apex": 1,
+      "card:ryuoctl": 2
     },
     "harness": {
       "apex": 2,
@@ -5808,7 +5975,7 @@
       "card:zer0-mistakes": 1
     },
     "https": {
-      "apex": 27
+      "apex": 28
     },
     "hu": {
       "card:bashos": 1,
@@ -5855,6 +6022,7 @@
       "nav:zer0-CMS": 1
     },
     "images": {
+      "card:ryuoctl": 6,
       "card:zer0-CMS": 1,
       "nav:zer0-CMS": 1
     },
@@ -5969,6 +6137,7 @@
       "card:gitorio": 4
     },
     "install": {
+      "card:ryuoctl": 2,
       "card:zer0-mistakes": 4,
       "card:zpl-viewer": 2,
       "nav:zer0-mistakes": 2
@@ -6068,6 +6237,10 @@
       "card:it-journey": 16,
       "nav:it-journey": 4
     },
+    "iv": {
+      "apex": 2,
+      "card:ryuoctl": 10
+    },
     "ja": {
       "card:bashos": 1,
       "nav:bashos": 1
@@ -6129,7 +6302,7 @@
       "card:csv-vscoode": 1
     },
     "json": {
-      "apex": 79,
+      "apex": 82,
       "card:README": 1,
       "card:bamr87": 1,
       "card:bashcrawl": 1,
@@ -6312,6 +6485,7 @@
       "card:bash-365.com": 2,
       "card:law-ai": 1,
       "card:outbox": 2,
+      "card:ryuoctl": 4,
       "nav:law-ai": 1
     },
     "leadership": {
@@ -6427,9 +6601,11 @@
       "card:scripts": 6
     },
     "linux": {
+      "apex": 3,
       "card:bamr87.github.io": 2,
       "card:bashos": 6,
-      "card:lifehacker.dev": 2
+      "card:lifehacker.dev": 2,
+      "card:ryuoctl": 12
     },
     "liquid": {
       "card:bash-365.com": 1,
@@ -6447,8 +6623,9 @@
       "card:lifehacker.dev": 2
     },
     "live": {
-      "apex": 2,
+      "apex": 6,
       "card:bamr87": 1,
+      "card:ryuoctl": 18,
       "card:vs-sonic-pi": 10,
       "nav:bamr87": 1
     },
@@ -6546,7 +6723,7 @@
       "card:outbox": 10
     },
     "main": {
-      "apex": 1,
+      "apex": 2,
       "card:it-journey": 2,
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
@@ -6602,7 +6779,7 @@
       "card:djangoerp": 6
     },
     "map": {
-      "apex": 26,
+      "apex": 27,
       "card:bamr87": 1,
       "nav:bamr87": 1
     },
@@ -6683,6 +6860,8 @@
       "nav:law-ai": 1
     },
     "media": {
+      "apex": 2,
+      "card:ryuoctl": 6,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 2,
       "nav:vs-sonic-pi": 1,
@@ -6712,6 +6891,10 @@
       "card:it-journey": 1,
       "card:law-ai": 1
     },
+    "mesh": {
+      "card:ryuoctl": 2,
+      "nav:ryuoctl": 2
+    },
     "messaging": {
       "card:outbox": 4
     },
@@ -6734,7 +6917,9 @@
       "card:law-ai": 2
     },
     "metrics": {
-      "card:fredgar-ai": 2
+      "apex": 1,
+      "card:fredgar-ai": 2,
+      "card:ryuoctl": 6
     },
     "microsoft": {
       "apex": 2,
@@ -6878,7 +7063,7 @@
       "card:zer0-mistakes": 2
     },
     "nav": {
-      "apex": 30
+      "apex": 31
     },
     "nav.yml": {
       "apex": 1
@@ -6943,6 +7128,9 @@
     "nav/rewind-arcade.json": {
       "apex": 1
     },
+    "nav/ryuoctl.json": {
+      "apex": 1
+    },
     "nav/schema.json": {
       "apex": 1
     },
@@ -6965,7 +7153,7 @@
       "apex": 1
     },
     "navigation": {
-      "apex": 27,
+      "apex": 28,
       "card:law-ai": 1,
       "card:zer0-CMS": 2,
       "card:zer0-mistakes": 2,
@@ -7050,6 +7238,12 @@
       "nav:it-journey": 2,
       "nav:zer0-CMS": 7,
       "nav:zer0-mistakes": 3
+    },
+    "notice": {
+      "card:ryuoctl": 1
+    },
+    "notice.md": {
+      "card:ryuoctl": 1
     },
     "nursery": {
       "card:lifehacker.dev": 1,
@@ -7277,7 +7471,9 @@
       "card:zpl-viewer": 2
     },
     "own": {
-      "card:githubai": 2
+      "apex": 2,
+      "card:githubai": 2,
+      "card:ryuoctl": 12
     },
     "package": {
       "card:lifehacker.dev": 2,
@@ -7297,7 +7493,7 @@
       "nav:bamr87": 1
     },
     "pages": {
-      "apex": 36,
+      "apex": 37,
       "card:bamr87": 1,
       "card:bamr87.github.io": 11,
       "card:bash-365-apex": 10,
@@ -7608,6 +7804,7 @@
       "card:bash-365-apex": 1,
       "card:law-ai": 1,
       "card:outbox": 1,
+      "card:ryuoctl": 2,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-mistakes": 1,
@@ -7617,6 +7814,7 @@
       "card:bamr87": 1,
       "card:bash-365-apex": 1,
       "card:outbox": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1
     },
     "preferences": {
@@ -7717,6 +7915,10 @@
       "nav:bamr87": 1,
       "nav:bamr87.github.io": 1
     },
+    "prometheus": {
+      "apex": 2,
+      "card:ryuoctl": 10
+    },
     "prompt": {
       "apex": 1,
       "card:bash-365.com": 7,
@@ -7812,7 +8014,7 @@
       "card:SCHEMA": 16
     },
     "python": {
-      "apex": 1,
+      "apex": 2,
       "card:README": 3,
       "card:SCHEMA": 1,
       "card:bamr87": 2,
@@ -7827,6 +8029,7 @@
       "card:lifehacker.dev": 1,
       "card:ocrmd": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 2,
       "card:scripts": 2,
       "card:zer0-CMS": 2,
       "nav:bamr87": 1
@@ -7898,6 +8101,7 @@
       "card:ocrmd": 2,
       "card:outbox": 2,
       "card:rewind-arcade": 2,
+      "card:ryuoctl": 2,
       "card:scripts": 4,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 2,
@@ -7926,6 +8130,9 @@
     "rails": {
       "apex": 2,
       "card:zer0-CMS": 6
+    },
+    "ram": {
+      "card:ryuoctl": 4
     },
     "ranger": {
       "card:lifehacker.dev": 1,
@@ -7981,6 +8188,9 @@
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
     },
+    "readings": {
+      "card:ryuoctl": 4
+    },
     "readme": {
       "apex": 23,
       "card:README": 25,
@@ -8004,6 +8214,7 @@
       "card:ocrmd": 1,
       "card:outbox": 3,
       "card:rewind-arcade": 2,
+      "card:ryuoctl": 2,
       "card:scripts": 1,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 1,
@@ -8033,11 +8244,15 @@
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
       "card:zer0-mistakes": 1,
       "card:zpl-viewer": 1
+    },
+    "readouts": {
+      "card:ryuoctl": 2
     },
     "ready": {
       "card:godotgo": 4
@@ -8077,6 +8292,7 @@
       "card:ocrmd": 1,
       "card:outbox": 1,
       "card:rewind-arcade": 1,
+      "card:ryuoctl": 1,
       "card:scripts": 1,
       "card:vs-sonic-pi": 1,
       "card:zer0-CMS": 1,
@@ -8101,6 +8317,7 @@
       "nav:ocrmd": 1,
       "nav:outbox": 1,
       "nav:rewind-arcade": 1,
+      "nav:ryuoctl": 1,
       "nav:scripts": 1,
       "nav:vs-sonic-pi": 1,
       "nav:zer0-CMS": 1,
@@ -8230,7 +8447,7 @@
       "card:bamr87.github.io": 2
     },
     "repository": {
-      "apex": 29,
+      "apex": 30,
       "card:SCHEMA": 4,
       "card:bamr87": 3,
       "card:bash-365.com": 6,
@@ -8364,6 +8581,10 @@
       "card:gitorio": 1,
       "nav:bamr87": 2
     },
+    "rog": {
+      "apex": 2,
+      "card:ryuoctl": 10
+    },
     "routes": {
       "apex": 2,
       "card:bashos": 6,
@@ -8407,8 +8628,17 @@
       "card:law-ai": 2,
       "nav:law-ai": 2
     },
+    "ryuo": {
+      "apex": 2,
+      "card:ryuoctl": 10
+    },
+    "ryuoctl": {
+      "apex": 13,
+      "card:ryuoctl": 16
+    },
     "safety": {
       "card:law-ai": 1,
+      "card:ryuoctl": 2,
       "nav:law-ai": 1
     },
     "sales": {
@@ -8499,6 +8729,10 @@
     },
     "scrapper": {
       "card:bamr87.github.io": 2
+    },
+    "screen": {
+      "apex": 2,
+      "card:ryuoctl": 14
     },
     "screenshots": {
       "card:bamr87": 1,
@@ -8595,7 +8829,7 @@
       "card:law-ai": 2
     },
     "sections": {
-      "apex": 27,
+      "apex": 28,
       "card:it-journey": 1,
       "nav:it-journey": 1
     },
@@ -8636,6 +8870,14 @@
     "sender": {
       "card:gitorio": 1,
       "nav:gitorio": 1
+    },
+    "sensor": {
+      "card:ryuoctl": 4,
+      "nav:ryuoctl": 2
+    },
+    "sensor-mesh": {
+      "card:ryuoctl": 2,
+      "nav:ryuoctl": 2
     },
     "seo": {
       "card:zer0-CMS": 1,
@@ -8679,6 +8921,9 @@
     },
     "set": {
       "card:rewind-arcade": 4
+    },
+    "setting": {
+      "card:ryuoctl": 4
     },
     "settings": {
       "card:bamr87.github.io": 1,
@@ -8741,6 +8986,9 @@
     "shore": {
       "card:zer0-mistakes": 1,
       "nav:zer0-mistakes": 1
+    },
+    "shows": {
+      "card:ryuoctl": 4
     },
     "si": {
       "card:bashos": 1,
@@ -8832,6 +9080,7 @@
     "software": {
       "apex": 2,
       "card:githubai": 4,
+      "card:ryuoctl": 4,
       "card:zer0-mistakes": 6
     },
     "solutions": {
@@ -9008,6 +9257,7 @@
       "card:ocrmd": 2,
       "card:outbox": 2,
       "card:rewind-arcade": 2,
+      "card:ryuoctl": 2,
       "card:scripts": 2,
       "card:vs-sonic-pi": 2,
       "card:zer0-CMS": 2,
@@ -9307,6 +9557,10 @@
       "nav:zer0-CMS": 1,
       "nav:zer0-mistakes": 2
     },
+    "telemetry": {
+      "apex": 2,
+      "card:ryuoctl": 6
+    },
     "template": {
       "card:githubai": 1,
       "card:gitorio": 1,
@@ -9457,10 +9711,11 @@
     "toml": {
       "card:bashos": 1,
       "card:ocrmd": 1,
-      "card:rewind-arcade": 1
+      "card:rewind-arcade": 1,
+      "card:ryuoctl": 1
     },
     "tooling": {
-      "apex": 12,
+      "apex": 13,
       "card:README": 4,
       "card:SCHEMA": 4,
       "card:bashcrawl": 1,
@@ -9471,6 +9726,7 @@
       "card:it-journey": 1,
       "card:ocrmd": 4,
       "card:outbox": 4,
+      "card:ryuoctl": 4,
       "card:scripts": 4,
       "card:vs-sonic-pi": 4,
       "card:zer0-mistakes": 1,
@@ -9562,7 +9818,7 @@
       "nav:bamr87": 1
     },
     "topics": {
-      "apex": 8
+      "apex": 9
     },
     "touch": {
       "card:bamr87": 2
@@ -9605,7 +9861,7 @@
       "card:godotgo": 6
     },
     "tree": {
-      "apex": 27
+      "apex": 28
     },
     "triage": {
       "apex": 2,
@@ -9613,6 +9869,7 @@
       "card:githubai": 6
     },
     "troubleshooting": {
+      "card:ryuoctl": 2,
       "card:zer0-mistakes": 1
     },
     "true": {
@@ -9844,6 +10101,9 @@
       "card:law-ai": 6,
       "card:rewind-arcade": 6
     },
+    "videos": {
+      "card:ryuoctl": 6
+    },
     "view": {
       "card:lifehacker.dev": 4,
       "nav:lifehacker.dev": 4
@@ -9953,6 +10213,10 @@
       "card:law-ai": 1,
       "nav:law-ai": 1
     },
+    "widgets": {
+      "apex": 2,
+      "card:ryuoctl": 6
+    },
     "wiki": {
       "card:it-journey": 1,
       "card:zer0-CMS": 1,
@@ -9964,6 +10228,9 @@
     },
     "wired": {
       "card:bashos": 2
+    },
+    "without": {
+      "card:ryuoctl": 4
     },
     "wizard": {
       "card:zer0-CMS": 1,
@@ -10000,6 +10267,7 @@
       "card:githubai": 2,
       "card:law-ai": 2,
       "card:lifehacker.dev": 2,
+      "card:ryuoctl": 2,
       "card:zer0-CMS": 2,
       "nav:lifehacker.dev": 2
     },
