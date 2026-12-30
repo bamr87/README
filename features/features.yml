@@ -138,7 +138,7 @@ features:
     evidence: []
   - id: README-012
     title: "Fleet survey and docs review"
-    description: "Survey every repository in _data/fleet.yml on its default branch and write the scored fleet_health report and the docs_review (every repository's documents checked against the hub's documentation framework); --workspace reviews local checkouts and writes only the docs review, --local checks one working tree and writes nothing."
+    description: "Survey every repository in _data/fleet.yml on its default branch and write the scored fleet_health report and the docs_review (every repository's documents checked against the hub's documentation framework); --workspace reviews local checkouts and writes only the docs review, --local checks one working tree and writes nothing, and --coverage lists the commands, options, variables, keys and metrics its source declares and no document shows."
     implemented: true
     status: shipped
     prd: ["FR11"]

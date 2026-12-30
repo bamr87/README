@@ -18,6 +18,7 @@ import re
 from typing import Dict, List, Optional
 
 from ..config import ROOT
+from ..gather.adapters import MAX_DOC_BODIES
 from ..pages import parse_front_matter
 from .checks import check
 from .finding import Finding
@@ -104,7 +105,10 @@ def inventory(source) -> List[Dict]:
     di = docs_index()
     if di is None:
         return []
-    docs = di.collect(str(source.clone_dir), index_options(source),
+    opts = index_options(source)
+    source.prefetch([p for p in source.tree if p.lower().endswith(".md") and not di.excluded(p, opts["exclude"])
+                     and ("/" not in p or p.startswith(tuple(f"{r}/" for r in opts["roots"])))][:MAX_DOC_BODIES])
+    docs = di.collect(str(source.clone_dir), opts,
                       files=source.tree, reader=source.read)
     for doc in docs:
         doc["words"] = words(source.read(doc["path"]) or "")

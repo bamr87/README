@@ -8,10 +8,12 @@ from typing import List
 
 from . import ENGINE_VERSION, screen
 from . import usage as usage_report
+from .analyze import surface
 from .brain import save_note
 from .builder import build_all, index_sections
 from .collect import collect
 from .evaluate import render, run_eval
+from .gather.adapters import gather_local
 from .hooks import run_hooks
 from .navigator import check_nav
 from .pages import PageStore
@@ -232,6 +234,17 @@ def _cmd_survey(args: argparse.Namespace) -> int:
         if not args.no_write:
             print("\nwrote context/reports/docs_review.json and .md")
         return 0
+    if args.coverage:
+        source = gather_local(Path(args.local or "."), name=args.name)
+        if not source.ok:
+            raise FleetError(source.error)
+        result = surface.coverage(source)
+        if args.json:
+            print(json.dumps({kind: {**row, "missing": [vars(d) for d in row["missing"]]}
+                              for kind, row in result.items()}, indent=2, ensure_ascii=False))
+        else:
+            print(surface.render(source.name, result))
+        return 0
     if args.local:
         report = survey_local(args.local, name=args.name, kind=args.kind)
         if args.json:
@@ -444,6 +457,9 @@ def build_parser() -> argparse.ArgumentParser:
     survey_cmd.add_argument("--workspace", metavar="DIR",
                             help="review every checkout under DIR (each on its current branch) "
                                  "and write context/reports/docs_review.{json,md}")
+    survey_cmd.add_argument("--coverage", action="store_true",
+                            help="with --local (default: this folder): every command, option, variable, "
+                                 "key and metric the source declares and no document shows")
     survey_cmd.add_argument("--name", help="fleet name of a --local tree")
     survey_cmd.add_argument("--kind", help="override the governance profile")
     survey_cmd.set_defaults(func=_cmd_survey)
