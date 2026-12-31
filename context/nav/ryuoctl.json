@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "engine_version": "1.0.0",
+  "project": "ryuoctl",
+  "title": "ryuoctl",
+  "corpus": "docs/ryuoctl",
+  "counts": {
+    "pages": 22,
+    "sections": 4,
+    "max_depth": 4,
+    "skipped": 0
+  },
+  "skipped": [],
+  "fingerprint": "0d57d64cb1d6b37d",
+  "tree": {
+    "type": "section",
+    "title": "ryuoctl",
+    "index": "ryuoctl/README.md",
+    "pages": 22,
+    "children": [
+      {
+        "type": "page",
+        "title": "ryuoctl (README)",
+        "path": "ryuoctl/README.md",
+        "rel": "README.md",
+        "is_index": true
+      },
+      {
+        "type": "page",
+        "title": "Changelog",
+        "path": "ryuoctl/CHANGELOG.md",
+        "rel": "CHANGELOG.md"
+      },
+      {
+        "type": "page",
+        "title": "Notices",
+        "path": "ryuoctl/NOTICE.md",
+        "rel": "NOTICE.md"
+      },
+      {
+        "type": "page",
+        "title": "ryuoctl (AGENTS)",
+        "path": "ryuoctl/AGENTS.md",
+        "rel": "AGENTS.md"
+      },
+      {
+        "type": "page",
+        "title": "ryuoctl: product requirements",
+        "path": "ryuoctl/PRD.md",
+        "rel": "PRD.md"
+      },
+      {
+        "type": "section",
+        "title": "sensor-mesh",
+        "rel": "firmware",
+        "index": "ryuoctl/firmware/README.md",
+        "pages": 17,
+        "children": [
+          {
+            "type": "page",
+            "title": "sensor-mesh (README)",
+            "path": "ryuoctl/firmware/README.md",
+            "rel": "firmware/README.md",
+            "is_index": true
+          },
+          {
+            "type": "page",
+            "title": "Changelog",
+            "path": "ryuoctl/firmware/CHANGELOG.md",
+            "rel": "firmware/CHANGELOG.md"
+          },
+          {
+            "type": "page",
+            "title": "Code of Conduct",
+            "path": "ryuoctl/firmware/CODE_OF_CONDUCT.md",
+            "rel": "firmware/CODE_OF_CONDUCT.md"
+          },
+          {
+            "type": "page",
+            "title": "Contributing",
+            "path": "ryuoctl/firmware/CONTRIBUTING.md",
+            "rel": "firmware/CONTRIBUTING.md"
+          },
+          {
+            "type": "page",
+            "title": "Product Requirements Document (PRD): sensor-mesh",
+            "path": "ryuoctl/firmware/PRD.md",
+            "rel": "firmware/PRD.md"
+          },
+          {
+            "type": "page",
+            "title": "Security Policy",
+            "path": "ryuoctl/firmware/SECURITY.md",
+            "rel": "firmware/SECURITY.md"
+          },
+          {
+            "type": "page",
+            "title": "sensor-mesh (AGENTS)",
+            "path": "ryuoctl/firmware/AGENTS.md",
+            "rel": "firmware/AGENTS.md"
+          },
+          {
+            "type": "page",
+            "title": "sensor-mesh (CLAUDE)",
+            "path": "ryuoctl/firmware/CLAUDE.md",
+            "rel": "firmware/CLAUDE.md"
+          },
+          {
+            "type": "section",
+            "title": "Documentation",
+            "rel": "firmware/docs",
+            "index": "ryuoctl/firmware/docs/README.md",
+            "pages": 9,
+            "children": [
+              {
+                "type": "page",
+                "title": "sensor-mesh documentation",
+                "path": "ryuoctl/firmware/docs/README.md",
+                "rel": "firmware/docs/README.md",
+                "is_index": true
+              },
+              {
+                "type": "page",
+                "title": "sensor-mesh \u2014 Constitution",
+                "path": "ryuoctl/firmware/docs/constitution.md",
+                "rel": "firmware/docs/constitution.md"
+              },
+              {
+                "type": "section",
+                "title": "Amendments \u2014 sensor-mesh",
+                "rel": "firmware/docs/amendments",
+                "index": "ryuoctl/firmware/docs/amendments/README.md",
+                "pages": 4,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "Amendments \u2014 sensor-mesh",
+                    "path": "ryuoctl/firmware/docs/amendments/README.md",
+                    "rel": "firmware/docs/amendments/README.md",
+                    "is_index": true
+                  },
+                  {
+                    "type": "page",
+                    "title": "0001 \u2014 Ratify the constitution",
+                    "path": "ryuoctl/firmware/docs/amendments/0001-ratify-constitution.md",
+                    "rel": "firmware/docs/amendments/0001-ratify-constitution.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "0002 \u2014 Missions",
+                    "path": "ryuoctl/firmware/docs/amendments/0002-mission-statement.md",
+                    "rel": "firmware/docs/amendments/0002-mission-statement.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "NNNN \u2014 Title of the amendment",
+                    "path": "ryuoctl/firmware/docs/amendments/0000-template.md",
+                    "rel": "firmware/docs/amendments/0000-template.md"
+                  }
+                ]
+              },
+              {
+                "type": "section",
+                "title": "Architecture Decision Records",
+                "rel": "firmware/docs/adr",
+                "index": "ryuoctl/firmware/docs/adr/README.md",
+                "pages": 3,
+                "children": [
+                  {
+                    "type": "page",
+                    "title": "Architecture Decision Records",
+                    "path": "ryuoctl/firmware/docs/adr/README.md",
+                    "rel": "firmware/docs/adr/README.md",
+                    "is_index": true
+                  },
+                  {
+                    "type": "page",
+                    "title": "ADR 0001 \u2014 Record architecture decisions",
+                    "path": "ryuoctl/firmware/docs/adr/0001-record-architecture-decisions.md",
+                    "rel": "firmware/docs/adr/0001-record-architecture-decisions.md"
+                  },
+                  {
+                    "type": "page",
+                    "title": "ADR NNNN \u2014 Title in sentence case",
+                    "path": "ryuoctl/firmware/docs/adr/0000-template.md",
+                    "rel": "firmware/docs/adr/0000-template.md"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

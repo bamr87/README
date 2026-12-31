@@ -9,6 +9,8 @@ false positives because `lstrip("./")` strips characters, not a prefix.
 """
 
 import json
+import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -25,7 +27,8 @@ from scripts.context_engine.analyze.health import (  # noqa: E402
     HEALTH_WEIGHTS, grade, rank, score_repo,
 )
 from scripts.context_engine.analyze.report import build_report  # noqa: E402
-from scripts.context_engine.gather.adapters import RepoSource  # noqa: E402
+from scripts.context_engine.analyze import surface  # noqa: E402
+from scripts.context_engine.gather.adapters import RepoSource, gather_repo  # noqa: E402
 from scripts.context_engine.survey import FleetError, load_fleet  # noqa: E402
 
 
@@ -315,6 +318,116 @@ class TestCheckRegistry(unittest.TestCase):
 
     def test_checks_over_an_empty_repository_do_not_raise(self):
         run_checks(make_source(tree=[]), {"kind": "default"})
+
+
+
+class TestDocumentationCoverage(unittest.TestCase):
+    """G11: the names a program declares, looked up in the documents its readers open."""
+
+    CLI = '''
+import argparse, os
+def main():
+    p = argparse.ArgumentParser(prog="pump")
+    sub = p.add_subparsers()
+    s = sub.add_parser("status")
+    s.add_argument("--json", action="store_true")
+    s = sub.add_parser("media")
+    ms = s.add_subparsers()
+    m = ms.add_parser("add")
+    g = m.add_mutually_exclusive_group()
+    g.add_argument("-u", "--use", action="store_true")
+    m.add_argument("--secret", help=argparse.SUPPRESS)
+    sub.add_parser("about").set_defaults(func=None)
+    os.environ["PUMP_WRITTEN"] = "1"
+    return os.environ.get("PUMP_ADB"), os.getenv("HOME"), os.environ["XDG_CONFIG_HOME"]
+def families(F):
+    return F("pump_fan_rpm", "gauge", "speed"), F("not a metric", "gauge")
+'''
+
+    def coverage(self, readme, **files):
+        bodies = {"README.md": readme, "src/pump/cli.py": self.CLI, **files}
+        return surface.coverage(make_source("pump", tree=list(bodies), bodies=bodies))
+
+    def missing(self, result):
+        return {kind: [d.label for d in row["missing"]] for kind, row in result.items()}
+
+    def test_the_source_is_read_for_commands_options_variables_and_metrics(self):
+        self.assertEqual(self.missing(self.coverage("# pump\n\nNothing yet.\n")), {
+            "command": ["pump status", "pump media", "pump media add", "pump about"],
+            "option": ["pump status --json", "pump media add --use"],
+            "environment": ["PUMP_ADB"],
+            "metric": ["pump_fan_rpm"],
+        })
+
+    def test_a_name_counts_when_a_document_shows_it_as_code(self):
+        readme = ("# pump\n\nRun `pump status --json` or `pump about`; the status is printed.\n\n"
+                  "```bash\npump media add FILE --use\n```\n\n"
+                  "| Variable | |\n| --- | --- |\n| `PUMP_ADB` | the adb to run |\n\nIt exports `pump_fan_rpm`.\n")
+        self.assertEqual({k: v for k, v in self.missing(self.coverage(readme)).items() if v}, {})
+
+    def test_prose_another_program_and_a_changelog_do_not_count(self):
+        readme = "# pump\n\nThe status of media is about right. Use `git status --json` elsewhere.\n"
+        log = "# Changelog\n\n- `pump about` and `PUMP_ADB` added\n"
+        found = self.missing(self.coverage(readme, **{"CHANGELOG.md": log}))
+        self.assertIn("pump status", found["command"])
+        self.assertIn("pump about", found["command"])
+        self.assertEqual(found["environment"], ["PUMP_ADB"])
+
+    def test_example_files_give_configuration_keys_and_variables(self):
+        toml = ('# pump configuration\n[screen]\nunit = "C"   # prose = not a key\n# [[readout]]\n'
+                '# label = "x"\n# a sentence that mentions a = sign\n')
+        readme = "# pump\n\nThe `[screen]` table takes `unit`.\n"
+        result = self.coverage(readme, **{"config.example.toml": toml, ".env.example": "PUMP_PORT=1\n#PUMP_HOST=x\nHOME=/\n"})
+        self.assertEqual((result["config"]["declared"], self.missing(result)["config"]), (2, ["readout.label"]))
+        self.assertEqual(sorted(self.missing(result)["environment"]), ["PUMP_ADB", "PUMP_HOST", "PUMP_PORT"])
+
+    def test_tests_vendored_files_automation_and_nested_projects_are_not_this_programs_surface(self):
+        other = "import argparse\np = argparse.ArgumentParser()\np.add_argument('--x')\n"
+        skipped = {path: other for path in ("tests/tool.py", "tools/unwrap-prose.py", ".github/scripts/a.py",
+                                            "vendor/b.py", "firmware/build_it.py", "test_c.py")}
+        result = self.coverage("# pump\n", **skipped, **{"firmware/README.md": "# f\n", "firmware/LICENSE": "MIT"})
+        self.assertEqual(self.missing(result)["option"], ["pump status --json", "pump media add --use"])
+
+    def test_the_finding_is_one_per_kind_and_warns_under_half(self):
+        bodies = {"README.md": "# pump\n\n`pump status`, `pump media add`, `pump media`\n", "src/pump/cli.py": self.CLI}
+        findings = run_checks(make_source("pump", tree=list(bodies), bodies=bodies), {}, only=["G11"])
+        self.assertEqual({(f.key, f.severity) for f in findings}, {
+            ("G11:pump:command", "info"), ("G11:pump:option", "warn"),
+            ("G11:pump:environment", "warn"), ("G11:pump:metric", "warn")})
+        self.assertEqual(next(f for f in findings if f.subject == "command").evidence,
+                         {"declared": 4, "documented": 3, "missing": ["pump about"]})
+
+    def test_unreadable_source_and_a_repository_without_a_program_are_silent(self):
+        bodies = {"README.md": "# x\n", "bad.py": "def (:", "package.json": "{oops"}
+        self.assertEqual(surface.coverage(make_source(tree=list(bodies), bodies=bodies)), {})
+
+    def test_a_blobless_clone_gets_its_files_in_one_fetch(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            origin, clone = Path(tmp) / "origin", Path(tmp) / "clone"
+            env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.invalid",
+                   "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.invalid"}
+
+            def git(*args, cwd=origin):
+                return subprocess.run(["git", *args], cwd=str(cwd), env=env, check=True,
+                                      capture_output=True, text=True).stdout
+            origin.mkdir()
+            git("init", "-q", "-b", "main")
+            for name in ("a.py", "b.py", "c.py"):
+                (origin / name).write_text(f"# {name}\n", encoding="utf-8")
+            git("add", ".")
+            git("commit", "-q", "-m", "files")
+            git("config", "uploadpack.allowFilter", "true")
+            git("config", "uploadpack.allowAnySHA1InWant", "true")
+            source = gather_repo("t", "o/t", origin.as_uri(), cache_dir=Path(tmp) / "cache")
+            self.assertEqual(source.error, "")
+
+            def absent():
+                listing = git("rev-list", "--objects", "--missing=print", "HEAD", cwd=source.clone_dir)
+                return sum(line.startswith("?") for line in listing.splitlines())
+            self.assertEqual(absent(), 3)
+            source.prefetch(["a.py", "b.py", "gone.py"])
+            self.assertEqual(absent(), 1)
+            self.assertEqual(source.read("a.py"), "# a.py\n")
 
 
 if __name__ == "__main__":

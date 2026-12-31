@@ -153,6 +153,12 @@ Fleet context engine: crawls every project's documentation, distills it into car
 
 [Content map](browse/README-repo.md)
 
+### [ryuoctl](ryuoctl/README.md)
+
+Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboard, a desktop app and Prometheus metrics. *(22 documents, 4 sections)*
+
+[Content map](browse/ryuoctl.md)
+
 ### [bash-365.com](bash-365.com/index.md)
 
 BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-business IT, a governed AI content pipeline, and the Prompt Orchestrator VS Code extension. *(129 documents, 18 sections)*

@@ -1,0 +1,111 @@
+{
+  "corpus": {
+    "file_count": 22,
+    "fingerprint": "3df147b9fd406d72",
+    "path": "docs/ryuoctl",
+    "present": true,
+    "total_bytes": 76090
+  },
+  "engine_version": "1.0.0",
+  "identity": {
+    "headings": [
+      "Install",
+      "Quick start",
+      "The live dashboard",
+      "Your own images and videos",
+      "Prometheus and Grafana",
+      "Custom readouts",
+      "Troubleshooting",
+      "Safety",
+      "How it works",
+      "Sensor firmware"
+    ],
+    "readme": "README.md",
+    "summary": "Control the ASUS ROG Ryuo IV cooler's 6.67\" AMOLED screen from Linux without ASUS software. ryuoctl shows live CPU, GPU, RAM, disk and fan readings on the screen, along with your own colours, brightness setting, layout, images and videos.",
+    "title": "ryuoctl"
+  },
+  "key_docs": [
+    "README.md",
+    "AGENTS.md",
+    "firmware/PRD.md",
+    "NOTICE.md",
+    "firmware/README.md",
+    "PRD.md",
+    "firmware/docs/constitution.md",
+    "firmware/CONTRIBUTING.md"
+  ],
+  "navigation": {
+    "browse": "docs/browse/ryuoctl.md",
+    "fingerprint": "0d57d64cb1d6b37d",
+    "index": "ryuoctl/README.md",
+    "max_depth": 4,
+    "pages": 22,
+    "present": true,
+    "sections": 4,
+    "skipped": 0,
+    "title": "ryuoctl",
+    "top_sections": [
+      {
+        "index": "ryuoctl/firmware/README.md",
+        "pages": 17,
+        "path": "firmware",
+        "title": "sensor-mesh",
+        "type": "section"
+      }
+    ],
+    "tree": "context/nav/ryuoctl.json"
+  },
+  "project": {
+    "branch": "main",
+    "external": false,
+    "kind": "tooling",
+    "name": "ryuoctl",
+    "registry_description": "Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboard, a desktop app and Prometheus metrics.",
+    "repo": "bamr87/ryuoctl",
+    "status": "active",
+    "topics": [
+      "linux",
+      "python",
+      "hardware",
+      "prometheus",
+      "flatpak"
+    ],
+    "url": "https://github.com/bamr87/ryuoctl"
+  },
+  "rollups": {
+    "categories": {
+      "ryuoctl": 22
+    },
+    "code_languages": [
+      "bash",
+      "toml"
+    ],
+    "indexed_documents": 22,
+    "top_tags": [],
+    "total_words": 11194
+  },
+  "schema_version": "1.0",
+  "signals": {
+    "has_agents_md": true,
+    "has_changelog": true,
+    "has_claude_md": true,
+    "has_contributing": true,
+    "has_schema_md": false,
+    "has_security_policy": true
+  },
+  "structure": {
+    "root_docs": [
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "NOTICE.md",
+      "PRD.md",
+      "README.md"
+    ],
+    "top_dirs": [
+      {
+        "doc_count": 17,
+        "name": "firmware"
+      }
+    ]
+  }
+}

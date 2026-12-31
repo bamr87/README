@@ -511,6 +511,8 @@ def run_checks(source, ctx: Optional[Dict] = None,
     return findings
 
 
-# The documentation framework rows (UPS-DOC) live in their own module; importing
-# it registers them in CHECKS beside the catalogue above.
+# The documentation framework rows (UPS-DOC) and the documentation coverage check
+# live in their own modules; importing them registers them in CHECKS beside the
+# catalogue above.
 from . import framework  # noqa: E402,F401
+from . import surface  # noqa: E402,F401

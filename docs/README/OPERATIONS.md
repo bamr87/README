@@ -1,6 +1,7 @@
 ---
 description: How to run README's engine, MCP server and site in containers, reach
-  the x870e model plane, run processing there, and back up and recover its stores.
+  the x870e model plane, run processing there, back up and recover its stores, and
+  bring a repository's documentation up to its code.
 source_file: OPERATIONS.md
 source_repo: bamr87/README
 source_url: https://github.com/bamr87/README/blob/main/OPERATIONS.md
@@ -9,7 +10,7 @@ title: OPERATIONS — running README
 
 # OPERATIONS — running README
 
-> How to run README's engine, MCP server and site in containers, reach the x870e model plane, run processing there, and back up and recover its stores.
+> How to run README's engine, MCP server and site in containers, reach the x870e model plane, run processing there, back up and recover its stores, and bring a repository's documentation up to its code.
 
 What runs where, and why, is in [INFRA.md](INFRA.md). This file is the procedures. Each step names a check that proves it worked and the way back. Steps marked **planned** depend on [ADR 0005](../adr/0005-local-model-processing-plane.md) phases that have not shipped. A step that changes the x870e node is a hub deploy step and the maintainer's to run (hub constitution § 10.5, § 30.1): this file names the command and does not run it for you.
 
@@ -177,3 +178,30 @@ A Wiki.js restore has not been exercised against this compose file (hub UPS-OPS-
 | `Bind for 127.0.0.1:8002 failed` | The port is taken | `README_SITE_PORT=8003 docker compose --profile standalone up -d site` |
 | Port 3000 in use when starting Wiki.js | The hub's `wiki` or another app | Set `WIKI_PORT` |
 | `/v1/models` is empty or refused | The node's model server is stopped, or the forward is down | § 5, § 4 |
+
+## 9. Bring a repository's documentation up to its code
+
+A cycle for a repository whose documents say too little. Each pass starts and ends with the same measurements, so it shows what it gained, and it stops when a pass gains nothing.
+
+1. **Measure the documents.** From the repository's checkout, on a branch: `python3 -m scripts.context_engine survey --local PATH`. It prints the score and the findings: missing sections, no index, an oversized README, broken links.
+2. **Measure the coverage.** `python3 -m scripts.context_engine survey --local PATH --coverage` lists every command, option, environment variable, configuration key, metric and package script that the source declares and no document shows, with the line that declares it. This is the work list.
+3. **Measure the answers.** Write down 15 to 20 questions a user would ask, half of them ones the documents should already answer, and what a right answer contains. Collect the checkout into a scratch copy of this repository (`collect NAME --workspace DIR`, then `build`), ask each through `search_context` and `get_doc`, and note how many are answered and how many characters that took.
+4. **Run what the documents say.** Try the install and quick-start commands in a throwaway home directory. Coverage can't see a command that is documented and wrong.
+5. **Write from the code, not from the README.** Read the function behind each name. Put the reference in `docs/`, one subject per file, with a summary line under the title, headings that say what a reader would ask, and tables for names. Move text out of the README rather than copying it.
+6. **Hold it with a test** in that repository: compare the names, defaults and types in the documents with the code, in both directions. Break the code on purpose, once per kind of name, and check that the test fails.
+7. **Measure again**, with steps 1 to 3. For the answers, add questions that were not used while writing, because the first set has been tuned to.
+8. **Propose it** as a pull request in that repository. When it is merged, add the repository to `_data/projects.yml` and `_data/fleet.yml` if it is missing. The weekly refresh collects it.
+
+Defects in the program that the reading turns up go in that repository's issues; the documents describe what it does today.
+
+The first run was on ryuoctl, in December 2026:
+
+| Measure | Before | After |
+| --- | --- | --- |
+| Declared names documented | 30 of 115 | 115 of 115 |
+| Survey score | 74 (C) | 93 (A) |
+| Questions answered (20, some used while writing) | 10 | 20 |
+| Fresh questions answered (15) | 6 | 15 |
+| Characters read per fresh question | 6,265 | 3,534 |
+
+Undo: nothing here writes outside the scratch copy and the repository's branch.

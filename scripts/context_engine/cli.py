@@ -7,10 +7,13 @@ import sys
 from typing import List
 
 from . import ENGINE_VERSION, screen
+from . import usage as usage_report
+from .analyze import surface
 from .brain import save_note
 from .builder import build_all, index_sections
 from .collect import collect
 from .evaluate import render, run_eval
+from .gather.adapters import gather_local
 from .hooks import run_hooks
 from .navigator import check_nav
 from .pages import PageStore
@@ -231,6 +234,17 @@ def _cmd_survey(args: argparse.Namespace) -> int:
         if not args.no_write:
             print("\nwrote context/reports/docs_review.json and .md")
         return 0
+    if args.coverage:
+        source = gather_local(Path(args.local or "."), name=args.name)
+        if not source.ok:
+            raise FleetError(source.error)
+        result = surface.coverage(source)
+        if args.json:
+            print(json.dumps({kind: {**row, "missing": [vars(d) for d in row["missing"]]}
+                              for kind, row in result.items()}, indent=2, ensure_ascii=False))
+        else:
+            print(surface.render(source.name, result))
+        return 0
     if args.local:
         report = survey_local(args.local, name=args.name, kind=args.kind)
         if args.json:
@@ -292,6 +306,21 @@ def _cmd_eval(args: argparse.Namespace) -> int:
     else:
         print(render(report), end="")
     return 0 if report["passed"] else 1
+
+
+def _cmd_usage(args: argparse.Namespace) -> int:
+    if not args.sessions.is_dir():
+        print(f"no sessions at {args.sessions}", file=sys.stderr)
+        return 1
+    report = usage_report.usage(args.sessions, days=max(1, args.days))
+    if args.json:
+        known = report.pop("known")
+        if args.propose:
+            report["proposals"] = usage_report.proposals(known)
+        print(json.dumps(report, indent=2))
+    else:
+        print(usage_report.render(report, propose=args.propose), end="")
+    return 0
 
 
 def _cmd_projects(args: argparse.Namespace) -> int:
@@ -428,6 +457,9 @@ def build_parser() -> argparse.ArgumentParser:
     survey_cmd.add_argument("--workspace", metavar="DIR",
                             help="review every checkout under DIR (each on its current branch) "
                                  "and write context/reports/docs_review.{json,md}")
+    survey_cmd.add_argument("--coverage", action="store_true",
+                            help="with --local (default: this folder): every command, option, variable, "
+                                 "key and metric the source declares and no document shows")
     survey_cmd.add_argument("--name", help="fleet name of a --local tree")
     survey_cmd.add_argument("--kind", help="override the governance profile")
     survey_cmd.set_defaults(func=_cmd_survey)
@@ -461,6 +493,18 @@ def build_parser() -> argparse.ArgumentParser:
                                "the empty arm")
     eval_cmd.add_argument("--json", action="store_true")
     eval_cmd.set_defaults(func=_cmd_eval)
+
+    usage_cmd = sub.add_parser(
+        "usage", help="what this machine's agent sessions did with the server's answers")
+    usage_cmd.add_argument("--sessions", type=Path, default=usage_report.SESSIONS_DIR,
+                           help="Claude Code session folder (default: ~/.claude/projects)")
+    usage_cmd.add_argument("--days", type=int, default=30,
+                           help="sessions touched in this many days (default: 30)")
+    usage_cmd.add_argument("--propose", action="store_true",
+                           help="also print the searches whose page is known as candidate "
+                                "gold questions; this shows what was asked")
+    usage_cmd.add_argument("--json", action="store_true")
+    usage_cmd.set_defaults(func=_cmd_usage)
 
     return parser
 

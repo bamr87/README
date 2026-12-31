@@ -48,6 +48,7 @@ Hub: [bamr87/bamr87](https://github.com/bamr87/bamr87) · This page is the apex 
 | [zer0-CMS](cards/zer0-CMS.md) | app | active | 749 | 135 | Fork of Front Matter CMS reworked into zer0-CMS: a governed VS Code + Rails CMS for zer0-themed markdown site… |
 | [zpl-viewer](cards/zpl-viewer.md) | tooling | active | 34 | 4 | Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal la… |
 | [README](cards/README.md) | tooling | active | 30 | 5 | Fleet context engine: crawls every project's documentation, distills it into cards, facts and one consolidate… |
+| [ryuoctl](cards/ryuoctl.md) | tooling | active | 22 | 4 | Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboa… |
 | [bash-365.com](cards/bash-365.com.md) | site | active | 129 | 18 | BASH Consulting's website and the bash-365 org brain: services, toolkit guides and case studies for small-bus… |
 | [bash-365-apex](cards/bash-365-apex.md) | site | active | 16 | 3 | Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages because the Microsoft 3… |
 | [csv-vscoode](cards/csv-vscoode.md) | tooling | active | 21 | 2 | CSV Grid Editor: a VS Code extension for CSV and TSV files with a spreadsheet grid, Excel-style filters, SQL … |
@@ -263,6 +264,16 @@ Fleet context engine: crawls every project's documentation, distills it into car
 - Corpus: [`docs/README/`](../docs/README/) (30 documents)
 - Navigation: [tree](nav/README.json) · [content map](../docs/browse/README-repo.md) — 30 pages in 5 sections
 - Topics: context-engine, mcp, documentation, knowledge-base, retrieval
+
+### ryuoctl
+
+Linux control for the ASUS ROG Ryuo IV cooler screen: live telemetry, widgets, your own media, a live dashboard, a desktop app and Prometheus metrics.
+
+- Repository: [bamr87/ryuoctl](https://github.com/bamr87/ryuoctl) (branch `main`)
+- Card: [context/cards/ryuoctl.md](cards/ryuoctl.md) · Facts: [context/facts/ryuoctl.json](facts/ryuoctl.json)
+- Corpus: [`docs/ryuoctl/`](../docs/ryuoctl/) (22 documents)
+- Navigation: [tree](nav/ryuoctl.json) · [content map](../docs/browse/ryuoctl.md) — 22 pages in 4 sections
+- Topics: linux, python, hardware, prometheus, flatpak
 
 ### bash-365.com
 

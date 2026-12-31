@@ -20,13 +20,14 @@ from .config import (
 from . import config as _config
 from . import features as _features
 from . import sections as _sections
-from .chunk import crawled_sources, own_record
+from .chunk import crawled_sources, headings, own_record
 from .pages import page_body, read_page
 from .terms import tokens
 from .vault import Resolver, notes_from_graph
 
-# get_doc returns at most this many characters of a page body by default.
+# get_doc returns at most this many characters by default: of a page, and of one section.
 DOC_MAX_CHARS = 20000
+SECTION_MAX_CHARS = 4000
 # The refresh is weekly: past two missed runs, the context is called stale.
 STALE_AFTER_DAYS = 14
 
@@ -104,6 +105,41 @@ def nav_paths(node: Dict, out: Optional[List[Dict]] = None,
     return out
 
 
+def nav_outline(node: Dict, depth: int, limit: int, under: str = "") -> Dict:
+    """
+    A navigation tree cut to `depth` section levels and `limit` pages, with
+    what was left out counted where it was. Pages are handed out level by
+    level, so a large first section cannot hide the ones after it. `under`
+    keeps the pages in one folder of the corpus.
+    """
+    def pages_in(section: Dict) -> int:
+        return sum(1 for row in nav_paths(section) if row["path"].startswith(under))
+
+    root: Dict = {"title": node.get("title"), "pages": pages_in(node)}
+    level = [(node, root)]
+    left = limit
+    for remaining in range(depth, -1, -1):
+        below = []
+        for section, shown in level:
+            children = section.get("children") or []
+            pages = [c for c in children if c.get("type") == "page" and c["path"].startswith(under)]
+            inner = [(c, count) for c in children if c.get("type") != "page"
+                     for count in [pages_in(c)] if count]
+            if not remaining:
+                continue
+            listed = pages[:left]
+            left -= len(listed)
+            if listed:
+                shown["children"] = [{"title": p.get("title"), "path": p["path"]} for p in listed]
+            if len(pages) > len(listed):
+                shown["pages_omitted"] = len(pages) - len(listed)
+            if inner:
+                shown["sections"] = [{"title": c.get("title"), "pages": count} for c, count in inner]
+                below += [(c, row) for (c, _), row in zip(inner, shown["sections"])]
+        level = below
+    return root
+
+
 def _corpus_page(path: str) -> Path:
     """
     The file under docs/ for a corpus page path, or ContextMissing.
@@ -130,23 +166,51 @@ def _corpus_page(path: str) -> Path:
     return candidate
 
 
-def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
-    """
-    One corpus page: its body without front matter, capped at
-    `max_chars` with an explicit truncation note, plus where it comes from.
+def _page_and_anchor(path: str) -> Tuple[str, str]:
+    """`page.md#anchor` -> the page and the anchor; a path that ends in `.md` has none."""
+    rel = str(path or "").strip()
+    if rel.endswith(".md") or "#" not in rel:
+        return rel, ""
+    page, _, anchor = rel.rpartition("#")
+    return page, anchor
 
-    `project` and `repo` are the registry project the page belongs to
-    (`page_project`), or None for a page the engine generated.
+
+def get_doc(path: str, max_chars: Optional[int] = None) -> Dict:
     """
-    target = _corpus_page(path)
+    One corpus page, or with `page.md#anchor` one section of it: the heading,
+    its text and its subsections. Front matter is dropped. Without `max_chars`
+    a page is cut at DOC_MAX_CHARS and a section at SECTION_MAX_CHARS.
+
+    `note` says how much a cut left out and `more` lists the anchors of the
+    sections not shown whole, so the next read can name one. `project` and
+    `repo` are the registry project the page belongs to (`page_project`), or
+    None for a page the engine generated.
+    """
+    page, anchor = _page_and_anchor(path)
+    target = _corpus_page(page)
     rel = target.relative_to(DOCS_DIR).as_posix()
     body = page_body(read_page(target).text).lstrip("\n")
-    total = len(body)
-    limit = max(1, int(max_chars))
+    found = headings(body)
+    start, end = 0, len(body)
+    if anchor:
+        at = next((i for i, head in enumerate(found) if head.anchor == anchor), None)
+        if at is None:
+            raise ContextMissing(
+                "unknown section: the page has no heading with that anchor (take the id of a "
+                "search_context row, or read the page without the anchor)")
+        level, start = found[at].level, found[at].start
+        end = next((head.start for head in found[at + 1:] if head.level <= level), end)
+    total = end - start
+    limit = max(1, int(max_chars or (SECTION_MAX_CHARS if anchor else DOC_MAX_CHARS)))
     truncated = total > limit
+    text, note, more = body[start:end], "", []
     if truncated:
-        body = (body[:limit].rstrip()
-                + f"\n\n[truncated: {limit} of {total} characters]")
+        text = text[:limit].rstrip()
+        note = f"[truncated: {limit} of {total} characters]"
+        inside = [head for head in found if start <= head.start < end]
+        ends = [head.start for head in inside[1:]] + [end]
+        more = [head.anchor for head, stop in zip(inside, ends)
+                if stop > start + limit and head.anchor != anchor]
     try:
         projects = load_index().get("projects", {})
     except ContextMissing:
@@ -155,10 +219,12 @@ def get_doc(path: str, max_chars: int = DOC_MAX_CHARS) -> Dict:
     return {
         "project": project,
         "repo": projects[project].get("repo") if project else None,
-        "path": f"docs/{rel}",
+        "path": f"docs/{rel}#{anchor}" if anchor else f"docs/{rel}",
         "chars": total,
         "truncated": truncated,
-        "text": body,
+        "text": text,
+        "note": note,
+        "more": more,
     }
 
 
@@ -496,8 +562,8 @@ def get_hot() -> str:
     return _require(BRAIN_DIR / "hot.md").read_text(encoding="utf-8")
 
 
-def vault_lint(graph: Optional[Dict] = None) -> Dict:
-    """Deterministic vault health: counts, worst unresolved targets, orphans."""
+def vault_lint(graph: Optional[Dict] = None, limit: int = 50) -> Dict:
+    """Deterministic vault health: counts, the `limit` worst unresolved targets, orphans."""
     graph = graph or load_graph()
     connected = {i for edge in graph["edges"] for i in edge}
     orphans = [n["path"] for i, n in enumerate(graph["nodes"])
@@ -506,8 +572,8 @@ def vault_lint(graph: Optional[Dict] = None) -> Dict:
     return {
         "counts": graph["counts"],
         "unresolved": [{"target": t, "pages": len(p), "example": p[0]}
-                       for t, p in unresolved[:50]],
-        "orphans": len(orphans), "orphan_sample": orphans[:50],
+                       for t, p in unresolved[:limit]],
+        "orphans": len(orphans), "orphan_sample": orphans[:limit],
     }
 
 

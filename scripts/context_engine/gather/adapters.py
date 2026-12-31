@@ -80,6 +80,34 @@ class RepoSource:
             self.bodies[path] = text
         return text
 
+    def prefetch(self, paths: Sequence[str]) -> None:
+        """
+        Bring the blobs of `paths` into a blobless clone in one request.
+
+        Without this each later `read` is a round trip of its own (90 s for 60
+        scripts, against 1.3 s for 250 blobs at once). The options are the ones
+        git's own lazy fetch uses: with the default negotiation it refuses, as
+        the clone claims commits whose blobs it does not have. A failure costs
+        only time: the reads still work, one by one.
+        """
+        wanted = [p for p in paths if p in self.tree_set and p not in self.bodies]
+        if self.working_tree or len(wanted) < 2 or not self.clone_dir.is_dir():
+            return
+        listing = _run(["git", "ls-tree", "-r", "HEAD"], cwd=self.clone_dir)
+        oids = {}
+        for row in listing.stdout.splitlines():
+            meta, _, path = row.partition("\t")
+            if meta.split()[1:2] == ["blob"]:
+                oids[path] = meta.split()[2]
+        ids = sorted({oids[p] for p in wanted if p in oids})
+        try:
+            subprocess.run(["git", "-c", "fetch.negotiationAlgorithm=noop", "fetch", "--quiet", "--no-tags",
+                            "--no-write-fetch-head", "--recurse-submodules=no", "--filter=blob:none",
+                            "--stdin", "origin"], cwd=str(self.clone_dir),
+                           input="\n".join(ids), capture_output=True, text=True, timeout=CLONE_TIMEOUT)
+        except (subprocess.TimeoutExpired, OSError) as exc:
+            print(f"[gather] {self.name}: bulk fetch failed ({exc}); reading files one by one")
+
     def _read_working_file(self, path: str) -> Optional[str]:
         """
         A tracked file read from disk, only when it really lives in the tree.
@@ -243,6 +271,7 @@ def _prefetch(source: RepoSource) -> None:
             wanted.append(path)
         elif base.lower() in ("index.md", "readme.md") and depth <= 3:
             wanted.append(path)
+    source.prefetch(wanted[:MAX_DOC_BODIES])
     for path in wanted[:MAX_DOC_BODIES]:
         source.read(path)
 

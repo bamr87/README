@@ -9,7 +9,7 @@ description: Work with the fleet's Obsidian vault and second brain. USE FOR ques
 
 ## Query
 
-For a question, find the project, then the section that answers, then read the page. Over MCP that is `search_context`, `search_context` with `scope: corpus` and the `project`, then `get_doc`. For what changed and what connects, start with `get_hot` and follow links with `get_note` and `get_neighbours`. On the command line:
+For a question, find the project, then the section that answers, then read the page. Over MCP that is `search_context`, `search_context` with `scope: corpus` and the `project` (the first row carries its section's text), then `get_doc` with a row's `id` to read that section alone. For what changed and what connects, start with `get_hot` and follow links with `get_note` and `get_neighbours`. On the command line:
 
 ```bash
 python3 -m scripts.context_engine hot

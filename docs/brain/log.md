@@ -15,6 +15,8 @@ Every crawl that changed a corpus, newest first. Dates are the upstream commit d
 
 | Date | Project | Commit | Added | Changed | Removed |
 |---|---|---|---:|---:|---:|
+| 2026-12-29 | [[brain/projects/README-repo\|README Engine]] | `4ab59ddce86f` | 0 | 11 | 0 |
+| 2026-12-19 | [[brain/projects/ryuoctl\|ryuoctl]] | `9b7bdb9c0e1e` | 22 | 0 | 0 |
 | 2026-12-29 | [[brain/projects/README-repo\|README Engine]] | `33115500acf4` | 30 | 0 | 0 |
 | 2026-12-25 | [[brain/projects/bashos\|BashOS]] | `132cbb75fc3c` | 0 | 1 | 0 |
 | 2026-12-24 | [[brain/projects/bash-365-apex\|Apex redirect]] | `d7ad06eda431` | 0 | 1 | 0 |

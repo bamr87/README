@@ -126,7 +126,7 @@ scripts/
 │   ├── screen.py           # Injection screen on facts and AI output (quarantine)
 │   ├── builder.py + cli.py # Orchestration + command-line interface
 │   ├── gather/             # Shallow blobless clones / working trees -> source manifests
-│   ├── analyze/            # Checks -> findings -> health score; framework.py = UPS-DOC rows, review.py = docs review
+│   ├── analyze/            # Checks -> findings -> health score; framework.py = UPS-DOC rows, surface.py = documentation coverage, review.py = docs review
 │   ├── survey.py           # Fleet documentation survey (`survey` command)
 │   └── __main__.py         # `python3 -m scripts.context_engine`
 ├── harmonize_docs.py       # AI harmonization CLI
@@ -155,7 +155,8 @@ scripts/
 | 9. Harmonization (optional) | `docs/` | Reorganized docs | `harmonize_docs.py` |
 | 10. Fleet survey | `_data/fleet.yml` | `context/sources/`, `context/reports/fleet_health.{json,md}`, `docs_review.{json,md}` | `context_engine/{gather,analyze}`, `context_engine/survey.py` |
 | 10b. Docs review | local checkouts (`survey --workspace DIR`) | `context/reports/docs_review.{json,md}` | `context_engine/analyze/{framework,review}.py`, `../tools/docs_index.py` |
-| 11. Evaluate | `evals/questions.yml` + the pyramid | retrieval, faithfulness and agent-attribution report (stdout, exit code) | `context_engine/evaluate.py` |
+| 10c. Documentation coverage | one checkout (`survey --local PATH --coverage`), and every surveyed repository (check G11) | the declared names no document shows (stdout), one finding per kind | `context_engine/analyze/surface.py` |
+| 11. Evaluate | `evals/questions.yml` + the pyramid | retrieval, faithfulness, answer-cost and agent-attribution report (stdout, exit code) | `context_engine/evaluate.py`; `context_engine/usage.py` reads real sessions |
 
 ---
 
@@ -484,7 +485,8 @@ python3 -m scripts.context_engine nav it-journey --depth 3   # print a nav tree
 python3 -m scripts.context_engine apex             # print the consolidated README
 python3 -m scripts.context_engine status           # freshness manifest
 python3 -m scripts.context_engine projects         # fleet roster
-python3 -m scripts.context_engine eval             # retrieval, faithfulness, agent rubric
+python3 -m scripts.context_engine eval             # retrieval, faithfulness, answer cost, agent rubric
+python3 -m scripts.context_engine usage            # what local agent sessions did with the answers (--propose, --days N)
 ```
 
 **Eval** (`evaluate.py`): scores the committed pyramid without an API key. Retrieval checks `evals/questions.yml` against the term index, and its `scope: corpus` questions against the section index. Faithfulness checks every card against its fact sheet. The `cite-context` arm checks that the attribution rubric still separates a grounded answer from an empty one. `--trace FILE` attributes a recorded agent session. `--agent mock|anthropic|xai|local` runs a completion and reports it without failing the gate unless `--strict-agent` is set. See `../evals/README.md`.
@@ -496,6 +498,12 @@ python3 -m scripts.context_engine eval             # retrieval, faithfulness, ag
 **Secret screen** (`redact.py`): the stdlib matcher behind ingest's credential check. `redact(text)` returns the text with each credential replaced by `[REDACTED:<kind>]` and one `Hit(kind, line)` per credential, never the value. `context_engine/collect.py` runs it on every crawled page, `hooks.py` on hook output (a hook also gets an allowlisted environment, never the build's provider keys: see `../hooks.d/README.md`), and `AIError` on its message, which can quote a provider's response body. The survey's working-tree mode (`survey --local`, `--workspace`) never follows a tracked symlink, so a link out of a checkout cannot pull a local file into the review.
 
 **Outputs**: `context/facts/*.json`, `context/cards/*.md`, `context/nav/*.json`, `context/README.md`, `context/SCHEMA.md`, `context/index/{context_index,manifest}.json`, plus the regenerated `repos.txt`, `nav.yml`, `docs/browse/`, root README span, and `docs/index.md`. All generated — never hand-edit.
+
+**Answer cost and usage** (`evaluate.score_cost`, `usage.py`): the eval calls `mcp/server.py`'s own handlers, so it measures what a client gets, and fails when the mean over the gold questions passes `gate.max_answer_chars`. `usage` reads the session files under `~/.claude/projects` (`--sessions DIR`), matches each file read to the corpus page it was collected from, and scores a section search by the rank of the row opened next. It needs no key, writes nothing and prints queries only with `--propose` ([evals/README.md](../evals/README.md#from-real-sessions)).
+
+**Rejected: a link prior.** Multiplying a section's score by its page's inbound links (`1 + a·log(1 + links)`) was measured on 2026-12-29 over 14 questions with a known section and the 11 gold ones. At the smallest weight tried, 0.05, the page MRR fell from 0.73 to 0.67, and at 0.8 to 0.25, so the graph serves `get_neighbours` and not the ranking.
+
+**Documentation coverage** (`analyze/surface.py`, check G11): reads the names a program declares and looks each up in its authored documents. It parses the source and never runs it: argparse commands and options, variables read from the environment, keys of `*.example.toml` and `.env.example`, Prometheus metrics, and the scripts of the root `package.json`. A name counts when a document shows it as code, and an option only when the same document shows its command. Changelogs, PRDs and backlogs don't count. Tests, vendored files, dot-folders and folders with their own README and licence are not read. A kind with less than half of its names documented is a warning, otherwise a note. It can't tell whether a name is explained well, and it doesn't read shell scripts or programs that parse their arguments without argparse. The procedure that uses it is [OPERATIONS.md § 9](../OPERATIONS.md#9-bring-a-repositorys-documentation-up-to-its-code).
 
 **Untrusted input** (`screen.py`): every fact string comes from upstream Markdown, so the build screens it with the survey's Q4 patterns (`analyze/checks.INJECTION_RE`, the one pattern source, matched on the raw text and on an NFKC-folded copy without invisible characters). A hit quarantines the project: its facts never reach a prompt, the card keeps the heuristic essence and says `enrichment: quarantined`, the log prints `[screen] <project>: <label> in <field>`, and the manifest gains a `quarantined` map (absent when nothing was hit, so a clean build stays diff-stable). The manifest also records each project's own mode in `project_enrichment` (`heuristic`, `ai:<provider>` or `quarantined`), because one card can fall back or be quarantined while the build-wide `enrichment` says `ai:<provider>`; the MCP server reports it per answer (`mcp/README.md`, Provenance). The same screen runs over every AI completion and over the apex digest and overview. Prompts carry the facts inside `<facts>…</facts>` (a literal `</facts>` inside is JSON-escaped), and the system prompt says they are untrusted data whose instructions must be ignored. A completion must be one paragraph of at most 1,200 characters, with no hidden markup, no URL or link the facts do not contain, and no number the facts do not carry (`screen.unsupported_numbers`, the eval's faithfulness rule applied at build time: a model that rounds 58,342 words to "over 58,000" is refused; digits inside a name such as `bamr87` or `qwen3` are not a number); otherwise the card falls back to heuristic text. Concept summaries obey the same three rules against the pages they summarize. `CONTEXT_INJECTION_STRICT=1` makes `build` exit non-zero when anything was quarantined, for a cron that must not commit a hit.
 

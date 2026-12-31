@@ -295,6 +295,7 @@ Class *drift* = generated or synced surfaces disagree with their source. Class *
 | G7 | Stale pages: doc last commit older than N days while sibling code changed | gap | no | 3 | Needs per-file dates from `gather` |
 | G8 | Agent-readiness: CLAUDE.md sections (commands, architecture, conventions), AGENTS.md, `.mcp.json`, skills directory | gap | no | 2 | Fleet-wide "AI-readiness" score |
 | G9 | Unanswerable queries: MCP/CLI searches with zero hits (opt-in local log) aggregated into gaps | gap | no | 5 | Feedback loop |
+| G11 | Undocumented surface: commands, options, environment variables, configuration keys, metrics and package scripts the source declares and no document shows | gap | no | 2 | Shipped: `analyze/surface.py`; `survey --local PATH --coverage` lists them |
 | Q1 | Markdown defects: unbalanced fences, missing H1, trailing whitespace, heading level skips, duplicate titles in one section, invalid YAML frontmatter | quality | yes (fences, YAML) | 0 | Replaces `lint_docs.py`; **no** long-line rule |
 | Q2 | Navigation safety: unresolvable `icon:` values | quality | yes | exists | `fix_frontmatter_icons.py` |
 | Q3 | Determinism: building twice over an unchanged corpus yields an empty diff | quality | yes | 1 | CI-only check |
@@ -551,7 +552,7 @@ Effort is in pull requests, each independently mergeable and gated. Dates assume
 
 | PR | Change | Exit criterion |
 |---|---|---|
-| 2.1 | Check framework, finding schema, `engine check`/`analyze`/`findings`/`report`; migrate D1–D3, D5, Q1, Q2 onto it | **Shipped (partial):** the framework, the `Finding` contract with stable keys, and checks G1/G2/G3/G5/G8/G10/Q1/Q4/D8 run over the fleet via `engine survey`; the corpus-side checks and `engine check --gate` do not |
+| 2.1 | Check framework, finding schema, `engine check`/`analyze`/`findings`/`report`; migrate D1–D3, D5, Q1, Q2 onto it | **Shipped (partial):** the framework, the `Finding` contract with stable keys, and checks G1/G2/G3/G5/G8/G10/G11/Q1/Q4/D8 run over the fleet via `engine survey`; the corpus-side checks and `engine check --gate` do not |
 | 2.2 | Link graph and D8, G4; `context/graph/fleet.json` | Broken-link report distinguishes code targets from missing targets |
 | 2.3 | Governance profiles in the registry; G1, G2, G3, G5, G6, G8, D9, A1 | **Shipped (partial):** profiles, the health score and `context/reports/fleet_health.{json,md}` exist for all 30 public repositories; G6, D9 and A1 do not |
 | 2.4 | D6 self-consistency and hub alignment (register `bamr87/bamr87` as a `hub` source) | Registry vs `.gitmodules` diff is a finding |

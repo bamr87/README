@@ -1,12 +1,12 @@
 {
   "README": {
     "branch": "main",
-    "commit": "33115500acf4673ca69a49e1babecd17b4a9f18b",
+    "commit": "4ab59ddce86f407452b098cfbc6a91ee3fbb689b",
     "commit_date": "2026-12-29",
     "pages": 30,
     "repo": "bamr87/README",
     "status": "live",
-    "tracked_markdown": 8895
+    "tracked_markdown": 8928
   },
   "SCHEMA": {
     "branch": "main",
@@ -187,6 +187,15 @@
     "repo": "bamr87/rewind-arcade",
     "status": "live",
     "tracked_markdown": 84
+  },
+  "ryuoctl": {
+    "branch": "main",
+    "commit": "9b7bdb9c0e1e790ec08c15ac48944375235b2174",
+    "commit_date": "2026-12-19",
+    "pages": 22,
+    "repo": "bamr87/ryuoctl",
+    "status": "live",
+    "tracked_markdown": 24
   },
   "scripts": {
     "branch": "main",

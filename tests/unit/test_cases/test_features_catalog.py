@@ -113,10 +113,11 @@ class TestFeaturesCatalog(unittest.TestCase):
         with mock.patch("scripts.context_engine.query.FEATURES_PATH", cat_path):
             out = server._tool_find_features({"query": "markdown"})
             self.assertFalse(out.get("isError"))
-            body = json.loads(out["content"][0]["text"])
-            self.assertEqual(body[0]["id"], "ALPHA-001")
-            self.assertIn("<untrusted", body[0]["title"])
-            self.assertEqual(body[0]["provenance"]["trust"], server.TRUST_UPSTREAM)
+            (row,) = json.loads(out["content"][0]["text"])["features"]
+            self.assertEqual(row["id"], "ALPHA-001")
+            self.assertIn("<untrusted", row["title"])
+            (source,) = out["_meta"][server.PROVENANCE_META_KEY]
+            self.assertEqual(source["trust"], server.TRUST_UPSTREAM)
             self.assertTrue(server._tool_find_features({"query": ""}).get("isError"))
 
 

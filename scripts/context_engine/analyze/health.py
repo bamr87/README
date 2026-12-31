@@ -17,7 +17,7 @@ HEALTH_WEIGHTS: Dict[str, int] = {
     "governance": 20,   # README, LICENSE, CONTRIBUTING, CHANGELOG ...
     "readme": 25,       # the front door: sections and substance
     "links": 15,        # documentation that points somewhere real
-    "structure": 15,    # directories that explain themselves
+    "structure": 15,    # directories that explain themselves, and names no document shows
     "metadata": 10,     # the GitHub-side description, topics, license
     "quality": 10,      # well-formed, uncompromised markdown
     "agent": 5,         # guidance for the agents that read this fleet

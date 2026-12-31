@@ -11,7 +11,7 @@ title: Vault health
 
 # Vault health
 
-**124** unresolved link targets, **2350** orphan pages, **489** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
+**124** unresolved link targets, **2356** orphan pages, **492** titles shared by more than one page. Fix these upstream: `docs/` is regenerated.
 
 ## Unresolved links
 
@@ -101,6 +101,7 @@ title: Vault health
 | rewind-arcade | 8 |
 | fredgar-ai | 6 |
 | outbox | 6 |
+| ryuoctl | 6 |
 | godotgo | 5 |
 | bash-365-apex | 3 |
 | csv-vscoode | 3 |
@@ -119,23 +120,23 @@ title: Vault health
 | Neovim | 50 |
 | Omarchy CLI | 50 |
 | TUIs | 50 |
-| 0001 — Ratify the constitution | 42 |
+| 0001 — Ratify the constitution | 43 |
+| Changelog | 43 |
 | CLAUDE.md | 42 |
-| Changelog | 41 |
-| NNNN — Title of the amendment | 41 |
+| NNNN — Title of the amendment | 42 |
 | AI | 39 |
 | Dotfiles | 39 |
 | Windows VM | 28 |
-| Architecture Decision Records | 26 |
-| ADR 0001 — Record architecture decisions | 24 |
-| ADR NNNN — Title in sentence case | 23 |
-| Security Policy | 23 |
+| Architecture Decision Records | 27 |
+| ADR 0001 — Record architecture decisions | 25 |
+| ADR NNNN — Title in sentence case | 24 |
+| Security Policy | 24 |
 | Terminal | 22 |
-| Contributing | 15 |
+| Contributing | 16 |
 | People | 15 |
 | Prompt | 15 |
+| 0002 — Missions | 14 |
 | GUIs | 14 |
-| 0002 — Missions | 13 |
 | Arts & Culture | 13 |
 | Branding | 13 |
 | FAQ | 13 |
@@ -148,10 +149,10 @@ title: Vault health
 | Society & Economics | 10 |
 | Architecture | 9 |
 | 0003 — Missions | 8 |
+| Code of Conduct | 8 |
 | Scripts | 8 |
 | Troubleshooting | 8 |
 | About | 7 |
-| Code of Conduct | 7 |
 | Navigation | 7 |
 | README | 6 |
 | AGENTS.md | 5 |

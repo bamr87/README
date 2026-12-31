@@ -150,3 +150,5 @@
 {"added": 0, "changed": 1, "commit": "d7ad06eda431", "date": "2026-12-24", "pages": 16, "project": "bash-365-apex", "removed": 0, "sample": ["AGENTS.md"]}
 {"added": 0, "changed": 1, "commit": "132cbb75fc3c", "date": "2026-12-25", "pages": 2753, "project": "bashos", "removed": 0, "sample": ["site/pages/index.md"]}
 {"added": 30, "changed": 0, "commit": "33115500acf4", "date": "2026-12-29", "pages": 30, "project": "README", "removed": 0, "sample": ["AGENTS.md", "CHANGELOG.md", "CLAUDE.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "INFRA.md", "MKDOCS.md", "OPERATIONS.md"]}
+{"added": 22, "changed": 0, "commit": "9b7bdb9c0e1e", "date": "2026-12-19", "pages": 22, "project": "ryuoctl", "removed": 0, "sample": ["AGENTS.md", "CHANGELOG.md", "NOTICE.md", "PRD.md", "README.md", "firmware/AGENTS.md", "firmware/CHANGELOG.md", "firmware/CLAUDE.md"]}
+{"added": 0, "changed": 11, "commit": "4ab59ddce86f", "date": "2026-12-29", "pages": 30, "project": "README", "removed": 0, "sample": ["AGENTS.md", "OPERATIONS.md", "PLAN.md", "PRD.md", "README.md", "dot-claude/skills/second-brain/SKILL.md", "evals/README.md", "evals/SCHEMA.md"]}

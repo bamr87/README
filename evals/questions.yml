@@ -1,11 +1,13 @@
 schema: evals/v1
 # A question stays here only when a person has confirmed that expected_paths
 # is a page that answers it. recall_at is the cutoff; min_recall is the gate.
+# max_answer_chars: what an MCP client may read, on average, to reach that page.
 # scope: which index answers it. cards (default) finds the project, over every
 # card; corpus finds the section, over that project's pages.
 gate:
   recall_at: 5
   min_recall: 1.0
+  max_answer_chars: 6000
 questions:
   - id: djangoerp-ledger
     project: djangoerp
