@@ -1,5 +1,53 @@
 # Changelog
 
+## [0.9.0](https://github.com/bamr87/README/compare/v0.8.0...v0.9.0) (2026-12-31)
+
+
+### Added
+
+* **engine:** a local OpenAI-compatible provider and a completion cache (ADR 0005 P1) ([2db663a](https://github.com/bamr87/README/commit/2db663a214478c2b1d1f0f37c0df70b4b7bc8cb3))
+* **engine:** a local OpenAI-compatible provider and a completion cache (ADR 0005 P1) ([9da228f](https://github.com/bamr87/README/commit/9da228f0f9ff4b03bb1697ccc192a5958de0c432))
+* **engine:** chunk the corpus into sections and search them with FTS5 (ADR 0005 P2) ([81cf82c](https://github.com/bamr87/README/commit/81cf82c15b3c9c2264fdff3900629eab93e3707f))
+* **engine:** chunk the corpus into sections and search them with FTS5 (ADR 0005 P2) ([54a7608](https://github.com/bamr87/README/commit/54a7608cac3f37e56565d23d9f5ae8fc677ad801))
+* **engine:** describe README in its own context, and answer accurately ([b732795](https://github.com/bamr87/README/commit/b73279573a7d457f464d5afb0108e212168f57fe))
+* **engine:** describe README in its own context, and answer accurately ([8c732a9](https://github.com/bamr87/README/commit/8c732a9e6ac34dc15dad8e7a2ff735e11681d8fc))
+* **eval:** gate README's own questions on the section index ([3311550](https://github.com/bamr87/README/commit/33115500acf4673ca69a49e1babecd17b4a9f18b))
+* **registry:** make lifehacker.dev the one source of the wargames ([58c4087](https://github.com/bamr87/README/commit/58c40870c253a708dcb28fe0040e98a1e20252b1))
+* **registry:** refresh the corpus, with lifehacker.dev as the one source of the wargames ([f8c4d24](https://github.com/bamr87/README/commit/f8c4d24a5476d0328ab07b8b434714ca874a06fe))
+* **site:** a Gephi Lite graph explorer beside the graph view, as a prototype ([6421ade](https://github.com/bamr87/README/commit/6421ade28967eabd015025841277cacd5efe065b))
+* **site:** a Gephi Lite graph explorer beside the graph view, as a prototype ([a9a1718](https://github.com/bamr87/README/commit/a9a1718cb3127b024782c10866b12f96aaa1a2b7))
+* **site:** group repositories in the graph, and show pages that came up empty ([554f4c4](https://github.com/bamr87/README/commit/554f4c42cf018f165161c9103f9f633c4aec3aab))
+* **site:** group repositories in the graph, show pages that came up empty, start MCP without PyYAML ([39857f9](https://github.com/bamr87/README/commit/39857f9741e57c4c5bf5cf87acf77c1e7606ddcc))
+* **site:** list the projects in the home page's sidebar ([1e4480c](https://github.com/bamr87/README/commit/1e4480c87b9a52d6eec903580916b78b7b0fddcf))
+* **survey:** find what a program declares and no document shows ([4ab59dd](https://github.com/bamr87/README/commit/4ab59ddce86f407452b098cfbc6a91ee3fbb689b))
+
+
+### Fixed
+
+* **engine:** keep an upstream page's template out of the site build ([7c40870](https://github.com/bamr87/README/commit/7c408702f98bcd96eb6a8d9b560794f711443c42))
+* **mcp:** start the server without PyYAML ([9b87b3b](https://github.com/bamr87/README/commit/9b87b3b1f261ee5d1f7ae18e573a3b3d0623f22a))
+* **nav:** open a project's tab on its landing page ([f8b2648](https://github.com/bamr87/README/commit/f8b26480a82f4e8a300b9ec19c464068c41064e9))
+* **scripts:** defects a lint pass found ([99a114d](https://github.com/bamr87/README/commit/99a114d73866b18924b4738bcfe35edb5f86fbe2))
+* **site:** colour the explorer's links, and refresh the navigation for ADR 0006 ([77e6e80](https://github.com/bamr87/README/commit/77e6e8037203c5ba0b2b850166155c067b9e7087))
+* **site:** explain a missing WebGL feature, and hide translations in the graph ([19fc3de](https://github.com/bamr87/README/commit/19fc3deded1b3394b51c53c71da179fb1fb11358))
+* **site:** explain a missing WebGL feature, and hide translations in the graph ([cbe7f91](https://github.com/bamr87/README/commit/cbe7f9194c9f672fc2ecf1bd5bfca47f6630dd37))
+
+
+### Changed
+
+* **engine:** fold the corpus index into the extractor (ADR 0005 R2) ([c81a9c5](https://github.com/bamr87/README/commit/c81a9c59f5f7bc5c10b5f8ab8c7b2b7a1addf377))
+* **engine:** fold the corpus index into the extractor (ADR 0005 R2) ([d00dc24](https://github.com/bamr87/README/commit/d00dc24c187f7455a669f50e2b67560abcf195f9))
+* **engine:** one page store and one front-matter parser (ADR 0005 R1) ([18c6b70](https://github.com/bamr87/README/commit/18c6b70245a4deca71a87496bd1fa2b5abeca666))
+* **engine:** one page store and one front-matter parser (ADR 0005 R1) ([6e28b92](https://github.com/bamr87/README/commit/6e28b922bfe1b5faa48751b6d6e22d554877e504))
+* **mcp:** answer with the section, not the page ([41b077a](https://github.com/bamr87/README/commit/41b077a5d6d4f9c9c82c8a63a29422523cda95f7))
+
+
+### Documentation
+
+* **adr:** record the maintainer's decisions on ADR 0005's open questions ([f2db817](https://github.com/bamr87/README/commit/f2db8174b801eab9dcdc5c93608117b85ef56032))
+* **infra:** infrastructure docs, a container stack, and ADR 0005's local-model processing plane ([8a31dcd](https://github.com/bamr87/README/commit/8a31dcde02312376d041f06029f9aa54c82e6289))
+* **infra:** infrastructure docs, a container stack, and ADR 0005's local-model processing plane ([62fdd9e](https://github.com/bamr87/README/commit/62fdd9ea1e336153ded546dacb161ea8d8fcf669))
+
 ## [0.8.0](https://github.com/bamr87/README/compare/v0.7.0...v0.8.0) (2026-12-18)
 
 
